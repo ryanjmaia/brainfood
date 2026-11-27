@@ -20,6 +20,8 @@ _Select all that apply._
 
 The Mekong rises on the Tibetan Plateau and passes through or along China, Myanmar, Laos, Thailand, Cambodia and Vietnam before reaching the South China Sea. Chinese dams upstream are a major source of tension with the countries downstream.
 
+🗺️ *The app shows a map here: The Mekong runs about 4,900 km from the Tibetan Plateau to the South China Sea. It forms much of the border between Laos and Thailand.*
+
 Source: [Wikipedia: Mekong](https://en.wikipedia.org/wiki/Mekong) · `geo-001`
 
 ---
@@ -37,6 +39,8 @@ Source: [Wikipedia: Mekong](https://en.wikipedia.org/wiki/Mekong) · `geo-001`
 - E) Bosporus
 
 The Bab-el-Mandeb links the Red Sea to the Gulf of Aden, between Yemen on one side and Djibouti and Eritrea on the other. All Suez Canal traffic passes through it, which is why Houthi attacks on ships there from late 2023 forced many shippers to sail around Africa instead.
+
+🗺️ *The app shows a map here: Ships heading from the Suez Canal to Asia pass down the Red Sea and through the Bab-el-Mandeb into the Gulf of Aden.*
 
 Source: [Wikipedia: Bab-el-Mandeb](https://en.wikipedia.org/wiki/Bab-el-Mandeb) · `geo-002`
 
@@ -227,6 +231,8 @@ Source: [Wikipedia: Australia](https://en.wikipedia.org/wiki/Australia) · `geo-
 - E) Ecuador
 
 The Atacama, in northern Chile, is the driest non-polar desert on Earth, kept dry by the cold Humboldt Current offshore and the Andes blocking moisture from the east. Its clear skies make it home to some of the world's major observatories, and it holds huge lithium and copper reserves.
+
+🗺️ *The app shows a map here: The Atacama sits in northern Chile, squeezed between the Pacific and the Andes.*
 
 Source: [Wikipedia: Atacama Desert](https://en.wikipedia.org/wiki/Atacama_Desert) · `geo-014`
 

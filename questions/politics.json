@@ -8,6 +8,7 @@
       "options": ["Argentina", "Chile", "Paraguay", "Uruguay", "Bolivia"],
       "answer": [0, 2, 3],
       "explanation": "The fourth founder was Brazil. Bolivia became a full member only in 2024. Chile is an associate state because it prefers its own bilateral trade deals, which full membership's common external tariff would rule out.",
+      "visual": {"kind": "map", "bounds": [[-82, -56], [-34, 13]], "aspect": 1.25, "groups": [{"names": ["Argentina", "Brazil", "Paraguay", "Uruguay"], "tone": "accent", "label": "Founding members (1991)"}, {"names": ["Bolivia"], "tone": "warn", "label": "Full member since 2024"}, {"names": ["Chile"], "tone": "soft", "label": "Associate state"}]},
       "source": { "label": "Wikipedia: Mercosur", "url": "https://en.wikipedia.org/wiki/Mercosur" },
       "learnMore": { "wiki": "Mercosur" }
     },
@@ -80,6 +81,7 @@
       "options": ["Norway", "Ireland", "Switzerland", "Iceland", "United Kingdom"],
       "answer": [0, 2, 3],
       "explanation": "Norway, Iceland, Switzerland and Liechtenstein are in Schengen without being EU members. Ireland is in the EU but outside Schengen, because it keeps a Common Travel Area with the UK, which left the EU in 2020 and was never in Schengen.",
+      "visual": {"kind": "map", "bounds": [[-26, 35], [32, 71]], "aspect": 1.0, "groups": [{"names": ["Norway", "Iceland", "Switzerland", "Liechtenstein"], "tone": "good", "label": "Schengen, not EU (plus tiny Liechtenstein)"}, {"names": ["Ireland"], "tone": "bad", "label": "EU, not Schengen"}, {"names": ["United Kingdom"], "tone": "soft", "label": "Neither"}], "labelAt": {"United Kingdom": [-1.2, 52.4], "Liechtenstein": [60, 0]}, "caption": "Most other countries on this map, such as France, Germany and Spain, are in both. Non-EU countries in the east and the Balkans, like Ukraine and Serbia, are in neither."},
       "source": { "label": "Wikipedia: Schengen Area", "url": "https://en.wikipedia.org/wiki/Schengen_Area" },
       "learnMore": { "wiki": "Schengen Area" }
     },

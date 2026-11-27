@@ -18,6 +18,13 @@
 
 Religion lit the fuse, but power politics kept it burning. The clearest proof is that Catholic France, led by Cardinal Richelieu, funded and later joined the Protestant side, because weakening the Habsburgs mattered more to France than religion did. Option B describes a different conflict, the War of the Spanish Succession (1701–1714).
 
+- **1517**: Luther's Ninety-five Theses start the Reformation
+- **1555**: Peace of Augsburg: each ruler picks Catholic or Lutheran
+- **1618**: Defenestration of Prague starts the war
+- **1630**: Lutheran Sweden invades under Gustavus Adolphus
+- **1635**: Catholic France openly joins the fight against the Habsburgs
+- **1648**: Peace of Westphalia ends the war
+
 Source: [Wikipedia: Thirty Years' War](https://en.wikipedia.org/wiki/Thirty_Years%27_War) · `hist-001`
 
 ---
@@ -84,6 +91,13 @@ Source: [Wikipedia: Toussaint Louverture](https://en.wikipedia.org/wiki/Toussain
 
 Days later, locked out of their meeting hall, the deputies swore the Tennis Court Oath not to disband until France had a constitution. The other options came later: the Committee of Public Safety ran the Terror (1793–94), the Directory governed from 1795, and the Consulate began with Napoleon's coup in 1799.
 
+- **May 1789**: Estates-General meets at Versailles
+- **Jun 1789**: Third Estate declares itself the National Assembly; Tennis Court Oath
+- **Jul 1789**: Storming of the Bastille
+- **1793**: Louis XVI executed; the Terror begins
+- **1795**: The Directory takes power
+- **1799**: Napoleon's coup creates the Consulate
+
 Source: [Wikipedia: National Assembly (French Revolution)](https://en.wikipedia.org/wiki/National_Assembly_(French_Revolution)) · `hist-005`
 
 ---
@@ -140,6 +154,8 @@ Source: [Wikipedia: Berlin Conference](https://en.wikipedia.org/wiki/Berlin_Conf
 
 Spain got lands west of the line and Portugal got those to the east. The line cut through the eastern bulge of South America, which is why Brazil speaks Portuguese while most of the continent speaks Spanish. Inter caetera was the papal bull of 1493 that drew an earlier line, and Zaragoza (1529) set the matching line in Asia.
 
+🗺️ *The app shows a map here: Portugal got everything east of the line. Brazil later grew far past it as Portuguese settlers and explorers pushed west.*
+
 Source: [Wikipedia: Treaty of Tordesillas](https://en.wikipedia.org/wiki/Treaty_of_Tordesillas) · `hist-008`
 
 ---
@@ -175,6 +191,12 @@ Source: [Wikipedia: Magna Carta](https://en.wikipedia.org/wiki/Magna_Carta) · `
 - E) 1529
 
 Mehmed's huge cannons helped break the walls, ending the Byzantine Empire, and the city became the Ottoman capital. The distractors are real dates too: the Byzantine defeat at Manzikert (1071), the Crusader sack of the city (1204), the Battle of Kosovo (1389) and the first Ottoman siege of Vienna (1529).
+
+- **1071**: Byzantines lose to the Seljuk Turks at Manzikert
+- **1204**: Fourth Crusade sacks Constantinople
+- **1389**: Ottomans win the Battle of Kosovo
+- **1453**: Mehmed II captures Constantinople
+- **1529**: First Ottoman siege of Vienna fails
 
 Source: [Wikipedia: Fall of Constantinople](https://en.wikipedia.org/wiki/Fall_of_Constantinople) · `hist-010`
 
@@ -212,6 +234,13 @@ Source: [Wikipedia: Fall of Granada](https://en.wikipedia.org/wiki/Fall_of_Grana
 
 The shogunate fell and power passed to the young Emperor Meiji's government, which abolished the samurai class and built railways, factories, a modern army and a constitution. Within 40 years Japan defeated Russia in war. Korea was annexed later, in 1910.
 
+- **1639**: Tokugawa shogunate closes Japan to most foreigners
+- **1853**: Commodore Perry's warships arrive
+- **1868**: Meiji Restoration
+- **1889**: Meiji Constitution
+- **1905**: Japan defeats Russia
+- **1910**: Japan annexes Korea
+
 Source: [Wikipedia: Meiji Restoration](https://en.wikipedia.org/wiki/Meiji_Restoration) · `hist-012`
 
 ---
@@ -245,6 +274,8 @@ Source: [Wikipedia: Treaty of Nanking](https://en.wikipedia.org/wiki/Treaty_of_N
 - E) Muhammad Ali Jinnah
 
 Cyril Radcliffe, a British lawyer, was given about five weeks to draw the line through Punjab and Bengal. The final border was published two days after independence. Mountbatten was the last viceroy, and Nehru and Jinnah led the new countries.
+
+🗺️ *The app shows a map here: Partition created a Pakistan in two pieces, about 1,600 km apart. East Pakistan became independent Bangladesh in 1971.*
 
 Source: [Wikipedia: Radcliffe Line](https://en.wikipedia.org/wiki/Radcliffe_Line) · `hist-014`
 

@@ -196,6 +196,8 @@ Source: [Wikipedia: Ignaz Semmelweis](https://en.wikipedia.org/wiki/Ignaz_Semmel
 
 India broke away from the supercontinent Gondwana and drifted north until it hit Asia about 50 million years ago. That's why marine fossils turn up near the summit of Everest. The other collisions are real too: Africa and Eurasia raised the Alps, and the Nazca Plate built the Andes.
 
+🗺️ *The app shows a map here: India is still pushing north into Asia, which keeps lifting the Himalayas.*
+
 Source: [Wikipedia: Himalayas](https://en.wikipedia.org/wiki/Himalayas) · `sci-004`
 
 ---

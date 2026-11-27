@@ -70,6 +70,12 @@ Source: [Wikipedia: Islamic calendar](https://en.wikipedia.org/wiki/Islamic_cale
 
 The main disputes were the pope's claim to authority over the whole church and the 'filioque,' a phrase the Western church added to the Nicene Creed about the Holy Spirit. The mutual excommunications were only lifted in 1965. The Catholic-Protestant split came with the Reformation, nearly 500 years later.
 
+- **325**: Council of Nicaea writes the Nicene Creed
+- **1054**: Rome and Constantinople excommunicate each other
+- **1204**: Crusaders sack Constantinople, deepening the split
+- **1517**: The Reformation splits the Western church
+- **1965**: The 1054 excommunications are lifted
+
 Source: [Wikipedia: East–West Schism](https://en.wikipedia.org/wiki/East%E2%80%93West_Schism) · `rel-002`
 
 ---

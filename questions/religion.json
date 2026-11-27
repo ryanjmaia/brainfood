@@ -18,6 +18,7 @@
       "options": ["Catholic and Protestant", "Roman Catholic and Eastern Orthodox", "Orthodox and Coptic", "Catholic and Anglican", "Arian and Nicene"],
       "answer": 1,
       "explanation": "The main disputes were the pope's claim to authority over the whole church and the 'filioque,' a phrase the Western church added to the Nicene Creed about the Holy Spirit. The mutual excommunications were only lifted in 1965. The Catholic-Protestant split came with the Reformation, nearly 500 years later.",
+      "visual": {"kind": "timeline", "events": [{"year": "325", "label": "Council of Nicaea writes the Nicene Creed"}, {"year": "1054", "label": "Rome and Constantinople excommunicate each other", "key": true}, {"year": "1204", "label": "Crusaders sack Constantinople, deepening the split"}, {"year": "1517", "label": "The Reformation splits the Western church"}, {"year": "1965", "label": "The 1054 excommunications are lifted"}]},
       "source": { "label": "Wikipedia: East–West Schism", "url": "https://en.wikipedia.org/wiki/East%E2%80%93West_Schism" },
       "learnMore": { "wiki": "East–West Schism" }
     },

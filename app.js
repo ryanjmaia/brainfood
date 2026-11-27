@@ -3,7 +3,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '1.0.0';
+  const VERSION = '1.1.0';
   const STORE_KEY = 'brainfood:v1';
   const LM_PREFIX = 'brainfood:lm:';
   const REPO_URL = 'https://github.com/ryanjmaia/brainfood';
@@ -99,7 +99,8 @@
 
   /* ---------- building sessions ---------- */
   function pickNew(n, filter = () => true) {
-    const pool = BANK.filter(q => live(q) && filter(q) && peekCard(q.id).status === 'new');
+    // shuffled so new questions come in a random order, not the order they're written in the files
+    const pool = shuffle(BANK.filter(q => live(q) && filter(q) && peekCard(q.id).status === 'new'));
     const bySubj = {};
     for (const q of pool) (bySubj[q.subject] ||= []).push(q);
     const seenCount = s => BANK.filter(q => q.subject === s && peekCard(q.id).status !== 'new').length;
@@ -135,8 +136,9 @@
     return interleave([...due, ...fresh]);
   }
   function ensureDaily() {
-    if (!S.daily || S.daily.date !== today()) {
-      S.daily = { date: today(), queue: buildDaily(), done: [] };
+    const stale = S.daily && S.daily.v !== 2 && !S.daily.done.length; // built by an older version, untouched
+    if (!S.daily || S.daily.date !== today() || stale) {
+      S.daily = { date: today(), queue: buildDaily(), done: [], v: 2 };
       if (S.session?.kind === 'daily') S.session = null;
       save();
     }
@@ -333,6 +335,7 @@
     } else {
       body = `<p>${esc(q.explanation)}</p>`;
     }
+    if (q.visual) body += `<figure class="visual" data-visual="${esc(q.id)}"></figure>`;
     if (q.eli5) body += `<details class="eli5"><summary>ELI5</summary><p>${esc(q.eli5)}</p></details>`;
     return `<div class="explain">${body}</div>`;
   }
@@ -357,6 +360,7 @@
       </div>
       ${q.source?.label ? `<p class="small muted" style="margin:10px 0 0">Source: ${esc(q.source.label)}</p>` : ''}
       <a class="report" href="${REPO_URL}/issues/new?title=${encodeURIComponent('Question ' + q.id + ': ')}&body=${encodeURIComponent('Question: ' + q.prompt + '\n\nWhat looks wrong:\n')}" target="_blank" rel="noopener">Something wrong with this question?</a>`;
+    mountVisual(q);
     on('#lm', () => openLearnMore(q));
     on('#easy', () => {
       if (peekCard(q.id).status === 'retired') { unretire(q.id); toast('Restored.'); }
@@ -474,6 +478,56 @@
     });
   }
 
+  /* ---------- visuals in answer explanations ----------
+     kind "map": highlighted country groups, lines (rivers, borders), points, with a legend.
+     kind "timeline": a short vertical timeline. */
+  async function mountVisual(q) {
+    const v = q.visual; if (!v) return;
+    const fig = $app.querySelector(`[data-visual="${q.id}"]`); if (!fig) return;
+    const cap = v.caption ? `<figcaption>${esc(v.caption)}</figcaption>` : '';
+    if (v.kind === 'timeline') {
+      fig.innerHTML = `<ol class="tl">${v.events.map(e => `<li class="${e.key ? 'key' : ''}"><b>${esc(e.year)}</b><span>${esc(e.label)}</span></li>`).join('')}</ol>${cap}`;
+      return;
+    }
+    if (v.kind !== 'map') return;
+    fig.innerHTML = `<div class="mapwrap"><p class="loading">Loading map…</p></div>`;
+    const world = await loadWorld();
+    const W = 600, H = Math.round(600 * (v.aspect || 0.78));
+    const [[w, s], [e, n]] = v.bounds;
+    const proj = d3.geoMercator().fitExtent([[0, 0], [W, H]], { type: 'Feature', geometry: { type: 'MultiPoint', coordinates: [[w, s], [e, n], [w, n], [e, s]] } });
+    const path = d3.geoPath(proj);
+    const tone = {};
+    (v.groups || []).forEach(g => g.names.forEach(nm => { tone[nm] = g.tone || 'accent'; }));
+    const inView = f => { const b = path.bounds(f); return b[1][0] > 0 && b[0][0] < W && b[1][1] > 0 && b[0][1] < H; };
+    const feats = world.filter(inView);
+    let svg = feats.map(f => `<path class="land${tone[f.properties.name] ? ' g-' + tone[f.properties.name] : ''}" d="${path(f)}"/>`).join('');
+    svg += `<defs><marker id="arr-${q.id}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrowhead"/></marker></defs>`;
+    for (const ln of v.lines || []) {
+      const d = path({ type: 'LineString', coordinates: ln.coords });
+      svg += `<path class="vline ${ln.style || 'river'}" d="${d}" ${ln.arrow ? `marker-end="url(#arr-${q.id})"` : ''}/>`;
+      if (ln.label) { const at = proj(ln.labelAt || ln.coords[Math.floor(ln.coords.length / 2)]); svg += `<text class="lbl line-lbl" x="${at[0] + 8}" y="${at[1]}" text-anchor="start">${esc(ln.label)}</text>`; }
+    }
+    // country labels: always for highlighted ones, and big neighbors for orientation
+    svg += feats.map(f => {
+      const nm = f.properties.name, hl = !!tone[nm];
+      if (v.labels === 'none') return '';
+      const a = path.area(f), c = path.centroid(f);
+      if (!hl && a < 2500) return '';
+      const at = (v.labelAt || {})[nm]; const pt = at ? proj(at) : c;
+      const half = nm.length * 3.4 + 4; // keep labels fully inside the frame
+      if (!(pt[0] > half && pt[0] < W - half && pt[1] > 12 && pt[1] < H - 12)) return '';
+      return `<text class="lbl ${hl ? 'key' : ''}" x="${pt[0]}" y="${pt[1]}">${esc(nm)}</text>`;
+    }).join('');
+    for (const p of v.points || []) {
+      const c = proj([p.lon, p.lat]);
+      if (p.dot !== false) svg += `<circle class="vpt" cx="${c[0]}" cy="${c[1]}" r="6"/>`;
+      if (p.label) svg += `<text class="lbl ${p.dot === false ? 'water' : 'key'}" x="${c[0] + (p.dx ?? 0)}" y="${c[1] + (p.dy ?? (p.dot === false ? 0 : -12))}">${esc(p.label)}</text>`;
+    }
+    const legend = (v.groups || []).filter(g => g.label).map(g => `<span><i class="sw g-${g.tone || 'accent'}"></i>${esc(g.label)}</span>`)
+      .concat((v.lines || []).filter(l => l.legend).map(l => `<span><i class="sw-line ${l.style || 'river'}"></i>${esc(l.legend)}</span>`)).join('');
+    fig.innerHTML = `<div class="mapwrap"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(v.caption || 'Map')}">${svg}</svg></div>${legend ? `<div class="legend">${legend}</div>` : ''}${cap}`;
+  }
+
   /* ---------- Learn more (Wikipedia, cached for offline) ---------- */
   function lmKey(title) { return LM_PREFIX + title; }
   async function fetchWiki(title) {
@@ -587,6 +641,7 @@
       </div>`;
     on('#back', () => go(back, { s: params.s }));
     on('#lm', () => openLearnMore(q));
+    mountVisual(q);
     const area = $app.querySelector('#answer-area');
     if (q.type === 'map') renderMapQuestion(q, { area, reveal: true, pick: null });
     else {
@@ -680,6 +735,6 @@
     // when the day rolls over with the app open, refresh home
     document.addEventListener('visibilitychange', () => { if (!document.hidden && view === 'home') render(); });
   }
-  window.__brainfood = { get state() { return S; }, get bank() { return BANK; } }; // handy for debugging
+  window.__brainfood = { get state() { return S; }, get bank() { return BANK; }, review: id => go('review', { id }) }; // handy for debugging
   boot();
 })();

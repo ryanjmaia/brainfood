@@ -20,6 +20,8 @@ _Select all that apply._
 
 The fourth founder was Brazil. Bolivia became a full member only in 2024. Chile is an associate state because it prefers its own bilateral trade deals, which full membership's common external tariff would rule out.
 
+🗺️ *The app shows a map here.*
+
 Source: [Wikipedia: Mercosur](https://en.wikipedia.org/wiki/Mercosur) · `pol-001`
 
 ---
@@ -109,6 +111,8 @@ _Select all that apply._
 - E) United Kingdom
 
 Norway, Iceland, Switzerland and Liechtenstein are in Schengen without being EU members. Ireland is in the EU but outside Schengen, because it keeps a Common Travel Area with the UK, which left the EU in 2020 and was never in Schengen.
+
+🗺️ *The app shows a map here: Most other countries on this map, such as France, Germany and Spain, are in both. Non-EU countries in the east and the Balkans, like Ukraine and Serbia, are in neither.*
 
 Source: [Wikipedia: Schengen Area](https://en.wikipedia.org/wiki/Schengen_Area) · `pol-007`
 

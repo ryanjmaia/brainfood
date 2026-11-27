@@ -1,6 +1,6 @@
 // Offline support: the app shell and map are cached; questions are fetched fresh when online
 // and fall back to the cached copy on the train.
-const CACHE = 'brainfood-v1';
+const CACHE = 'brainfood-v2';
 const SHELL = [
   './', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest',
   'vendor/d3-array.min.js', 'vendor/d3-geo.min.js', 'vendor/topojson-client.min.js',

@@ -14,6 +14,7 @@
       ],
       "answer": 0,
       "explanation": "Religion lit the fuse, but power politics kept it burning. The clearest proof is that Catholic France, led by Cardinal Richelieu, funded and later joined the Protestant side, because weakening the Habsburgs mattered more to France than religion did. Option B describes a different conflict, the War of the Spanish Succession (1701–1714).",
+      "visual": {"kind": "timeline", "events": [{"year": "1517", "label": "Luther's Ninety-five Theses start the Reformation"}, {"year": "1555", "label": "Peace of Augsburg: each ruler picks Catholic or Lutheran"}, {"year": "1618", "label": "Defenestration of Prague starts the war", "key": true}, {"year": "1630", "label": "Lutheran Sweden invades under Gustavus Adolphus"}, {"year": "1635", "label": "Catholic France openly joins the fight against the Habsburgs"}, {"year": "1648", "label": "Peace of Westphalia ends the war", "key": true}]},
       "source": { "label": "Wikipedia: Thirty Years' War", "url": "https://en.wikipedia.org/wiki/Thirty_Years%27_War" },
       "learnMore": { "wiki": "Thirty Years' War" }
     },
@@ -60,6 +61,7 @@
       "options": ["The Directory", "The National Assembly", "The Committee of Public Safety", "The Paris Commune", "The Consulate"],
       "answer": 1,
       "explanation": "Days later, locked out of their meeting hall, the deputies swore the Tennis Court Oath not to disband until France had a constitution. The other options came later: the Committee of Public Safety ran the Terror (1793–94), the Directory governed from 1795, and the Consulate began with Napoleon's coup in 1799.",
+      "visual": {"kind": "timeline", "events": [{"year": "May 1789", "label": "Estates-General meets at Versailles"}, {"year": "Jun 1789", "label": "Third Estate declares itself the National Assembly; Tennis Court Oath", "key": true}, {"year": "Jul 1789", "label": "Storming of the Bastille"}, {"year": "1793", "label": "Louis XVI executed; the Terror begins"}, {"year": "1795", "label": "The Directory takes power"}, {"year": "1799", "label": "Napoleon's coup creates the Consulate"}]},
       "source": { "label": "Wikipedia: National Assembly (French Revolution)", "url": "https://en.wikipedia.org/wiki/National_Assembly_(French_Revolution)" },
       "learnMore": { "wiki": "Tennis Court Oath" }
     },
@@ -102,6 +104,7 @@
       "options": ["Treaty of Tordesillas", "Treaty of Zaragoza", "Treaty of Utrecht", "Treaty of Madrid", "Inter caetera"],
       "answer": 0,
       "explanation": "Spain got lands west of the line and Portugal got those to the east. The line cut through the eastern bulge of South America, which is why Brazil speaks Portuguese while most of the continent speaks Spanish. Inter caetera was the papal bull of 1493 that drew an earlier line, and Zaragoza (1529) set the matching line in Asia.",
+      "visual": {"kind": "map", "bounds": [[-90, -42], [-20, 15]], "aspect": 1.0, "groups": [{"names": ["Brazil"], "tone": "warn", "label": "Brazil today (Portuguese-speaking)"}], "lines": [{"style": "border", "coords": [[-46.6, 13], [-46.6, -40]], "label": "Tordesillas line", "labelAt": [-46.6, -36], "legend": "Line agreed in 1494 (about 46°W)"}], "caption": "Portugal got everything east of the line. Brazil later grew far past it as Portuguese settlers and explorers pushed west."},
       "source": { "label": "Wikipedia: Treaty of Tordesillas", "url": "https://en.wikipedia.org/wiki/Treaty_of_Tordesillas" },
       "learnMore": { "wiki": "Treaty of Tordesillas" }
     },
@@ -122,6 +125,7 @@
       "options": ["1071", "1204", "1389", "1453", "1529"],
       "answer": 3,
       "explanation": "Mehmed's huge cannons helped break the walls, ending the Byzantine Empire, and the city became the Ottoman capital. The distractors are real dates too: the Byzantine defeat at Manzikert (1071), the Crusader sack of the city (1204), the Battle of Kosovo (1389) and the first Ottoman siege of Vienna (1529).",
+      "visual": {"kind": "timeline", "events": [{"year": "1071", "label": "Byzantines lose to the Seljuk Turks at Manzikert"}, {"year": "1204", "label": "Fourth Crusade sacks Constantinople"}, {"year": "1389", "label": "Ottomans win the Battle of Kosovo"}, {"year": "1453", "label": "Mehmed II captures Constantinople", "key": true}, {"year": "1529", "label": "First Ottoman siege of Vienna fails"}]},
       "source": { "label": "Wikipedia: Fall of Constantinople", "url": "https://en.wikipedia.org/wiki/Fall_of_Constantinople" },
       "learnMore": { "wiki": "Fall of Constantinople" }
     },
@@ -148,6 +152,7 @@
       ],
       "answer": 0,
       "explanation": "The shogunate fell and power passed to the young Emperor Meiji's government, which abolished the samurai class and built railways, factories, a modern army and a constitution. Within 40 years Japan defeated Russia in war. Korea was annexed later, in 1910.",
+      "visual": {"kind": "timeline", "events": [{"year": "1639", "label": "Tokugawa shogunate closes Japan to most foreigners"}, {"year": "1853", "label": "Commodore Perry's warships arrive"}, {"year": "1868", "label": "Meiji Restoration", "key": true}, {"year": "1889", "label": "Meiji Constitution"}, {"year": "1905", "label": "Japan defeats Russia"}, {"year": "1910", "label": "Japan annexes Korea"}]},
       "source": { "label": "Wikipedia: Meiji Restoration", "url": "https://en.wikipedia.org/wiki/Meiji_Restoration" },
       "learnMore": { "wiki": "Meiji Restoration" }
     },
@@ -168,6 +173,7 @@
       "options": ["Lord Mountbatten", "Cyril Radcliffe", "Winston Churchill", "Jawaharlal Nehru", "Muhammad Ali Jinnah"],
       "answer": 1,
       "explanation": "Cyril Radcliffe, a British lawyer, was given about five weeks to draw the line through Punjab and Bengal. The final border was published two days after independence. Mountbatten was the last viceroy, and Nehru and Jinnah led the new countries.",
+      "visual": {"kind": "map", "bounds": [[60, 5], [99, 38]], "aspect": 0.95, "groups": [{"names": ["India"], "tone": "accent", "label": "India"}, {"names": ["Pakistan"], "tone": "warn", "label": "Pakistan (West Pakistan in 1947)"}, {"names": ["Bangladesh"], "tone": "good", "label": "Bangladesh (East Pakistan until 1971)"}], "caption": "Partition created a Pakistan in two pieces, about 1,600 km apart. East Pakistan became independent Bangladesh in 1971."},
       "source": { "label": "Wikipedia: Radcliffe Line", "url": "https://en.wikipedia.org/wiki/Radcliffe_Line" },
       "learnMore": { "wiki": "Partition of India" }
     },

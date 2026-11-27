@@ -36,6 +36,8 @@ Source: [EESI: Looking to COP31](https://www.eesi.org/articles/view/looking-to-c
 
 Tanker data from the firm Kpler showed crude shipments through Hormuz falling to about 8.5 million barrels a day in November, around half their prewar level. Before the war, roughly a fifth of the world's oil passed through the strait, between Iran and Oman.
 
+🗺️ *The app shows a map here: Oil from Saudi Arabia, Iraq, Kuwait, Qatar and the UAE has to leave the Persian Gulf through this one narrow strait.*
+
 Source: [Drop Site News, Nov 19, 2026](https://www.dropsitenews.com/p/iran-war-oil-ansarallah-saudi-riyadh-icj-myanmar-rohingya) · expires 2027-05-31 · `cur-2611-02`
 
 ---

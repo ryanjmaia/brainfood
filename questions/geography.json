@@ -8,6 +8,7 @@
       "options": ["China", "Laos", "Malaysia", "Cambodia", "Bangladesh"],
       "answer": [0, 1, 3],
       "explanation": "The Mekong rises on the Tibetan Plateau and passes through or along China, Myanmar, Laos, Thailand, Cambodia and Vietnam before reaching the South China Sea. Chinese dams upstream are a major source of tension with the countries downstream.",
+      "visual": {"kind": "map", "bounds": [[92, 8], [112, 34]], "aspect": 1.25, "groups": [{"names": ["China", "Myanmar", "Laos", "Thailand", "Cambodia", "Vietnam"], "tone": "accent", "label": "Countries the Mekong flows through or along"}], "lines": [{"style": "river", "legend": "Mekong (approximate course)", "coords": [[94.7, 33.4], [96.5, 32.2], [97.2, 31.1], [98.6, 29.2], [99.0, 27.6], [99.3, 26.2], [99.9, 24.7], [100.4, 23.3], [100.8, 22.0], [100.1, 20.35], [101.0, 20.0], [102.1, 19.9], [101.6, 19.2], [101.4, 18.4], [101.65, 17.9], [102.6, 17.97], [103.65, 18.38], [104.78, 17.4], [104.72, 16.54], [105.8, 15.12], [105.93, 13.95], [105.97, 13.53], [106.02, 12.49], [104.92, 11.56], [105.4, 10.6], [105.78, 10.03], [106.5, 9.6]]}], "caption": "The Mekong runs about 4,900 km from the Tibetan Plateau to the South China Sea. It forms much of the border between Laos and Thailand."},
       "source": { "label": "Wikipedia: Mekong", "url": "https://en.wikipedia.org/wiki/Mekong" },
       "learnMore": { "wiki": "Mekong" }
     },
@@ -18,6 +19,7 @@
       "options": ["Strait of Hormuz", "Bab-el-Mandeb", "Suez Canal", "Strait of Malacca", "Bosporus"],
       "answer": 1,
       "explanation": "The Bab-el-Mandeb links the Red Sea to the Gulf of Aden, between Yemen on one side and Djibouti and Eritrea on the other. All Suez Canal traffic passes through it, which is why Houthi attacks on ships there from late 2023 forced many shippers to sail around Africa instead.",
+      "visual": {"kind": "map", "bounds": [[32, 6], [58, 24]], "groups": [{"names": ["Yemen"], "tone": "soft"}, {"names": ["Djibouti", "Eritrea"], "tone": "soft"}], "points": [{"lat": 12.6, "lon": 43.4, "label": "Bab-el-Mandeb", "dy": 18}, {"lat": 19.5, "lon": 38.8, "label": "Red Sea", "dot": false}, {"lat": 12.6, "lon": 48.5, "label": "Gulf of Aden", "dot": false}], "caption": "Ships heading from the Suez Canal to Asia pass down the Red Sea and through the Bab-el-Mandeb into the Gulf of Aden."},
       "source": { "label": "Wikipedia: Bab-el-Mandeb", "url": "https://en.wikipedia.org/wiki/Bab-el-Mandeb" },
       "learnMore": { "wiki": "Bab-el-Mandeb" }
     },
@@ -129,6 +131,7 @@
       "options": ["Peru", "Chile", "Argentina", "Bolivia", "Ecuador"],
       "answer": 1,
       "explanation": "The Atacama, in northern Chile, is the driest non-polar desert on Earth, kept dry by the cold Humboldt Current offshore and the Andes blocking moisture from the east. Its clear skies make it home to some of the world's major observatories, and it holds huge lithium and copper reserves.",
+      "visual": {"kind": "map", "bounds": [[-82, -36], [-58, -10]], "aspect": 1.0, "groups": [{"names": ["Chile"], "tone": "accent"}], "points": [{"lat": -24.0, "lon": -69.5, "label": "Atacama Desert", "dx": 6}], "caption": "The Atacama sits in northern Chile, squeezed between the Pacific and the Andes."},
       "source": { "label": "Wikipedia: Atacama Desert", "url": "https://en.wikipedia.org/wiki/Atacama_Desert" },
       "learnMore": { "wiki": "Atacama Desert" }
     },

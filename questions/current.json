@@ -19,6 +19,7 @@
       "options": ["The Strait of Malacca", "The Panama Canal", "The Strait of Hormuz", "The Turkish Straits", "The Strait of Gibraltar"],
       "answer": 2,
       "explanation": "Tanker data from the firm Kpler showed crude shipments through Hormuz falling to about 8.5 million barrels a day in November, around half their prewar level. Before the war, roughly a fifth of the world's oil passed through the strait, between Iran and Oman.",
+      "visual": {"kind": "map", "bounds": [[44, 19], [64, 32]], "groups": [{"names": ["Iran"], "tone": "soft"}, {"names": ["Oman"], "tone": "soft"}], "labelAt": {"Iran": [55.5, 30.3]}, "points": [{"lat": 26.57, "lon": 56.25, "label": "Strait of Hormuz", "dy": -14}, {"lat": 27.2, "lon": 50.6, "label": "Persian Gulf", "dot": false}, {"lat": 24.6, "lon": 59.2, "label": "Gulf of Oman", "dot": false}], "caption": "Oil from Saudi Arabia, Iraq, Kuwait, Qatar and the UAE has to leave the Persian Gulf through this one narrow strait."},
       "source": { "label": "Drop Site News, Nov 19, 2026", "url": "https://www.dropsitenews.com/p/iran-war-oil-ansarallah-saudi-riyadh-icj-myanmar-rohingya" },
       "learnMore": { "wiki": "Strait of Hormuz" }
     },
