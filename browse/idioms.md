@@ -14,7 +14,6 @@
 - B) To get hurt by your own plan
 - C) To stay silent under pressure
 - D) To take a big risk for a reward
-- E) To make a hasty decision
 
 **Meaning:** To accept or do something difficult or unpleasant that can't be avoided any longer.  
 **Tone and usage:** Neutral to encouraging. Common in work and money contexts, often for a decision put off too long.  
@@ -33,7 +32,6 @@ Source: [Wiktionary: bite the bullet](https://en.wiktionary.org/wiki/bite_the_bu
 - B) An embarrassing mistake
 - C) A warning sign of danger
 - D) A rare and valuable find
-- E) Someone who's secretly a communist
 
 **Meaning:** A clue, argument or detail that misleads or distracts from the relevant question.  
 **Tone and usage:** Negative in arguments, where it suggests deliberate diversion. Neutral in mystery novels, where planting red herrings is part of the craft.  
@@ -52,7 +50,6 @@ Source: [Wiktionary: red herring](https://en.wiktionary.org/wiki/red_herring) ·
 - B) To set more ambitious goals for yourself
 - C) To give up on a plan halfway
 - D) To take credit for someone else's success
-- E) To postpone a deadline
 
 **Meaning:** To change the rules or criteria of a process, usually to someone's disadvantage, once it's already under way.  
 **Tone and usage:** Negative. It's an accusation of bad faith, common in negotiations, politics and arguments.  
@@ -71,7 +68,6 @@ Source: [Wiktionary: move the goalposts](https://en.wiktionary.org/wiki/move_the
 - B) To defend someone who's obviously guilty
 - C) To tempt someone into doing something wrong
 - D) To secretly work against your own team
-- E) To criticize religion
 
 **Meaning:** To argue the opposing side of an issue for the sake of debate or to test an idea's strength.  
 **Tone and usage:** Neutral to positive in meetings and seminars. It can annoy people when it's used to dodge responsibility for an unpopular opinion.  
@@ -90,7 +86,6 @@ Source: [Wikipedia: Devil's advocate](https://en.wikipedia.org/wiki/Devil%27s_ad
 - B) To overreact to a small problem
 - C) To abandon a responsibility
 - D) To start over from scratch
-- E) To blame the wrong person
 
 **Meaning:** To discard something good along with the bad parts you're trying to get rid of.  
 **Tone and usage:** A warning. Usually used to argue for reform instead of abolishing something.  
@@ -111,7 +106,6 @@ Source: [Wikipedia: Don't throw the baby out with the bathwater](https://en.wiki
 - B) It naturally raises a follow-up question
 - C) It avoids answering the question
 - D) It asks a question rhetorically
-- E) It depends on an emotional appeal
 
 **Meaning:** In logic: to assume the conclusion in the premise of an argument (circular reasoning). In everyday speech, it's now mostly used to mean 'raises the question.'  
 **Tone and usage:** Using it to mean 'raises the question' is very common, but some educated readers see it as a mistake. If you want to avoid the debate, say 'raises the question' instead.  
@@ -130,9 +124,8 @@ Source: [Wiktionary: beg the question](https://en.wiktionary.org/wiki/beg_the_qu
 
 - A) To be harmed by your own plan to harm someone else ✅
 - B) To be promoted beyond your ability
-- C) To be praised in public
-- D) To win by luck
-- E) To be stuck in a trap you saw coming
+- C) To win by luck
+- D) To be stuck in a trap you saw coming
 
 **Meaning:** To be hurt or defeated by your own scheme against someone else.  
 **Tone and usage:** Wry and satisfied. People use it when a schemer gets what they deserve.  
@@ -149,9 +142,8 @@ Source: [Wiktionary: hoist with one's own petard](https://en.wiktionary.org/wiki
 
 - A) A 'choice' where there's really only one option ✅
 - B) A choice between two equally bad options
-- C) A choice made by flipping a coin
-- D) A choice that seems easy but turns out to be hard
-- E) A choice made for you by an expert
+- C) A choice that seems easy but turns out to be hard
+- D) A choice made for you by an expert
 
 **Meaning:** A free choice in which only one thing is actually offered: take it or leave it.  
 **Tone and usage:** Wry and slightly critical, suggesting the choice is an illusion.  
@@ -170,7 +162,6 @@ Source: [Wikipedia: Hobson's choice](https://en.wikipedia.org/wiki/Hobson%27s_ch
 - B) To do dirty, thankless work
 - C) To deliver bad news
 - D) To make a long trip for nothing
-- E) To start an argument
 
 **Meaning:** To do something pointless by supplying something where it's already abundant.  
 **Tone and usage:** Lightly mocking. More British than American, and it sounds a bit old-fashioned and witty.  
@@ -189,7 +180,6 @@ Source: [Wiktionary: carry coals to Newcastle](https://en.wiktionary.org/wiki/ca
 - B) To flatter someone excessively
 - C) To hide a flaw behind decoration
 - D) To celebrate a victory too early
-- E) To pretend to be richer than you are
 
 **Meaning:** To add unnecessary ornament or improvement to something that is already fine.  
 **Tone and usage:** Gently critical. Common in editing, design and cooking.  
@@ -208,7 +198,6 @@ Source: [Wiktionary: gild the lily](https://en.wiktionary.org/wiki/gild_the_lily
 - B) A small gift given out of duty
 - C) An easy job
 - D) A promise that's never kept
-- E) A secret only a few people know
 
 **Meaning:** Something with both good and bad parts, so it's hard to judge overall.  
 **Tone and usage:** Wry and British. Strictly, the joke is that a bad egg can't be good in parts, so it can imply polite evasion of the fact that something is bad.  
@@ -226,8 +215,7 @@ Source: [Wikipedia: Curate's egg](https://en.wikipedia.org/wiki/Curate%27s_egg) 
 - A) To criticize by praising something so weakly it sounds like disapproval ✅
 - B) To praise someone who doesn't deserve it
 - C) To give praise you don't mean
-- D) To curse someone quietly
-- E) To praise someone behind their back
+- D) To praise someone behind their back
 
 **Meaning:** To express disapproval indirectly by giving only weak or half-hearted praise.  
 **Tone and usage:** Describes a passive-aggressive move. Useful for spotting what reference letters and reviews really mean.  
@@ -245,8 +233,7 @@ Source: [Wiktionary: damn with faint praise](https://en.wiktionary.org/wiki/damn
 - A) To take on a dangerous task for the good of the group ✅
 - B) To warn people too late
 - C) To make a lot of noise about nothing
-- D) To reveal a secret
-- E) To trick a stronger opponent
+- D) To trick a stronger opponent
 
 **Meaning:** To undertake a risky or difficult task that benefits others, especially one everyone agrees on but nobody wants to do.  
 **Tone and usage:** Admiring of whoever does it. Often used in the form 'who will bell the cat?' to point out that a plan is easy to approve but hard to carry out.  
@@ -264,8 +251,7 @@ Source: [Wikipedia: Belling the Cat](https://en.wikipedia.org/wiki/Belling_the_C
 - A) Time off spent doing much the same thing as your work ✅
 - B) A very short vacation
 - C) A trip taken on a tight budget
-- D) A holiday spent traveling with strangers
-- E) A day off you didn't ask for
+- D) A day off you didn't ask for
 
 **Meaning:** A vacation or break spent doing something similar to one's usual job.  
 **Tone and usage:** Lightly humorous, sometimes affectionate. Mostly British.  
@@ -283,8 +269,7 @@ Source: [Wiktionary: busman's holiday](https://en.wiktionary.org/wiki/busman%27s
 - A) You can only judge something's quality by trying it ✅
 - B) Evidence is often hidden in plain sight
 - C) Rewards come only after hard work
-- D) Simple things are the most satisfying
-- E) First impressions are usually right
+- D) First impressions are usually right
 
 **Meaning:** The real value of something can only be judged by putting it to use.  
 **Tone and usage:** Practical and down-to-earth. Used to push back against promises and theory.  
@@ -304,8 +289,7 @@ Source: [Wiktionary: the proof of the pudding is in the eating](https://en.wikti
 - A) To take an irreversible step ✅
 - B) To betray a friend
 - C) To win a decisive victory
-- D) To break a minor rule
-- E) To start a long journey
+- D) To start a long journey
 
 **Meaning:** To pass a point of no return; to commit to a course of action that can't be undone.  
 **Tone and usage:** Weighty and dramatic. Used for big, risky decisions.  
@@ -324,7 +308,6 @@ Source: [Wikipedia: Crossing the Rubicon](https://en.wikipedia.org/wiki/Crossing
 - B) A decisive solution to a hard problem
 - C) A weapon that turns against its owner
 - D) A reward that's out of reach
-- E) A test of loyalty
 
 **Meaning:** An ever-present danger, especially one that comes with power or good fortune.  
 **Tone and usage:** Ominous and somewhat formal. Common in politics and finance.  
@@ -341,9 +324,8 @@ Source: [Wikipedia: Damocles](https://en.wikipedia.org/wiki/Damocles) · `idi-01
 
 - A) To solve a complicated problem with a bold, direct action ✅
 - B) To break a promise
-- C) To end a friendship
-- D) To take a shortcut that causes trouble later
-- E) To refuse to compromise
+- C) To take a shortcut that causes trouble later
+- D) To refuse to compromise
 
 **Meaning:** To solve an intricate problem quickly and decisively, often by ignoring the usual constraints.  
 **Tone and usage:** Admiring of boldness, though it can hint that the solution was a bit of a cheat.  

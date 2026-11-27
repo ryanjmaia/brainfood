@@ -14,7 +14,6 @@
 - B) Yoknapatawpha
 - C) Macondo ✅
 - D) Santa Teresa
-- E) Malgudi
 
 Macondo became a symbol of Latin American history in miniature, from founding to civil wars to a banana company massacre. The other options are fictional places too: Comala (Juan Rulfo's Pedro Páramo), Yoknapatawpha County (Faulkner, a big influence on García Márquez), Santa Teresa (Bolaño's 2666) and Malgudi (R.K. Narayan).
 
@@ -30,7 +29,6 @@ Source: [Wikipedia: One Hundred Years of Solitude](https://en.wikipedia.org/wiki
 - B) Jorge Luis Borges ✅
 - C) Pablo Neruda
 - D) Adolfo Bioy Casares
-- E) Octavio Paz
 
 Borges's stories, collected in Ficciones (1944) and The Aleph (1949), anticipated ideas like hypertext and the multiverse. He went blind in middle age and still ran Argentina's National Library. Bioy Casares was his close friend and frequent co-author.
 
@@ -48,7 +46,6 @@ Source: [Wikipedia: Jorge Luis Borges](https://en.wikipedia.org/wiki/Jorge_Luis_
 - B) Ngũgĩ wa Thiong'o
 - C) Chinua Achebe ✅
 - D) Chimamanda Ngozi Adichie
-- E) Ben Okri
 
 It's one of the most widely read African novels, translated into more than 50 languages. Achebe wrote it partly in response to European novels like Joseph Conrad's Heart of Darkness, which he later called racist. The title comes from Yeats's poem 'The Second Coming.'
 
@@ -66,7 +63,6 @@ Source: [Wikipedia: Things Fall Apart](https://en.wikipedia.org/wiki/Things_Fall
 - B) Rodion Raskolnikov ✅
 - C) Alyosha Karamazov
 - D) Pierre Bezukhov
-- E) Ilya Oblomov
 
 Most of the novel isn't about the murder but about Raskolnikov's guilt and slow unraveling afterward. The other names are also famous Russian characters: Myshkin (Dostoevsky's The Idiot), Alyosha (The Brothers Karamazov), Pierre (Tolstoy's War and Peace) and Oblomov (Goncharov).
 
@@ -84,7 +80,6 @@ Source: [Wikipedia: Crime and Punishment](https://en.wikipedia.org/wiki/Crime_an
 - B) Miguel de Cervantes ✅
 - C) Pedro Calderón de la Barca
 - D) Francisco de Quevedo
-- E) Luis de Góngora
 
 Cervantes, who had been a soldier and lost the use of his left hand at the Battle of Lepanto, died in 1616, around the same time as Shakespeare. Spanish is often called 'la lengua de Cervantes.' The other options are major writers of the same Spanish Golden Age.
 
@@ -101,8 +96,7 @@ Source: [Wikipedia: Don Quixote](https://en.wikipedia.org/wiki/Don_Quixote) · `
 - A) Beatrice
 - B) Virgil ✅
 - C) Homer
-- D) Ovid
-- E) Saint Bernard
+- D) Saint Bernard
 
 The Roman poet Virgil, author of the Aeneid, leads Dante through Hell and Purgatory. Beatrice, the woman Dante loved, takes over in Paradise, and Saint Bernard guides him at the very end. Homer and Ovid appear in Limbo among the great pagan poets.
 
@@ -119,8 +113,7 @@ Source: [Wikipedia: Divine Comedy](https://en.wikipedia.org/wiki/Divine_Comedy) 
 - A) Brave New World
 - B) Nineteen Eighty-Four ✅
 - C) Animal Farm
-- D) Fahrenheit 451
-- E) We
+- D) We
 
 George Orwell wrote Nineteen Eighty-Four while seriously ill with tuberculosis and died the following year. Yevgeny Zamyatin's We (1924), an earlier Soviet-era dystopia, influenced it. Brave New World (Huxley, 1932) imagines control through pleasure rather than fear.
 
@@ -136,7 +129,6 @@ Source: [Wikipedia: Nineteen Eighty-Four](https://en.wikipedia.org/wiki/Nineteen
 - B) Nikolai Gogol
 - C) Albert Camus
 - D) Rainer Maria Rilke
-- E) Robert Musil
 
 Kafka, a Czech Jewish insurance clerk who wrote in German, published little in his lifetime and asked his friend Max Brod to burn his manuscripts after his death. Brod refused, which is why we have The Trial and The Castle. Gogol's story 'The Nose' is a Russian ancestor of the same absurd tradition.
 
@@ -154,7 +146,6 @@ Source: [Wikipedia: The Metamorphosis](https://en.wikipedia.org/wiki/The_Metamor
 - B) Ithaca ✅
 - C) Lesbos
 - D) Rhodes
-- E) Cyprus
 
 Odysseus is king of Ithaca, a small island off western Greece, where his wife Penelope holds off the suitors by weaving a burial shroud by day and unpicking it at night. 'Odyssey' now means any long, eventful journey.
 
@@ -172,7 +163,6 @@ Source: [Wikipedia: Odyssey](https://en.wikipedia.org/wiki/Odyssey) · `lit-008`
 - B) Beloved ✅
 - C) The Color Purple
 - D) Their Eyes Were Watching God
-- E) Invisible Man
 
 Toni Morrison's Beloved (1987) follows Sethe, a formerly enslaved woman haunted by the daughter she killed. Morrison became the first Black woman to win the Nobel Prize in Literature in 1993. Song of Solomon is also hers; the other novels are by Alice Walker, Zora Neale Hurston and Ralph Ellison.
 
@@ -190,7 +180,6 @@ Source: [Wikipedia: Beloved (novel)](https://en.wikipedia.org/wiki/Beloved_(nove
 - B) King Lear ✅
 - C) Othello
 - D) The Tempest
-- E) Coriolanus
 
 Lear gives everything to Goneril and Regan, who flatter him and then turn on him, and banishes Cordelia, the one daughter who truly loves him. The play's storm scene on the heath, where Lear rages against the elements, is among the most famous in English drama.
 
@@ -208,7 +197,6 @@ Source: [Wikipedia: King Lear](https://en.wikipedia.org/wiki/King_Lear) · `lit-
 - B) The Stranger ✅
 - C) Nausea
 - D) The Trial
-- E) The Fall
 
 Albert Camus's The Stranger (L'Étranger) is a key work of absurdism, the idea that life has no built-in meaning. Meursault is condemned as much for his indifference as for the killing. The Plague and The Fall are also by Camus, Nausea is Sartre's and The Trial is Kafka's.
 
@@ -226,7 +214,6 @@ Source: [Wikipedia: The Stranger (Camus novel)](https://en.wikipedia.org/wiki/Th
 - B) Machado de Assis ✅
 - C) Clarice Lispector
 - D) João Guimarães Rosa
-- E) Paulo Coelho
 
 Machado de Assis, the grandson of freed slaves and largely self-taught, is widely considered Brazil's greatest writer and founded the Brazilian Academy of Letters. His ironic, playful style felt decades ahead of its time, and an English translation became a surprise bestseller in 2020.
 
@@ -244,7 +231,6 @@ Source: [Wikipedia: The Posthumous Memoirs of Brás Cubas](https://en.wikipedia.
 - B) Murasaki Shikibu ✅
 - C) Matsuo Bashō
 - D) Yasunari Kawabata
-- E) Lady Nijō
 
 'Murasaki Shikibu' is a nickname; her real name is unknown. Her rival at court, Sei Shōnagon, wrote The Pillow Book, a collection of lists and observations. Bashō was the 17th-century haiku master, and Kawabata, who won the Nobel in 1968, translated Genji into modern Japanese.
 
@@ -262,9 +248,8 @@ _Select all that apply._
 
 - A) Pride and Prejudice ✅
 - B) Jane Eyre
-- C) Emma ✅
-- D) Middlemarch
-- E) Persuasion ✅
+- C) Middlemarch
+- D) Persuasion ✅
 
 Austen's six novels are Sense and Sensibility, Pride and Prejudice, Mansfield Park, Emma, Northanger Abbey and Persuasion. Jane Eyre is Charlotte Brontë's (1847), and Middlemarch is by George Eliot (1871–72), the pen name of Mary Ann Evans.
 

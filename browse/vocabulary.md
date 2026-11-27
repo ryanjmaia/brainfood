@@ -14,7 +14,6 @@
 - B) Of its own kind; unique ✅
 - C) After the fact
 - D) For the time being
-- E) By default
 
 **Definition:** Constituting a class of its own; unique.  
 **Connotation:** Formal and neutral to admiring. Common in law and academia for something that doesn't fit any existing category.  
@@ -35,7 +34,6 @@ Source: [Merriam-Webster: sui generis](https://www.merriam-webster.com/dictionar
 - B) Gloomy and pessimistic
 - C) Optimistic, especially in a hard situation ✅
 - D) Cautious and hesitant
-- E) Indifferent
 
 **Definition:** Confidently optimistic and cheerful, especially in a difficult situation.  
 **Connotation:** Positive, but often with a hint that the optimism might not be justified.  
@@ -52,9 +50,8 @@ Source: [Merriam-Webster: sanguine](https://www.merriam-webster.com/dictionary/s
 
 - A) Showing a casual lack of concern ✅
 - B) Rude and disrespectful
-- C) Unable to sleep
-- D) Deeply anxious
-- E) Lacking any sense of humor
+- C) Deeply anxious
+- D) Lacking any sense of humor
 
 **Definition:** Showing a relaxed, carefree lack of concern.  
 **Connotation:** Often charming and stylish, but it can imply irresponsibility when something actually deserves concern.  
@@ -75,7 +72,6 @@ Source: [Merriam-Webster: insouciant](https://www.merriam-webster.com/dictionary
 - B) Small-minded and petty about money
 - C) Easily angered
 - D) Excessively proud
-- E) Physically weak
 
 **Definition:** Lacking courage and resolve; timid.  
 **Connotation:** Strongly negative and a bit theatrical. It's a high-register way to call someone cowardly, often aimed at leaders.  
@@ -93,8 +89,7 @@ Source: [Merriam-Webster: pusillanimous](https://www.merriam-webster.com/diction
 - A) Deceitful and untrustworthy ✅
 - B) Overly formal
 - C) Stubbornly persistent
-- D) Extremely wealthy
-- E) Cold and unfriendly
+- D) Cold and unfriendly
 
 **Definition:** Deceitful and untrustworthy; guilty of betraying trust.  
 **Connotation:** Strongly negative and somewhat literary. Usually used for betrayal by an ally, not everyday lying.  
@@ -113,7 +108,6 @@ Source: [Merriam-Webster: perfidious](https://www.merriam-webster.com/dictionary
 - B) Quietly rebellious
 - C) Obsessed with details
 - D) Openly hostile
-- E) Overly suspicious
 
 **Definition:** Excessively eager to please or obey; fawning.  
 **Connotation:** Negative. It suggests servility and a lack of self-respect, often with an ulterior motive.  
@@ -129,10 +123,9 @@ Source: [Merriam-Webster: obsequious](https://www.merriam-webster.com/dictionary
 *This word was first used for horses that refused to obey the rider, before it was applied to people.*
 
 - A) Stubbornly uncooperative toward authority ✅
-- B) Recently returned
-- C) Easily persuaded
-- D) Forgetful
-- E) Shy and withdrawn
+- B) Easily persuaded
+- C) Forgetful
+- D) Shy and withdrawn
 
 **Definition:** Having an obstinately uncooperative attitude toward authority or discipline.  
 **Connotation:** Negative from the point of view of whoever is in charge. Common in politics and diplomacy.  
@@ -150,8 +143,7 @@ Source: [Merriam-Webster: recalcitrant](https://www.merriam-webster.com/dictiona
 - A) Generous and forgiving, especially toward a rival ✅
 - B) Extremely large
 - C) Boastful about one's success
-- D) Strongly attracted to others
-- E) Wealthy and influential
+- D) Wealthy and influential
 
 **Definition:** Generous or forgiving, especially toward a rival or someone less powerful.  
 **Connotation:** Strongly positive. It implies the moral high ground, often in victory.  
@@ -172,7 +164,6 @@ Source: [Merriam-Webster: magnanimous](https://www.merriam-webster.com/dictionar
 - B) Prone to sudden mood swings
 - C) Cunning and deceptive
 - D) Loyal to a fault
-- E) Fond of long journeys
 
 **Definition:** Exceedingly idealistic; unrealistic and impractical.  
 **Connotation:** Mixed. It can be gently mocking, but it often carries some admiration for a noble, doomed effort.  
@@ -192,8 +183,7 @@ Source: [Merriam-Webster: quixotic](https://www.merriam-webster.com/dictionary/q
 - A) Using very few words ✅
 - B) Lazy and sluggish
 - C) Harsh and severe
-- D) Fond of jokes
-- E) Showing great emotion
+- D) Showing great emotion
 
 **Definition:** Using very few words; concise to the point of seeming curt.  
 **Connotation:** Usually neutral to admiring, suggesting dry wit or cool restraint. It can shade into seeming unfriendly.  
@@ -212,7 +202,6 @@ Source: [Merriam-Webster: laconic](https://www.merriam-webster.com/dictionary/la
 - B) To delay something on purpose
 - C) To criticize harshly
 - D) To exaggerate
-- E) To hide something physically
 
 **Definition:** To make obscure, unclear or unintelligible.  
 **Connotation:** Negative. It usually implies a deliberate attempt to confuse or mislead.  
@@ -233,7 +222,6 @@ Source: [Merriam-Webster: obfuscate](https://www.merriam-webster.com/dictionary/
 - B) Old-fashioned
 - C) Mass-produced
 - D) Illegal or smuggled
-- E) Rare and valuable
 
 **Definition:** Used as an imitation or substitute, usually for something better.  
 **Connotation:** Negative. It suggests something fake, cheap or disappointing compared to the real thing.  
@@ -252,9 +240,8 @@ Source: [Merriam-Webster: ersatz](https://www.merriam-webster.com/dictionary/ers
 
 - A) Having keen insight and judgment ✅
 - B) Clearly expressed and easy to understand
-- C) Sweating heavily
-- D) Persistent
-- E) Suspicious of others
+- C) Persistent
+- D) Suspicious of others
 
 **Definition:** Having a ready insight into and understanding of things; shrewd.  
 **Connotation:** Positive and high-register. A compliment about someone's sharp judgment.  
@@ -274,8 +261,7 @@ Source: [Merriam-Webster: perspicacious](https://www.merriam-webster.com/diction
 - A) A win that costs so much it's almost a defeat ✅
 - B) A victory won by trickery
 - C) A win against overwhelming odds
-- D) A victory celebrated with fire
-- E) A win that's later overturned
+- D) A win that's later overturned
 
 **Definition:** A victory won at such great cost to the victor that it is tantamount to defeat.  
 **Connotation:** Negative and ironic. Used to warn that a win isn't worth what it costs.  
@@ -296,7 +282,6 @@ Source: [Merriam-Webster: Pyrrhic victory](https://www.merriam-webster.com/dicti
 - B) A punishment that fits the crime
 - C) Someone extremely strong
 - D) A clever trick
-- E) A long journey home
 
 **Definition:** Of a task: requiring endless effort with no hope of completion.  
 **Connotation:** Weary and resigned, often with dark humor.  
@@ -317,7 +302,6 @@ Source: [Merriam-Webster: Sisyphean](https://www.merriam-webster.com/dictionary/
 - B) Rule by a small group
 - C) A balance of power among equals
 - D) Government by religious leaders
-- E) A loose alliance of independent states
 
 **Definition:** Leadership or dominance, especially by one country or social group over others.  
 **Connotation:** Neutral in political science, but often critical in everyday use, suggesting power that's imposed and taken for granted.  

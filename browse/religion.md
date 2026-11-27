@@ -16,7 +16,6 @@ _Select all that apply._
 - B) Zakat ✅
 - C) Jihad
 - D) Hajj ✅
-- E) Tawhid
 
 The five are the declaration of faith (shahada), daily prayer (salat), almsgiving (zakat), fasting during Ramadan (sawm) and the pilgrimage to Mecca (hajj). Jihad and tawhid (the oneness of God) are central concepts, but they aren't pillars.
 
@@ -32,7 +31,6 @@ Source: [Wikipedia: Five Pillars of Islam](https://en.wikipedia.org/wiki/Five_Pi
 - B) Whether the Quran should be translated from Arabic
 - C) Which direction to face during prayer
 - D) Whether Jerusalem or Mecca was the holiest city
-- E) How strictly to observe the Ramadan fast
 
 Shia means 'partisans' of Ali, Muhammad's cousin and son-in-law, whom they believe should have succeeded him. Sunnis accepted the elected caliphs, starting with Abu Bakr. The killing of Ali's son Husayn at Karbala in 680 is still mourned by Shia Muslims every year on Ashura.
 
@@ -48,7 +46,6 @@ Source: [Wikipedia: Shia–Sunni relations](https://en.wikipedia.org/wiki/Shia%E
 - B) Each country sets its own date
 - C) It's timed to the harvest, which varies
 - D) It always starts on the spring equinox
-- E) It follows the Chinese calendar
 
 The Islamic calendar has 12 lunar months adding up to about 354 days, so Ramadan moves roughly 11 days earlier every year and cycles through the seasons about every 33 years. Each month traditionally begins with the sighting of the new crescent moon.
 
@@ -65,8 +62,7 @@ Source: [Wikipedia: Islamic calendar](https://en.wikipedia.org/wiki/Islamic_cale
 - A) Catholic and Protestant
 - B) Roman Catholic and Eastern Orthodox ✅
 - C) Orthodox and Coptic
-- D) Catholic and Anglican
-- E) Arian and Nicene
+- D) Arian and Nicene
 
 The main disputes were the pope's claim to authority over the whole church and the 'filioque,' a phrase the Western church added to the Nicene Creed about the Holy Spirit. The mutual excommunications were only lifted in 1965. The Catholic-Protestant split came with the Reformation, nearly 500 years later.
 
@@ -87,8 +83,7 @@ Source: [Wikipedia: East–West Schism](https://en.wikipedia.org/wiki/East%E2%80
 - A) The sale of indulgences ✅
 - B) Priestly celibacy
 - C) Holding Mass in Latin
-- D) The existence of monasteries
-- E) The doctrine of papal infallibility
+- D) The doctrine of papal infallibility
 
 Indulgences were said to reduce punishment for sins in purgatory, and a preacher named Johann Tetzel was selling them to fund the rebuilding of St. Peter's Basilica in Rome. Papal infallibility only became official doctrine in 1870.
 
@@ -104,7 +99,6 @@ Source: [Wikipedia: Ninety-five Theses](https://en.wikipedia.org/wiki/Ninety-fiv
 - B) Ending the requirement of celibacy for priests
 - C) Declaring the pope infallible
 - D) Allowing women to become priests
-- E) Merging with the Anglican Church
 
 Vatican II also opened dialogue with other Christian churches and other religions, and its declaration Nostra aetate rejected blaming Jews collectively for the death of Jesus. Papal infallibility was declared at the First Vatican Council in 1870.
 
@@ -119,8 +113,7 @@ Source: [Wikipedia: Second Vatican Council](https://en.wikipedia.org/wiki/Second
 - A) Constantine ✅
 - B) Theodosius I
 - C) Justinian
-- D) Nero
-- E) Diocletian
+- D) Diocletian
 
 Constantine, the first emperor to support Christianity, wanted religious unity across his empire. The council rejected Arianism, the view that Jesus was created by God and not equal to him. Theodosius made Christianity the official state religion in 380, and Diocletian led the last great persecution of Christians.
 
@@ -138,7 +131,6 @@ Source: [Wikipedia: First Council of Nicaea](https://en.wikipedia.org/wiki/First
 - B) All things are an illusion (maya)
 - C) Every soul is reborn according to its karma
 - D) There is one God who created the world
-- E) Nirvana can only be reached by monks
 
 The four truths work like a medical diagnosis: there is suffering, it has a cause (craving), it can end (nirvana), and there is a path to end it (the Noble Eightfold Path). Maya is a Hindu concept, and the Buddha didn't teach a creator God.
 
@@ -154,7 +146,6 @@ Source: [Wikipedia: Four Noble Truths](https://en.wikipedia.org/wiki/Four_Noble_
 - B) A compromise between Hinduism and Jainism
 - C) Living halfway between monastic and family life
 - D) A belief that the truth lies between good and evil
-- E) Meditating for half of each day
 
 The Middle Way, made practical in the Noble Eightfold Path (right view, intention, speech, action, livelihood, effort, mindfulness and concentration), avoids both extremes the Buddha had tried. Later Buddhist philosophers also used the term for a middle path between believing things exist permanently and believing nothing exists at all.
 
@@ -170,7 +161,6 @@ Source: [Wikipedia: Middle Way](https://en.wikipedia.org/wiki/Middle_Way) · `re
 - B) Heaven
 - C) Union with God
 - D) Perfect knowledge
-- E) Eternal life
 
 Nirvana means 'blowing out' or 'extinguishing.' What gets extinguished is the fire of craving, hatred and delusion that keeps beings trapped in suffering and rebirth. It isn't a place, and it's different from the Hindu idea of union with Brahman.
 
@@ -188,7 +178,6 @@ _Select all that apply._
 - B) Karma
 - C) Suffering or unsatisfactoriness (dukkha) ✅
 - D) Non-self (anatta) ✅
-- E) Nirvana
 
 Everything changes (anicca). Because everything changes, clinging to anything brings dissatisfaction (dukkha). And there is no permanent, unchanging self at our core (anatta). Seeing these three clearly is meant to loosen craving. Karma is the law of cause and effect behind rebirth, and nirvana is the goal.
 
@@ -202,11 +191,10 @@ Source: [Wikipedia: Three marks of existence](https://en.wikipedia.org/wiki/Thre
 
 - A) A paradoxical question or story used to push past logical thinking ✅
 - B) A short poem of 17 syllables
-- C) A prayer recited before meals
-- D) A sacred text that contains the Buddha's sermons
-- E) A breathing exercise for meditation
+- C) A sacred text that contains the Buddha's sermons
+- D) A breathing exercise for meditation
 
-A koan has no logical answer. Students meditate on it for months or years until ordinary reasoning gives way to direct insight. Rinzai Zen uses koans heavily, while Sōtō Zen focuses more on 'just sitting' (shikantaza). Option B describes a haiku.
+A koan has no logical answer. Students meditate on it for months or years until ordinary reasoning gives way to direct insight. Rinzai Zen uses koans heavily, while Sōtō Zen focuses more on 'just sitting' (shikantaza). A 17-syllable poem is a haiku.
 
 Source: [Wikipedia: Kōan](https://en.wikipedia.org/wiki/K%C5%8Dan) · `rel-009`
 
@@ -222,9 +210,8 @@ Source: [Wikipedia: Kōan](https://en.wikipedia.org/wiki/K%C5%8Dan) · `rel-009`
 - B) Doing absolutely nothing
 - C) Strict obedience to one's parents
 - D) The balance of light and dark forces
-- E) Living as a hermit in the mountains
 
-Wu wei is often translated as 'non-action,' but it doesn't mean being passive. It means acting without strain, the way water flows around rocks or a skilled craftsman works without thinking. Option C is the Confucian virtue of filial piety, and D describes yin and yang.
+Wu wei is often translated as 'non-action,' but it doesn't mean being passive. It means acting without strain, the way water flows around rocks or a skilled craftsman works without thinking. Strict obedience to parents is the Confucian virtue of filial piety, and the balance of light and dark describes yin and yang.
 
 Source: [Wikipedia: Wu wei](https://en.wikipedia.org/wiki/Wu_wei) · `rel-010`
 
@@ -237,8 +224,7 @@ Source: [Wikipedia: Wu wei](https://en.wikipedia.org/wiki/Wu_wei) · `rel-010`
 - A) The Tao Te Ching ✅
 - B) The Analects of Confucius
 - C) The Art of War
-- D) The Dhammapada
-- E) The I Ching
+- D) The I Ching
 
 It comes from chapter 64 of the Tao Te Ching, traditionally attributed to the sage Laozi. A more literal translation is 'a journey of a thousand li starts beneath one's feet,' which is about beginning from where you are. Many sayings credited to Confucius online are actually from the Tao Te Ching, or from neither.
 
@@ -254,7 +240,6 @@ Source: [Wikipedia: Tao Te Ching](https://en.wikipedia.org/wiki/Tao_Te_Ching) ·
 - B) Mountains
 - C) Fire
 - D) The oak tree
-- E) The tiger
 
 The text says nothing is softer or weaker than water, yet nothing is better at wearing down what is hard and strong. Water takes the lowest place, gives life to everything and never competes, which is the Taoist ideal for a wise ruler and a wise person.
 
@@ -270,7 +255,6 @@ Source: [Wikipedia: Tao Te Ching](https://en.wikipedia.org/wiki/Tao_Te_Ching) ·
 - B) Laozi
 - C) Confucius
 - D) Mencius
-- E) Sun Tzu
 
 Zhuangzi (4th century BCE) is the second great Taoist classic after Laozi, full of playful, skeptical stories that question fixed categories like dreaming and waking, or useful and useless. The butterfly dream is often compared to Descartes's later doubts about whether we can know we're awake.
 
@@ -286,7 +270,6 @@ Source: [Wikipedia: Zhuangzi (book)](https://en.wikipedia.org/wiki/Zhuangzi_(boo
 - B) The eternal battle between good and evil
 - C) Heaven and hell
 - D) Male superiority over female
-- E) The two founders of Taoism
 
 Yin (dark, cool, receptive) and yang (bright, warm, active) aren't good and evil. Each contains the seed of the other and needs the other to exist, like night and day or rest and activity. The idea runs through Taoism, Chinese medicine and the I Ching.
 
@@ -305,8 +288,7 @@ _Select all that apply._
 - A) Brahma ✅
 - B) Ganesha
 - C) Vishnu ✅
-- D) Shiva ✅
-- E) Krishna
+- D) Krishna
 
 Brahma creates, Vishnu preserves and Shiva destroys so the world can be renewed. Krishna is worshipped as an avatar (earthly form) of Vishnu, and Ganesha, the elephant-headed remover of obstacles, is Shiva's son. In practice, few Hindus worship Brahma, while Vishnu and Shiva each have huge followings.
 
@@ -324,7 +306,6 @@ Source: [Wikipedia: Trimurti](https://en.wikipedia.org/wiki/Trimurti) · `rel-01
 - B) Guru Gobind Singh
 - C) Kabir
 - D) Mahavira
-- E) Ranjit Singh
 
 Guru Nanak (1469–1539) taught devotion to one God, equality of all people and rejection of caste. He was followed by nine more human Gurus. The tenth, Guru Gobind Singh, founded the Khalsa and named the scripture, the Guru Granth Sahib, as the eternal Guru. Mahavira was a founding figure of Jainism.
 
@@ -342,9 +323,8 @@ Source: [Wikipedia: Guru Nanak](https://en.wikipedia.org/wiki/Guru_Nanak) · `re
 - B) The first five books of the Hebrew Bible
 - C) The Jewish prayer book
 - D) The main text of Jewish mysticism
-- E) The book of Psalms
 
-The Talmud combines the Mishnah (an early collection of oral law, around 200 CE) with the Gemara, centuries of rabbinic debate about it. The Babylonian Talmud runs to over 2,700 pages, and arguments are often recorded without a final ruling. Option B is the Torah, C the Siddur and D the Zohar.
+The Talmud combines the Mishnah (an early collection of oral law, around 200 CE) with the Gemara, centuries of rabbinic debate about it. The Babylonian Talmud runs to over 2,700 pages, and arguments are often recorded without a final ruling. The first five books are the Torah, the prayer book is the Siddur and the main mystical text is the Zohar.
 
 Source: [Wikipedia: Talmud](https://en.wikipedia.org/wiki/Talmud) · `rel-017`
 
@@ -358,7 +338,6 @@ Source: [Wikipedia: Talmud](https://en.wikipedia.org/wiki/Talmud) · `rel-017`
 - B) They contain the only copy of the Ten Commandments
 - C) They were written by Jesus's disciples
 - D) They prove the exact date of the Exodus
-- E) They're the original source of the Quran
 
 The scrolls date from about the 3rd century BCE to the 1st century CE, roughly a thousand years older than the previous oldest Hebrew Bible manuscripts. They show the text was copied with remarkable accuracy over that time, and they reveal a lot about Jewish life around the time of Jesus.
 
@@ -376,7 +355,6 @@ Source: [Wikipedia: Dead Sea Scrolls](https://en.wikipedia.org/wiki/Dead_Sea_Scr
 - B) Priests who perform shrine rituals
 - C) The sacred scriptures of Shinto
 - D) Spiritual warriors who protect the emperor
-- E) Prayers written on wooden plaques
 
 Kami can be a mountain like Fuji, a waterfall, an ancestor or a force like wind. The sun goddess Amaterasu is among the most important, and Japan's imperial family traditionally claims descent from her. Most Japanese people mix Shinto and Buddhist practices without seeing a conflict.
 
@@ -392,9 +370,8 @@ Source: [Wikipedia: Kami](https://en.wikipedia.org/wiki/Kami) · `rel-019`
 
 - A) The Analects ✅
 - B) The Tao Te Ching
-- C) The Art of War
-- D) The I Ching
-- E) The Mencius
+- C) The I Ching
+- D) The Mencius
 
 The Analects stress virtue, respect for parents (filial piety), proper ritual and rule by moral example. They became the basis of China's civil service exams for over 2,000 years. The Mencius is a separate book by Confucius's most famous later follower.
 
@@ -411,8 +388,7 @@ Source: [Wikipedia: Analects](https://en.wikipedia.org/wiki/Analects) · `rel-02
 - A) Ancient Iran (Persia) ✅
 - B) Ancient India
 - C) Mesopotamia
-- D) Ancient Egypt
-- E) The Arabian Peninsula
+- D) The Arabian Peninsula
 
 It was founded by the prophet Zarathustra (Zoroaster) and was the state religion of the Persian empires until the Arab conquest in the 7th century. Many followers then moved to India, where their descendants are known as Parsis. Freddie Mercury was raised in a Parsi family.
 

@@ -9,14 +9,13 @@
         "Copies a stretch of DNA millions of times",
         "Cuts DNA at a specific sequence chosen by a guide RNA",
         "Reads out the full sequence of a genome",
-        "Translates messenger RNA into protein",
         "Delivers new genes into cells using a modified virus"
       ],
       "answer": 1,
-      "explanation": "A guide RNA leads the Cas9 enzyme to a matching DNA sequence, where it makes a cut that can disable a gene or allow it to be rewritten. Option A describes PCR, a common mix-up. In 2023, the first CRISPR-based therapy, for sickle cell disease, was approved.",
+      "explanation": "A guide RNA leads the Cas9 enzyme to a matching DNA sequence, where it makes a cut that can disable a gene or allow it to be rewritten. Copying DNA millions of times is PCR, a common mix-up. In 2023, the first CRISPR-based therapy, for sickle cell disease, was approved.",
       "eli5": "Think of your DNA as a huge cookbook. CRISPR works like a search bar and a pair of scissors. The guide RNA finds the exact sentence you want, and Cas9 snips it so the recipe can be fixed or changed.",
-      "source": { "label": "Wikipedia: CRISPR gene editing", "url": "https://en.wikipedia.org/wiki/CRISPR_gene_editing" },
-      "learnMore": { "wiki": "CRISPR gene editing" }
+      "source": {"label": "Wikipedia: CRISPR gene editing", "url": "https://en.wikipedia.org/wiki/CRISPR_gene_editing"},
+      "learnMore": {"wiki": "CRISPR gene editing"}
     },
     {
       "id": "sci-002", "subject": "science", "topic": "Physics", "type": "single", "added": "2026-11-27",
@@ -25,15 +24,14 @@
       "options": [
         "Energy can't be created or destroyed, only changed in form",
         "The total entropy of an isolated system never decreases",
-        "Every action has an equal and opposite reaction",
         "Absolute zero can never be reached",
         "Heat flows naturally from cold objects to hot ones"
       ],
       "answer": 1,
-      "explanation": "Entropy is roughly a measure of disorder, and without outside energy it only goes up. That's why heat flows from hot to cold (option E has it backwards), and why physicists link the law to the 'arrow of time.' Option A is the first law, and D is the third.",
+      "explanation": "Entropy is roughly a measure of disorder, and without outside energy it only goes up. That's why heat flows from hot to cold (the 'cold to hot' option has it backwards), and why physicists link the law to the 'arrow of time.' The energy option is the first law, and the absolute-zero option is the third.",
       "eli5": "Your room gets messy on its own, but it never cleans itself. Keeping it tidy takes energy. The universe works the same way: things drift toward disorder unless something spends energy to keep them in order.",
-      "source": { "label": "Wikipedia: Second law of thermodynamics", "url": "https://en.wikipedia.org/wiki/Second_law_of_thermodynamics" },
-      "learnMore": { "wiki": "Second law of thermodynamics" }
+      "source": {"label": "Wikipedia: Second law of thermodynamics", "url": "https://en.wikipedia.org/wiki/Second_law_of_thermodynamics"},
+      "learnMore": {"wiki": "Second law of thermodynamics"}
     },
     {
       "id": "sci-003", "subject": "science", "topic": "Medicine", "type": "single", "added": "2026-11-27",
@@ -43,14 +41,13 @@
         "A weakened version of the live virus",
         "Ready-made antibodies against the virus",
         "Instructions your cells use to make one harmless viral protein",
-        "A change to your DNA that makes you immune",
-        "Fragments of a killed virus"
+        "A change to your DNA that makes you immune"
       ],
       "answer": 2,
       "explanation": "The mRNA tells your cells to build a copy of one viral protein, such as the coronavirus spike protein, which your immune system then learns to recognize. The mRNA never enters the cell nucleus where DNA is kept, and it breaks down within days.",
       "eli5": "It's like sending your body a wanted poster. Your cells print the poster, which shows the virus's spike, and your immune system memorizes it so it can catch the real virus later.",
-      "source": { "label": "Wikipedia: mRNA vaccine", "url": "https://en.wikipedia.org/wiki/MRNA_vaccine" },
-      "learnMore": { "wiki": "MRNA vaccine" }
+      "source": {"label": "Wikipedia: mRNA vaccine", "url": "https://en.wikipedia.org/wiki/MRNA_vaccine"},
+      "learnMore": {"wiki": "MRNA vaccine"}
     },
     {
       "id": "sci-004", "subject": "science", "topic": "Earth science", "type": "single", "added": "2026-11-27",
@@ -60,14 +57,13 @@
         "The Indian Plate pushing into the Eurasian Plate",
         "The African Plate pushing into the Eurasian Plate",
         "The Pacific Plate sliding under the North American Plate",
-        "The Nazca Plate sliding under the South American Plate",
-        "The Arabian Plate pushing into the Indian Plate"
+        "The Nazca Plate sliding under the South American Plate"
       ],
       "answer": 0,
       "explanation": "India broke away from the supercontinent Gondwana and drifted north until it hit Asia about 50 million years ago. That's why marine fossils turn up near the summit of Everest. The other collisions are real too: Africa and Eurasia raised the Alps, and the Nazca Plate built the Andes.",
       "visual": {"kind": "map", "bounds": [[62, 4], [100, 42]], "aspect": 1.0, "groups": [{"names": ["India"], "tone": "accent", "label": "Most of the Indian Plate's land"}], "lines": [{"style": "motion", "arrow": true, "coords": [[79, 14], [79, 22]], "label": "~5 cm a year", "labelAt": [79, 17]}], "points": [{"lat": 27.99, "lon": 86.93, "label": "Mount Everest", "dx": 28, "dy": -14}], "caption": "India is still pushing north into Asia, which keeps lifting the Himalayas."},
-      "source": { "label": "Wikipedia: Himalayas", "url": "https://en.wikipedia.org/wiki/Himalayas" },
-      "learnMore": { "wiki": "Plate tectonics" }
+      "source": {"label": "Wikipedia: Himalayas", "url": "https://en.wikipedia.org/wiki/Himalayas"},
+      "learnMore": {"wiki": "Plate tectonics"}
     },
     {
       "id": "sci-005", "subject": "science", "topic": "Physics", "type": "single", "added": "2026-11-27",
@@ -77,14 +73,13 @@
         "A particle's exact position and exact momentum can't both be known at the same time",
         "Measuring anything always changes it by a fixed amount",
         "Particles have no definite properties until they're observed by a person",
-        "Every experiment has some unavoidable human error",
         "The speed of light is the same for every observer"
       ],
       "answer": 0,
-      "explanation": "The more precisely you pin down a particle's position, the less precisely its momentum can be known, and the reverse. This isn't about clumsy instruments. It's built into nature at the quantum scale. Option E is the basis of Einstein's special relativity.",
+      "explanation": "The more precisely you pin down a particle's position, the less precisely its momentum can be known, and the reverse. This isn't about clumsy instruments. It's built into nature at the quantum scale. The speed-of-light option is the basis of Einstein's special relativity.",
       "eli5": "Imagine trying to photograph a hummingbird. A fast shutter shows exactly where it is but not which way it's going. A slow shutter shows the blur of its movement but not where it is. At the tiniest scale, nature makes you choose.",
-      "source": { "label": "Wikipedia: Uncertainty principle", "url": "https://en.wikipedia.org/wiki/Uncertainty_principle" },
-      "learnMore": { "wiki": "Uncertainty principle" }
+      "source": {"label": "Wikipedia: Uncertainty principle", "url": "https://en.wikipedia.org/wiki/Uncertainty_principle"},
+      "learnMore": {"wiki": "Uncertainty principle"}
     },
     {
       "id": "sci-006", "subject": "science", "topic": "Biology", "type": "single", "added": "2026-11-27",
@@ -94,23 +89,22 @@
         "Inherited traits that help organisms survive and reproduce become more common over generations",
         "Animals develop the traits they need during their lifetime and pass them to their offspring",
         "Gene frequencies change at random from one generation to the next",
-        "Each individual animal slowly evolves into a better-adapted form",
-        "Mutations appear because an organism needs them"
+        "Each individual animal slowly evolves into a better-adapted form"
       ],
       "answer": 0,
-      "explanation": "Natural selection works on populations over generations, not on individuals. Option B is Lamarckism, the idea Darwin's theory replaced. Option C describes genetic drift, a real but different force in evolution.",
-      "source": { "label": "Wikipedia: Natural selection", "url": "https://en.wikipedia.org/wiki/Natural_selection" },
-      "learnMore": { "wiki": "Natural selection" }
+      "explanation": "Natural selection works on populations over generations, not on individuals. Passing on traits developed during a lifetime is Lamarckism, the idea Darwin's theory replaced. Random changes in gene frequencies are genetic drift, a real but different force in evolution.",
+      "source": {"label": "Wikipedia: Natural selection", "url": "https://en.wikipedia.org/wiki/Natural_selection"},
+      "learnMore": {"wiki": "Natural selection"}
     },
     {
       "id": "sci-007", "subject": "science", "topic": "Biology", "type": "multi", "added": "2026-11-27",
       "intro": "Photosynthesis is the process that powers nearly all life on Earth. Plants, algae and cyanobacteria use the energy in sunlight to turn carbon dioxide and water into food.",
       "prompt": "Which of these does photosynthesis produce?",
-      "options": ["Oxygen", "Glucose", "Carbon dioxide", "Nitrogen", "Methane"],
+      "options": ["Oxygen", "Glucose", "Carbon dioxide", "Nitrogen"],
       "answer": [0, 1],
       "explanation": "Photosynthesis takes in carbon dioxide and water and releases oxygen and sugar (glucose). Nearly all the oxygen in the atmosphere came from it. Cyanobacteria started that process more than 2.4 billion years ago, in what's called the Great Oxidation Event.",
-      "source": { "label": "Wikipedia: Photosynthesis", "url": "https://en.wikipedia.org/wiki/Photosynthesis" },
-      "learnMore": { "wiki": "Photosynthesis" }
+      "source": {"label": "Wikipedia: Photosynthesis", "url": "https://en.wikipedia.org/wiki/Photosynthesis"},
+      "learnMore": {"wiki": "Photosynthesis"}
     },
     {
       "id": "sci-008", "subject": "science", "topic": "Medicine", "type": "single", "added": "2026-11-27",
@@ -120,13 +114,12 @@
         "Those illnesses are caused by viruses, and antibiotics target structures that only bacteria have",
         "The flu virus has become resistant to every antibiotic",
         "Antibiotics only work on infections in the blood",
-        "Antibiotics need weeks to work, and colds pass faster than that",
         "They do help, but doctors avoid prescribing them to save money"
       ],
       "answer": 0,
       "explanation": "Antibiotics attack things like bacterial cell walls and bacterial ribosomes. Viruses have neither, since they use your own cells to copy themselves. Taking antibiotics when they aren't needed helps bacteria evolve resistance.",
-      "source": { "label": "Wikipedia: Antibiotic", "url": "https://en.wikipedia.org/wiki/Antibiotic" },
-      "learnMore": { "wiki": "Antimicrobial resistance" }
+      "source": {"label": "Wikipedia: Antibiotic", "url": "https://en.wikipedia.org/wiki/Antibiotic"},
+      "learnMore": {"wiki": "Antimicrobial resistance"}
     },
     {
       "id": "sci-009", "subject": "science", "topic": "Physics", "type": "single", "added": "2026-11-27",
@@ -136,34 +129,33 @@
         "Mass and energy are equivalent, and a tiny amount of mass holds an enormous amount of energy",
         "Energy increases as an object speeds up toward the speed of light",
         "The energy of light depends on its color",
-        "Mass slowly turns into energy over time",
         "Energy and matter can't be converted into each other"
       ],
       "answer": 0,
       "explanation": "E is energy, m is mass and c is the speed of light. Because c² is so huge, converting even a gram of mass releases about as much energy as the Hiroshima bomb. The same principle powers the Sun and nuclear reactors.",
       "eli5": "Mass is like energy packed down really tightly. If you could unpack a single raisin completely, you'd get enough energy to power a city for a while.",
-      "source": { "label": "Wikipedia: Mass–energy equivalence", "url": "https://en.wikipedia.org/wiki/Mass%E2%80%93energy_equivalence" },
-      "learnMore": { "wiki": "Mass–energy equivalence" }
+      "source": {"label": "Wikipedia: Mass–energy equivalence", "url": "https://en.wikipedia.org/wiki/Mass%E2%80%93energy_equivalence"},
+      "learnMore": {"wiki": "Mass–energy equivalence"}
     },
     {
       "id": "sci-010", "subject": "science", "topic": "Climate", "type": "single", "added": "2026-11-27",
       "intro": "Without the natural greenhouse effect, Earth's average surface temperature would be about −18°C instead of around 15°C.",
       "prompt": "Which greenhouse gas is the most abundant in Earth's atmosphere?",
-      "options": ["Carbon dioxide", "Methane", "Water vapor", "Nitrous oxide", "Ozone"],
+      "options": ["Carbon dioxide", "Methane", "Water vapor", "Ozone"],
       "answer": 2,
       "explanation": "Water vapor causes the most greenhouse warming overall, but it acts as an amplifier rather than a driver. Its levels rise and fall with temperature and it leaves the air within days. Carbon dioxide stays for centuries, so it's the 'control knob' that sets the temperature, and water vapor then multiplies the effect.",
-      "source": { "label": "Wikipedia: Greenhouse gas", "url": "https://en.wikipedia.org/wiki/Greenhouse_gas" },
-      "learnMore": { "wiki": "Greenhouse effect" }
+      "source": {"label": "Wikipedia: Greenhouse gas", "url": "https://en.wikipedia.org/wiki/Greenhouse_gas"},
+      "learnMore": {"wiki": "Greenhouse effect"}
     },
     {
       "id": "sci-011", "subject": "science", "topic": "Biology", "type": "single", "added": "2026-11-27",
       "intro": "In 1953, James Watson and Francis Crick published the double-helix structure of DNA in a one-page paper in the journal Nature.",
       "prompt": "Whose X-ray images of DNA, including 'Photo 51,' were key to their discovery?",
-      "options": ["Rosalind Franklin", "Linus Pauling", "Barbara McClintock", "Dorothy Hodgkin", "Marie Curie"],
+      "options": ["Rosalind Franklin", "Linus Pauling", "Barbara McClintock", "Dorothy Hodgkin"],
       "answer": 0,
       "explanation": "Photo 51 came from Rosalind Franklin's lab at King's College London, and her colleague Maurice Wilkins showed it to Watson without her knowledge. Franklin died in 1958, and Watson, Crick and Wilkins shared the 1962 Nobel Prize, which isn't awarded after death.",
-      "source": { "label": "Wikipedia: Rosalind Franklin", "url": "https://en.wikipedia.org/wiki/Rosalind_Franklin" },
-      "learnMore": { "wiki": "Photo 51" }
+      "source": {"label": "Wikipedia: Rosalind Franklin", "url": "https://en.wikipedia.org/wiki/Rosalind_Franklin"},
+      "learnMore": {"wiki": "Photo 51"}
     },
     {
       "id": "sci-012", "subject": "science", "topic": "Astronomy", "type": "single", "added": "2026-11-27",
@@ -173,34 +165,33 @@
         "The boundary beyond which nothing, not even light, can escape",
         "The bright ring of gas that orbits the black hole",
         "The point at the very center where density becomes infinite",
-        "The jet of particles shooting out from the poles",
-        "The distance at which a star first starts to be pulled in"
+        "The jet of particles shooting out from the poles"
       ],
       "answer": 0,
-      "explanation": "Inside the event horizon, the escape velocity is faster than light, so nothing that crosses it can come back out. The bright ring in the famous image is hot gas just outside it. Option C describes the singularity.",
+      "explanation": "Inside the event horizon, the escape velocity is faster than light, so nothing that crosses it can come back out. The bright ring in the famous image is hot gas just outside it. The 'infinite density' option describes the singularity.",
       "eli5": "Picture a river flowing toward a waterfall that gets faster the closer you get. Past a certain point, the water moves faster than any boat can row. The event horizon is that point of no return, except the 'water' is space itself and the fastest 'boat' is light.",
-      "source": { "label": "Wikipedia: Event horizon", "url": "https://en.wikipedia.org/wiki/Event_horizon" },
-      "learnMore": { "wiki": "Black hole" }
+      "source": {"label": "Wikipedia: Event horizon", "url": "https://en.wikipedia.org/wiki/Event_horizon"},
+      "learnMore": {"wiki": "Black hole"}
     },
     {
       "id": "sci-013", "subject": "science", "topic": "Medicine", "type": "single", "added": "2026-11-27",
       "intro": "In the 1840s, women giving birth in Vienna's General Hospital were far more likely to die of 'childbed fever' in the ward run by doctors than in the one run by midwives.",
       "prompt": "Which physician dramatically cut those deaths by making doctors wash their hands in a chlorine solution?",
-      "options": ["Ignaz Semmelweis", "Joseph Lister", "Louis Pasteur", "Edward Jenner", "Robert Koch"],
+      "options": ["Ignaz Semmelweis", "Joseph Lister", "Louis Pasteur", "Robert Koch"],
       "answer": 0,
       "explanation": "Semmelweis noticed that doctors came straight from autopsies to the delivery room. His handwashing rule in 1847 brought deaths down sharply, but colleagues rejected the idea, and germ theory only caught up with him decades later through Pasteur and Koch. Lister pioneered antiseptic surgery in the 1860s.",
-      "source": { "label": "Wikipedia: Ignaz Semmelweis", "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis" },
-      "learnMore": { "wiki": "Ignaz Semmelweis" }
+      "source": {"label": "Wikipedia: Ignaz Semmelweis", "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"},
+      "learnMore": {"wiki": "Ignaz Semmelweis"}
     },
     {
       "id": "sci-014", "subject": "science", "topic": "Chemistry", "type": "multi", "added": "2026-11-27",
       "intro": "The noble gases sit in the far-right column of the periodic table. Because their outer electron shells are full, they rarely react with anything.",
       "prompt": "Which of these are noble gases?",
-      "options": ["Helium", "Nitrogen", "Neon", "Argon", "Hydrogen"],
-      "answer": [0, 2, 3],
+      "options": ["Helium", "Nitrogen", "Neon", "Hydrogen"],
+      "answer": [0, 2],
       "explanation": "Helium, neon and argon are all noble gases, along with krypton, xenon and radon. Argon makes up almost 1% of the air we breathe. Nitrogen and hydrogen are reactive, and both normally pair up into two-atom molecules.",
-      "source": { "label": "Wikipedia: Noble gas", "url": "https://en.wikipedia.org/wiki/Noble_gas" },
-      "learnMore": { "wiki": "Noble gas" }
+      "source": {"label": "Wikipedia: Noble gas", "url": "https://en.wikipedia.org/wiki/Noble_gas"},
+      "learnMore": {"wiki": "Noble gas"}
     },
     {
       "id": "sci-015", "subject": "science", "topic": "Astronomy", "type": "single", "added": "2026-11-27",
@@ -210,65 +201,64 @@
         "The cosmic microwave background, light left over from about 380,000 years after the Big Bang",
         "Radio signals from the Milky Way's central black hole",
         "Interference from the Sun's magnetic field",
-        "Radiation from the first stars",
-        "Echoes from nuclear weapons tests"
+        "Radiation from the first stars"
       ],
       "answer": 0,
       "explanation": "The cosmic microwave background is the oldest light we can see, released when the early universe cooled enough for atoms to form and light could finally travel freely. It was strong evidence for the Big Bang, and Penzias and Wilson won the 1978 Nobel Prize in Physics.",
       "eli5": "It's the afterglow of the Big Bang, like the warmth that lingers in an oven long after you turn it off. That glow has been stretched so much over 13.8 billion years that it's now faint microwaves.",
-      "source": { "label": "Wikipedia: Cosmic microwave background", "url": "https://en.wikipedia.org/wiki/Cosmic_microwave_background" },
-      "learnMore": { "wiki": "Cosmic microwave background" }
+      "source": {"label": "Wikipedia: Cosmic microwave background", "url": "https://en.wikipedia.org/wiki/Cosmic_microwave_background"},
+      "learnMore": {"wiki": "Cosmic microwave background"}
     },
     {
       "id": "sci-016", "subject": "science", "topic": "Measurement", "type": "single", "added": "2026-11-27",
       "intro": "Since 2019, the kilogram has been defined using a fundamental constant of physics, the Planck constant. Before that it was defined by a platinum-iridium cylinder kept in a vault near Paris.",
       "prompt": "About how many pounds are in one kilogram?",
-      "options": ["1.5 pounds", "2.2 pounds", "2.5 pounds", "3.3 pounds", "4.5 pounds"],
+      "options": ["1.5 pounds", "2.2 pounds", "2.5 pounds", "3.3 pounds"],
       "answer": 1,
       "explanation": "One kilogram is about 2.2 pounds (2.2046, to be precise). A quick trick: to turn kilograms into pounds, double the number and add 10%. So 70 kg is about 140 + 14 = 154 lb.",
-      "source": { "label": "Wikipedia: Kilogram", "url": "https://en.wikipedia.org/wiki/Kilogram" },
-      "learnMore": { "wiki": "Kilogram" }
+      "source": {"label": "Wikipedia: Kilogram", "url": "https://en.wikipedia.org/wiki/Kilogram"},
+      "learnMore": {"wiki": "Kilogram"}
     },
     {
       "id": "sci-017", "subject": "science", "topic": "Measurement", "type": "single", "added": "2026-11-27",
       "intro": "In 1959, the US, the UK and other English-speaking countries agreed to define the inch exactly in terms of the metric system, ending small differences between their versions.",
       "prompt": "How many centimeters are in one inch?",
-      "options": ["1.6 cm", "2.0 cm", "2.54 cm", "3.0 cm", "3.28 cm"],
+      "options": ["1.6 cm", "2.0 cm", "2.54 cm", "3.28 cm"],
       "answer": 2,
       "explanation": "An inch is exactly 2.54 centimeters, by definition. That makes a foot 30.48 cm, so a 6-foot person is about 183 cm tall. The distractors are other conversions worth knowing: a mile is about 1.6 km, and a meter is about 3.28 feet.",
-      "source": { "label": "Wikipedia: Inch", "url": "https://en.wikipedia.org/wiki/Inch" },
-      "learnMore": { "wiki": "Inch" }
+      "source": {"label": "Wikipedia: Inch", "url": "https://en.wikipedia.org/wiki/Inch"},
+      "learnMore": {"wiki": "Inch"}
     },
     {
       "id": "sci-018", "subject": "science", "topic": "Astronomy", "type": "single", "added": "2026-11-27",
       "intro": "A light-year measures distance, not time: it's how far light travels in one year, moving at about 300,000 kilometers (186,000 miles) per second.",
       "prompt": "About how far is one light-year?",
-      "options": ["6 million miles", "6 billion miles", "6 trillion miles", "6 quadrillion miles", "93 million miles"],
+      "options": ["6 million miles", "6 billion miles", "6 trillion miles", "93 million miles"],
       "answer": 2,
-      "explanation": "A light-year is about 5.9 trillion miles, or 9.5 trillion kilometers. The nearest star after the Sun, Proxima Centauri, is about 4.2 light-years away, so its light left it more than four years ago. Option E is the distance from Earth to the Sun, which light covers in about 8 minutes.",
+      "explanation": "A light-year is about 5.9 trillion miles, or 9.5 trillion kilometers. The nearest star after the Sun, Proxima Centauri, is about 4.2 light-years away, so its light left it more than four years ago. 93 million miles is the distance from Earth to the Sun, which light covers in about 8 minutes.",
       "eli5": "If you could drive a car to the edge of one light-year at highway speed, it would take you about 10 million years.",
-      "source": { "label": "Wikipedia: Light-year", "url": "https://en.wikipedia.org/wiki/Light-year" },
-      "learnMore": { "wiki": "Light-year" }
+      "source": {"label": "Wikipedia: Light-year", "url": "https://en.wikipedia.org/wiki/Light-year"},
+      "learnMore": {"wiki": "Light-year"}
     },
     {
       "id": "sci-019", "subject": "science", "topic": "Measurement", "type": "single", "added": "2026-11-27",
       "intro": "Most of the world uses kilometers for road distances. The UK and the US are among the few countries whose road signs still use miles.",
       "prompt": "About how many kilometers are in one mile?",
-      "options": ["1.2 km", "1.6 km", "2.0 km", "2.54 km", "3.1 km"],
+      "options": ["1.2 km", "1.6 km", "2.0 km", "2.54 km"],
       "answer": 1,
       "explanation": "One mile is about 1.61 kilometers, so a 10K race is about 6.2 miles and a marathon (42.2 km) is 26.2 miles. To go from kilometers to miles, multiply by about 0.6.",
-      "source": { "label": "Wikipedia: Mile", "url": "https://en.wikipedia.org/wiki/Mile" },
-      "learnMore": { "wiki": "Mile" }
+      "source": {"label": "Wikipedia: Mile", "url": "https://en.wikipedia.org/wiki/Mile"},
+      "learnMore": {"wiki": "Mile"}
     },
     {
       "id": "sci-020", "subject": "science", "topic": "Measurement", "type": "single", "added": "2026-11-27",
       "intro": "The Celsius and Fahrenheit scales meet at exactly one temperature, −40 degrees.",
       "prompt": "A warm day is 30°C. About how hot is that in Fahrenheit?",
-      "options": ["54°F", "68°F", "86°F", "95°F", "102°F"],
+      "options": ["54°F", "68°F", "86°F", "95°F"],
       "answer": 2,
       "explanation": "The formula is °F = °C × 1.8 + 32, so 30°C is 86°F. A quick estimate is 'double it and add 30,' which gives 90°F. Handy anchors: 0°C is 32°F, 20°C is 68°F, and body temperature, 37°C, is about 98.6°F.",
-      "source": { "label": "Wikipedia: Fahrenheit", "url": "https://en.wikipedia.org/wiki/Fahrenheit" },
-      "learnMore": { "wiki": "Fahrenheit" }
+      "source": {"label": "Wikipedia: Fahrenheit", "url": "https://en.wikipedia.org/wiki/Fahrenheit"},
+      "learnMore": {"wiki": "Fahrenheit"}
     }
   ]
 }

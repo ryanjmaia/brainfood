@@ -13,8 +13,7 @@
 - A) Australia ✅
 - B) Brazil
 - C) Azerbaijan
-- D) Germany
-- E) Egypt
+- D) Egypt
 
 Under the deal, Türkiye hosted the conference and led its Action Agenda, while Australia presided over the negotiations, a first for the UN climate process. Brazil hosted COP30 in Belém in 2025, Azerbaijan hosted COP29 in 2024, and Egypt hosted COP27 in 2022.
 
@@ -32,7 +31,6 @@ Source: [EESI: Looking to COP31](https://www.eesi.org/articles/view/looking-to-c
 - B) The Panama Canal
 - C) The Strait of Hormuz ✅
 - D) The Turkish Straits
-- E) The Strait of Gibraltar
 
 Tanker data from the firm Kpler showed crude shipments through Hormuz falling to about 8.5 million barrels a day in November, around half their prewar level. Before the war, roughly a fifth of the world's oil passed through the strait, between Iran and Oman.
 
@@ -53,8 +51,7 @@ _Select all that apply._
 - A) Texas ✅
 - B) Ohio ✅
 - C) Georgia
-- D) Maine ✅
-- E) Arizona
+- D) Arizona
 
 According to NPR's tally of AP race calls, the seven flips were North Carolina, South Carolina, Ohio, Texas, Kansas, Iowa and Maine. Georgia was a Democratic hold, with Jon Ossoff winning reelection, and Arizona had no Senate race this year.
 
@@ -70,7 +67,6 @@ Source: [NPR: Democrats win full control of Congress](https://www.kut.org/politi
 - B) Chuck Schumer
 - C) Jon Ossoff
 - D) Mike Johnson
-- E) Pete Aguilar
 
 Hakeem Jeffries of New York has led House Democrats since 2023, succeeding Nancy Pelosi. Chuck Schumer leads Senate Democrats, Mike Johnson is the outgoing Republican Speaker, and Pete Aguilar chairs the House Democratic Caucus.
 
@@ -85,10 +81,9 @@ Source: [NPR: Democrats win full control of Congress](https://www.kuow.org/npr-n
 *On November 19, 2026, Xi Jinping, Donald Trump and Vladimir Putin held their first-ever three-way summit, on the sidelines of the Asia-Pacific Economic Cooperation (APEC) meeting.*
 
 - A) Beijing
-- B) Shanghai
-- C) Shenzhen ✅
-- D) Gyeongju
-- E) Manila
+- B) Shenzhen ✅
+- C) Gyeongju
+- D) Manila
 
 The summit was held in Shenzhen, China's tech hub. The three leaders issued a joint declaration that a nuclear war 'cannot be won and must never be fought,' echoing the statement Reagan and Gorbachev made in Geneva in 1985. Gyeongju, South Korea, hosted APEC in 2025, and Manila hosted the ASEAN summit just before.
 

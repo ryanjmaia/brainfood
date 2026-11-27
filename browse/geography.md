@@ -15,8 +15,7 @@ _Select all that apply._
 - A) China ✅
 - B) Laos ✅
 - C) Malaysia
-- D) Cambodia ✅
-- E) Bangladesh
+- D) Bangladesh
 
 The Mekong rises on the Tibetan Plateau and passes through or along China, Myanmar, Laos, Thailand, Cambodia and Vietnam before reaching the South China Sea. Chinese dams upstream are a major source of tension with the countries downstream.
 
@@ -36,7 +35,6 @@ Source: [Wikipedia: Mekong](https://en.wikipedia.org/wiki/Mekong) · `geo-001`
 - B) Bab-el-Mandeb ✅
 - C) Suez Canal
 - D) Strait of Malacca
-- E) Bosporus
 
 The Bab-el-Mandeb links the Red Sea to the Gulf of Aden, between Yemen on one side and Djibouti and Eritrea on the other. All Suez Canal traffic passes through it, which is why Houthi attacks on ships there from late 2023 forced many shippers to sail around Africa instead.
 
@@ -176,7 +174,6 @@ Source: [Wikipedia: Laos](https://en.wikipedia.org/wiki/Laos) · `geo-010`
 - B) United States
 - C) France ✅
 - D) China
-- E) United Kingdom
 
 Counting overseas territories like French Polynesia, Réunion and New Caledonia, France uses 12 time zones (13 including its Antarctic claim). Russia has 11, and the US also has 11 counting its territories. China, despite its width, officially uses just one.
 
@@ -194,7 +191,6 @@ _Select all that apply._
 - B) Switzerland
 - C) Uzbekistan ✅
 - D) Mongolia
-- E) Bolivia
 
 Liechtenstein (between Switzerland and Austria) and Uzbekistan (surrounded by Kazakhstan, Kyrgyzstan, Tajikistan, Afghanistan and Turkmenistan) are the only two in the world. Mongolia is landlocked but borders China, which has a coast.
 
@@ -208,9 +204,8 @@ Source: [Wikipedia: Landlocked country](https://en.wikipedia.org/wiki/Landlocked
 
 - A) Argentina
 - B) Australia ✅
-- C) South Africa
-- D) Indonesia
-- E) Brazil
+- C) Indonesia
+- D) Brazil
 
 Australia, at about 7.7 million square kilometers, is the sixth-largest country in the world. The equator crosses Brazil near the mouth of the Amazon, and Indonesia also straddles it.
 
@@ -228,7 +223,6 @@ Source: [Wikipedia: Australia](https://en.wikipedia.org/wiki/Australia) · `geo-
 - B) Chile ✅
 - C) Argentina
 - D) Bolivia
-- E) Ecuador
 
 The Atacama, in northern Chile, is the driest non-polar desert on Earth, kept dry by the cold Humboldt Current offshore and the Andes blocking moisture from the east. Its clear skies make it home to some of the world's major observatories, and it holds huge lithium and copper reserves.
 
@@ -248,7 +242,6 @@ Source: [Wikipedia: Atacama Desert](https://en.wikipedia.org/wiki/Atacama_Desert
 - B) Abuja ✅
 - C) Kano
 - D) Ibadan
-- E) Port Harcourt
 
 Abuja was chosen partly because its central location is neutral ground between Nigeria's major ethnic and religious regions. Lagos is still by far the largest city and the economic center. Other countries with planned capitals include Brazil (Brasília), Australia (Canberra) and Pakistan (Islamabad).
 

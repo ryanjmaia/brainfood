@@ -12,7 +12,7 @@ A daily encyclopedic quiz for your phone: history, science, vocabulary, idioms, 
 - **Too easy.** Retires a question for good. You can restore it from Progress.
 - **Keep going and Deep dive.** Extra sessions for the train or before bed. New questions from these only join your reviews if you miss them (or tap "Add to reviews"), so a long session doesn't bury you in reviews the next week.
 - **Weekly review.** Questions from the past seven days, misses first, with your score tracked week to week.
-- **Question types.** Single answer, select all that apply (the number of correct answers is hidden), and tap-the-map.
+- **Question types.** Four-option single answer, four-option select all that apply (the number of correct answers is hidden), and tap-the-map.
 - **Answers.** Every question starts with a statement of fact and ends with an explanation, a source link and Learn More (the Wikipedia article, saved for offline reading). Vocabulary and idioms show the definition, connotation and an example sentence. Hard science questions have an ELI5.
 - **Offline.** After the first visit, the app, the questions and the maps work without a connection.
 
@@ -39,7 +39,7 @@ Question format:
   "id": "hist-002", "subject": "history", "topic": "Early modern Europe", "type": "single", "added": "2026-11-27",
   "intro": "A statement of fact that sets up the question.",
   "prompt": "Which agreement ended the war in 1648?",
-  "options": ["...", "...", "...", "...", "..."],
+  "options": ["...", "...", "...", "..."],
   "answer": 1,
   "explanation": "One to three sentences.",
   "eli5": "Optional, for complex science.",
@@ -48,7 +48,7 @@ Question format:
 }
 ```
 
-- `type: "multi"` takes an `answer` array with 2 to 4 correct indexes.
+- `type: "multi"` takes an `answer` array with 2 or 3 correct indexes out of 4 options.
 - `type: "map"` takes `map: { bounds: [[west, south], [east, north]], target: { kind: "country", name } }` or a point target `{ kind: "point", lat, lon, radiusKm, label }`.
 - Vocabulary and idioms use a `vocab` object (`word`, `definition`, `connotation`, `example`, `etymology`) instead of `explanation`.
 - Current-events questions need an `expires` date.

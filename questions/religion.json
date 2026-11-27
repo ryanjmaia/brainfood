@@ -5,32 +5,42 @@
       "id": "rel-001", "subject": "religion", "topic": "Islam", "type": "multi", "added": "2026-11-27",
       "intro": "Islam's Five Pillars are the core acts of worship expected of every Muslim. About 2 billion people practice the faith.",
       "prompt": "Which of these are among the Five Pillars of Islam?",
-      "options": ["Shahada", "Zakat", "Jihad", "Hajj", "Tawhid"],
+      "options": ["Shahada", "Zakat", "Jihad", "Hajj"],
       "answer": [0, 1, 3],
       "explanation": "The five are the declaration of faith (shahada), daily prayer (salat), almsgiving (zakat), fasting during Ramadan (sawm) and the pilgrimage to Mecca (hajj). Jihad and tawhid (the oneness of God) are central concepts, but they aren't pillars.",
-      "source": { "label": "Wikipedia: Five Pillars of Islam", "url": "https://en.wikipedia.org/wiki/Five_Pillars_of_Islam" },
-      "learnMore": { "wiki": "Five Pillars of Islam" }
+      "source": {"label": "Wikipedia: Five Pillars of Islam", "url": "https://en.wikipedia.org/wiki/Five_Pillars_of_Islam"},
+      "learnMore": {"wiki": "Five Pillars of Islam"}
     },
     {
       "id": "rel-002", "subject": "religion", "topic": "Christianity", "type": "single", "added": "2026-11-27",
       "intro": "For centuries, the Latin-speaking church centered on Rome and the Greek-speaking church centered on Constantinople drifted apart over language, theology and politics. In 1054, their leaders excommunicated each other.",
       "prompt": "The Great Schism of 1054 split Christianity into which two branches?",
-      "options": ["Catholic and Protestant", "Roman Catholic and Eastern Orthodox", "Orthodox and Coptic", "Catholic and Anglican", "Arian and Nicene"],
+      "options": [
+        "Catholic and Protestant",
+        "Roman Catholic and Eastern Orthodox",
+        "Orthodox and Coptic",
+        "Arian and Nicene"
+      ],
       "answer": 1,
       "explanation": "The main disputes were the pope's claim to authority over the whole church and the 'filioque,' a phrase the Western church added to the Nicene Creed about the Holy Spirit. The mutual excommunications were only lifted in 1965. The Catholic-Protestant split came with the Reformation, nearly 500 years later.",
       "visual": {"kind": "timeline", "events": [{"year": "325", "label": "Council of Nicaea writes the Nicene Creed"}, {"year": "1054", "label": "Rome and Constantinople excommunicate each other", "key": true}, {"year": "1204", "label": "Crusaders sack Constantinople, deepening the split"}, {"year": "1517", "label": "The Reformation splits the Western church"}, {"year": "1965", "label": "The 1054 excommunications are lifted"}]},
-      "source": { "label": "Wikipedia: East–West Schism", "url": "https://en.wikipedia.org/wiki/East%E2%80%93West_Schism" },
-      "learnMore": { "wiki": "East–West Schism" }
+      "source": {"label": "Wikipedia: East–West Schism", "url": "https://en.wikipedia.org/wiki/East%E2%80%93West_Schism"},
+      "learnMore": {"wiki": "East–West Schism"}
     },
     {
       "id": "rel-003", "subject": "religion", "topic": "Christianity", "type": "single", "added": "2026-11-27",
       "intro": "In 1517, a German monk and professor named Martin Luther wrote his Ninety-five Theses, starting the Protestant Reformation. The printing press spread them across Germany within weeks.",
       "prompt": "Which church practice were the theses mainly attacking?",
-      "options": ["The sale of indulgences", "Priestly celibacy", "Holding Mass in Latin", "The existence of monasteries", "The doctrine of papal infallibility"],
+      "options": [
+        "The sale of indulgences",
+        "Priestly celibacy",
+        "Holding Mass in Latin",
+        "The doctrine of papal infallibility"
+      ],
       "answer": 0,
       "explanation": "Indulgences were said to reduce punishment for sins in purgatory, and a preacher named Johann Tetzel was selling them to fund the rebuilding of St. Peter's Basilica in Rome. Papal infallibility only became official doctrine in 1870.",
-      "source": { "label": "Wikipedia: Ninety-five Theses", "url": "https://en.wikipedia.org/wiki/Ninety-five_Theses" },
-      "learnMore": { "wiki": "Reformation" }
+      "source": {"label": "Wikipedia: Ninety-five Theses", "url": "https://en.wikipedia.org/wiki/Ninety-five_Theses"},
+      "learnMore": {"wiki": "Reformation"}
     },
     {
       "id": "rel-004", "subject": "religion", "topic": "Islam", "type": "single", "added": "2026-11-27",
@@ -40,13 +50,12 @@
         "Who should lead the Muslim community after the Prophet Muhammad's death",
         "Whether the Quran should be translated from Arabic",
         "Which direction to face during prayer",
-        "Whether Jerusalem or Mecca was the holiest city",
-        "How strictly to observe the Ramadan fast"
+        "Whether Jerusalem or Mecca was the holiest city"
       ],
       "answer": 0,
       "explanation": "Shia means 'partisans' of Ali, Muhammad's cousin and son-in-law, whom they believe should have succeeded him. Sunnis accepted the elected caliphs, starting with Abu Bakr. The killing of Ali's son Husayn at Karbala in 680 is still mourned by Shia Muslims every year on Ashura.",
-      "source": { "label": "Wikipedia: Shia–Sunni relations", "url": "https://en.wikipedia.org/wiki/Shia%E2%80%93Sunni_relations" },
-      "learnMore": { "wiki": "Succession to Muhammad" }
+      "source": {"label": "Wikipedia: Shia–Sunni relations", "url": "https://en.wikipedia.org/wiki/Shia%E2%80%93Sunni_relations"},
+      "learnMore": {"wiki": "Succession to Muhammad"}
     },
     {
       "id": "rel-005", "subject": "religion", "topic": "Buddhism", "type": "single", "added": "2026-11-27",
@@ -56,13 +65,12 @@
         "Life involves suffering and dissatisfaction (dukkha)",
         "All things are an illusion (maya)",
         "Every soul is reborn according to its karma",
-        "There is one God who created the world",
-        "Nirvana can only be reached by monks"
+        "There is one God who created the world"
       ],
       "answer": 0,
       "explanation": "The four truths work like a medical diagnosis: there is suffering, it has a cause (craving), it can end (nirvana), and there is a path to end it (the Noble Eightfold Path). Maya is a Hindu concept, and the Buddha didn't teach a creator God.",
-      "source": { "label": "Wikipedia: Four Noble Truths", "url": "https://en.wikipedia.org/wiki/Four_Noble_Truths" },
-      "learnMore": { "wiki": "Four Noble Truths" }
+      "source": {"label": "Wikipedia: Four Noble Truths", "url": "https://en.wikipedia.org/wiki/Four_Noble_Truths"},
+      "learnMore": {"wiki": "Four Noble Truths"}
     },
     {
       "id": "rel-006", "subject": "religion", "topic": "Buddhism", "type": "single", "added": "2026-11-27",
@@ -72,33 +80,32 @@
         "A path between indulging in pleasure and punishing self-denial",
         "A compromise between Hinduism and Jainism",
         "Living halfway between monastic and family life",
-        "A belief that the truth lies between good and evil",
-        "Meditating for half of each day"
+        "A belief that the truth lies between good and evil"
       ],
       "answer": 0,
       "explanation": "The Middle Way, made practical in the Noble Eightfold Path (right view, intention, speech, action, livelihood, effort, mindfulness and concentration), avoids both extremes the Buddha had tried. Later Buddhist philosophers also used the term for a middle path between believing things exist permanently and believing nothing exists at all.",
-      "source": { "label": "Wikipedia: Middle Way", "url": "https://en.wikipedia.org/wiki/Middle_Way" },
-      "learnMore": { "wiki": "Noble Eightfold Path" }
+      "source": {"label": "Wikipedia: Middle Way", "url": "https://en.wikipedia.org/wiki/Middle_Way"},
+      "learnMore": {"wiki": "Noble Eightfold Path"}
     },
     {
       "id": "rel-007", "subject": "religion", "topic": "Buddhism", "type": "single", "added": "2026-11-27",
       "intro": "Nirvana is the goal of Buddhist practice, the end of the cycle of rebirth. In English it has come to mean any state of perfect bliss.",
       "prompt": "What does the Sanskrit word 'nirvana' literally mean?",
-      "options": ["Blowing out, as of a flame", "Heaven", "Union with God", "Perfect knowledge", "Eternal life"],
+      "options": ["Blowing out, as of a flame", "Heaven", "Union with God", "Perfect knowledge"],
       "answer": 0,
       "explanation": "Nirvana means 'blowing out' or 'extinguishing.' What gets extinguished is the fire of craving, hatred and delusion that keeps beings trapped in suffering and rebirth. It isn't a place, and it's different from the Hindu idea of union with Brahman.",
-      "source": { "label": "Wikipedia: Nirvana", "url": "https://en.wikipedia.org/wiki/Nirvana" },
-      "learnMore": { "wiki": "Nirvana" }
+      "source": {"label": "Wikipedia: Nirvana", "url": "https://en.wikipedia.org/wiki/Nirvana"},
+      "learnMore": {"wiki": "Nirvana"}
     },
     {
       "id": "rel-008", "subject": "religion", "topic": "Buddhism", "type": "multi", "added": "2026-11-27",
       "intro": "Buddhism teaches that all conditioned things share three basic characteristics, often called the three marks of existence.",
       "prompt": "Which of these are the three marks of existence?",
-      "options": ["Impermanence (anicca)", "Karma", "Suffering or unsatisfactoriness (dukkha)", "Non-self (anatta)", "Nirvana"],
+      "options": ["Impermanence (anicca)", "Karma", "Suffering or unsatisfactoriness (dukkha)", "Non-self (anatta)"],
       "answer": [0, 2, 3],
       "explanation": "Everything changes (anicca). Because everything changes, clinging to anything brings dissatisfaction (dukkha). And there is no permanent, unchanging self at our core (anatta). Seeing these three clearly is meant to loosen craving. Karma is the law of cause and effect behind rebirth, and nirvana is the goal.",
-      "source": { "label": "Wikipedia: Three marks of existence", "url": "https://en.wikipedia.org/wiki/Three_marks_of_existence" },
-      "learnMore": { "wiki": "Three marks of existence" }
+      "source": {"label": "Wikipedia: Three marks of existence", "url": "https://en.wikipedia.org/wiki/Three_marks_of_existence"},
+      "learnMore": {"wiki": "Three marks of existence"}
     },
     {
       "id": "rel-009", "subject": "religion", "topic": "Buddhism", "type": "single", "added": "2026-11-27",
@@ -107,14 +114,13 @@
       "options": [
         "A paradoxical question or story used to push past logical thinking",
         "A short poem of 17 syllables",
-        "A prayer recited before meals",
         "A sacred text that contains the Buddha's sermons",
         "A breathing exercise for meditation"
       ],
       "answer": 0,
-      "explanation": "A koan has no logical answer. Students meditate on it for months or years until ordinary reasoning gives way to direct insight. Rinzai Zen uses koans heavily, while Sōtō Zen focuses more on 'just sitting' (shikantaza). Option B describes a haiku.",
-      "source": { "label": "Wikipedia: Kōan", "url": "https://en.wikipedia.org/wiki/K%C5%8Dan" },
-      "learnMore": { "wiki": "Kōan" }
+      "explanation": "A koan has no logical answer. Students meditate on it for months or years until ordinary reasoning gives way to direct insight. Rinzai Zen uses koans heavily, while Sōtō Zen focuses more on 'just sitting' (shikantaza). A 17-syllable poem is a haiku.",
+      "source": {"label": "Wikipedia: Kōan", "url": "https://en.wikipedia.org/wiki/K%C5%8Dan"},
+      "learnMore": {"wiki": "Kōan"}
     },
     {
       "id": "rel-010", "subject": "religion", "topic": "Taoism", "type": "single", "added": "2026-11-27",
@@ -124,43 +130,42 @@
         "Effortless action: acting in harmony with nature instead of forcing things",
         "Doing absolutely nothing",
         "Strict obedience to one's parents",
-        "The balance of light and dark forces",
-        "Living as a hermit in the mountains"
+        "The balance of light and dark forces"
       ],
       "answer": 0,
-      "explanation": "Wu wei is often translated as 'non-action,' but it doesn't mean being passive. It means acting without strain, the way water flows around rocks or a skilled craftsman works without thinking. Option C is the Confucian virtue of filial piety, and D describes yin and yang.",
-      "source": { "label": "Wikipedia: Wu wei", "url": "https://en.wikipedia.org/wiki/Wu_wei" },
-      "learnMore": { "wiki": "Wu wei" }
+      "explanation": "Wu wei is often translated as 'non-action,' but it doesn't mean being passive. It means acting without strain, the way water flows around rocks or a skilled craftsman works without thinking. Strict obedience to parents is the Confucian virtue of filial piety, and the balance of light and dark describes yin and yang.",
+      "source": {"label": "Wikipedia: Wu wei", "url": "https://en.wikipedia.org/wiki/Wu_wei"},
+      "learnMore": {"wiki": "Wu wei"}
     },
     {
       "id": "rel-011", "subject": "religion", "topic": "Taoism", "type": "single", "added": "2026-11-27",
       "intro": "'The journey of a thousand miles begins with a single step' is one of the most quoted sayings in the world. It's about 2,400 years old.",
       "prompt": "Which classic text does it come from?",
-      "options": ["The Tao Te Ching", "The Analects of Confucius", "The Art of War", "The Dhammapada", "The I Ching"],
+      "options": ["The Tao Te Ching", "The Analects of Confucius", "The Art of War", "The I Ching"],
       "answer": 0,
       "explanation": "It comes from chapter 64 of the Tao Te Ching, traditionally attributed to the sage Laozi. A more literal translation is 'a journey of a thousand li starts beneath one's feet,' which is about beginning from where you are. Many sayings credited to Confucius online are actually from the Tao Te Ching, or from neither.",
-      "source": { "label": "Wikipedia: Tao Te Ching", "url": "https://en.wikipedia.org/wiki/Tao_Te_Ching" },
-      "learnMore": { "wiki": "Tao Te Ching" }
+      "source": {"label": "Wikipedia: Tao Te Ching", "url": "https://en.wikipedia.org/wiki/Tao_Te_Ching"},
+      "learnMore": {"wiki": "Tao Te Ching"}
     },
     {
       "id": "rel-012", "subject": "religion", "topic": "Taoism", "type": "single", "added": "2026-11-27",
       "intro": "The Tao Te Ching repeatedly praises softness, humility and yielding as the true forms of strength.",
       "prompt": "Which natural element does it hold up as the model of strength through yielding?",
-      "options": ["Water", "Mountains", "Fire", "The oak tree", "The tiger"],
+      "options": ["Water", "Mountains", "Fire", "The oak tree"],
       "answer": 0,
       "explanation": "The text says nothing is softer or weaker than water, yet nothing is better at wearing down what is hard and strong. Water takes the lowest place, gives life to everything and never competes, which is the Taoist ideal for a wise ruler and a wise person.",
-      "source": { "label": "Wikipedia: Tao Te Ching", "url": "https://en.wikipedia.org/wiki/Tao_Te_Ching" },
-      "learnMore": { "wiki": "Taoism" }
+      "source": {"label": "Wikipedia: Tao Te Ching", "url": "https://en.wikipedia.org/wiki/Tao_Te_Ching"},
+      "learnMore": {"wiki": "Taoism"}
     },
     {
       "id": "rel-013", "subject": "religion", "topic": "Taoism", "type": "single", "added": "2026-11-27",
       "intro": "In a famous Taoist story, a philosopher dreams he is a butterfly, happily fluttering about. When he wakes, he can't tell whether he's a man who dreamed of being a butterfly or a butterfly now dreaming it's a man.",
       "prompt": "Which Taoist thinker told this story?",
-      "options": ["Zhuangzi", "Laozi", "Confucius", "Mencius", "Sun Tzu"],
+      "options": ["Zhuangzi", "Laozi", "Confucius", "Mencius"],
       "answer": 0,
       "explanation": "Zhuangzi (4th century BCE) is the second great Taoist classic after Laozi, full of playful, skeptical stories that question fixed categories like dreaming and waking, or useful and useless. The butterfly dream is often compared to Descartes's later doubts about whether we can know we're awake.",
-      "source": { "label": "Wikipedia: Zhuangzi (book)", "url": "https://en.wikipedia.org/wiki/Zhuangzi_(book)" },
-      "learnMore": { "wiki": "Zhuang Zhou" }
+      "source": {"label": "Wikipedia: Zhuangzi (book)", "url": "https://en.wikipedia.org/wiki/Zhuangzi_(book)"},
+      "learnMore": {"wiki": "Zhuang Zhou"}
     },
     {
       "id": "rel-014", "subject": "religion", "topic": "Taoism", "type": "single", "added": "2026-11-27",
@@ -170,33 +175,32 @@
         "Opposite forces that depend on and turn into each other",
         "The eternal battle between good and evil",
         "Heaven and hell",
-        "Male superiority over female",
-        "The two founders of Taoism"
+        "Male superiority over female"
       ],
       "answer": 0,
       "explanation": "Yin (dark, cool, receptive) and yang (bright, warm, active) aren't good and evil. Each contains the seed of the other and needs the other to exist, like night and day or rest and activity. The idea runs through Taoism, Chinese medicine and the I Ching.",
-      "source": { "label": "Wikipedia: Yin and yang", "url": "https://en.wikipedia.org/wiki/Yin_and_yang" },
-      "learnMore": { "wiki": "Yin and yang" }
+      "source": {"label": "Wikipedia: Yin and yang", "url": "https://en.wikipedia.org/wiki/Yin_and_yang"},
+      "learnMore": {"wiki": "Yin and yang"}
     },
     {
       "id": "rel-015", "subject": "religion", "topic": "Hinduism", "type": "multi", "added": "2026-11-27",
       "intro": "Hindu tradition sometimes groups three major gods together as the Trimurti, representing the creation, preservation and destruction of the universe.",
       "prompt": "Which gods make up the Trimurti?",
-      "options": ["Brahma", "Ganesha", "Vishnu", "Shiva", "Krishna"],
-      "answer": [0, 2, 3],
+      "options": ["Brahma", "Ganesha", "Vishnu", "Krishna"],
+      "answer": [0, 2],
       "explanation": "Brahma creates, Vishnu preserves and Shiva destroys so the world can be renewed. Krishna is worshipped as an avatar (earthly form) of Vishnu, and Ganesha, the elephant-headed remover of obstacles, is Shiva's son. In practice, few Hindus worship Brahma, while Vishnu and Shiva each have huge followings.",
-      "source": { "label": "Wikipedia: Trimurti", "url": "https://en.wikipedia.org/wiki/Trimurti" },
-      "learnMore": { "wiki": "Trimurti" }
+      "source": {"label": "Wikipedia: Trimurti", "url": "https://en.wikipedia.org/wiki/Trimurti"},
+      "learnMore": {"wiki": "Trimurti"}
     },
     {
       "id": "rel-016", "subject": "religion", "topic": "Sikhism", "type": "single", "added": "2026-11-27",
       "intro": "Sikhism, the world's fifth-largest organized religion with about 25 to 30 million followers, began in the Punjab region of South Asia around 1500.",
       "prompt": "Who founded Sikhism?",
-      "options": ["Guru Nanak", "Guru Gobind Singh", "Kabir", "Mahavira", "Ranjit Singh"],
+      "options": ["Guru Nanak", "Guru Gobind Singh", "Kabir", "Mahavira"],
       "answer": 0,
       "explanation": "Guru Nanak (1469–1539) taught devotion to one God, equality of all people and rejection of caste. He was followed by nine more human Gurus. The tenth, Guru Gobind Singh, founded the Khalsa and named the scripture, the Guru Granth Sahib, as the eternal Guru. Mahavira was a founding figure of Jainism.",
-      "source": { "label": "Wikipedia: Guru Nanak", "url": "https://en.wikipedia.org/wiki/Guru_Nanak" },
-      "learnMore": { "wiki": "Sikhism" }
+      "source": {"label": "Wikipedia: Guru Nanak", "url": "https://en.wikipedia.org/wiki/Guru_Nanak"},
+      "learnMore": {"wiki": "Sikhism"}
     },
     {
       "id": "rel-017", "subject": "religion", "topic": "Judaism", "type": "single", "added": "2026-11-27",
@@ -206,13 +210,12 @@
         "The central collection of rabbinic law and commentary, built around the Mishnah",
         "The first five books of the Hebrew Bible",
         "The Jewish prayer book",
-        "The main text of Jewish mysticism",
-        "The book of Psalms"
+        "The main text of Jewish mysticism"
       ],
       "answer": 0,
-      "explanation": "The Talmud combines the Mishnah (an early collection of oral law, around 200 CE) with the Gemara, centuries of rabbinic debate about it. The Babylonian Talmud runs to over 2,700 pages, and arguments are often recorded without a final ruling. Option B is the Torah, C the Siddur and D the Zohar.",
-      "source": { "label": "Wikipedia: Talmud", "url": "https://en.wikipedia.org/wiki/Talmud" },
-      "learnMore": { "wiki": "Talmud" }
+      "explanation": "The Talmud combines the Mishnah (an early collection of oral law, around 200 CE) with the Gemara, centuries of rabbinic debate about it. The Babylonian Talmud runs to over 2,700 pages, and arguments are often recorded without a final ruling. The first five books are the Torah, the prayer book is the Siddur and the main mystical text is the Zohar.",
+      "source": {"label": "Wikipedia: Talmud", "url": "https://en.wikipedia.org/wiki/Talmud"},
+      "learnMore": {"wiki": "Talmud"}
     },
     {
       "id": "rel-018", "subject": "religion", "topic": "Christianity", "type": "single", "added": "2026-11-27",
@@ -222,13 +225,12 @@
         "Allowing Mass to be said in local languages instead of only Latin",
         "Ending the requirement of celibacy for priests",
         "Declaring the pope infallible",
-        "Allowing women to become priests",
-        "Merging with the Anglican Church"
+        "Allowing women to become priests"
       ],
       "answer": 0,
       "explanation": "Vatican II also opened dialogue with other Christian churches and other religions, and its declaration Nostra aetate rejected blaming Jews collectively for the death of Jesus. Papal infallibility was declared at the First Vatican Council in 1870.",
-      "source": { "label": "Wikipedia: Second Vatican Council", "url": "https://en.wikipedia.org/wiki/Second_Vatican_Council" },
-      "learnMore": { "wiki": "Second Vatican Council" }
+      "source": {"label": "Wikipedia: Second Vatican Council", "url": "https://en.wikipedia.org/wiki/Second_Vatican_Council"},
+      "learnMore": {"wiki": "Second Vatican Council"}
     },
     {
       "id": "rel-019", "subject": "religion", "topic": "Shinto", "type": "single", "added": "2026-11-27",
@@ -238,43 +240,42 @@
         "Spirits or divine presences found in nature, places, ancestors and people",
         "Priests who perform shrine rituals",
         "The sacred scriptures of Shinto",
-        "Spiritual warriors who protect the emperor",
-        "Prayers written on wooden plaques"
+        "Spiritual warriors who protect the emperor"
       ],
       "answer": 0,
       "explanation": "Kami can be a mountain like Fuji, a waterfall, an ancestor or a force like wind. The sun goddess Amaterasu is among the most important, and Japan's imperial family traditionally claims descent from her. Most Japanese people mix Shinto and Buddhist practices without seeing a conflict.",
-      "source": { "label": "Wikipedia: Kami", "url": "https://en.wikipedia.org/wiki/Kami" },
-      "learnMore": { "wiki": "Shinto" }
+      "source": {"label": "Wikipedia: Kami", "url": "https://en.wikipedia.org/wiki/Kami"},
+      "learnMore": {"wiki": "Shinto"}
     },
     {
       "id": "rel-020", "subject": "religion", "topic": "Confucianism", "type": "single", "added": "2026-11-27",
       "intro": "Confucius (551–479 BCE) never wrote down his own teachings. His students and their followers collected his sayings after his death.",
       "prompt": "What is that collection called?",
-      "options": ["The Analects", "The Tao Te Ching", "The Art of War", "The I Ching", "The Mencius"],
+      "options": ["The Analects", "The Tao Te Ching", "The I Ching", "The Mencius"],
       "answer": 0,
       "explanation": "The Analects stress virtue, respect for parents (filial piety), proper ritual and rule by moral example. They became the basis of China's civil service exams for over 2,000 years. The Mencius is a separate book by Confucius's most famous later follower.",
-      "source": { "label": "Wikipedia: Analects", "url": "https://en.wikipedia.org/wiki/Analects" },
-      "learnMore": { "wiki": "Confucianism" }
+      "source": {"label": "Wikipedia: Analects", "url": "https://en.wikipedia.org/wiki/Analects"},
+      "learnMore": {"wiki": "Confucianism"}
     },
     {
       "id": "rel-021", "subject": "religion", "topic": "Zoroastrianism", "type": "single", "added": "2026-11-27",
       "intro": "Zoroastrianism is one of the world's oldest surviving religions and may have influenced Jewish, Christian and Islamic ideas about heaven, hell and a final judgment. Today it has only around 100,000 to 200,000 followers.",
       "prompt": "Where did Zoroastrianism originate?",
-      "options": ["Ancient Iran (Persia)", "Ancient India", "Mesopotamia", "Ancient Egypt", "The Arabian Peninsula"],
+      "options": ["Ancient Iran (Persia)", "Ancient India", "Mesopotamia", "The Arabian Peninsula"],
       "answer": 0,
       "explanation": "It was founded by the prophet Zarathustra (Zoroaster) and was the state religion of the Persian empires until the Arab conquest in the 7th century. Many followers then moved to India, where their descendants are known as Parsis. Freddie Mercury was raised in a Parsi family.",
-      "source": { "label": "Wikipedia: Zoroastrianism", "url": "https://en.wikipedia.org/wiki/Zoroastrianism" },
-      "learnMore": { "wiki": "Zoroastrianism" }
+      "source": {"label": "Wikipedia: Zoroastrianism", "url": "https://en.wikipedia.org/wiki/Zoroastrianism"},
+      "learnMore": {"wiki": "Zoroastrianism"}
     },
     {
       "id": "rel-022", "subject": "religion", "topic": "Christianity", "type": "single", "added": "2026-11-27",
       "intro": "In 325 CE, around 300 bishops met in Nicaea (in modern Türkiye) to settle a bitter dispute over whether Jesus was fully divine. The result was the Nicene Creed, still recited in churches today.",
       "prompt": "Which Roman emperor called the council?",
-      "options": ["Constantine", "Theodosius I", "Justinian", "Nero", "Diocletian"],
+      "options": ["Constantine", "Theodosius I", "Justinian", "Diocletian"],
       "answer": 0,
       "explanation": "Constantine, the first emperor to support Christianity, wanted religious unity across his empire. The council rejected Arianism, the view that Jesus was created by God and not equal to him. Theodosius made Christianity the official state religion in 380, and Diocletian led the last great persecution of Christians.",
-      "source": { "label": "Wikipedia: First Council of Nicaea", "url": "https://en.wikipedia.org/wiki/First_Council_of_Nicaea" },
-      "learnMore": { "wiki": "First Council of Nicaea" }
+      "source": {"label": "Wikipedia: First Council of Nicaea", "url": "https://en.wikipedia.org/wiki/First_Council_of_Nicaea"},
+      "learnMore": {"wiki": "First Council of Nicaea"}
     },
     {
       "id": "rel-023", "subject": "religion", "topic": "Judaism", "type": "single", "added": "2026-11-27",
@@ -284,13 +285,12 @@
         "They include the oldest known manuscripts of the Hebrew Bible",
         "They contain the only copy of the Ten Commandments",
         "They were written by Jesus's disciples",
-        "They prove the exact date of the Exodus",
-        "They're the original source of the Quran"
+        "They prove the exact date of the Exodus"
       ],
       "answer": 0,
       "explanation": "The scrolls date from about the 3rd century BCE to the 1st century CE, roughly a thousand years older than the previous oldest Hebrew Bible manuscripts. They show the text was copied with remarkable accuracy over that time, and they reveal a lot about Jewish life around the time of Jesus.",
-      "source": { "label": "Wikipedia: Dead Sea Scrolls", "url": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls" },
-      "learnMore": { "wiki": "Dead Sea Scrolls" }
+      "source": {"label": "Wikipedia: Dead Sea Scrolls", "url": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"},
+      "learnMore": {"wiki": "Dead Sea Scrolls"}
     },
     {
       "id": "rel-024", "subject": "religion", "topic": "Islam", "type": "single", "added": "2026-11-27",
@@ -300,13 +300,12 @@
         "The Islamic calendar is lunar, about 11 days shorter than the solar year",
         "Each country sets its own date",
         "It's timed to the harvest, which varies",
-        "It always starts on the spring equinox",
-        "It follows the Chinese calendar"
+        "It always starts on the spring equinox"
       ],
       "answer": 0,
       "explanation": "The Islamic calendar has 12 lunar months adding up to about 354 days, so Ramadan moves roughly 11 days earlier every year and cycles through the seasons about every 33 years. Each month traditionally begins with the sighting of the new crescent moon.",
-      "source": { "label": "Wikipedia: Islamic calendar", "url": "https://en.wikipedia.org/wiki/Islamic_calendar" },
-      "learnMore": { "wiki": "Ramadan" }
+      "source": {"label": "Wikipedia: Islamic calendar", "url": "https://en.wikipedia.org/wiki/Islamic_calendar"},
+      "learnMore": {"wiki": "Ramadan"}
     }
   ]
 }

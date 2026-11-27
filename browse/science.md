@@ -13,10 +13,9 @@
 - A) Copies a stretch of DNA millions of times
 - B) Cuts DNA at a specific sequence chosen by a guide RNA ✅
 - C) Reads out the full sequence of a genome
-- D) Translates messenger RNA into protein
-- E) Delivers new genes into cells using a modified virus
+- D) Delivers new genes into cells using a modified virus
 
-A guide RNA leads the Cas9 enzyme to a matching DNA sequence, where it makes a cut that can disable a gene or allow it to be rewritten. Option A describes PCR, a common mix-up. In 2023, the first CRISPR-based therapy, for sickle cell disease, was approved.
+A guide RNA leads the Cas9 enzyme to a matching DNA sequence, where it makes a cut that can disable a gene or allow it to be rewritten. Copying DNA millions of times is PCR, a common mix-up. In 2023, the first CRISPR-based therapy, for sickle cell disease, was approved.
 
 > **ELI5:** Think of your DNA as a huge cookbook. CRISPR works like a search bar and a pair of scissors. The guide RNA finds the exact sentence you want, and Cas9 snips it so the recipe can be fixed or changed.
 
@@ -32,9 +31,8 @@ Source: [Wikipedia: CRISPR gene editing](https://en.wikipedia.org/wiki/CRISPR_ge
 - B) Animals develop the traits they need during their lifetime and pass them to their offspring
 - C) Gene frequencies change at random from one generation to the next
 - D) Each individual animal slowly evolves into a better-adapted form
-- E) Mutations appear because an organism needs them
 
-Natural selection works on populations over generations, not on individuals. Option B is Lamarckism, the idea Darwin's theory replaced. Option C describes genetic drift, a real but different force in evolution.
+Natural selection works on populations over generations, not on individuals. Passing on traits developed during a lifetime is Lamarckism, the idea Darwin's theory replaced. Random changes in gene frequencies are genetic drift, a real but different force in evolution.
 
 Source: [Wikipedia: Natural selection](https://en.wikipedia.org/wiki/Natural_selection) · `sci-006`
 
@@ -50,7 +48,6 @@ _Select all that apply._
 - B) Glucose ✅
 - C) Carbon dioxide
 - D) Nitrogen
-- E) Methane
 
 Photosynthesis takes in carbon dioxide and water and releases oxygen and sugar (glucose). Nearly all the oxygen in the atmosphere came from it. Cyanobacteria started that process more than 2.4 billion years ago, in what's called the Great Oxidation Event.
 
@@ -66,7 +63,6 @@ Source: [Wikipedia: Photosynthesis](https://en.wikipedia.org/wiki/Photosynthesis
 - B) Linus Pauling
 - C) Barbara McClintock
 - D) Dorothy Hodgkin
-- E) Marie Curie
 
 Photo 51 came from Rosalind Franklin's lab at King's College London, and her colleague Maurice Wilkins showed it to Watson without her knowledge. Franklin died in 1958, and Watson, Crick and Wilkins shared the 1962 Nobel Prize, which isn't awarded after death.
 
@@ -82,11 +78,10 @@ Source: [Wikipedia: Rosalind Franklin](https://en.wikipedia.org/wiki/Rosalind_Fr
 
 - A) Energy can't be created or destroyed, only changed in form
 - B) The total entropy of an isolated system never decreases ✅
-- C) Every action has an equal and opposite reaction
-- D) Absolute zero can never be reached
-- E) Heat flows naturally from cold objects to hot ones
+- C) Absolute zero can never be reached
+- D) Heat flows naturally from cold objects to hot ones
 
-Entropy is roughly a measure of disorder, and without outside energy it only goes up. That's why heat flows from hot to cold (option E has it backwards), and why physicists link the law to the 'arrow of time.' Option A is the first law, and D is the third.
+Entropy is roughly a measure of disorder, and without outside energy it only goes up. That's why heat flows from hot to cold (the 'cold to hot' option has it backwards), and why physicists link the law to the 'arrow of time.' The energy option is the first law, and the absolute-zero option is the third.
 
 > **ELI5:** Your room gets messy on its own, but it never cleans itself. Keeping it tidy takes energy. The universe works the same way: things drift toward disorder unless something spends energy to keep them in order.
 
@@ -101,10 +96,9 @@ Source: [Wikipedia: Second law of thermodynamics](https://en.wikipedia.org/wiki/
 - A) A particle's exact position and exact momentum can't both be known at the same time ✅
 - B) Measuring anything always changes it by a fixed amount
 - C) Particles have no definite properties until they're observed by a person
-- D) Every experiment has some unavoidable human error
-- E) The speed of light is the same for every observer
+- D) The speed of light is the same for every observer
 
-The more precisely you pin down a particle's position, the less precisely its momentum can be known, and the reverse. This isn't about clumsy instruments. It's built into nature at the quantum scale. Option E is the basis of Einstein's special relativity.
+The more precisely you pin down a particle's position, the less precisely its momentum can be known, and the reverse. This isn't about clumsy instruments. It's built into nature at the quantum scale. The speed-of-light option is the basis of Einstein's special relativity.
 
 > **ELI5:** Imagine trying to photograph a hummingbird. A fast shutter shows exactly where it is but not which way it's going. A slow shutter shows the blur of its movement but not where it is. At the tiniest scale, nature makes you choose.
 
@@ -119,8 +113,7 @@ Source: [Wikipedia: Uncertainty principle](https://en.wikipedia.org/wiki/Uncerta
 - A) Mass and energy are equivalent, and a tiny amount of mass holds an enormous amount of energy ✅
 - B) Energy increases as an object speeds up toward the speed of light
 - C) The energy of light depends on its color
-- D) Mass slowly turns into energy over time
-- E) Energy and matter can't be converted into each other
+- D) Energy and matter can't be converted into each other
 
 E is energy, m is mass and c is the speed of light. Because c² is so huge, converting even a gram of mass releases about as much energy as the Hiroshima bomb. The same principle powers the Sun and nuclear reactors.
 
@@ -140,7 +133,6 @@ Source: [Wikipedia: Mass–energy equivalence](https://en.wikipedia.org/wiki/Mas
 - B) Ready-made antibodies against the virus
 - C) Instructions your cells use to make one harmless viral protein ✅
 - D) A change to your DNA that makes you immune
-- E) Fragments of a killed virus
 
 The mRNA tells your cells to build a copy of one viral protein, such as the coronavirus spike protein, which your immune system then learns to recognize. The mRNA never enters the cell nucleus where DNA is kept, and it breaks down within days.
 
@@ -157,8 +149,7 @@ Source: [Wikipedia: mRNA vaccine](https://en.wikipedia.org/wiki/MRNA_vaccine) ·
 - A) Those illnesses are caused by viruses, and antibiotics target structures that only bacteria have ✅
 - B) The flu virus has become resistant to every antibiotic
 - C) Antibiotics only work on infections in the blood
-- D) Antibiotics need weeks to work, and colds pass faster than that
-- E) They do help, but doctors avoid prescribing them to save money
+- D) They do help, but doctors avoid prescribing them to save money
 
 Antibiotics attack things like bacterial cell walls and bacterial ribosomes. Viruses have neither, since they use your own cells to copy themselves. Taking antibiotics when they aren't needed helps bacteria evolve resistance.
 
@@ -173,8 +164,7 @@ Source: [Wikipedia: Antibiotic](https://en.wikipedia.org/wiki/Antibiotic) · `sc
 - A) Ignaz Semmelweis ✅
 - B) Joseph Lister
 - C) Louis Pasteur
-- D) Edward Jenner
-- E) Robert Koch
+- D) Robert Koch
 
 Semmelweis noticed that doctors came straight from autopsies to the delivery room. His handwashing rule in 1847 brought deaths down sharply, but colleagues rejected the idea, and germ theory only caught up with him decades later through Pasteur and Koch. Lister pioneered antiseptic surgery in the 1860s.
 
@@ -192,7 +182,6 @@ Source: [Wikipedia: Ignaz Semmelweis](https://en.wikipedia.org/wiki/Ignaz_Semmel
 - B) The African Plate pushing into the Eurasian Plate
 - C) The Pacific Plate sliding under the North American Plate
 - D) The Nazca Plate sliding under the South American Plate
-- E) The Arabian Plate pushing into the Indian Plate
 
 India broke away from the supercontinent Gondwana and drifted north until it hit Asia about 50 million years ago. That's why marine fossils turn up near the summit of Everest. The other collisions are real too: Africa and Eurasia raised the Alps, and the Nazca Plate built the Andes.
 
@@ -211,8 +200,7 @@ Source: [Wikipedia: Himalayas](https://en.wikipedia.org/wiki/Himalayas) · `sci-
 - A) Carbon dioxide
 - B) Methane
 - C) Water vapor ✅
-- D) Nitrous oxide
-- E) Ozone
+- D) Ozone
 
 Water vapor causes the most greenhouse warming overall, but it acts as an amplifier rather than a driver. Its levels rise and fall with temperature and it leaves the air within days. Carbon dioxide stays for centuries, so it's the 'control knob' that sets the temperature, and water vapor then multiplies the effect.
 
@@ -230,9 +218,8 @@ Source: [Wikipedia: Greenhouse gas](https://en.wikipedia.org/wiki/Greenhouse_gas
 - B) The bright ring of gas that orbits the black hole
 - C) The point at the very center where density becomes infinite
 - D) The jet of particles shooting out from the poles
-- E) The distance at which a star first starts to be pulled in
 
-Inside the event horizon, the escape velocity is faster than light, so nothing that crosses it can come back out. The bright ring in the famous image is hot gas just outside it. Option C describes the singularity.
+Inside the event horizon, the escape velocity is faster than light, so nothing that crosses it can come back out. The bright ring in the famous image is hot gas just outside it. The 'infinite density' option describes the singularity.
 
 > **ELI5:** Picture a river flowing toward a waterfall that gets faster the closer you get. Past a certain point, the water moves faster than any boat can row. The event horizon is that point of no return, except the 'water' is space itself and the fastest 'boat' is light.
 
@@ -248,7 +235,6 @@ Source: [Wikipedia: Event horizon](https://en.wikipedia.org/wiki/Event_horizon) 
 - B) Radio signals from the Milky Way's central black hole
 - C) Interference from the Sun's magnetic field
 - D) Radiation from the first stars
-- E) Echoes from nuclear weapons tests
 
 The cosmic microwave background is the oldest light we can see, released when the early universe cooled enough for atoms to form and light could finally travel freely. It was strong evidence for the Big Bang, and Penzias and Wilson won the 1978 Nobel Prize in Physics.
 
@@ -265,10 +251,9 @@ Source: [Wikipedia: Cosmic microwave background](https://en.wikipedia.org/wiki/C
 - A) 6 million miles
 - B) 6 billion miles
 - C) 6 trillion miles ✅
-- D) 6 quadrillion miles
-- E) 93 million miles
+- D) 93 million miles
 
-A light-year is about 5.9 trillion miles, or 9.5 trillion kilometers. The nearest star after the Sun, Proxima Centauri, is about 4.2 light-years away, so its light left it more than four years ago. Option E is the distance from Earth to the Sun, which light covers in about 8 minutes.
+A light-year is about 5.9 trillion miles, or 9.5 trillion kilometers. The nearest star after the Sun, Proxima Centauri, is about 4.2 light-years away, so its light left it more than four years ago. 93 million miles is the distance from Earth to the Sun, which light covers in about 8 minutes.
 
 > **ELI5:** If you could drive a car to the edge of one light-year at highway speed, it would take you about 10 million years.
 
@@ -287,8 +272,7 @@ _Select all that apply._
 - A) Helium ✅
 - B) Nitrogen
 - C) Neon ✅
-- D) Argon ✅
-- E) Hydrogen
+- D) Hydrogen
 
 Helium, neon and argon are all noble gases, along with krypton, xenon and radon. Argon makes up almost 1% of the air we breathe. Nitrogen and hydrogen are reactive, and both normally pair up into two-atom molecules.
 
@@ -306,7 +290,6 @@ Source: [Wikipedia: Noble gas](https://en.wikipedia.org/wiki/Noble_gas) · `sci-
 - B) 2.2 pounds ✅
 - C) 2.5 pounds
 - D) 3.3 pounds
-- E) 4.5 pounds
 
 One kilogram is about 2.2 pounds (2.2046, to be precise). A quick trick: to turn kilograms into pounds, double the number and add 10%. So 70 kg is about 140 + 14 = 154 lb.
 
@@ -321,8 +304,7 @@ Source: [Wikipedia: Kilogram](https://en.wikipedia.org/wiki/Kilogram) · `sci-01
 - A) 1.6 cm
 - B) 2.0 cm
 - C) 2.54 cm ✅
-- D) 3.0 cm
-- E) 3.28 cm
+- D) 3.28 cm
 
 An inch is exactly 2.54 centimeters, by definition. That makes a foot 30.48 cm, so a 6-foot person is about 183 cm tall. The distractors are other conversions worth knowing: a mile is about 1.6 km, and a meter is about 3.28 feet.
 
@@ -338,7 +320,6 @@ Source: [Wikipedia: Inch](https://en.wikipedia.org/wiki/Inch) · `sci-017`
 - B) 1.6 km ✅
 - C) 2.0 km
 - D) 2.54 km
-- E) 3.1 km
 
 One mile is about 1.61 kilometers, so a 10K race is about 6.2 miles and a marathon (42.2 km) is 26.2 miles. To go from kilometers to miles, multiply by about 0.6.
 
@@ -354,7 +335,6 @@ Source: [Wikipedia: Mile](https://en.wikipedia.org/wiki/Mile) · `sci-019`
 - B) 68°F
 - C) 86°F ✅
 - D) 95°F
-- E) 102°F
 
 The formula is °F = °C × 1.8 + 32, so 30°C is 86°F. A quick estimate is 'double it and add 30,' which gives 90°F. Handy anchors: 0°C is 32°F, 20°C is 68°F, and body temperature, 37°C, is about 98.6°F.
 

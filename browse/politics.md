@@ -15,10 +15,9 @@ _Select all that apply._
 - A) Argentina ✅
 - B) Chile
 - C) Paraguay ✅
-- D) Uruguay ✅
-- E) Bolivia
+- D) Bolivia
 
-The fourth founder was Brazil. Bolivia became a full member only in 2024. Chile is an associate state because it prefers its own bilateral trade deals, which full membership's common external tariff would rule out.
+The other two founders were Brazil and Uruguay. Bolivia became a full member only in 2024. Chile is an associate state because it prefers its own bilateral trade deals, which full membership's common external tariff would rule out.
 
 🗺️ *The app shows a map here.*
 
@@ -34,7 +33,6 @@ Source: [Wikipedia: Mercosur](https://en.wikipedia.org/wiki/Mercosur) · `pol-00
 - B) Addis Ababa ✅
 - C) Johannesburg
 - D) Cairo
-- E) Abuja
 
 The AU is based in Addis Ababa, Ethiopia, which also hosted its predecessor. Ethiopia's symbolic weight comes partly from never having been colonized, apart from a brief Italian occupation from 1936 to 1941. China paid for and built the AU's headquarters, which opened in 2012.
 
@@ -52,7 +50,6 @@ Source: [Wikipedia: African Union](https://en.wikipedia.org/wiki/African_Union) 
 - B) The criteria for joining the alliance
 - C) The procedure for leaving the alliance
 - D) A target of spending 2% of GDP on defense
-- E) Rules for sharing nuclear weapons
 
 Article 5 is the core of the alliance, though each member decides for itself what action to take. It has been invoked only once, after the September 11, 2001 attacks on the United States. The 2% target is a political guideline agreed at summits, not part of the treaty.
 
@@ -71,8 +68,7 @@ _Select all that apply._
 - A) France ✅
 - B) Germany
 - C) China ✅
-- D) India
-- E) United Kingdom ✅
+- D) United Kingdom ✅
 
 The P5 are the United States, the United Kingdom, France, China and Russia, the main victors of World War II. Germany, India, Japan and Brazil (the 'G4') have long campaigned for permanent seats, but any reform needs the P5's approval.
 
@@ -90,7 +86,6 @@ Source: [Wikipedia: Permanent members of the UN Security Council](https://en.wik
 - B) The European Parliament
 - C) The Council of the European Union
 - D) The European Council
-- E) The Court of Justice of the EU
 
 The Commission proposes legislation. The Parliament (directly elected) and the Council of the EU (government ministers) then amend and pass it. The European Council, made up of heads of state and government, sets overall direction but doesn't pass laws. The Council of Europe, a separate organization, isn't part of the EU at all.
 
@@ -107,8 +102,7 @@ _Select all that apply._
 - A) Norway ✅
 - B) Ireland
 - C) Switzerland ✅
-- D) Iceland ✅
-- E) United Kingdom
+- D) United Kingdom
 
 Norway, Iceland, Switzerland and Liechtenstein are in Schengen without being EU members. Ireland is in the EU but outside Schengen, because it keeps a Common Travel Area with the UK, which left the EU in 2020 and was never in Schengen.
 
@@ -128,7 +122,6 @@ Source: [Wikipedia: Schengen Area](https://en.wikipedia.org/wiki/Schengen_Area) 
 - B) China withdrew from the WTO
 - C) Its funding ran out
 - D) Member states voted to abolish it
-- E) A court ruled it illegal
 
 Appointments need consensus among WTO members, and successive US administrations argued the body had overstepped its mandate. Once members' terms ran out, it couldn't hear appeals. Many countries, including the EU and China, set up a temporary workaround called the MPIA.
 
@@ -147,10 +140,9 @@ _Select all that apply._
 - A) Brazil ✅
 - B) Russia ✅
 - C) India ✅
-- D) China ✅
-- E) South Africa
+- D) South Africa
 
-South Africa joined in 2010, adding the 'S.' The group has since expanded further, with countries including Egypt, Ethiopia, Iran, the UAE and Indonesia joining, and it now presents itself as a voice for the Global South.
+The fourth original member was China. South Africa joined in 2010, adding the 'S.' The group has since expanded further, with countries including Egypt, Ethiopia, Iran, the UAE and Indonesia joining, and it now presents itself as a voice for the Global South.
 
 Source: [Wikipedia: BRICS](https://en.wikipedia.org/wiki/BRICS) · `pol-006`
 
@@ -166,7 +158,6 @@ Source: [Wikipedia: BRICS](https://en.wikipedia.org/wiki/BRICS) · `pol-006`
 - B) The International Court of Justice (ICJ)
 - C) The European Court of Human Rights
 - D) The Permanent Court of Arbitration
-- E) The UN Human Rights Council
 
 The ICC, created by the Rome Statute in 2002, prosecutes people. The ICJ, the UN's main court, settles disputes between states, such as South Africa's genocide case against Israel. The US, Russia, China and India are not members of the ICC.
 
@@ -184,7 +175,6 @@ Source: [Wikipedia: International Criminal Court](https://en.wikipedia.org/wiki/
 - B) Binding emissions caps assigned to each country by the UN
 - C) Funds that rich countries pay into for poorer ones
 - D) Penalties for countries that miss their targets
-- E) Carbon credits that can be traded between companies
 
 Nationally Determined Contributions are the heart of the 'bottom-up' Paris model: countries choose their own targets, report on progress and are expected to raise ambition over time. That's a big shift from the 1997 Kyoto Protocol, which set binding targets for rich countries only.
 
@@ -204,7 +194,6 @@ _Select all that apply._
 - B) China
 - C) Canada ✅
 - D) Russia
-- E) Italy ✅
 
 The G7 is the US, Japan, Germany, the UK, France, Italy and Canada, with the EU also taking part. Russia joined in 1997 to make it the G8 but was suspended in 2014 after annexing Crimea. China has never been a member. The broader G20 includes both.
 
@@ -222,7 +211,6 @@ Source: [Wikipedia: G7](https://en.wikipedia.org/wiki/G7) · `pol-010`
 - B) Vienna ✅
 - C) Geneva
 - D) Kuwait City
-- E) Abu Dhabi
 
 OPEC moved its headquarters from Geneva to Vienna in 1965, after Switzerland declined to grant it diplomatic privileges. In 1975, the terrorist Carlos the Jackal took OPEC oil ministers hostage there.
 
@@ -240,9 +228,8 @@ Source: [Wikipedia: OPEC](https://en.wikipedia.org/wiki/OPEC) · `pol-011`
 - B) Blocking a bill by talking for hours
 - C) Buying votes with government jobs
 - D) Changing the date of an election to gain an advantage
-- E) Requiring voters to show ID
 
-The word combines Governor Elbridge Gerry's name with 'salamander.' The two main techniques are 'packing' (cramming the other side's voters into a few districts) and 'cracking' (splitting them up across many). Option B is a filibuster.
+The word combines Governor Elbridge Gerry's name with 'salamander.' The two main techniques are 'packing' (cramming the other side's voters into a few districts) and 'cracking' (splitting them up across many). Blocking a bill by talking for hours is a filibuster.
 
 Source: [Wikipedia: Gerrymandering](https://en.wikipedia.org/wiki/Gerrymandering) · `pol-012`
 
@@ -255,8 +242,7 @@ Source: [Wikipedia: Gerrymandering](https://en.wikipedia.org/wiki/Gerrymandering
 - A) First-past-the-post ✅
 - B) Party-list proportional representation
 - C) Mixed-member proportional
-- D) Ranked-choice voting
-- E) Single transferable vote
+- D) Single transferable vote
 
 Under first-past-the-post, the candidate with the most votes in each constituency wins, even without a majority, so seat shares can be far from vote shares. Germany and New Zealand use mixed-member proportional systems, and Ireland uses the single transferable vote.
 
@@ -274,7 +260,6 @@ Source: [Wikipedia: First-past-the-post voting](https://en.wikipedia.org/wiki/Fi
 - B) Carbon dioxide emissions
 - C) Mercury pollution
 - D) Commercial whaling
-- E) Plastic waste in the oceans
 
 It phased out chlorofluorocarbons (CFCs) and other ozone-depleting chemicals once used in aerosols and refrigerators. The ozone hole over Antarctica is expected to recover to 1980 levels by around 2066. Its 2016 Kigali Amendment also phases down HFCs, which are powerful greenhouse gases.
 

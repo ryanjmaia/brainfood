@@ -36,12 +36,12 @@ for (const file of idx.files) {
     if (/\b(NOT|EXCEPT)\b/.test(q.prompt)) err('no "NOT"/"EXCEPT" questions; use select-all instead');
 
     if (q.type === 'single' || q.type === 'multi') {
-      if (!Array.isArray(q.options) || q.options.length !== 5) err('needs exactly 5 options');
+      if (!Array.isArray(q.options) || q.options.length !== 4) err('needs exactly 4 options');
       if (new Set(q.options).size !== q.options?.length) err('duplicate options');
-      if (q.type === 'single' && !(Number.isInteger(q.answer) && q.answer >= 0 && q.answer < 5)) err('single answer must be an index 0-4');
+      if (q.type === 'single' && !(Number.isInteger(q.answer) && q.answer >= 0 && q.answer < 4)) err('single answer must be an index 0-3');
       if (q.type === 'multi') {
-        if (!Array.isArray(q.answer) || q.answer.length < 2 || q.answer.length > 4) err('multi answer must list 2 to 4 correct indexes');
-        else if (q.answer.some(a => !(Number.isInteger(a) && a >= 0 && a < 5))) err('multi answer index out of range');
+        if (!Array.isArray(q.answer) || q.answer.length < 2 || q.answer.length > 3) err('multi answer must list 2 or 3 correct indexes');
+        else if (q.answer.some(a => !(Number.isInteger(a) && a >= 0 && a < 4))) err('multi answer index out of range');
       }
     } else if (q.type === 'map') {
       const m = q.map;

@@ -5,7 +5,12 @@
       "id": "idi-001", "subject": "idioms", "topic": "Common", "type": "single", "added": "2026-11-27",
       "intro": "Before anesthesia was widely available, injured soldiers were sometimes said to bite on a bullet or a piece of leather to get through surgery.",
       "prompt": "What does it mean to 'bite the bullet'?",
-      "options": ["To force yourself to do something unpleasant that you've been avoiding", "To get hurt by your own plan", "To stay silent under pressure", "To take a big risk for a reward", "To make a hasty decision"],
+      "options": [
+        "To force yourself to do something unpleasant that you've been avoiding",
+        "To get hurt by your own plan",
+        "To stay silent under pressure",
+        "To take a big risk for a reward"
+      ],
       "answer": 0,
       "vocab": {
         "word": "bite the bullet",
@@ -15,13 +20,18 @@
         "etymology": "Most often linked to battlefield surgery, though the evidence is thin. Rudyard Kipling used it in its modern sense in his 1891 novel The Light That Failed.",
         "related": "Similar: grasp the nettle, face the music."
       },
-      "source": { "label": "Wiktionary: bite the bullet", "url": "https://en.wiktionary.org/wiki/bite_the_bullet" }
+      "source": {"label": "Wiktionary: bite the bullet", "url": "https://en.wiktionary.org/wiki/bite_the_bullet"}
     },
     {
       "id": "idi-002", "subject": "idioms", "topic": "Common", "type": "single", "added": "2026-11-27",
       "intro": "Smoked fish has a powerful smell. A popular story says it was once dragged across trails to distract hunting dogs.",
       "prompt": "What is a 'red herring'?",
-      "options": ["Something that misleads or distracts from the real issue", "An embarrassing mistake", "A warning sign of danger", "A rare and valuable find", "Someone who's secretly a communist"],
+      "options": [
+        "Something that misleads or distracts from the real issue",
+        "An embarrassing mistake",
+        "A warning sign of danger",
+        "A rare and valuable find"
+      ],
       "answer": 0,
       "vocab": {
         "word": "red herring",
@@ -31,14 +41,19 @@
         "etymology": "The journalist William Cobbett popularized it in 1807 with a story about using a red (smoked) herring to throw hounds off a hare's scent.",
         "related": "In logic, a red herring is a named fallacy of irrelevance."
       },
-      "source": { "label": "Wiktionary: red herring", "url": "https://en.wiktionary.org/wiki/red_herring" },
-      "learnMore": { "wiki": "Red herring" }
+      "source": {"label": "Wiktionary: red herring", "url": "https://en.wiktionary.org/wiki/red_herring"},
+      "learnMore": {"wiki": "Red herring"}
     },
     {
       "id": "idi-003", "subject": "idioms", "topic": "Common", "type": "single", "added": "2026-11-27",
       "intro": "Imagine a soccer game where one team keeps shifting the net every time the other team gets close to scoring.",
       "prompt": "What does it mean to 'move the goalposts'?",
-      "options": ["To unfairly change the rules or criteria after a process has started", "To set more ambitious goals for yourself", "To give up on a plan halfway", "To take credit for someone else's success", "To postpone a deadline"],
+      "options": [
+        "To unfairly change the rules or criteria after a process has started",
+        "To set more ambitious goals for yourself",
+        "To give up on a plan halfway",
+        "To take credit for someone else's success"
+      ],
       "answer": 0,
       "vocab": {
         "word": "move the goalposts",
@@ -48,14 +63,19 @@
         "etymology": "A sports metaphor that became common in British English in the 1980s.",
         "related": "Similar: change the rules of the game. In argument, it's a fallacy where evidence is dismissed and more is demanded."
       },
-      "source": { "label": "Wiktionary: move the goalposts", "url": "https://en.wiktionary.org/wiki/move_the_goalposts" },
-      "learnMore": { "wiki": "Moving the goalposts" }
+      "source": {"label": "Wiktionary: move the goalposts", "url": "https://en.wiktionary.org/wiki/move_the_goalposts"},
+      "learnMore": {"wiki": "Moving the goalposts"}
     },
     {
       "id": "idi-004", "subject": "idioms", "topic": "Tricky", "type": "single", "added": "2026-11-27",
       "intro": "Few phrases start more arguments among careful writers than this one, because its everyday meaning and its original meaning are completely different.",
       "prompt": "In logic, what does it mean to say an argument 'begs the question'?",
-      "options": ["It assumes the very thing it's trying to prove", "It naturally raises a follow-up question", "It avoids answering the question", "It asks a question rhetorically", "It depends on an emotional appeal"],
+      "options": [
+        "It assumes the very thing it's trying to prove",
+        "It naturally raises a follow-up question",
+        "It avoids answering the question",
+        "It asks a question rhetorically"
+      ],
       "answer": 0,
       "vocab": {
         "word": "beg the question",
@@ -63,16 +83,21 @@
         "connotation": "Using it to mean 'raises the question' is very common, but some educated readers see it as a mistake. If you want to avoid the debate, say 'raises the question' instead.",
         "example": "Saying the newspaper is trustworthy because it says it's trustworthy begs the question.",
         "etymology": "A clumsy 16th-century translation of the Latin petitio principii, 'assuming the starting point,' itself from Aristotle's Greek.",
-        "related": "Option B is the everyday meaning. Similar: circular reasoning."
+        "related": "'Raises a follow-up question' is the everyday meaning. Similar: circular reasoning."
       },
-      "source": { "label": "Wiktionary: beg the question", "url": "https://en.wiktionary.org/wiki/beg_the_question" },
-      "learnMore": { "wiki": "Begging the question" }
+      "source": {"label": "Wiktionary: beg the question", "url": "https://en.wiktionary.org/wiki/beg_the_question"},
+      "learnMore": {"wiki": "Begging the question"}
     },
     {
       "id": "idi-005", "subject": "idioms", "topic": "Common", "type": "single", "added": "2026-11-27",
       "intro": "For centuries, the Catholic Church appointed an official whose job was to argue against declaring someone a saint, to make sure the case was tested.",
       "prompt": "What does it mean to 'play devil's advocate'?",
-      "options": ["To argue against a position, not necessarily because you believe it, to test it", "To defend someone who's obviously guilty", "To tempt someone into doing something wrong", "To secretly work against your own team", "To criticize religion"],
+      "options": [
+        "To argue against a position, not necessarily because you believe it, to test it",
+        "To defend someone who's obviously guilty",
+        "To tempt someone into doing something wrong",
+        "To secretly work against your own team"
+      ],
       "answer": 0,
       "vocab": {
         "word": "play devil's advocate",
@@ -82,14 +107,19 @@
         "etymology": "From the Latin advocatus diaboli, an office in the Catholic canonization process created in 1587. Pope John Paul II reduced its role in 1983.",
         "related": "Similar: steelmanning, the practice of stating an opposing view in its strongest form."
       },
-      "source": { "label": "Wikipedia: Devil's advocate", "url": "https://en.wikipedia.org/wiki/Devil%27s_advocate" },
-      "learnMore": { "wiki": "Devil's advocate" }
+      "source": {"label": "Wikipedia: Devil's advocate", "url": "https://en.wikipedia.org/wiki/Devil%27s_advocate"},
+      "learnMore": {"wiki": "Devil's advocate"}
     },
     {
       "id": "idi-006", "subject": "idioms", "topic": "Uncommon", "type": "single", "added": "2026-11-27",
       "intro": "A petard was a small bomb used to blow open castle gates. The engineers who set them off sometimes got caught in the blast.",
       "prompt": "What does it mean to be 'hoist with one's own petard'?",
-      "options": ["To be harmed by your own plan to harm someone else", "To be promoted beyond your ability", "To be praised in public", "To win by luck", "To be stuck in a trap you saw coming"],
+      "options": [
+        "To be harmed by your own plan to harm someone else",
+        "To be promoted beyond your ability",
+        "To win by luck",
+        "To be stuck in a trap you saw coming"
+      ],
       "answer": 0,
       "vocab": {
         "word": "hoist with one's own petard",
@@ -99,14 +129,19 @@
         "etymology": "From Shakespeare's Hamlet (Act 3, Scene 4), where Hamlet plans to turn a plot against him back on its makers. 'Hoist' here means 'lifted' (blown up).",
         "related": "Often misquoted as 'hoisted by.' Similar: caught in one's own trap, poetic justice."
       },
-      "source": { "label": "Wiktionary: hoist with one's own petard", "url": "https://en.wiktionary.org/wiki/hoist_with_one%27s_own_petard" },
-      "learnMore": { "wiki": "Hoist with his own petard" }
+      "source": {"label": "Wiktionary: hoist with one's own petard", "url": "https://en.wiktionary.org/wiki/hoist_with_one%27s_own_petard"},
+      "learnMore": {"wiki": "Hoist with his own petard"}
     },
     {
       "id": "idi-007", "subject": "idioms", "topic": "Uncommon", "type": "single", "added": "2026-11-27",
       "intro": "Thomas Hobson rented out horses in Cambridge, England, in the early 1600s. To keep his best horses from being overworked, he had a strict rule for customers.",
       "prompt": "What is a 'Hobson's choice'?",
-      "options": ["A 'choice' where there's really only one option", "A choice between two equally bad options", "A choice made by flipping a coin", "A choice that seems easy but turns out to be hard", "A choice made for you by an expert"],
+      "options": [
+        "A 'choice' where there's really only one option",
+        "A choice between two equally bad options",
+        "A choice that seems easy but turns out to be hard",
+        "A choice made for you by an expert"
+      ],
       "answer": 0,
       "vocab": {
         "word": "Hobson's choice",
@@ -114,16 +149,21 @@
         "connotation": "Wry and slightly critical, suggesting the choice is an illusion.",
         "example": "With only one airline flying the route, travelers face a Hobson's choice on price.",
         "etymology": "Hobson made customers take the horse in the stall nearest the door or none at all.",
-        "related": "Often confused with a dilemma (option B), which is a choice between two bad options. Henry Ford's 'any color so long as it's black' is a classic Hobson's choice."
+        "related": "Often confused with a dilemma, which is a choice between two bad options. Henry Ford's 'any color so long as it's black' is a classic Hobson's choice."
       },
-      "source": { "label": "Wikipedia: Hobson's choice", "url": "https://en.wikipedia.org/wiki/Hobson%27s_choice" },
-      "learnMore": { "wiki": "Hobson's choice" }
+      "source": {"label": "Wikipedia: Hobson's choice", "url": "https://en.wikipedia.org/wiki/Hobson%27s_choice"},
+      "learnMore": {"wiki": "Hobson's choice"}
     },
     {
       "id": "idi-008", "subject": "idioms", "topic": "Uncommon", "type": "single", "added": "2026-11-27",
       "intro": "Newcastle upon Tyne, in northeast England, was for centuries one of the world's great coal-mining and coal-shipping centers.",
       "prompt": "What does it mean to 'carry coals to Newcastle'?",
-      "options": ["To bring something to a place that already has plenty of it", "To do dirty, thankless work", "To deliver bad news", "To make a long trip for nothing", "To start an argument"],
+      "options": [
+        "To bring something to a place that already has plenty of it",
+        "To do dirty, thankless work",
+        "To deliver bad news",
+        "To make a long trip for nothing"
+      ],
       "answer": 0,
       "vocab": {
         "word": "carry coals to Newcastle",
@@ -133,14 +173,19 @@
         "etymology": "Recorded since the 1600s. Other languages have their own versions: the Germans say 'carrying owls to Athens,' since the owl was the symbol of Athens.",
         "related": "A famously eccentric Massachusetts merchant, Timothy Dexter, supposedly shipped coal to Newcastle and made money because of a miners' strike."
       },
-      "source": { "label": "Wiktionary: carry coals to Newcastle", "url": "https://en.wiktionary.org/wiki/carry_coals_to_Newcastle" },
-      "learnMore": { "wiki": "Coals to Newcastle" }
+      "source": {"label": "Wiktionary: carry coals to Newcastle", "url": "https://en.wiktionary.org/wiki/carry_coals_to_Newcastle"},
+      "learnMore": {"wiki": "Coals to Newcastle"}
     },
     {
       "id": "idi-009", "subject": "idioms", "topic": "Uncommon", "type": "single", "added": "2026-11-27",
       "intro": "This phrase is a misquotation. In Shakespeare's King John, a nobleman says that to 'gild refined gold' or 'paint the lily' is wasteful and ridiculous.",
       "prompt": "What does it mean to 'gild the lily'?",
-      "options": ["To spoil something already beautiful by trying to improve it", "To flatter someone excessively", "To hide a flaw behind decoration", "To celebrate a victory too early", "To pretend to be richer than you are"],
+      "options": [
+        "To spoil something already beautiful by trying to improve it",
+        "To flatter someone excessively",
+        "To hide a flaw behind decoration",
+        "To celebrate a victory too early"
+      ],
       "answer": 0,
       "vocab": {
         "word": "gild the lily",
@@ -150,13 +195,18 @@
         "etymology": "From Shakespeare's King John (1595), Act 4, Scene 2. Over time, 'gild refined gold' and 'paint the lily' merged into one phrase.",
         "related": "Similar: overegg the pudding (British), too much of a good thing."
       },
-      "source": { "label": "Wiktionary: gild the lily", "url": "https://en.wiktionary.org/wiki/gild_the_lily" }
+      "source": {"label": "Wiktionary: gild the lily", "url": "https://en.wiktionary.org/wiki/gild_the_lily"}
     },
     {
       "id": "idi-010", "subject": "idioms", "topic": "Uncommon", "type": "single", "added": "2026-11-27",
       "intro": "In an 1895 cartoon in the British magazine Punch, a nervous young clergyman eating breakfast with his bishop is served a bad egg. Afraid to complain, he insists that 'parts of it are excellent.'",
       "prompt": "What is a 'curate's egg'?",
-      "options": ["Something that's partly good and partly bad", "A small gift given out of duty", "An easy job", "A promise that's never kept", "A secret only a few people know"],
+      "options": [
+        "Something that's partly good and partly bad",
+        "A small gift given out of duty",
+        "An easy job",
+        "A promise that's never kept"
+      ],
       "answer": 0,
       "vocab": {
         "word": "a curate's egg",
@@ -166,14 +216,19 @@
         "etymology": "From the Punch cartoon 'True Humility' (1895). A curate is a junior clergyman.",
         "related": "Similar: mixed bag."
       },
-      "source": { "label": "Wikipedia: Curate's egg", "url": "https://en.wikipedia.org/wiki/Curate%27s_egg" },
-      "learnMore": { "wiki": "Curate's egg" }
+      "source": {"label": "Wikipedia: Curate's egg", "url": "https://en.wikipedia.org/wiki/Curate%27s_egg"},
+      "learnMore": {"wiki": "Curate's egg"}
     },
     {
       "id": "idi-011", "subject": "idioms", "topic": "From history", "type": "single", "added": "2026-11-27",
       "intro": "Roman law barred a general from bringing his army into Italy proper. In January 49 BCE, Julius Caesar led his legion across a small river marking that border, starting a civil war.",
       "prompt": "What does it mean to 'cross the Rubicon'?",
-      "options": ["To take an irreversible step", "To betray a friend", "To win a decisive victory", "To break a minor rule", "To start a long journey"],
+      "options": [
+        "To take an irreversible step",
+        "To betray a friend",
+        "To win a decisive victory",
+        "To start a long journey"
+      ],
       "answer": 0,
       "vocab": {
         "word": "cross the Rubicon",
@@ -183,14 +238,19 @@
         "etymology": "According to the historian Suetonius, Caesar said 'alea iacta est,' 'the die is cast,' as he crossed.",
         "related": "Similar: burn one's boats (or bridges), the die is cast."
       },
-      "source": { "label": "Wikipedia: Crossing the Rubicon", "url": "https://en.wikipedia.org/wiki/Crossing_the_Rubicon" },
-      "learnMore": { "wiki": "Crossing the Rubicon" }
+      "source": {"label": "Wikipedia: Crossing the Rubicon", "url": "https://en.wikipedia.org/wiki/Crossing_the_Rubicon"},
+      "learnMore": {"wiki": "Crossing the Rubicon"}
     },
     {
       "id": "idi-012", "subject": "idioms", "topic": "Uncommon", "type": "single", "added": "2026-11-27",
       "intro": "In a 1735 poem, Alexander Pope mocked a rival writer who would never openly attack anyone, but undercut them with lukewarm compliments.",
       "prompt": "What does it mean to 'damn with faint praise'?",
-      "options": ["To criticize by praising something so weakly it sounds like disapproval", "To praise someone who doesn't deserve it", "To give praise you don't mean", "To curse someone quietly", "To praise someone behind their back"],
+      "options": [
+        "To criticize by praising something so weakly it sounds like disapproval",
+        "To praise someone who doesn't deserve it",
+        "To give praise you don't mean",
+        "To praise someone behind their back"
+      ],
       "answer": 0,
       "vocab": {
         "word": "damn with faint praise",
@@ -200,13 +260,18 @@
         "etymology": "From Alexander Pope's 'Epistle to Dr Arbuthnot' (1735), a satire aimed at the essayist Joseph Addison.",
         "related": "Similar: backhanded compliment."
       },
-      "source": { "label": "Wiktionary: damn with faint praise", "url": "https://en.wiktionary.org/wiki/damn_with_faint_praise" }
+      "source": {"label": "Wiktionary: damn with faint praise", "url": "https://en.wiktionary.org/wiki/damn_with_faint_praise"}
     },
     {
       "id": "idi-013", "subject": "idioms", "topic": "Uncommon", "type": "single", "added": "2026-11-27",
       "intro": "In a medieval fable, a group of mice agree that a bell should be tied around the cat's neck so they'll always hear it coming. Then someone asks who will do it.",
       "prompt": "What does it mean to 'bell the cat'?",
-      "options": ["To take on a dangerous task for the good of the group", "To warn people too late", "To make a lot of noise about nothing", "To reveal a secret", "To trick a stronger opponent"],
+      "options": [
+        "To take on a dangerous task for the good of the group",
+        "To warn people too late",
+        "To make a lot of noise about nothing",
+        "To trick a stronger opponent"
+      ],
       "answer": 0,
       "vocab": {
         "word": "bell the cat",
@@ -216,14 +281,19 @@
         "etymology": "From the fable 'Belling the Cat,' often attributed to Aesop but first recorded in medieval Europe.",
         "related": "Similar: stick your neck out."
       },
-      "source": { "label": "Wikipedia: Belling the Cat", "url": "https://en.wikipedia.org/wiki/Belling_the_Cat" },
-      "learnMore": { "wiki": "Belling the Cat" }
+      "source": {"label": "Wikipedia: Belling the Cat", "url": "https://en.wikipedia.org/wiki/Belling_the_Cat"},
+      "learnMore": {"wiki": "Belling the Cat"}
     },
     {
       "id": "idi-014", "subject": "idioms", "topic": "Uncommon", "type": "single", "added": "2026-11-27",
       "intro": "In the 19th century, London bus drivers were said to spend their days off riding other buses, checking that their horses were being treated well.",
       "prompt": "What is a 'busman's holiday'?",
-      "options": ["Time off spent doing much the same thing as your work", "A very short vacation", "A trip taken on a tight budget", "A holiday spent traveling with strangers", "A day off you didn't ask for"],
+      "options": [
+        "Time off spent doing much the same thing as your work",
+        "A very short vacation",
+        "A trip taken on a tight budget",
+        "A day off you didn't ask for"
+      ],
       "answer": 0,
       "vocab": {
         "word": "a busman's holiday",
@@ -233,13 +303,18 @@
         "etymology": "Dates to the late 1800s, from the story of horse-bus drivers riding as passengers on their days off.",
         "related": "Dorothy L. Sayers played on it in the title of her 1937 mystery Busman's Honeymoon."
       },
-      "source": { "label": "Wiktionary: busman's holiday", "url": "https://en.wiktionary.org/wiki/busman%27s_holiday" }
+      "source": {"label": "Wiktionary: busman's holiday", "url": "https://en.wiktionary.org/wiki/busman%27s_holiday"}
     },
     {
       "id": "idi-015", "subject": "idioms", "topic": "Uncommon", "type": "single", "added": "2026-11-27",
       "intro": "This proverb is often shortened to a form that doesn't quite make sense on its own, 'the proof is in the pudding.'",
       "prompt": "What does 'the proof of the pudding is in the eating' mean?",
-      "options": ["You can only judge something's quality by trying it", "Evidence is often hidden in plain sight", "Rewards come only after hard work", "Simple things are the most satisfying", "First impressions are usually right"],
+      "options": [
+        "You can only judge something's quality by trying it",
+        "Evidence is often hidden in plain sight",
+        "Rewards come only after hard work",
+        "First impressions are usually right"
+      ],
       "answer": 0,
       "vocab": {
         "word": "the proof of the pudding is in the eating",
@@ -249,13 +324,18 @@
         "etymology": "Recorded since the 1600s. 'Proof' here means 'test,' as in a 'proving ground,' and puddings at the time were often sausage-like dishes that could go bad.",
         "related": "Similar: seeing is believing, the acid test."
       },
-      "source": { "label": "Wiktionary: the proof of the pudding is in the eating", "url": "https://en.wiktionary.org/wiki/the_proof_of_the_pudding_is_in_the_eating" }
+      "source": {"label": "Wiktionary: the proof of the pudding is in the eating", "url": "https://en.wiktionary.org/wiki/the_proof_of_the_pudding_is_in_the_eating"}
     },
     {
       "id": "idi-016", "subject": "idioms", "topic": "From history", "type": "single", "added": "2026-11-27",
       "intro": "According to an ancient story retold by Cicero, a courtier named Damocles envied the tyrant Dionysius of Syracuse. The king let him sit on the throne for a day, with a sword hanging overhead by a single horsehair.",
       "prompt": "What does a 'Sword of Damocles' refer to?",
-      "options": ["A constant threat hanging over someone, especially someone in power", "A decisive solution to a hard problem", "A weapon that turns against its owner", "A reward that's out of reach", "A test of loyalty"],
+      "options": [
+        "A constant threat hanging over someone, especially someone in power",
+        "A decisive solution to a hard problem",
+        "A weapon that turns against its owner",
+        "A reward that's out of reach"
+      ],
       "answer": 0,
       "vocab": {
         "word": "Sword of Damocles",
@@ -263,16 +343,21 @@
         "connotation": "Ominous and somewhat formal. Common in politics and finance.",
         "example": "The pending court ruling hangs like a Sword of Damocles over the merger.",
         "etymology": "From Cicero's Tusculan Disputations (45 BCE). John F. Kennedy used it in a 1961 UN speech to describe the threat of nuclear war.",
-        "related": "Option B describes 'cutting the Gordian knot,' another idiom from antiquity."
+        "related": "A decisive solution to a hard problem is 'cutting the Gordian knot,' another idiom from antiquity."
       },
-      "source": { "label": "Wikipedia: Damocles", "url": "https://en.wikipedia.org/wiki/Damocles" },
-      "learnMore": { "wiki": "Damocles" }
+      "source": {"label": "Wikipedia: Damocles", "url": "https://en.wikipedia.org/wiki/Damocles"},
+      "learnMore": {"wiki": "Damocles"}
     },
     {
       "id": "idi-017", "subject": "idioms", "topic": "From history", "type": "single", "added": "2026-11-27",
       "intro": "Legend said that whoever untied an impossibly tangled knot in the city of Gordium would rule Asia. In 333 BCE, Alexander the Great simply sliced through it with his sword.",
       "prompt": "What does it mean to 'cut the Gordian knot'?",
-      "options": ["To solve a complicated problem with a bold, direct action", "To break a promise", "To end a friendship", "To take a shortcut that causes trouble later", "To refuse to compromise"],
+      "options": [
+        "To solve a complicated problem with a bold, direct action",
+        "To break a promise",
+        "To take a shortcut that causes trouble later",
+        "To refuse to compromise"
+      ],
       "answer": 0,
       "vocab": {
         "word": "cut the Gordian knot",
@@ -282,14 +367,19 @@
         "etymology": "From the legend of Alexander at Gordium, in what is now central Türkiye.",
         "related": "Similar: think outside the box."
       },
-      "source": { "label": "Wikipedia: Gordian Knot", "url": "https://en.wikipedia.org/wiki/Gordian_Knot" },
-      "learnMore": { "wiki": "Gordian Knot" }
+      "source": {"label": "Wikipedia: Gordian Knot", "url": "https://en.wikipedia.org/wiki/Gordian_Knot"},
+      "learnMore": {"wiki": "Gordian Knot"}
     },
     {
       "id": "idi-018", "subject": "idioms", "topic": "Common", "type": "single", "added": "2026-11-27",
       "intro": "This idiom came into English from German, where it was recorded in 1512 by the satirist Thomas Murner. In the past, a whole family often shared the same bathwater, and the baby was bathed last.",
       "prompt": "What does it mean to 'throw the baby out with the bathwater'?",
-      "options": ["To get rid of something valuable while getting rid of something unwanted", "To overreact to a small problem", "To abandon a responsibility", "To start over from scratch", "To blame the wrong person"],
+      "options": [
+        "To get rid of something valuable while getting rid of something unwanted",
+        "To overreact to a small problem",
+        "To abandon a responsibility",
+        "To start over from scratch"
+      ],
       "answer": 0,
       "vocab": {
         "word": "throw the baby out with the bathwater",
@@ -299,8 +389,8 @@
         "etymology": "From the German 'das Kind mit dem Bade ausschütten.' Thomas Carlyle brought it into English in 1849.",
         "related": "Similar: cut off your nose to spite your face (though that's about self-harm out of anger)."
       },
-      "source": { "label": "Wikipedia: Don't throw the baby out with the bathwater", "url": "https://en.wikipedia.org/wiki/Don%27t_throw_the_baby_out_with_the_bathwater" },
-      "learnMore": { "wiki": "Don't throw the baby out with the bathwater" }
+      "source": {"label": "Wikipedia: Don't throw the baby out with the bathwater", "url": "https://en.wikipedia.org/wiki/Don%27t_throw_the_baby_out_with_the_bathwater"},
+      "learnMore": {"wiki": "Don't throw the baby out with the bathwater"}
     }
   ]
 }

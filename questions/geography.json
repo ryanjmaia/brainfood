@@ -5,155 +5,155 @@
       "id": "geo-001", "subject": "geography", "topic": "Rivers", "type": "multi", "added": "2026-11-27",
       "intro": "The Mekong is Southeast Asia's longest river. More than 60 million people depend on its fisheries and floodplains.",
       "prompt": "Which countries does the Mekong flow through or along?",
-      "options": ["China", "Laos", "Malaysia", "Cambodia", "Bangladesh"],
-      "answer": [0, 1, 3],
+      "options": ["China", "Laos", "Malaysia", "Bangladesh"],
+      "answer": [0, 1],
       "explanation": "The Mekong rises on the Tibetan Plateau and passes through or along China, Myanmar, Laos, Thailand, Cambodia and Vietnam before reaching the South China Sea. Chinese dams upstream are a major source of tension with the countries downstream.",
       "visual": {"kind": "map", "bounds": [[92, 8], [112, 34]], "aspect": 1.25, "groups": [{"names": ["China", "Myanmar", "Laos", "Thailand", "Cambodia", "Vietnam"], "tone": "accent", "label": "Countries the Mekong flows through or along"}], "lines": [{"style": "river", "legend": "Mekong (approximate course)", "coords": [[94.7, 33.4], [96.5, 32.2], [97.2, 31.1], [98.6, 29.2], [99.0, 27.6], [99.3, 26.2], [99.9, 24.7], [100.4, 23.3], [100.8, 22.0], [100.1, 20.35], [101.0, 20.0], [102.1, 19.9], [101.6, 19.2], [101.4, 18.4], [101.65, 17.9], [102.6, 17.97], [103.65, 18.38], [104.78, 17.4], [104.72, 16.54], [105.8, 15.12], [105.93, 13.95], [105.97, 13.53], [106.02, 12.49], [104.92, 11.56], [105.4, 10.6], [105.78, 10.03], [106.5, 9.6]]}], "caption": "The Mekong runs about 4,900 km from the Tibetan Plateau to the South China Sea. It forms much of the border between Laos and Thailand."},
-      "source": { "label": "Wikipedia: Mekong", "url": "https://en.wikipedia.org/wiki/Mekong" },
-      "learnMore": { "wiki": "Mekong" }
+      "source": {"label": "Wikipedia: Mekong", "url": "https://en.wikipedia.org/wiki/Mekong"},
+      "learnMore": {"wiki": "Mekong"}
     },
     {
       "id": "geo-002", "subject": "geography", "topic": "Chokepoints", "type": "single", "added": "2026-11-27",
       "intro": "A handful of narrow sea passages carry a huge share of world trade, and closing any one of them can shake the global economy.",
       "prompt": "Which strait separates the Arabian Peninsula from the Horn of Africa?",
-      "options": ["Strait of Hormuz", "Bab-el-Mandeb", "Suez Canal", "Strait of Malacca", "Bosporus"],
+      "options": ["Strait of Hormuz", "Bab-el-Mandeb", "Suez Canal", "Strait of Malacca"],
       "answer": 1,
       "explanation": "The Bab-el-Mandeb links the Red Sea to the Gulf of Aden, between Yemen on one side and Djibouti and Eritrea on the other. All Suez Canal traffic passes through it, which is why Houthi attacks on ships there from late 2023 forced many shippers to sail around Africa instead.",
       "visual": {"kind": "map", "bounds": [[32, 6], [58, 24]], "groups": [{"names": ["Yemen"], "tone": "soft"}, {"names": ["Djibouti", "Eritrea"], "tone": "soft"}], "points": [{"lat": 12.6, "lon": 43.4, "label": "Bab-el-Mandeb", "dy": 18}, {"lat": 19.5, "lon": 38.8, "label": "Red Sea", "dot": false}, {"lat": 12.6, "lon": 48.5, "label": "Gulf of Aden", "dot": false}], "caption": "Ships heading from the Suez Canal to Asia pass down the Red Sea and through the Bab-el-Mandeb into the Gulf of Aden."},
-      "source": { "label": "Wikipedia: Bab-el-Mandeb", "url": "https://en.wikipedia.org/wiki/Bab-el-Mandeb" },
-      "learnMore": { "wiki": "Bab-el-Mandeb" }
+      "source": {"label": "Wikipedia: Bab-el-Mandeb", "url": "https://en.wikipedia.org/wiki/Bab-el-Mandeb"},
+      "learnMore": {"wiki": "Bab-el-Mandeb"}
     },
     {
       "id": "geo-003", "subject": "geography", "topic": "Central Asia", "type": "map", "added": "2026-11-27",
       "intro": "Central Asia's five 'stans' were all Soviet republics until 1991. Today Russia and China compete for influence across the region.",
       "prompt": "Tap Kyrgyzstan.",
-      "map": { "bounds": [[46, 34], [88, 55]], "target": { "kind": "country", "name": "Kyrgyzstan" } },
+      "map": {"bounds": [[46, 34], [88, 55]], "target": {"kind": "country", "name": "Kyrgyzstan"}},
       "explanation": "Kyrgyzstan is a mountainous country wedged between Kazakhstan, Uzbekistan, Tajikistan and China. More than 90% of it is covered by mountains, mostly the Tian Shan range. Its capital is Bishkek.",
-      "source": { "label": "Wikipedia: Kyrgyzstan", "url": "https://en.wikipedia.org/wiki/Kyrgyzstan" },
-      "learnMore": { "wiki": "Kyrgyzstan" }
+      "source": {"label": "Wikipedia: Kyrgyzstan", "url": "https://en.wikipedia.org/wiki/Kyrgyzstan"},
+      "learnMore": {"wiki": "Kyrgyzstan"}
     },
     {
       "id": "geo-004", "subject": "geography", "topic": "Chokepoints", "type": "map", "added": "2026-11-27",
       "intro": "Ships traveling between Europe and Asia through the Suez Canal must also pass through a narrow strait at the southern end of the Red Sea, roughly 30 kilometers wide.",
       "prompt": "Tap the Bab-el-Mandeb strait.",
-      "map": { "bounds": [[30, 8], [56, 24]], "target": { "kind": "point", "lat": 12.6, "lon": 43.4, "radiusKm": 130, "label": "Bab-el-Mandeb" } },
+      "map": {"bounds": [[30, 8], [56, 24]], "target": {"kind": "point", "lat": 12.6, "lon": 43.4, "radiusKm": 130, "label": "Bab-el-Mandeb"}},
       "explanation": "The strait's name means 'Gate of Grief' in Arabic, a reference to how dangerous it was to navigate. Djibouti, on its African side, hosts military bases from the US, China, France, Japan and others because of its strategic position.",
-      "source": { "label": "Wikipedia: Bab-el-Mandeb", "url": "https://en.wikipedia.org/wiki/Bab-el-Mandeb" },
-      "learnMore": { "wiki": "Bab-el-Mandeb" }
+      "source": {"label": "Wikipedia: Bab-el-Mandeb", "url": "https://en.wikipedia.org/wiki/Bab-el-Mandeb"},
+      "learnMore": {"wiki": "Bab-el-Mandeb"}
     },
     {
       "id": "geo-005", "subject": "geography", "topic": "Eastern Europe", "type": "map", "added": "2026-11-27",
       "intro": "This small, landlocked country between Romania and Ukraine has a Russian-backed breakaway region, Transnistria, along its eastern border. It became an EU candidate country in 2022.",
       "prompt": "Tap Moldova.",
-      "map": { "bounds": [[18, 42], [42, 53]], "target": { "kind": "country", "name": "Moldova" } },
+      "map": {"bounds": [[18, 42], [42, 53]], "target": {"kind": "country", "name": "Moldova"}},
       "explanation": "Moldova was part of the Soviet Union until 1991, and most of its people speak Romanian. It's one of Europe's poorest countries and has a long tradition of winemaking.",
-      "source": { "label": "Wikipedia: Moldova", "url": "https://en.wikipedia.org/wiki/Moldova" },
-      "learnMore": { "wiki": "Moldova" }
+      "source": {"label": "Wikipedia: Moldova", "url": "https://en.wikipedia.org/wiki/Moldova"},
+      "learnMore": {"wiki": "Moldova"}
     },
     {
       "id": "geo-006", "subject": "geography", "topic": "West Africa", "type": "map", "added": "2026-11-27",
       "intro": "Since 2020, military governments have taken power in three neighboring Sahel countries, which left the West African bloc ECOWAS and formed their own Alliance of Sahel States.",
       "prompt": "Tap Burkina Faso.",
-      "map": { "bounds": [[-18, 3], [17, 23]], "target": { "kind": "country", "name": "Burkina Faso" } },
+      "map": {"bounds": [[-18, 3], [17, 23]], "target": {"kind": "country", "name": "Burkina Faso"}},
       "explanation": "Burkina Faso, formerly Upper Volta, is landlocked and borders Mali, Niger, Benin, Togo, Ghana and Côte d'Ivoire. It joined Mali and Niger in the Alliance of Sahel States. Its capital is Ouagadougou.",
-      "source": { "label": "Wikipedia: Burkina Faso", "url": "https://en.wikipedia.org/wiki/Burkina_Faso" },
-      "learnMore": { "wiki": "Burkina Faso" }
+      "source": {"label": "Wikipedia: Burkina Faso", "url": "https://en.wikipedia.org/wiki/Burkina_Faso"},
+      "learnMore": {"wiki": "Burkina Faso"}
     },
     {
       "id": "geo-007", "subject": "geography", "topic": "Chokepoints", "type": "map", "added": "2026-11-27",
       "intro": "Roughly a quarter of the world's traded goods pass through one long, narrow strait in Southeast Asia, including most of the oil that China, Japan and South Korea import.",
       "prompt": "Tap the Strait of Malacca.",
-      "map": { "bounds": [[92, -7], [112, 12]], "target": { "kind": "point", "lat": 3.0, "lon": 100.7, "radiusKm": 280, "label": "Strait of Malacca" } },
+      "map": {"bounds": [[92, -7], [112, 12]], "target": {"kind": "point", "lat": 3.0, "lon": 100.7, "radiusKm": 280, "label": "Strait of Malacca"}},
       "explanation": "The strait runs between the Malay Peninsula and the Indonesian island of Sumatra, with Singapore at its southern end. Chinese leaders have worried about their dependence on it for years, a concern known as the 'Malacca dilemma.'",
-      "source": { "label": "Wikipedia: Strait of Malacca", "url": "https://en.wikipedia.org/wiki/Strait_of_Malacca" },
-      "learnMore": { "wiki": "Strait of Malacca" }
+      "source": {"label": "Wikipedia: Strait of Malacca", "url": "https://en.wikipedia.org/wiki/Strait_of_Malacca"},
+      "learnMore": {"wiki": "Strait of Malacca"}
     },
     {
       "id": "geo-008", "subject": "geography", "topic": "South America", "type": "map", "added": "2026-11-27",
       "intro": "In the War of the Triple Alliance (1864–1870), this country fought Brazil, Argentina and Uruguay at once and may have lost more than half its population.",
       "prompt": "Tap Paraguay.",
-      "map": { "bounds": [[-76, -38], [-36, -4]], "aspect": 1.0, "target": { "kind": "country", "name": "Paraguay" } },
+      "map": {"bounds": [[-76, -38], [-36, -4]], "aspect": 1.0, "target": {"kind": "country", "name": "Paraguay"}},
       "explanation": "Paraguay is one of South America's two landlocked countries, along with Bolivia. It's officially bilingual: most Paraguayans speak Guaraní, an Indigenous language, as well as Spanish. The Itaipú Dam on its border with Brazil is one of the largest hydroelectric plants in the world.",
-      "source": { "label": "Wikipedia: Paraguay", "url": "https://en.wikipedia.org/wiki/Paraguay" },
-      "learnMore": { "wiki": "Paraguay" }
+      "source": {"label": "Wikipedia: Paraguay", "url": "https://en.wikipedia.org/wiki/Paraguay"},
+      "learnMore": {"wiki": "Paraguay"}
     },
     {
       "id": "geo-009", "subject": "geography", "topic": "Caucasus", "type": "map", "added": "2026-11-27",
       "intro": "This oil-rich country on the Caspian Sea retook the Nagorno-Karabakh region from ethnic Armenian forces in 2023. It also hosted the COP29 climate conference in 2024.",
       "prompt": "Tap Azerbaijan.",
-      "map": { "bounds": [[36, 36], [53, 46]], "target": { "kind": "country", "name": "Azerbaijan" } },
+      "map": {"bounds": [[36, 36], [53, 46]], "target": {"kind": "country", "name": "Azerbaijan"}},
       "explanation": "Azerbaijan sits between Russia, Georgia, Armenia and Iran on the western shore of the Caspian. Its exclave, Nakhchivan, is separated from the rest of the country by Armenia. Its capital is Baku.",
-      "source": { "label": "Wikipedia: Azerbaijan", "url": "https://en.wikipedia.org/wiki/Azerbaijan" },
-      "learnMore": { "wiki": "Azerbaijan" }
+      "source": {"label": "Wikipedia: Azerbaijan", "url": "https://en.wikipedia.org/wiki/Azerbaijan"},
+      "learnMore": {"wiki": "Azerbaijan"}
     },
     {
       "id": "geo-010", "subject": "geography", "topic": "Southeast Asia", "type": "map", "added": "2026-11-27",
       "intro": "During the Vietnam War, the United States dropped more bombs on this officially neutral country than it dropped on Germany and Japan combined in World War II, making it the most heavily bombed country per person in history. Unexploded bombs still kill and injure people there today.",
       "prompt": "Tap Laos.",
-      "map": { "bounds": [[94, 7], [112, 26]], "aspect": 1.0, "target": { "kind": "country", "name": "Laos" } },
+      "map": {"bounds": [[94, 7], [112, 26]], "aspect": 1.0, "target": {"kind": "country", "name": "Laos"}},
       "explanation": "Laos is Southeast Asia's only landlocked country, bordered by China, Vietnam, Cambodia, Thailand and Myanmar. Much of its western border follows the Mekong. Its capital is Vientiane.",
-      "source": { "label": "Wikipedia: Laos", "url": "https://en.wikipedia.org/wiki/Laos" },
-      "learnMore": { "wiki": "Laos" }
+      "source": {"label": "Wikipedia: Laos", "url": "https://en.wikipedia.org/wiki/Laos"},
+      "learnMore": {"wiki": "Laos"}
     },
     {
       "id": "geo-011", "subject": "geography", "topic": "Chokepoints", "type": "map", "added": "2026-11-27",
       "intro": "A narrow strait splits Istanbul between Europe and Asia and is the Black Sea's only outlet to the Mediterranean. The 1936 Montreux Convention lets Türkiye limit warships passing through it.",
       "prompt": "Tap the Bosporus.",
-      "map": { "bounds": [[20, 35], [37, 45]], "target": { "kind": "point", "lat": 41.12, "lon": 29.07, "radiusKm": 70, "label": "Bosporus" } },
+      "map": {"bounds": [[20, 35], [37, 45]], "target": {"kind": "point", "lat": 41.12, "lon": 29.07, "radiusKm": 70, "label": "Bosporus"}},
       "explanation": "The Bosporus links the Black Sea to the Sea of Marmara, which connects through the Dardanelles to the Aegean. Together the two are called the Turkish Straits. After Russia's 2022 invasion of Ukraine, Türkiye used Montreux to close them to warships of the countries at war.",
-      "source": { "label": "Wikipedia: Bosporus", "url": "https://en.wikipedia.org/wiki/Bosporus" },
-      "learnMore": { "wiki": "Bosporus" }
+      "source": {"label": "Wikipedia: Bosporus", "url": "https://en.wikipedia.org/wiki/Bosporus"},
+      "learnMore": {"wiki": "Bosporus"}
     },
     {
       "id": "geo-012", "subject": "geography", "topic": "Countries", "type": "single", "added": "2026-11-27",
       "intro": "Because of their overseas territories, some countries span far more time zones than their home territory alone would suggest.",
       "prompt": "Which country has the most time zones?",
-      "options": ["Russia", "United States", "France", "China", "United Kingdom"],
+      "options": ["Russia", "United States", "France", "China"],
       "answer": 2,
       "explanation": "Counting overseas territories like French Polynesia, Réunion and New Caledonia, France uses 12 time zones (13 including its Antarctic claim). Russia has 11, and the US also has 11 counting its territories. China, despite its width, officially uses just one.",
-      "source": { "label": "Wikipedia: Time in France", "url": "https://en.wikipedia.org/wiki/Time_in_France" },
-      "learnMore": { "wiki": "Overseas France" }
+      "source": {"label": "Wikipedia: Time in France", "url": "https://en.wikipedia.org/wiki/Time_in_France"},
+      "learnMore": {"wiki": "Overseas France"}
     },
     {
       "id": "geo-013", "subject": "geography", "topic": "Countries", "type": "multi", "added": "2026-11-27",
       "intro": "A 'doubly landlocked' country is surrounded entirely by other landlocked countries, so you have to cross at least two borders to reach the sea.",
       "prompt": "Which of these countries are doubly landlocked?",
-      "options": ["Liechtenstein", "Switzerland", "Uzbekistan", "Mongolia", "Bolivia"],
+      "options": ["Liechtenstein", "Switzerland", "Uzbekistan", "Mongolia"],
       "answer": [0, 2],
       "explanation": "Liechtenstein (between Switzerland and Austria) and Uzbekistan (surrounded by Kazakhstan, Kyrgyzstan, Tajikistan, Afghanistan and Turkmenistan) are the only two in the world. Mongolia is landlocked but borders China, which has a coast.",
-      "source": { "label": "Wikipedia: Landlocked country", "url": "https://en.wikipedia.org/wiki/Landlocked_country" },
-      "learnMore": { "wiki": "Landlocked country" }
+      "source": {"label": "Wikipedia: Landlocked country", "url": "https://en.wikipedia.org/wiki/Landlocked_country"},
+      "learnMore": {"wiki": "Landlocked country"}
     },
     {
       "id": "geo-014", "subject": "geography", "topic": "Deserts", "type": "single", "added": "2026-11-27",
       "intro": "Some weather stations in one South American desert have never recorded rain, and NASA has tested Mars rovers there because the soil is so similar.",
       "prompt": "The Atacama Desert lies mostly in which country?",
-      "options": ["Peru", "Chile", "Argentina", "Bolivia", "Ecuador"],
+      "options": ["Peru", "Chile", "Argentina", "Bolivia"],
       "answer": 1,
       "explanation": "The Atacama, in northern Chile, is the driest non-polar desert on Earth, kept dry by the cold Humboldt Current offshore and the Andes blocking moisture from the east. Its clear skies make it home to some of the world's major observatories, and it holds huge lithium and copper reserves.",
       "visual": {"kind": "map", "bounds": [[-82, -36], [-58, -10]], "aspect": 1.0, "groups": [{"names": ["Chile"], "tone": "accent"}], "points": [{"lat": -24.0, "lon": -69.5, "label": "Atacama Desert", "dx": 6}], "caption": "The Atacama sits in northern Chile, squeezed between the Pacific and the Andes."},
-      "source": { "label": "Wikipedia: Atacama Desert", "url": "https://en.wikipedia.org/wiki/Atacama_Desert" },
-      "learnMore": { "wiki": "Atacama Desert" }
+      "source": {"label": "Wikipedia: Atacama Desert", "url": "https://en.wikipedia.org/wiki/Atacama_Desert"},
+      "learnMore": {"wiki": "Atacama Desert"}
     },
     {
       "id": "geo-015", "subject": "geography", "topic": "Capitals", "type": "single", "added": "2026-11-27",
       "intro": "Nigeria, Africa's most populous country, moved its capital in 1991 from its biggest city to a new planned city in the center of the country.",
       "prompt": "What is the capital of Nigeria?",
-      "options": ["Lagos", "Abuja", "Kano", "Ibadan", "Port Harcourt"],
+      "options": ["Lagos", "Abuja", "Kano", "Ibadan"],
       "answer": 1,
       "explanation": "Abuja was chosen partly because its central location is neutral ground between Nigeria's major ethnic and religious regions. Lagos is still by far the largest city and the economic center. Other countries with planned capitals include Brazil (Brasília), Australia (Canberra) and Pakistan (Islamabad).",
-      "source": { "label": "Wikipedia: Abuja", "url": "https://en.wikipedia.org/wiki/Abuja" },
-      "learnMore": { "wiki": "Abuja" }
+      "source": {"label": "Wikipedia: Abuja", "url": "https://en.wikipedia.org/wiki/Abuja"},
+      "learnMore": {"wiki": "Abuja"}
     },
     {
       "id": "geo-016", "subject": "geography", "topic": "Countries", "type": "single", "added": "2026-11-27",
       "intro": "Brazil is the largest country in the Southern Hemisphere by area, but a small part of it lies north of the equator.",
       "prompt": "What's the largest country that lies entirely in the Southern Hemisphere?",
-      "options": ["Argentina", "Australia", "South Africa", "Indonesia", "Brazil"],
+      "options": ["Argentina", "Australia", "Indonesia", "Brazil"],
       "answer": 1,
       "explanation": "Australia, at about 7.7 million square kilometers, is the sixth-largest country in the world. The equator crosses Brazil near the mouth of the Amazon, and Indonesia also straddles it.",
-      "source": { "label": "Wikipedia: Australia", "url": "https://en.wikipedia.org/wiki/Australia" },
-      "learnMore": { "wiki": "Geography of Australia" }
+      "source": {"label": "Wikipedia: Australia", "url": "https://en.wikipedia.org/wiki/Australia"},
+      "learnMore": {"wiki": "Geography of Australia"}
     }
   ]
 }
