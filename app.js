@@ -548,7 +548,7 @@
       $sheet.innerHTML = `<div class="inner">${head(data.title, wikiUrl)}<article>${wikiToHTML(data.text)}</article>
         <p class="small muted" style="margin-top:30px">Text from Wikipedia, available under CC BY-SA 4.0.</p></div>`;
     } catch (e) {
-      $sheet.innerHTML = `<div class="inner">${head(lm.wiki, wikiUrl)}<p class="muted">${navigator.onLine ? 'Couldn\'t load this article right now.' : 'You\'re offline, and this article wasn\'t saved yet. It will be next time you\'re connected.'}</p></div>`;
+      $sheet.innerHTML = `<div class="inner">${head(lm.wiki, wikiUrl)}<p class="muted">${navigator.onLine ? 'Couldn\'t load this article here. Tap "Full article" above to read it on Wikipedia.' : 'You\'re offline, and this article wasn\'t saved yet. It will be next time you\'re connected.'}</p></div>`;
     }
     close();
   }
