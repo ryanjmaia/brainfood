@@ -1,0 +1,13 @@
+{
+  "files": [
+    "history.json",
+    "science.json",
+    "vocabulary.json",
+    "idioms.json",
+    "geography.json",
+    "literature.json",
+    "religion.json",
+    "politics.json",
+    "current.json"
+  ]
+}

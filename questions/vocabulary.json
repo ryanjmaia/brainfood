@@ -1,0 +1,261 @@
+{
+  "subject": "vocabulary",
+  "questions": [
+    {
+      "id": "voc-001", "subject": "vocabulary", "topic": "Latin phrases", "type": "single", "added": "2026-11-27",
+      "intro": "English borrows many Latin phrases whole, especially in law and academic writing.",
+      "prompt": "What does 'sui generis' mean?",
+      "options": ["In good faith", "Of its own kind; unique", "After the fact", "For the time being", "By default"],
+      "answer": 1,
+      "vocab": {
+        "word": "sui generis", "pronunciation": "soo-ee JEN-er-is", "partOfSpeech": "adjective",
+        "definition": "Constituting a class of its own; unique.",
+        "connotation": "Formal and neutral to admiring. Common in law and academia for something that doesn't fit any existing category.",
+        "example": "Scholars often call the European Union sui generis: it isn't quite a federation, and it isn't quite an international organization.",
+        "etymology": "Latin, literally 'of its own kind' (sui, 'of its own' + generis, 'of a kind,' from genus).",
+        "related": "Distractors here: bona fide (in good faith), ex post facto (after the fact), pro tempore (for the time being)."
+      },
+      "source": { "label": "Merriam-Webster: sui generis", "url": "https://www.merriam-webster.com/dictionary/sui%20generis" }
+    },
+    {
+      "id": "voc-002", "subject": "vocabulary", "topic": "Temperament", "type": "single", "added": "2026-11-27",
+      "intro": "Medieval medicine taught that four bodily fluids, or 'humors,' shaped a person's temperament. Several English words still carry that idea.",
+      "prompt": "What does 'sanguine' mean?",
+      "options": ["Bloodthirsty", "Gloomy and pessimistic", "Optimistic, especially in a hard situation", "Cautious and hesitant", "Indifferent"],
+      "answer": 2,
+      "vocab": {
+        "word": "sanguine", "pronunciation": "SANG-gwin", "partOfSpeech": "adjective",
+        "definition": "Confidently optimistic and cheerful, especially in a difficult situation.",
+        "connotation": "Positive, but often with a hint that the optimism might not be justified.",
+        "example": "The minister was sanguine about the talks, though few of her colleagues shared her confidence.",
+        "etymology": "From Latin sanguis, 'blood.' Blood was the humor linked to a cheerful, hopeful temperament.",
+        "related": "Melancholy comes from 'black bile,' the humor linked to sadness, and phlegmatic (calm, unexcitable) from phlegm."
+      },
+      "source": { "label": "Merriam-Webster: sanguine", "url": "https://www.merriam-webster.com/dictionary/sanguine" }
+    },
+    {
+      "id": "voc-003", "subject": "vocabulary", "topic": "Character", "type": "single", "added": "2026-11-27",
+      "intro": "Some of the most cutting English insults are long Latin-based words that sound polite.",
+      "prompt": "What does 'pusillanimous' mean?",
+      "options": ["Showing a lack of courage", "Small-minded and petty about money", "Easily angered", "Excessively proud", "Physically weak"],
+      "answer": 0,
+      "vocab": {
+        "word": "pusillanimous", "pronunciation": "pyoo-suh-LAN-uh-mus", "partOfSpeech": "adjective",
+        "definition": "Lacking courage and resolve; timid.",
+        "connotation": "Strongly negative and a bit theatrical. It's a high-register way to call someone cowardly, often aimed at leaders.",
+        "example": "Critics called the committee's response pusillanimous, since it refused to name anyone responsible.",
+        "etymology": "Latin pusillus, 'very small' + animus, 'spirit': literally 'small-spirited.' Its opposite is magnanimous, 'great-spirited.'",
+        "related": "Opposite: magnanimous, intrepid. Similar: craven, faint-hearted."
+      },
+      "source": { "label": "Merriam-Webster: pusillanimous", "url": "https://www.merriam-webster.com/dictionary/pusillanimous" }
+    },
+    {
+      "id": "voc-004", "subject": "vocabulary", "topic": "Words from literature", "type": "single", "added": "2026-11-27",
+      "intro": "Cervantes's Don Quixote (1605) gave English an adjective for a certain kind of person.",
+      "prompt": "What does 'quixotic' mean?",
+      "options": ["Extremely idealistic and impractical", "Prone to sudden mood swings", "Cunning and deceptive", "Loyal to a fault", "Fond of long journeys"],
+      "answer": 0,
+      "vocab": {
+        "word": "quixotic", "pronunciation": "kwik-SOT-ik", "partOfSpeech": "adjective",
+        "definition": "Exceedingly idealistic; unrealistic and impractical.",
+        "connotation": "Mixed. It can be gently mocking, but it often carries some admiration for a noble, doomed effort.",
+        "example": "His quixotic campaign to ban cars from downtown got almost no votes, but it started a real conversation about bike lanes.",
+        "etymology": "From Don Quixote, Cervantes's knight who mistakes windmills for giants and sets out to revive chivalry.",
+        "related": "'Tilting at windmills,' meaning fighting imaginary enemies, comes from the same book."
+      },
+      "source": { "label": "Merriam-Webster: quixotic", "url": "https://www.merriam-webster.com/dictionary/quixotic" }
+    },
+    {
+      "id": "voc-005", "subject": "vocabulary", "topic": "Character", "type": "single", "added": "2026-11-27",
+      "intro": "In the 1800s, French and English writers liked to call Britain 'perfidious Albion' when accusing it of breaking its word.",
+      "prompt": "What does 'perfidious' mean?",
+      "options": ["Deceitful and untrustworthy", "Overly formal", "Stubbornly persistent", "Extremely wealthy", "Cold and unfriendly"],
+      "answer": 0,
+      "vocab": {
+        "word": "perfidious", "pronunciation": "per-FID-ee-us", "partOfSpeech": "adjective",
+        "definition": "Deceitful and untrustworthy; guilty of betraying trust.",
+        "connotation": "Strongly negative and somewhat literary. Usually used for betrayal by an ally, not everyday lying.",
+        "example": "The general never forgave his perfidious ally, who had switched sides on the eve of battle.",
+        "etymology": "Latin perfidia, from per ('through,' here meaning 'away from') + fides, 'faith': going back on one's faith.",
+        "related": "Noun: perfidy. Similar: treacherous, duplicitous."
+      },
+      "source": { "label": "Merriam-Webster: perfidious", "url": "https://www.merriam-webster.com/dictionary/perfidious" }
+    },
+    {
+      "id": "voc-006", "subject": "vocabulary", "topic": "Speech", "type": "single", "added": "2026-11-27",
+      "intro": "When Philip II of Macedon warned Sparta, 'If I invade Laconia, I will raze your city,' the Spartans supposedly sent back one word: 'If.'",
+      "prompt": "What does 'laconic' mean?",
+      "options": ["Using very few words", "Lazy and sluggish", "Harsh and severe", "Fond of jokes", "Showing great emotion"],
+      "answer": 0,
+      "vocab": {
+        "word": "laconic", "pronunciation": "luh-KON-ik", "partOfSpeech": "adjective",
+        "definition": "Using very few words; concise to the point of seeming curt.",
+        "connotation": "Usually neutral to admiring, suggesting dry wit or cool restraint. It can shade into seeming unfriendly.",
+        "example": "Asked how the negotiations went, the laconic ambassador said only, 'Long.'",
+        "etymology": "From Laconia, the region around Sparta. Spartans were famous for blunt brevity.",
+        "related": "Similar: terse, succinct. Opposite: verbose, loquacious."
+      },
+      "source": { "label": "Merriam-Webster: laconic", "url": "https://www.merriam-webster.com/dictionary/laconic" }
+    },
+    {
+      "id": "voc-007", "subject": "vocabulary", "topic": "Character", "type": "single", "added": "2026-11-27",
+      "intro": "There are many ways in English to describe someone who tries too hard to please people in power.",
+      "prompt": "What does 'obsequious' mean?",
+      "options": ["Excessively eager to please or obey", "Quietly rebellious", "Obsessed with details", "Openly hostile", "Overly suspicious"],
+      "answer": 0,
+      "vocab": {
+        "word": "obsequious", "pronunciation": "ub-SEE-kwee-us", "partOfSpeech": "adjective",
+        "definition": "Excessively eager to please or obey; fawning.",
+        "connotation": "Negative. It suggests servility and a lack of self-respect, often with an ulterior motive.",
+        "example": "The new aide's obsequious praise of every idea the senator floated quickly wore thin with the rest of the staff.",
+        "etymology": "Latin obsequiosus, from obsequi, 'to comply with' (ob, 'toward' + sequi, 'to follow').",
+        "related": "Similar: sycophantic, servile, unctuous."
+      },
+      "source": { "label": "Merriam-Webster: obsequious", "url": "https://www.merriam-webster.com/dictionary/obsequious" }
+    },
+    {
+      "id": "voc-008", "subject": "vocabulary", "topic": "Temperament", "type": "single", "added": "2026-11-27",
+      "intro": "English took this word straight from French, where it literally means 'not caring.'",
+      "prompt": "What does 'insouciant' mean?",
+      "options": ["Showing a casual lack of concern", "Rude and disrespectful", "Unable to sleep", "Deeply anxious", "Lacking any sense of humor"],
+      "answer": 0,
+      "vocab": {
+        "word": "insouciant", "pronunciation": "in-SOO-see-unt", "partOfSpeech": "adjective",
+        "definition": "Showing a relaxed, carefree lack of concern.",
+        "connotation": "Often charming and stylish, but it can imply irresponsibility when something actually deserves concern.",
+        "example": "She strolled into the exam with an insouciant smile, as if she'd never heard of finals.",
+        "etymology": "French in- ('not') + soucier ('to worry'), ultimately from Latin sollicitare, 'to disturb.'",
+        "related": "Noun: insouciance. Similar: nonchalant, blithe."
+      },
+      "source": { "label": "Merriam-Webster: insouciant", "url": "https://www.merriam-webster.com/dictionary/insouciant" }
+    },
+    {
+      "id": "voc-009", "subject": "vocabulary", "topic": "Borrowed words", "type": "single", "added": "2026-11-27",
+      "intro": "During both World Wars, German shortages led to substitutes like acorn coffee and turnip bread. English borrowed the German word for them.",
+      "prompt": "What does 'ersatz' mean?",
+      "options": ["Made as an inferior substitute for something else", "Old-fashioned", "Mass-produced", "Illegal or smuggled", "Rare and valuable"],
+      "answer": 0,
+      "vocab": {
+        "word": "ersatz", "pronunciation": "AIR-zahts", "partOfSpeech": "adjective",
+        "definition": "Used as an imitation or substitute, usually for something better.",
+        "connotation": "Negative. It suggests something fake, cheap or disappointing compared to the real thing.",
+        "example": "The resort's 'authentic' Venetian canal turned out to be an ersatz copy with a painted sky.",
+        "etymology": "German Ersatz, 'replacement,' from ersetzen, 'to replace.'",
+        "related": "Similar: imitation, faux, synthetic. Opposite: genuine, authentic."
+      },
+      "source": { "label": "Merriam-Webster: ersatz", "url": "https://www.merriam-webster.com/dictionary/ersatz" }
+    },
+    {
+      "id": "voc-010", "subject": "vocabulary", "topic": "Character", "type": "single", "added": "2026-11-27",
+      "intro": "This word was first used for horses that refused to obey the rider, before it was applied to people.",
+      "prompt": "What does 'recalcitrant' mean?",
+      "options": ["Stubbornly uncooperative toward authority", "Recently returned", "Easily persuaded", "Forgetful", "Shy and withdrawn"],
+      "answer": 0,
+      "vocab": {
+        "word": "recalcitrant", "pronunciation": "rih-KAL-sih-trunt", "partOfSpeech": "adjective",
+        "definition": "Having an obstinately uncooperative attitude toward authority or discipline.",
+        "connotation": "Negative from the point of view of whoever is in charge. Common in politics and diplomacy.",
+        "example": "Negotiators spent weeks trying to win over the two recalcitrant member states.",
+        "etymology": "Latin recalcitrare, 'to kick back,' from calx, 'heel': literally a horse kicking back with its heels.",
+        "related": "Similar: intractable, obstinate, refractory."
+      },
+      "source": { "label": "Merriam-Webster: recalcitrant", "url": "https://www.merriam-webster.com/dictionary/recalcitrant" }
+    },
+    {
+      "id": "voc-011", "subject": "vocabulary", "topic": "Intellect", "type": "single", "added": "2026-11-27",
+      "intro": "Perspicacious and perspicuous look almost the same but mean different things, a classic trap for careful writers.",
+      "prompt": "What does 'perspicacious' mean?",
+      "options": ["Having keen insight and judgment", "Clearly expressed and easy to understand", "Sweating heavily", "Persistent", "Suspicious of others"],
+      "answer": 0,
+      "vocab": {
+        "word": "perspicacious", "pronunciation": "pur-spih-KAY-shus", "partOfSpeech": "adjective",
+        "definition": "Having a ready insight into and understanding of things; shrewd.",
+        "connotation": "Positive and high-register. A compliment about someone's sharp judgment.",
+        "example": "A perspicacious analyst, she noticed the drop in exports months before the official figures came out.",
+        "etymology": "Latin perspicax, 'sharp-sighted,' from perspicere, 'to see through.'",
+        "related": "Don't mix it up with perspicuous (option B), which describes writing that's clear and easy to follow. Noun: perspicacity."
+      },
+      "source": { "label": "Merriam-Webster: perspicacious", "url": "https://www.merriam-webster.com/dictionary/perspicacious" }
+    },
+    {
+      "id": "voc-012", "subject": "vocabulary", "topic": "Words from history", "type": "single", "added": "2026-11-27",
+      "intro": "King Pyrrhus of Epirus beat the Romans at Heraclea and Asculum in 280 and 279 BCE, but lost so many of his best soldiers that he reportedly said one more such victory would ruin him.",
+      "prompt": "What is a 'Pyrrhic victory'?",
+      "options": ["A win that costs so much it's almost a defeat", "A victory won by trickery", "A win against overwhelming odds", "A victory celebrated with fire", "A win that's later overturned"],
+      "answer": 0,
+      "vocab": {
+        "word": "Pyrrhic victory", "pronunciation": "PEER-ik", "partOfSpeech": "noun phrase",
+        "definition": "A victory won at such great cost to the victor that it is tantamount to defeat.",
+        "connotation": "Negative and ironic. Used to warn that a win isn't worth what it costs.",
+        "example": "Winning the lawsuit was a Pyrrhic victory: the legal fees bankrupted the company.",
+        "etymology": "From Pyrrhus, king of Epirus in northwestern Greece.",
+        "related": "Compare: Cadmean victory, an older Greek term for the same idea."
+      },
+      "source": { "label": "Merriam-Webster: Pyrrhic victory", "url": "https://www.merriam-webster.com/dictionary/Pyrrhic%20victory" }
+    },
+    {
+      "id": "voc-013", "subject": "vocabulary", "topic": "Words from myth", "type": "single", "added": "2026-11-27",
+      "intro": "In Greek myth, the gods punished King Sisyphus by forcing him to roll a boulder up a hill forever. Every time he neared the top, it rolled back down.",
+      "prompt": "What does 'Sisyphean' describe?",
+      "options": ["A task that's endless and futile", "A punishment that fits the crime", "Someone extremely strong", "A clever trick", "A long journey home"],
+      "answer": 0,
+      "vocab": {
+        "word": "Sisyphean", "pronunciation": "sis-ih-FEE-un", "partOfSpeech": "adjective",
+        "definition": "Of a task: requiring endless effort with no hope of completion.",
+        "connotation": "Weary and resigned, often with dark humor.",
+        "example": "Keeping the inbox at zero during budget season felt Sisyphean.",
+        "etymology": "From Sisyphus, founder and king of Corinth in Greek myth.",
+        "related": "Albert Camus's essay 'The Myth of Sisyphus' (1942) argues 'one must imagine Sisyphus happy.' Option E points to the Odyssey, not Sisyphus."
+      },
+      "source": { "label": "Merriam-Webster: Sisyphean", "url": "https://www.merriam-webster.com/dictionary/Sisyphean" }
+    },
+    {
+      "id": "voc-014", "subject": "vocabulary", "topic": "Politics", "type": "single", "added": "2026-11-27",
+      "intro": "Ancient Greek city-states used this word for the leadership of one city over its allies, like Athens in the Delian League.",
+      "prompt": "What does 'hegemony' mean?",
+      "options": ["Dominance of one group or state over others", "Rule by a small group", "A balance of power among equals", "Government by religious leaders", "A loose alliance of independent states"],
+      "answer": 0,
+      "vocab": {
+        "word": "hegemony", "pronunciation": "hih-JEM-uh-nee (or HEJ-uh-moh-nee)", "partOfSpeech": "noun",
+        "definition": "Leadership or dominance, especially by one country or social group over others.",
+        "connotation": "Neutral in political science, but often critical in everyday use, suggesting power that's imposed and taken for granted.",
+        "example": "Some analysts argue that American hegemony after 1991 is giving way to a more multipolar world.",
+        "etymology": "Greek hēgemonia, 'leadership,' from hēgemōn, 'leader.'",
+        "related": "Antonio Gramsci's 'cultural hegemony' describes how a ruling class's values come to seem like common sense. Option B is oligarchy, D is theocracy and E is a confederation."
+      },
+      "source": { "label": "Merriam-Webster: hegemony", "url": "https://www.merriam-webster.com/dictionary/hegemony" }
+    },
+    {
+      "id": "voc-015", "subject": "vocabulary", "topic": "Speech", "type": "single", "added": "2026-11-27",
+      "intro": "Bureaucratic and legal writing is often accused of doing this, deliberately or not.",
+      "prompt": "What does 'obfuscate' mean?",
+      "options": ["To make something unclear or hard to understand", "To delay something on purpose", "To criticize harshly", "To exaggerate", "To hide something physically"],
+      "answer": 0,
+      "vocab": {
+        "word": "obfuscate", "pronunciation": "OB-fuh-skayt", "partOfSpeech": "verb",
+        "definition": "To make obscure, unclear or unintelligible.",
+        "connotation": "Negative. It usually implies a deliberate attempt to confuse or mislead.",
+        "example": "The report used so much jargon that it seemed designed to obfuscate the actual costs.",
+        "etymology": "Latin obfuscare, 'to darken,' from ob- + fuscus, 'dark.'",
+        "related": "Noun: obfuscation. Similar: muddy, cloud, obscure. Opposite: clarify, elucidate."
+      },
+      "source": { "label": "Merriam-Webster: obfuscate", "url": "https://www.merriam-webster.com/dictionary/obfuscate" }
+    },
+    {
+      "id": "voc-016", "subject": "vocabulary", "topic": "Character", "type": "single", "added": "2026-11-27",
+      "intro": "Nelson Mandela was widely described with this word for inviting his former jailers to his presidential inauguration in 1994.",
+      "prompt": "What does 'magnanimous' mean?",
+      "options": ["Generous and forgiving, especially toward a rival", "Extremely large", "Boastful about one's success", "Strongly attracted to others", "Wealthy and influential"],
+      "answer": 0,
+      "vocab": {
+        "word": "magnanimous", "pronunciation": "mag-NAN-uh-mus", "partOfSpeech": "adjective",
+        "definition": "Generous or forgiving, especially toward a rival or someone less powerful.",
+        "connotation": "Strongly positive. It implies the moral high ground, often in victory.",
+        "example": "In a magnanimous concession speech, she thanked her opponent and urged her supporters to give him a chance.",
+        "etymology": "Latin magnus, 'great' + animus, 'soul': 'great-souled.' The opposite of pusillanimous.",
+        "related": "Noun: magnanimity. Aristotle's megalopsychia ('greatness of soul') is the Greek ancestor of the idea."
+      },
+      "source": { "label": "Merriam-Webster: magnanimous", "url": "https://www.merriam-webster.com/dictionary/magnanimous" }
+    }
+  ]
+}

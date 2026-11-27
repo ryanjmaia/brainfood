@@ -1,0 +1,185 @@
+{
+  "subject": "politics",
+  "questions": [
+    {
+      "id": "pol-001", "subject": "politics", "topic": "Regional blocs", "type": "multi", "added": "2026-11-27",
+      "intro": "Mercosur is South America's largest trade bloc. It was created in 1991 by the Treaty of Asunción.",
+      "prompt": "Which of these countries were founding members of Mercosur?",
+      "options": ["Argentina", "Chile", "Paraguay", "Uruguay", "Bolivia"],
+      "answer": [0, 2, 3],
+      "explanation": "The fourth founder was Brazil. Bolivia became a full member only in 2024. Chile is an associate state because it prefers its own bilateral trade deals, which full membership's common external tariff would rule out.",
+      "source": { "label": "Wikipedia: Mercosur", "url": "https://en.wikipedia.org/wiki/Mercosur" },
+      "learnMore": { "wiki": "Mercosur" }
+    },
+    {
+      "id": "pol-002", "subject": "politics", "topic": "Security alliances", "type": "single", "added": "2026-11-27",
+      "intro": "NATO was founded in 1949 with 12 members to deter Soviet expansion in Europe. Finland and Sweden joined in 2023 and 2024 after Russia's full-scale invasion of Ukraine.",
+      "prompt": "What does Article 5 of the North Atlantic Treaty establish?",
+      "options": [
+        "Collective defense: an armed attack on one member is an attack on all",
+        "The criteria for joining the alliance",
+        "The procedure for leaving the alliance",
+        "A target of spending 2% of GDP on defense",
+        "Rules for sharing nuclear weapons"
+      ],
+      "answer": 0,
+      "explanation": "Article 5 is the core of the alliance, though each member decides for itself what action to take. It has been invoked only once, after the September 11, 2001 attacks on the United States. The 2% target is a political guideline agreed at summits, not part of the treaty.",
+      "source": { "label": "NATO: Collective defence and Article 5", "url": "https://www.nato.int/cps/en/natohq/topics_110496.htm" },
+      "learnMore": { "wiki": "North Atlantic Treaty" }
+    },
+    {
+      "id": "pol-003", "subject": "politics", "topic": "United Nations", "type": "multi", "added": "2026-11-27",
+      "intro": "The UN Security Council has 15 members. Ten are elected for two-year terms, and five are permanent members with the power to veto any substantive resolution.",
+      "prompt": "Which of these are permanent members of the Security Council?",
+      "options": ["France", "Germany", "China", "India", "United Kingdom"],
+      "answer": [0, 2, 4],
+      "explanation": "The P5 are the United States, the United Kingdom, France, China and Russia, the main victors of World War II. Germany, India, Japan and Brazil (the 'G4') have long campaigned for permanent seats, but any reform needs the P5's approval.",
+      "source": { "label": "Wikipedia: Permanent members of the UN Security Council", "url": "https://en.wikipedia.org/wiki/Permanent_members_of_the_United_Nations_Security_Council" },
+      "learnMore": { "wiki": "United Nations Security Council" }
+    },
+    {
+      "id": "pol-004", "subject": "politics", "topic": "European Union", "type": "single", "added": "2026-11-27",
+      "intro": "The EU has a complicated set of institutions, and their similar names confuse almost everyone, including Europeans.",
+      "prompt": "Which EU body has the main right to propose new EU laws?",
+      "options": ["The European Commission", "The European Parliament", "The Council of the European Union", "The European Council", "The Court of Justice of the EU"],
+      "answer": 0,
+      "explanation": "The Commission proposes legislation. The Parliament (directly elected) and the Council of the EU (government ministers) then amend and pass it. The European Council, made up of heads of state and government, sets overall direction but doesn't pass laws. The Council of Europe, a separate organization, isn't part of the EU at all.",
+      "source": { "label": "Wikipedia: European Commission", "url": "https://en.wikipedia.org/wiki/European_Commission" },
+      "learnMore": { "wiki": "Institutions of the European Union" }
+    },
+    {
+      "id": "pol-005", "subject": "politics", "topic": "Trade", "type": "single", "added": "2026-11-27",
+      "intro": "The World Trade Organization's dispute settlement system was once called the 'crown jewel' of the global trading order, with an Appellate Body that issued final rulings on trade disputes.",
+      "prompt": "Why did the Appellate Body stop functioning in December 2019?",
+      "options": [
+        "The United States blocked the appointment of new judges, leaving it without enough members",
+        "China withdrew from the WTO",
+        "Its funding ran out",
+        "Member states voted to abolish it",
+        "A court ruled it illegal"
+      ],
+      "answer": 0,
+      "explanation": "Appointments need consensus among WTO members, and successive US administrations argued the body had overstepped its mandate. Once members' terms ran out, it couldn't hear appeals. Many countries, including the EU and China, set up a temporary workaround called the MPIA.",
+      "source": { "label": "Wikipedia: Appellate Body", "url": "https://en.wikipedia.org/wiki/Appellate_Body" },
+      "learnMore": { "wiki": "World Trade Organization" }
+    },
+    {
+      "id": "pol-006", "subject": "politics", "topic": "Emerging powers", "type": "multi", "added": "2026-11-27",
+      "intro": "In 2001, a Goldman Sachs economist, Jim O'Neill, coined an acronym for four fast-growing economies. Eight years later, their leaders started holding their own summits.",
+      "prompt": "Which countries were the original BRIC members at the first summit in 2009?",
+      "options": ["Brazil", "Russia", "India", "China", "South Africa"],
+      "answer": [0, 1, 2, 3],
+      "explanation": "South Africa joined in 2010, adding the 'S.' The group has since expanded further, with countries including Egypt, Ethiopia, Iran, the UAE and Indonesia joining, and it now presents itself as a voice for the Global South.",
+      "source": { "label": "Wikipedia: BRICS", "url": "https://en.wikipedia.org/wiki/BRICS" },
+      "learnMore": { "wiki": "BRICS" }
+    },
+    {
+      "id": "pol-007", "subject": "politics", "topic": "European Union", "type": "multi", "added": "2026-11-27",
+      "intro": "The Schengen Area lets people travel between member countries without passport checks. EU membership and Schengen membership overlap, but they aren't the same.",
+      "prompt": "Which of these countries are in the Schengen Area without being EU members?",
+      "options": ["Norway", "Ireland", "Switzerland", "Iceland", "United Kingdom"],
+      "answer": [0, 2, 3],
+      "explanation": "Norway, Iceland, Switzerland and Liechtenstein are in Schengen without being EU members. Ireland is in the EU but outside Schengen, because it keeps a Common Travel Area with the UK, which left the EU in 2020 and was never in Schengen.",
+      "source": { "label": "Wikipedia: Schengen Area", "url": "https://en.wikipedia.org/wiki/Schengen_Area" },
+      "learnMore": { "wiki": "Schengen Area" }
+    },
+    {
+      "id": "pol-008", "subject": "politics", "topic": "International law", "type": "single", "added": "2026-11-27",
+      "intro": "Two international courts sit in The Hague, and they're constantly confused in the news.",
+      "prompt": "Which court tries individuals for genocide, war crimes and crimes against humanity?",
+      "options": ["The International Criminal Court (ICC)", "The International Court of Justice (ICJ)", "The European Court of Human Rights", "The Permanent Court of Arbitration", "The UN Human Rights Council"],
+      "answer": 0,
+      "explanation": "The ICC, created by the Rome Statute in 2002, prosecutes people. The ICJ, the UN's main court, settles disputes between states, such as South Africa's genocide case against Israel. The US, Russia, China and India are not members of the ICC.",
+      "source": { "label": "Wikipedia: International Criminal Court", "url": "https://en.wikipedia.org/wiki/International_Criminal_Court" },
+      "learnMore": { "wiki": "International Criminal Court" }
+    },
+    {
+      "id": "pol-009", "subject": "politics", "topic": "Climate policy", "type": "single", "added": "2026-11-27",
+      "intro": "The 2015 Paris Agreement aims to hold global warming 'well below' 2°C above pre-industrial levels and to pursue efforts to limit it to 1.5°C.",
+      "prompt": "Under the agreement, what are 'NDCs'?",
+      "options": [
+        "Climate plans each country sets for itself and updates every five years",
+        "Binding emissions caps assigned to each country by the UN",
+        "Funds that rich countries pay into for poorer ones",
+        "Penalties for countries that miss their targets",
+        "Carbon credits that can be traded between companies"
+      ],
+      "answer": 0,
+      "explanation": "Nationally Determined Contributions are the heart of the 'bottom-up' Paris model: countries choose their own targets, report on progress and are expected to raise ambition over time. That's a big shift from the 1997 Kyoto Protocol, which set binding targets for rich countries only.",
+      "source": { "label": "Wikipedia: Nationally determined contribution", "url": "https://en.wikipedia.org/wiki/Nationally_determined_contribution" },
+      "learnMore": { "wiki": "Paris Agreement" }
+    },
+    {
+      "id": "pol-010", "subject": "politics", "topic": "Global governance", "type": "multi", "added": "2026-11-27",
+      "intro": "The Group of Seven began in the 1970s as an informal meeting of the largest Western economies' finance ministers, during the oil crisis.",
+      "prompt": "Which of these countries are members of the G7?",
+      "options": ["Japan", "China", "Canada", "Russia", "Italy"],
+      "answer": [0, 2, 4],
+      "explanation": "The G7 is the US, Japan, Germany, the UK, France, Italy and Canada, with the EU also taking part. Russia joined in 1997 to make it the G8 but was suspended in 2014 after annexing Crimea. China has never been a member. The broader G20 includes both.",
+      "source": { "label": "Wikipedia: G7", "url": "https://en.wikipedia.org/wiki/G7" },
+      "learnMore": { "wiki": "G7" }
+    },
+    {
+      "id": "pol-011", "subject": "politics", "topic": "Energy", "type": "single", "added": "2026-11-27",
+      "intro": "OPEC was founded in Baghdad in 1960 by Iran, Iraq, Kuwait, Saudi Arabia and Venezuela to coordinate oil policy. Since 2016, it has worked with Russia and others in a larger group called OPEC+.",
+      "prompt": "Where is OPEC headquartered?",
+      "options": ["Riyadh", "Vienna", "Geneva", "Kuwait City", "Abu Dhabi"],
+      "answer": 1,
+      "explanation": "OPEC moved its headquarters from Geneva to Vienna in 1965, after Switzerland declined to grant it diplomatic privileges. In 1975, the terrorist Carlos the Jackal took OPEC oil ministers hostage there.",
+      "source": { "label": "Wikipedia: OPEC", "url": "https://en.wikipedia.org/wiki/OPEC" },
+      "learnMore": { "wiki": "OPEC" }
+    },
+    {
+      "id": "pol-012", "subject": "politics", "topic": "Electoral systems", "type": "single", "added": "2026-11-27",
+      "intro": "In 1812, a Massachusetts governor signed a bill creating a state senate district so oddly shaped that a newspaper said it looked like a salamander.",
+      "prompt": "What does 'gerrymandering' mean?",
+      "options": [
+        "Drawing electoral district boundaries to favor one party or group",
+        "Blocking a bill by talking for hours",
+        "Buying votes with government jobs",
+        "Changing the date of an election to gain an advantage",
+        "Requiring voters to show ID"
+      ],
+      "answer": 0,
+      "explanation": "The word combines Governor Elbridge Gerry's name with 'salamander.' The two main techniques are 'packing' (cramming the other side's voters into a few districts) and 'cracking' (splitting them up across many). Option B is a filibuster.",
+      "source": { "label": "Wikipedia: Gerrymandering", "url": "https://en.wikipedia.org/wiki/Gerrymandering" },
+      "learnMore": { "wiki": "Gerrymandering" }
+    },
+    {
+      "id": "pol-013", "subject": "politics", "topic": "Regional blocs", "type": "single", "added": "2026-11-27",
+      "intro": "The African Union replaced the Organisation of African Unity in 2002 and has 55 member states. In 2023 it became a permanent member of the G20.",
+      "prompt": "Where is the African Union headquartered?",
+      "options": ["Nairobi", "Addis Ababa", "Johannesburg", "Cairo", "Abuja"],
+      "answer": 1,
+      "explanation": "The AU is based in Addis Ababa, Ethiopia, which also hosted its predecessor. Ethiopia's symbolic weight comes partly from never having been colonized, apart from a brief Italian occupation from 1936 to 1941. China paid for and built the AU's headquarters, which opened in 2012.",
+      "source": { "label": "Wikipedia: African Union", "url": "https://en.wikipedia.org/wiki/African_Union" },
+      "learnMore": { "wiki": "African Union" }
+    },
+    {
+      "id": "pol-014", "subject": "politics", "topic": "Environmental treaties", "type": "single", "added": "2026-11-27",
+      "intro": "Former UN Secretary-General Kofi Annan called one 1987 treaty 'perhaps the single most successful international agreement to date.' It's the only UN treaty ratified by every country in the world.",
+      "prompt": "What did the Montreal Protocol target?",
+      "options": [
+        "Chemicals that destroy the ozone layer, such as CFCs",
+        "Carbon dioxide emissions",
+        "Mercury pollution",
+        "Commercial whaling",
+        "Plastic waste in the oceans"
+      ],
+      "answer": 0,
+      "explanation": "It phased out chlorofluorocarbons (CFCs) and other ozone-depleting chemicals once used in aerosols and refrigerators. The ozone hole over Antarctica is expected to recover to 1980 levels by around 2066. Its 2016 Kigali Amendment also phases down HFCs, which are powerful greenhouse gases.",
+      "source": { "label": "Wikipedia: Montreal Protocol", "url": "https://en.wikipedia.org/wiki/Montreal_Protocol" },
+      "learnMore": { "wiki": "Montreal Protocol" }
+    },
+    {
+      "id": "pol-015", "subject": "politics", "topic": "Electoral systems", "type": "single", "added": "2026-11-27",
+      "intro": "In the UK's 2024 general election, Labour won about 63% of seats in the House of Commons with about 34% of the vote.",
+      "prompt": "Which voting system made that possible?",
+      "options": ["First-past-the-post", "Party-list proportional representation", "Mixed-member proportional", "Ranked-choice voting", "Single transferable vote"],
+      "answer": 0,
+      "explanation": "Under first-past-the-post, the candidate with the most votes in each constituency wins, even without a majority, so seat shares can be far from vote shares. Germany and New Zealand use mixed-member proportional systems, and Ireland uses the single transferable vote.",
+      "source": { "label": "Wikipedia: First-past-the-post voting", "url": "https://en.wikipedia.org/wiki/First-past-the-post_voting" },
+      "learnMore": { "wiki": "First-past-the-post voting" }
+    }
+  ]
+}

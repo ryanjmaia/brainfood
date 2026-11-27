@@ -1,0 +1,60 @@
+# Brainfood
+
+A daily encyclopedic quiz for your phone: history, science, vocabulary, idioms, geography, literature, religion, global politics and current events.
+
+**Open the app:** https://ryanjmaia.github.io/brainfood/
+**Browse every question:** [browse/](browse/README.md)
+
+## How it works
+
+- **Today's set.** About 25 questions a day: reviews that are due, plus new questions spread across subjects. It saves after every answer, so you can split it up over the day.
+- **Spaced repetition.** Miss a question and it comes back tomorrow. Get it right and it comes back in 3 days, then 7, then 21, then longer.
+- **Too easy.** Retires a question for good. You can restore it from Progress.
+- **Keep going and Deep dive.** Extra sessions for the train or before bed. New questions from these only join your reviews if you miss them (or tap "Add to reviews"), so a long session doesn't bury you in reviews the next week.
+- **Weekly review.** Questions from the past seven days, misses first, with your score tracked week to week.
+- **Question types.** Single answer, select all that apply (the number of correct answers is hidden), and tap-the-map.
+- **Answers.** Every question starts with a statement of fact and ends with an explanation, a source link and Learn More (the Wikipedia article, saved for offline reading). Vocabulary and idioms show the definition, connotation and an example sentence. Hard science questions have an ELI5.
+- **Offline.** After the first visit, the app, the questions and the maps work without a connection.
+
+Your progress is stored only on your phone. Use **Progress → Export progress** to back it up.
+
+## Install on your phone
+
+- **iPhone:** open the link in Safari, tap Share, then **Add to Home Screen**.
+- **Android:** open the link in Chrome, tap the menu, then **Add to Home screen**.
+
+## Adding questions
+
+Questions live in [`questions/`](questions), one JSON file per subject. After editing:
+
+```
+node scripts/validate.mjs      # checks every question
+node scripts/build-browse.mjs  # regenerates the readable pages in browse/
+```
+
+Question format:
+
+```json
+{
+  "id": "hist-002", "subject": "history", "topic": "Early modern Europe", "type": "single", "added": "2026-11-27",
+  "intro": "A statement of fact that sets up the question.",
+  "prompt": "Which agreement ended the war in 1648?",
+  "options": ["...", "...", "...", "...", "..."],
+  "answer": 1,
+  "explanation": "One to three sentences.",
+  "eli5": "Optional, for complex science.",
+  "source": { "label": "Wikipedia: Peace of Westphalia", "url": "https://..." },
+  "learnMore": { "wiki": "Peace of Westphalia" }
+}
+```
+
+- `type: "multi"` takes an `answer` array with 2 to 4 correct indexes.
+- `type: "map"` takes `map: { bounds: [[west, south], [east, north]], target: { kind: "country", name } }` or a point target `{ kind: "point", lat, lon, radiusKm, label }`.
+- Vocabulary and idioms use a `vocab` object (`word`, `definition`, `connotation`, `example`, `etymology`) instead of `explanation`.
+- Current-events questions need an `expires` date.
+
+Found a mistake? Every answer screen has a "Something wrong with this question?" link that opens an issue here.
+
+## Credits
+
+Map data: [Natural Earth](https://www.naturalearthdata.com/) via [world-atlas](https://github.com/topojson/world-atlas) (public domain). Map rendering: [d3-geo](https://github.com/d3/d3-geo) and [topojson-client](https://github.com/topojson/topojson-client) (ISC). Learn More text comes from Wikipedia under CC BY-SA 4.0.

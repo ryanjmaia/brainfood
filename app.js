@@ -1,0 +1,685 @@
+/* Brainfood: a daily encyclopedic quiz.
+   All progress lives in localStorage on this device. The question bank lives in /questions. */
+(() => {
+  'use strict';
+
+  const VERSION = '1.0.0';
+  const STORE_KEY = 'brainfood:v1';
+  const LM_PREFIX = 'brainfood:lm:';
+  const REPO_URL = 'https://github.com/ryanjmaia/brainfood';
+  const SUBJECTS = {
+    history: 'History', science: 'Science', vocabulary: 'Vocabulary', geography: 'Geography',
+    idioms: 'Idioms', literature: 'Literature', religion: 'Religion', politics: 'Global politics', current: 'Current events'
+  };
+  const STOP_SECTIONS = /^(see also|references|notes|external links|further reading|bibliography|sources|citations|footnotes|works cited|explanatory notes)$/i;
+
+  const $app = document.getElementById('app');
+  const $sheet = document.getElementById('sheet');
+  const $toast = document.getElementById('toast');
+
+  /* ---------- utilities ---------- */
+  const today = () => dateStr(new Date());
+  function dateStr(d) { return d.toLocaleDateString('en-CA'); } // YYYY-MM-DD in local time
+  function addDays(ds, n) { const d = new Date(ds + 'T12:00:00'); d.setDate(d.getDate() + n); return dateStr(d); }
+  function daysBetween(a, b) { return Math.round((new Date(b + 'T12:00:00') - new Date(a + 'T12:00:00')) / 864e5); }
+  function esc(s) { return String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
+  function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+  function pct(n, d) { return d ? Math.round((n / d) * 100) : 0; }
+  const LETTERS = 'ABCDE';
+
+  /* ---------- state ---------- */
+  const DEFAULT_STATE = () => ({
+    version: 1,
+    cards: {},          // id -> { status, interval, due, reps, lapses, history: [[date, correct(0/1), mode]] }
+    days: {},           // date -> { answered, correct, dailyDone }
+    session: null,      // the in-progress session (any kind), so you can leave and come back
+    daily: null,        // { date, queue } today's daily set
+    weekly: [],         // [{ date, correct, total }]
+    settings: { sessionSize: 25, newMin: 8, newMax: 15, reviewCap: 20 }
+  });
+  let S = load();
+  function load() {
+    try { const raw = localStorage.getItem(STORE_KEY); if (raw) { const s = JSON.parse(raw); return Object.assign(DEFAULT_STATE(), s, { settings: Object.assign(DEFAULT_STATE().settings, s.settings || {}) }); } }
+    catch (e) { console.warn('Could not read saved progress', e); }
+    return DEFAULT_STATE();
+  }
+  function save() {
+    try { localStorage.setItem(STORE_KEY, JSON.stringify(S)); }
+    catch (e) { pruneLearnMore(10); try { localStorage.setItem(STORE_KEY, JSON.stringify(S)); } catch (e2) { toast('Storage is full. Export your progress from the Progress tab.'); } }
+  }
+  function card(id) { return S.cards[id] || (S.cards[id] = { status: 'new', interval: 0, due: null, reps: 0, lapses: 0, history: [] }); }
+  function peekCard(id) { return S.cards[id] || { status: 'new', interval: 0, due: null, reps: 0, lapses: 0, history: [] }; }
+
+  /* ---------- question bank ---------- */
+  let BANK = [];
+  let BY_ID = {};
+  async function loadBank() {
+    const idx = await (await fetch('questions/index.json', { cache: 'no-cache' })).json();
+    const files = await Promise.all(idx.files.map(f => fetch('questions/' + f, { cache: 'no-cache' }).then(r => r.json())));
+    BANK = files.flatMap(f => f.questions);
+    BY_ID = Object.fromEntries(BANK.map(q => [q.id, q]));
+  }
+  const isExpired = q => q.expires && q.expires < today();
+  const live = q => !isExpired(q);
+
+  /* ---------- spaced repetition ----------
+     Miss: back tomorrow. Right: 3 days, 7 days, 21 days, then x2.5 each time.
+     "Too easy" retires a question for good (you can restore it from Progress). */
+  function scheduleCorrect(c) {
+    const steps = [3, 7, 21];
+    c.interval = c.reps < steps.length ? steps[c.reps] : Math.round(c.interval * 2.5);
+    c.reps += 1; c.status = 'learning'; c.due = addDays(today(), c.interval);
+  }
+  function scheduleMiss(c) { c.interval = 1; c.reps = 0; c.lapses += 1; c.status = 'learning'; c.due = addDays(today(), 1); }
+
+  function grade(id, correct, mode) {
+    const c = card(id);
+    const d = today();
+    c.history.push([d, correct ? 1 : 0, mode]);
+    const day = S.days[d] || (S.days[d] = { answered: 0, correct: 0, dailyDone: false });
+    day.answered += 1; if (correct) day.correct += 1;
+    if (c.status === 'retired') return;
+    if (mode === 'daily') {
+      correct ? scheduleCorrect(c) : scheduleMiss(c);
+    } else if (mode === 'weekly') {
+      if (!correct) scheduleMiss(c);
+    } else {
+      // Extended, deep dive: brand-new questions only join your reviews if you miss them.
+      if (c.status === 'new' || c.status === 'holding') {
+        if (correct) c.status = 'holding'; else scheduleMiss(c);
+      } else if (c.status === 'learning') {
+        if (!correct) scheduleMiss(c);
+        else if (c.due && c.due <= d) scheduleCorrect(c);
+      }
+    }
+  }
+  function addToReviews(id) { const c = card(id); if (c.status === 'holding' || c.status === 'new') { c.status = 'learning'; c.reps = 0; c.interval = 1; c.due = addDays(today(), 1); save(); } }
+  function retire(id) { const c = card(id); c.prevStatus = c.status; c.status = 'retired'; save(); }
+  function unretire(id) { const c = card(id); c.status = c.prevStatus && c.prevStatus !== 'retired' ? c.prevStatus : (c.history.length ? 'learning' : 'new'); if (c.status === 'learning' && !c.due) c.due = today(); save(); }
+
+  /* ---------- building sessions ---------- */
+  function pickNew(n, filter = () => true) {
+    const pool = BANK.filter(q => live(q) && filter(q) && peekCard(q.id).status === 'new');
+    const bySubj = {};
+    for (const q of pool) (bySubj[q.subject] ||= []).push(q);
+    const seenCount = s => BANK.filter(q => q.subject === s && peekCard(q.id).status !== 'new').length;
+    const order = Object.keys(bySubj).sort((a, b) => seenCount(a) - seenCount(b) || Math.random() - 0.5);
+    const out = [];
+    while (out.length < n && order.some(s => bySubj[s].length)) {
+      for (const s of order) { if (out.length >= n) break; if (bySubj[s].length) out.push(bySubj[s].shift()); }
+    }
+    return out.map(q => q.id);
+  }
+  function dueReviews() {
+    const d = today();
+    return BANK.filter(q => live(q)).map(q => [q, peekCard(q.id)])
+      .filter(([, c]) => c.status === 'learning' && c.due && c.due <= d)
+      .sort((a, b) => a[1].due.localeCompare(b[1].due)).map(([q]) => q.id);
+  }
+  function interleave(ids) {
+    // shuffle, then nudge apart back-to-back questions from the same subject
+    const a = shuffle(ids);
+    for (let i = 1; i < a.length; i++) {
+      if (BY_ID[a[i]]?.subject === BY_ID[a[i - 1]]?.subject) {
+        const j = a.findIndex((x, k) => k > i && BY_ID[x]?.subject !== BY_ID[a[i - 1]]?.subject);
+        if (j > 0) [a[i], a[j]] = [a[j], a[i]];
+      }
+    }
+    return a;
+  }
+  function buildDaily() {
+    const st = S.settings;
+    const due = dueReviews().slice(0, st.reviewCap);
+    const nNew = Math.max(st.newMin, Math.min(st.newMax, st.sessionSize - due.length));
+    const fresh = pickNew(nNew);
+    return interleave([...due, ...fresh]);
+  }
+  function ensureDaily() {
+    if (!S.daily || S.daily.date !== today()) {
+      S.daily = { date: today(), queue: buildDaily(), done: [] };
+      if (S.session?.kind === 'daily') S.session = null;
+      save();
+    }
+    return S.daily;
+  }
+  function startSession(kind, queue, opts = {}) {
+    S.session = { kind, queue, i: 0, results: [], started: Date.now(), label: opts.label || '', subject: opts.subject || null };
+    save();
+    prefetchLearnMore(queue.slice(0, 12));
+    go('quiz');
+  }
+  function startDaily() {
+    const d = ensureDaily();
+    const remaining = d.queue.filter(id => !d.done.includes(id) && BY_ID[id]);
+    if (S.session?.kind === 'daily' && S.session.date === d.date) { go('quiz'); return; }
+    S.session = { kind: 'daily', date: d.date, queue: remaining, i: 0, results: [], started: Date.now() };
+    save(); prefetchLearnMore(remaining.slice(0, 12)); go('quiz');
+  }
+  function startExtended(subject) {
+    const filter = subject ? (q => q.subject === subject) : (() => true);
+    let q = pickNew(15, filter);
+    if (q.length < 15) {
+      // out of new questions: fall back to ones you've seen, least recently first
+      const seen = BANK.filter(x => live(x) && filter(x) && ['holding', 'learning'].includes(peekCard(x.id).status) && !q.includes(x.id))
+        .sort((a, b) => (lastSeen(a.id) || '').localeCompare(lastSeen(b.id) || '')).map(x => x.id);
+      q = q.concat(seen.slice(0, 15 - q.length));
+    }
+    if (!q.length) { toast('Nothing left to ask here yet. New batches are on the way.'); return; }
+    startSession(subject ? 'deep' : 'extended', subject ? q : interleave(q), { label: subject ? SUBJECTS[subject] : 'Keep going', subject });
+  }
+  function lastSeen(id) { const h = peekCard(id).history; return h.length ? h[h.length - 1][0] : null; }
+  function startWeekly() {
+    const since = addDays(today(), -6);
+    const recent = BANK.filter(q => live(q) && peekCard(q.id).status !== 'retired' && peekCard(q.id).history.some(h => h[0] >= since));
+    if (recent.length < 5) { toast('Answer a few more questions this week first.'); return; }
+    const missed = recent.filter(q => peekCard(q.id).history.some(h => h[0] >= since && !h[1]));
+    const rest = shuffle(recent.filter(q => !missed.includes(q)));
+    const pick = shuffle([...shuffle(missed), ...rest].slice(0, 25).map(q => q.id));
+    startSession('weekly', pick, { label: 'Weekly review' });
+  }
+
+  /* ---------- streaks and stats ---------- */
+  function dayCounts(d) { const x = S.days[d]; return !!x && (x.dailyDone || x.answered >= 10); }
+  function streak() {
+    let n = 0, d = today();
+    if (!dayCounts(d)) d = addDays(d, -1);
+    while (dayCounts(d)) { n++; d = addDays(d, -1); }
+    return n;
+  }
+  function weeklyDue() {
+    const last = S.weekly[S.weekly.length - 1];
+    const dow = new Date().getDay(); // 0 Sunday
+    return (!last || daysBetween(last.date, today()) >= 6) && (dow === 0 || dow === 6 || (last && daysBetween(last.date, today()) >= 8));
+  }
+
+  /* ---------- router ---------- */
+  let view = 'home', params = {};
+  function go(v, p = {}) { view = v; params = p; render(); window.scrollTo(0, 0); }
+  function render() {
+    closeSheet();
+    ({ home: renderHome, quiz: renderQuiz, results: renderResults, progress: renderProgress, browse: renderBrowse, browseSubject: renderBrowseSubject, review: renderReviewOne, deep: renderDeepPicker }[view] || renderHome)();
+  }
+
+  /* ---------- home ---------- */
+  function renderHome() {
+    const d = ensureDaily();
+    const total = d.queue.filter(id => BY_ID[id]).length;
+    const done = d.done.length;
+    const frac = total ? Math.min(1, done / total) : 1;
+    const C = 2 * Math.PI * 42;
+    const finished = total > 0 && done >= total;
+    const st = streak();
+    const wk = weeklyDue();
+    const greeting = (() => { const h = new Date().getHours(); return h < 12 ? 'Good morning' : h < 18 ? 'Good afternoon' : 'Good evening'; })();
+    $app.innerHTML = `
+      <h1>Brainfood</h1>
+      <div class="streak">${greeting}. ${st ? `🔥 ${st}-day streak` : 'Start a streak today.'}</div>
+      <div class="hero">
+        <svg class="ring" viewBox="0 0 100 100" aria-hidden="true">
+          <circle class="track" cx="50" cy="50" r="42"/>
+          <circle class="fill" cx="50" cy="50" r="42" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - frac)}"/>
+          <text x="50" y="50">${done}/${total}</text>
+        </svg>
+        <div style="flex:1">
+          <div class="chip">Today's set</div>
+          <p class="muted small" style="margin:4px 0 10px">${total ? (finished ? 'Done for today. Nice work.' : `${total - done} questions left, about ${Math.max(1, Math.round((total - done) * 0.6))} min. It saves as you go.`) : 'No questions available yet.'}</p>
+          ${finished ? '' : `<button class="btn primary block" id="go-daily">${done ? 'Continue' : 'Start'}</button>`}
+        </div>
+      </div>
+      <div class="tiles">
+        <button class="tile ${finished ? 'hl' : ''}" id="go-more"><strong>Keep going</strong><span>15 new questions across subjects</span></button>
+        <button class="tile" id="go-deep"><strong>Deep dive</strong><span>Stick to one subject</span></button>
+        <button class="tile ${wk ? 'hl' : ''}" id="go-weekly"><strong>Weekly review</strong><span>${wk ? 'Ready for this week' : 'This week\'s questions, misses first'}</span></button>
+        <button class="tile" id="go-browse"><strong>Browse</strong><span>Reread answers and Learn More</span></button>
+        <button class="tile" id="go-progress" style="grid-column:1/-1"><strong>Progress</strong><span>Streak, accuracy by subject, retired questions</span></button>
+      </div>
+      <p class="small muted" style="margin-top:22px;text-align:center">${BANK.length} questions in the bank · <a href="${REPO_URL}" target="_blank" rel="noopener">view on GitHub</a></p>`;
+    on('#go-daily', startDaily);
+    on('#go-more', () => startExtended(null));
+    on('#go-deep', () => go('deep'));
+    on('#go-weekly', startWeekly);
+    on('#go-browse', () => go('browse'));
+    on('#go-progress', () => go('progress'));
+  }
+  function on(sel, fn) { const el = $app.querySelector(sel); if (el) el.addEventListener('click', fn); }
+
+  function renderDeepPicker() {
+    const counts = {};
+    for (const q of BANK.filter(live)) { const c = counts[q.subject] ||= { all: 0, fresh: 0 }; c.all++; if (peekCard(q.id).status === 'new') c.fresh++; }
+    $app.innerHTML = `${topbar('Deep dive')}<h1>Deep dive</h1><p class="muted">Fifteen questions from one subject. New questions only join your reviews if you miss them.</p>
+      <div class="subjgrid">${Object.entries(SUBJECTS).map(([k, v]) => `<button class="tile" data-s="${k}"><strong>${v}</strong><span>${counts[k] ? `${counts[k].fresh} new of ${counts[k].all}` : 'Coming soon'}</span></button>`).join('')}</div>`;
+    bindBack();
+    $app.querySelectorAll('[data-s]').forEach(b => b.addEventListener('click', () => startExtended(b.dataset.s)));
+  }
+  function topbar(label, right = '') { return `<div class="topbar"><button class="back" id="back">‹ Home</button><span class="counter">${right}</span></div>`; }
+  function bindBack(to = 'home') { on('#back', () => go(to)); }
+
+  /* ---------- quiz ---------- */
+  let cur = null; // { q, perm, picked:Set, mapPick, answered, correct }
+  function renderQuiz() {
+    const s = S.session;
+    if (!s) return go('home');
+    // skip anything removed from the bank
+    while (s.i < s.queue.length && !BY_ID[s.queue[s.i]]) s.i++;
+    if (s.i >= s.queue.length) return finishSession();
+    const q = BY_ID[s.queue[s.i]];
+    if (!cur || cur.q.id !== q.id) cur = { q, perm: shuffle([0, 1, 2, 3, 4].slice(0, (q.options || []).length)), picked: new Set(), mapPick: null, answered: false, correct: false };
+    const n = s.queue.length;
+    const label = s.kind === 'daily' ? "Today's set" : s.label;
+    $app.innerHTML = `
+      ${topbar(label, `${label} · ${s.i + 1} of ${n}`)}
+      <div class="bar"><span style="width:${pct(s.i, n)}%"></span></div>
+      <div class="chip">${esc(SUBJECTS[q.subject] || q.subject)}${q.topic ? ` <span class="topic">· ${esc(q.topic)}</span>` : ''}</div>
+      ${q.intro ? `<p class="intro">${esc(q.intro)}</p>` : ''}
+      <p class="prompt">${esc(q.prompt)}</p>
+      ${q.type === 'multi' ? '<p class="hint">Select all that apply</p>' : ''}
+      <div id="answer-area"></div>
+      <div id="after"></div>`;
+    bindBack();
+    if (q.type === 'map') renderMapQuestion(q); else renderOptions(q);
+    if (cur.answered) renderAfter();
+  }
+
+  function renderOptions(q) {
+    const area = $app.querySelector('#answer-area');
+    const multi = q.type === 'multi';
+    const correctSet = new Set(multi ? q.answer : [q.answer]);
+    area.innerHTML = `<div class="opts">${cur.perm.map((oi, k) => {
+      let cls = 'opt' + (multi ? ' multi' : '');
+      let tag = '';
+      if (cur.answered) {
+        const isRight = correctSet.has(oi), was = cur.picked.has(oi);
+        if (isRight && was) { cls += ' right'; tag = multi ? '✓' : ''; }
+        else if (!isRight && was) { cls += ' wrong'; tag = multi ? 'not correct' : ''; }
+        else if (isRight && !was) { cls += multi ? ' missed' : ' right'; tag = multi ? 'missed' : ''; }
+      } else if (cur.picked.has(oi)) cls += ' sel';
+      return `<button class="${cls}" data-oi="${oi}" ${cur.answered ? 'disabled' : ''}><span class="key">${LETTERS[k]}</span><span>${esc(q.options[oi])}</span>${tag ? `<span class="tag">${tag}</span>` : ''}</button>`;
+    }).join('')}</div>
+    ${multi && !cur.answered ? `<button class="btn primary block" id="submit" style="margin-top:14px" ${cur.picked.size ? '' : 'disabled'}>Check answer</button>` : ''}`;
+    if (cur.answered) return;
+    area.querySelectorAll('.opt').forEach(b => b.addEventListener('click', () => {
+      const oi = +b.dataset.oi;
+      if (multi) { cur.picked.has(oi) ? cur.picked.delete(oi) : cur.picked.add(oi); renderOptions(q); }
+      else { cur.picked = new Set([oi]); submit(oi === q.answer); }
+    }));
+    const sb = area.querySelector('#submit');
+    if (sb) sb.addEventListener('click', () => {
+      const ok = cur.picked.size === correctSet.size && [...cur.picked].every(x => correctSet.has(x));
+      submit(ok);
+    });
+  }
+
+  function submit(correct) {
+    cur.answered = true; cur.correct = correct;
+    const s = S.session;
+    grade(cur.q.id, correct, s.kind === 'daily' ? 'daily' : s.kind);
+    s.results.push({ id: cur.q.id, correct });
+    if (s.kind === 'daily' && S.daily && !S.daily.done.includes(cur.q.id)) S.daily.done.push(cur.q.id);
+    save();
+    if (cur.q.type === 'map') renderMapQuestion(cur.q); else renderOptions(cur.q);
+    renderAfter();
+  }
+
+  function explanationHTML(q) {
+    let body = '';
+    if (q.vocab) {
+      const v = q.vocab, L = vocabLabels(q);
+      body = `<dl>
+        <dt>${L.def}</dt><dd>${esc(v.definition)}</dd>
+        <dt>${L.con}</dt><dd>${esc(v.connotation)}</dd>
+        <dt>In a sentence</dt><dd class="example">“${esc(v.example)}”</dd>
+        ${q.subject === 'idioms' && v.etymology ? `<dt>Origin</dt><dd>${esc(v.etymology)}</dd>` : ''}
+      </dl>`;
+    } else {
+      body = `<p>${esc(q.explanation)}</p>`;
+    }
+    if (q.eli5) body += `<details class="eli5"><summary>ELI5</summary><p>${esc(q.eli5)}</p></details>`;
+    return `<div class="explain">${body}</div>`;
+  }
+
+  function vocabLabels(q) { return q.subject === 'idioms' ? { def: 'Meaning', con: 'Tone and usage', ety: 'Origin' } : { def: 'Definition', con: 'Connotation', ety: 'Where it comes from' }; }
+
+  function renderAfter() {
+    const q = cur.q, s = S.session, c = peekCard(q.id);
+    const retired = c.status === 'retired';
+    const canKeep = (s.kind === 'extended' || s.kind === 'deep') && cur.correct && c.status === 'holding';
+    const last = s.i + 1 >= s.queue.length;
+    const hasLM = !!(q.learnMore || q.vocab);
+    $app.querySelector('#after').innerHTML = `
+      <div class="verdict ${cur.correct ? 'good' : 'bad'}">${cur.correct ? 'Correct.' : (q.type === 'map' ? 'Not quite. The answer is highlighted.' : 'Not quite.')}</div>
+      ${explanationHTML(q)}
+      <div class="actions">
+        ${q.source?.url ? `<a class="btn" href="${esc(q.source.url)}" target="_blank" rel="noopener">Source ↗</a>` : '<span></span>'}
+        ${hasLM ? `<button class="btn" id="lm">Learn more</button>` : '<span></span>'}
+        <button class="btn easy ${retired ? 'done' : ''}" id="easy">${retired ? 'Retired · undo' : 'Too easy'}</button>
+        ${canKeep ? `<button class="btn" id="keep">Add to reviews</button>` : (c.status === 'learning' && !retired ? `<span class="small muted" style="align-self:center;text-align:center">Back in ${c.interval} day${c.interval === 1 ? '' : 's'}</span>` : '<span></span>')}
+        <button class="btn primary wide" id="next">${last ? 'Finish' : 'Next'}</button>
+      </div>
+      ${q.source?.label ? `<p class="small muted" style="margin:10px 0 0">Source: ${esc(q.source.label)}</p>` : ''}
+      <a class="report" href="${REPO_URL}/issues/new?title=${encodeURIComponent('Question ' + q.id + ': ')}&body=${encodeURIComponent('Question: ' + q.prompt + '\n\nWhat looks wrong:\n')}" target="_blank" rel="noopener">Something wrong with this question?</a>`;
+    on('#lm', () => openLearnMore(q));
+    on('#easy', () => {
+      if (peekCard(q.id).status === 'retired') { unretire(q.id); toast('Restored.'); }
+      else { retire(q.id); toast('Retired. It won\'t be asked again.', 'Undo', () => { unretire(q.id); renderAfter(); }); }
+      renderAfter();
+    });
+    on('#keep', () => { addToReviews(q.id); toast('Added. It comes back tomorrow.'); renderAfter(); });
+    on('#next', () => { s.i += 1; cur = null; save(); renderQuiz(); window.scrollTo(0, 0); });
+  }
+
+  function finishSession() {
+    const s = S.session;
+    const right = s.results.filter(r => r.correct).length;
+    const total = s.results.length;
+    if (s.kind === 'daily' && S.daily) { const d = S.days[today()] || (S.days[today()] = { answered: 0, correct: 0, dailyDone: false }); d.dailyDone = true; }
+    if (s.kind === 'weekly' && total) S.weekly.push({ date: today(), correct: right, total });
+    const summary = { kind: s.kind, label: s.label, right, total, results: s.results };
+    S.session = null; cur = null; save();
+    go('results', summary);
+  }
+
+  function renderResults() {
+    const r = params;
+    const misses = r.results.filter(x => !x.correct).map(x => BY_ID[x.id]).filter(Boolean);
+    const title = r.kind === 'daily' ? "Today's set: done" : r.kind === 'weekly' ? 'Weekly review: done' : 'Session done';
+    const prev = r.kind === 'weekly' && S.weekly.length > 1 ? S.weekly[S.weekly.length - 2] : null;
+    $app.innerHTML = `${topbar('')}
+      <h1>${title}</h1>
+      <p class="score">${r.right}<span class="muted" style="font-size:28px"> / ${r.total}</span></p>
+      <p class="muted">${pct(r.right, r.total)}% correct${prev ? ` · last week ${pct(prev.correct, prev.total)}%` : ''}</p>
+      ${misses.length ? `<h2>Worth another look</h2><div class="list">${misses.map(q => `<button class="item" data-id="${q.id}"><span>${esc(shortPrompt(q))}<div class="sub">${esc(SUBJECTS[q.subject])}</div></span><span>›</span></button>`).join('')}</div>` : ''}
+      <div class="row" style="margin-top:22px">
+        <button class="btn primary" id="more">Keep going</button>
+        <button class="btn" id="home">Home</button>
+      </div>`;
+    bindBack();
+    on('#more', () => startExtended(null));
+    on('#home', () => go('home'));
+    $app.querySelectorAll('[data-id]').forEach(b => b.addEventListener('click', () => go('review', { id: b.dataset.id, back: 'home' })));
+  }
+  function shortPrompt(q) { return q.type === 'map' ? q.prompt : q.prompt; }
+
+  /* ---------- map questions ---------- */
+  let WORLD = null;
+  async function loadWorld() {
+    if (WORLD) return WORLD;
+    const t = await (await fetch('data/countries-50m.json')).json();
+    WORLD = topojson.feature(t, t.objects.countries).features;
+    return WORLD;
+  }
+  async function renderMapQuestion(q, opts = {}) {
+    const area = opts.area || $app.querySelector('#answer-area');
+    const reveal = opts.reveal ?? cur.answered;
+    area.innerHTML = `<div class="mapwrap" id="map"><p class="loading">Loading map…</p></div>
+      ${reveal ? '' : `<p class="maphelp">Tap the map to place your answer. You can change it before you check.</p>
+      <button class="btn primary block" id="submit" ${cur.mapPick ? '' : 'disabled'}>Check answer</button>`}`;
+    const world = await loadWorld();
+    const wrap = area.querySelector('#map');
+    if (!wrap) return;
+    const W = 600, H = Math.round(600 * (q.map.aspect || 0.78));
+    const [[w, s], [e, n]] = q.map.bounds;
+    const proj = d3.geoMercator().fitExtent([[0, 0], [W, H]], { type: 'Feature', geometry: { type: 'MultiPoint', coordinates: [[w, s], [e, n], [w, n], [e, s]] } });
+    const path = d3.geoPath(proj);
+    const t = q.map.target;
+    const pick = opts.pick !== undefined ? opts.pick : cur.mapPick;
+    const inView = f => { const b = path.bounds(f); return b[1][0] > 0 && b[0][0] < W && b[1][1] > 0 && b[0][1] < H; };
+    const feats = world.filter(inView);
+    let shapes = feats.map((f, i) => {
+      const name = f.properties.name;
+      let cls = 'land';
+      if (reveal && t.kind === 'country' && name === t.name) cls += ' right';
+      else if (reveal && pick?.country === name) cls += ' wrong';
+      else if (!reveal && pick?.country === name) cls += ' sel';
+      return `<path class="${cls}" data-name="${esc(name)}" d="${path(f)}"/>`;
+    }).join('');
+    let overlay = '';
+    if (t.kind === 'point' && reveal) {
+      const c = proj([t.lon, t.lat]);
+      const edge = proj([t.lon, t.lat + t.radiusKm / 111]);
+      const r = Math.max(10, Math.abs(c[1] - edge[1]));
+      overlay += `<circle class="zone" cx="${c[0]}" cy="${c[1]}" r="${r}"/>`;
+    }
+    if (pick?.lonlat) {
+      const p = proj(pick.lonlat);
+      overlay += `<circle class="pin ${reveal && !cur.correct ? 'wrong' : ''}" cx="${p[0]}" cy="${p[1]}" r="7"/>`;
+    }
+    if (reveal) {
+      // label the countries in view so the answer screen teaches the neighborhood
+      const labels = feats.map(f => {
+        const a = path.area(f); const c = path.centroid(f);
+        const key = (t.kind === 'country' && f.properties.name === t.name) || pick?.country === f.properties.name;
+        if (!key && a < 900) return '';
+        if (!(c[0] > 10 && c[0] < W - 10 && c[1] > 10 && c[1] < H - 10)) return '';
+        return `<text class="lbl ${key ? 'key' : ''}" x="${c[0]}" y="${c[1]}">${esc(f.properties.name)}</text>`;
+      }).join('');
+      overlay += labels;
+      if (t.kind === 'point') { const c = proj([t.lon, t.lat]); overlay += `<text class="lbl key" x="${c[0]}" y="${c[1] - 16}">${esc(t.label)}</text>`; }
+    }
+    wrap.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Blank map">${shapes}${overlay}</svg>`;
+    if (reveal || opts.readOnly) return;
+    const svg = wrap.querySelector('svg');
+    svg.addEventListener('click', ev => {
+      const pt = svg.createSVGPoint(); pt.x = ev.clientX; pt.y = ev.clientY;
+      const loc = pt.matrixTransform(svg.getScreenCTM().inverse());
+      const lonlat = proj.invert([loc.x, loc.y]);
+      const hit = ev.target.closest('path');
+      cur.mapPick = { lonlat, country: hit ? hit.dataset.name : null };
+      renderMapQuestion(q);
+    });
+    area.querySelector('#submit')?.addEventListener('click', () => {
+      let ok = false;
+      if (t.kind === 'country') ok = cur.mapPick.country === t.name;
+      else ok = d3.geoDistance(cur.mapPick.lonlat, [t.lon, t.lat]) * 6371 <= t.radiusKm;
+      submit(ok);
+    });
+  }
+
+  /* ---------- Learn more (Wikipedia, cached for offline) ---------- */
+  function lmKey(title) { return LM_PREFIX + title; }
+  async function fetchWiki(title) {
+    const url = 'https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&exsectionformat=wiki&redirects=1&format=json&origin=*&titles=' + encodeURIComponent(title);
+    const j = await (await fetch(url)).json();
+    const page = Object.values(j.query.pages)[0];
+    if (!page || page.missing !== undefined) throw new Error('missing');
+    return { title: page.title, text: (page.extract || '').slice(0, 24000), at: Date.now() };
+  }
+  async function getWiki(title) {
+    try { const c = localStorage.getItem(lmKey(title)); if (c) return JSON.parse(c); } catch (e) {}
+    const data = await fetchWiki(title);
+    try { localStorage.setItem(lmKey(title), JSON.stringify(data)); } catch (e) { pruneLearnMore(20); try { localStorage.setItem(lmKey(title), JSON.stringify(data)); } catch (e2) {} }
+    return data;
+  }
+  function pruneLearnMore(n) {
+    const keys = Object.keys(localStorage).filter(k => k.startsWith(LM_PREFIX));
+    const aged = keys.map(k => { try { return [k, JSON.parse(localStorage.getItem(k)).at || 0]; } catch (e) { return [k, 0]; } }).sort((a, b) => a[1] - b[1]);
+    aged.slice(0, n).forEach(([k]) => localStorage.removeItem(k));
+  }
+  async function prefetchLearnMore(ids) {
+    if (!navigator.onLine) return;
+    for (const id of ids) {
+      const q = BY_ID[id]; if (!q?.learnMore?.wiki) continue;
+      if (localStorage.getItem(lmKey(q.learnMore.wiki))) continue;
+      try { await getWiki(q.learnMore.wiki); } catch (e) { /* fine, will try again later */ }
+    }
+  }
+  function wikiToHTML(text) {
+    const out = [];
+    for (const raw of text.split('\n')) {
+      const line = raw.trim(); if (!line) continue;
+      const h = line.match(/^(=+)\s*(.*?)\s*=+$/);
+      if (h) { if (STOP_SECTIONS.test(h[2])) break; out.push(h[1].length <= 2 ? `<h3>${esc(h[2])}</h3>` : `<h4>${esc(h[2])}</h4>`); continue; }
+      out.push(`<p>${esc(line)}</p>`);
+    }
+    // drop headings that ended up with nothing under them
+    return out.filter((x, i) => !(x.startsWith('<h') && (!out[i + 1] || out[i + 1].startsWith('<h')))).join('');
+  }
+  async function openLearnMore(q) {
+    $sheet.hidden = false; document.body.style.overflow = 'hidden';
+    const head = (title, link) => `<div class="sheetbar"><button id="lm-close">‹ Back to question</button>${link ? `<a class="small" href="${esc(link)}" target="_blank" rel="noopener">Full article ↗</a>` : ''}</div><h1 style="font-size:26px">${esc(title)}</h1>`;
+    const close = () => $sheet.querySelector('#lm-close')?.addEventListener('click', closeSheet);
+    const lm = q.learnMore || {};
+    if (q.vocab) {
+      const v = q.vocab, L = vocabLabels(q);
+      $sheet.innerHTML = `<div class="inner">${head(v.word, q.source?.url)}<article>
+        ${v.pronunciation ? `<p class="muted">${esc(v.pronunciation)}${v.partOfSpeech ? ' · ' + esc(v.partOfSpeech) : ''}</p>` : ''}
+        <h3>${L.def}</h3><p>${esc(v.definition)}</p>
+        <h3>${L.con}</h3><p>${esc(v.connotation)}</p>
+        <h3>In a sentence</h3><p><em>“${esc(v.example)}”</em></p>
+        ${v.etymology ? `<h3>${L.ety}</h3><p>${esc(v.etymology)}</p>` : ''}
+        ${v.related ? `<h3>${q.subject === 'idioms' ? 'Related' : 'Related words'}</h3><p>${esc(v.related)}</p>` : ''}
+        <div id="lm-more"></div>
+      </article></div>`;
+      close();
+      if (lm.wiki) {
+        try {
+          const data = await getWiki(lm.wiki);
+          const box = $sheet.querySelector('#lm-more');
+          if (box) box.innerHTML = `<h3 style="margin-top:34px;border-top:1px solid var(--line);padding-top:20px">More: ${esc(data.title)}</h3>${wikiToHTML(data.text).replace(/<h3>/g, '<h4>').replace(/<\/h3>/g, '</h4>')}<p class="small muted">Text from Wikipedia, available under CC BY-SA 4.0.</p>`;
+        } catch (e) { /* offline or missing: the word card above is enough */ }
+      }
+      return;
+    }
+    if (lm.text) { $sheet.innerHTML = `<div class="inner">${head(lm.title || 'Learn more', q.source?.url)}<article>${lm.text.split('\n\n').map(p => `<p>${esc(p)}</p>`).join('')}</article></div>`; close(); return; }
+    const wikiUrl = 'https://en.wikipedia.org/wiki/' + encodeURIComponent((lm.wiki || '').replace(/ /g, '_'));
+    $sheet.innerHTML = `<div class="inner">${head(lm.wiki, wikiUrl)}<p class="loading">Loading…</p></div>`; close();
+    try {
+      const data = await getWiki(lm.wiki);
+      if ($sheet.hidden) return;
+      $sheet.innerHTML = `<div class="inner">${head(data.title, wikiUrl)}<article>${wikiToHTML(data.text)}</article>
+        <p class="small muted" style="margin-top:30px">Text from Wikipedia, available under CC BY-SA 4.0.</p></div>`;
+    } catch (e) {
+      $sheet.innerHTML = `<div class="inner">${head(lm.wiki, wikiUrl)}<p class="muted">${navigator.onLine ? 'Couldn\'t load this article right now.' : 'You\'re offline, and this article wasn\'t saved yet. It will be next time you\'re connected.'}</p></div>`;
+    }
+    close();
+  }
+  function closeSheet() { $sheet.hidden = true; $sheet.innerHTML = ''; document.body.style.overflow = ''; }
+
+  /* ---------- browse ---------- */
+  function renderBrowse() {
+    const seen = BANK.filter(q => peekCard(q.id).history.length);
+    const by = {}; for (const q of seen) (by[q.subject] ||= []).push(q);
+    $app.innerHTML = `${topbar('Browse')}<h1>Browse</h1>
+      <p class="muted">Questions you've answered, with their explanations and Learn More. To see the whole bank (spoilers), <a href="${REPO_URL}/tree/main/browse" target="_blank" rel="noopener">browse it on GitHub</a>.</p>
+      <div class="list">${Object.entries(SUBJECTS).map(([k, v]) => `<button class="item" data-s="${k}" ${by[k] ? '' : 'disabled'}><span>${v}<div class="sub">${by[k] ? by[k].length + ' answered' : 'Nothing yet'}</div></span><span>›</span></button>`).join('')}</div>`;
+    bindBack();
+    $app.querySelectorAll('[data-s]').forEach(b => b.addEventListener('click', () => go('browseSubject', { s: b.dataset.s })));
+  }
+  function renderBrowseSubject() {
+    const qs = BANK.filter(q => q.subject === params.s && peekCard(q.id).history.length);
+    $app.innerHTML = `<div class="topbar"><button class="back" id="back">‹ Browse</button></div><h1>${SUBJECTS[params.s]}</h1>
+      <div class="list">${qs.map(q => { const c = peekCard(q.id); const h = c.history; const ok = h.filter(x => x[1]).length;
+        return `<button class="item" data-id="${q.id}"><span>${esc(q.prompt)}<div class="sub">${q.topic ? esc(q.topic) + ' · ' : ''}${ok}/${h.length} right${c.status === 'retired' ? ' · retired' : ''}</div></span><span>›</span></button>`; }).join('')}</div>`;
+    bindBack('browse');
+    $app.querySelectorAll('[data-id]').forEach(b => b.addEventListener('click', () => go('review', { id: b.dataset.id, back: 'browseSubject', s: params.s })));
+  }
+  function renderReviewOne() {
+    const q = BY_ID[params.id]; if (!q) return go('home');
+    const back = params.back || 'home';
+    $app.innerHTML = `<div class="topbar"><button class="back" id="back">‹ Back</button></div>
+      <div class="chip">${esc(SUBJECTS[q.subject])}${q.topic ? ` <span class="topic">· ${esc(q.topic)}</span>` : ''}</div>
+      ${q.intro ? `<p class="intro">${esc(q.intro)}</p>` : ''}
+      <p class="prompt">${esc(q.prompt)}</p>
+      <div id="answer-area"></div>
+      ${explanationHTML(q)}
+      <div class="actions">
+        ${q.source?.url ? `<a class="btn" href="${esc(q.source.url)}" target="_blank" rel="noopener">Source ↗</a>` : '<span></span>'}
+        ${(q.learnMore || q.vocab) ? `<button class="btn" id="lm">Learn more</button>` : '<span></span>'}
+      </div>`;
+    on('#back', () => go(back, { s: params.s }));
+    on('#lm', () => openLearnMore(q));
+    const area = $app.querySelector('#answer-area');
+    if (q.type === 'map') renderMapQuestion(q, { area, reveal: true, pick: null });
+    else {
+      const right = new Set(q.type === 'multi' ? q.answer : [q.answer]);
+      area.innerHTML = `<div class="opts">${q.options.map((o, i) => `<div class="opt ${right.has(i) ? 'right' : ''}"><span class="key">${LETTERS[i]}</span><span>${esc(o)}</span></div>`).join('')}</div>`;
+    }
+  }
+
+  /* ---------- progress ---------- */
+  function renderProgress() {
+    const live_ = BANK.filter(live);
+    const status = { new: 0, learning: 0, mastered: 0, retired: 0, holding: 0 };
+    for (const q of live_) { const c = peekCard(q.id); if (c.status === 'learning' && c.interval >= 21) status.mastered++; else status[c.status] = (status[c.status] || 0) + 1; }
+    const all = Object.values(S.cards).flatMap(c => c.history);
+    const right = all.filter(h => h[1]).length;
+    const since30 = addDays(today(), -29);
+    const subjRows = Object.entries(SUBJECTS).map(([k, v]) => {
+      const qs = BANK.filter(q => q.subject === k);
+      const hs = qs.flatMap(q => peekCard(q.id).history).filter(h => h[0] >= since30);
+      const seen = qs.filter(q => peekCard(q.id).history.length).length;
+      return { k, v, acc: hs.length ? pct(hs.filter(h => h[1]).length, hs.length) : null, seen, total: qs.length };
+    });
+    // 12-week heatmap, columns are weeks (Sunday first)
+    const start = addDays(today(), -(7 * 11 + new Date().getDay()));
+    let cells = '';
+    for (let i = 0; i < 84; i++) {
+      const d = addDays(start, i);
+      if (d > today()) { cells += '<i class="future"></i>'; continue; }
+      const a = S.days[d]?.answered || 0;
+      cells += `<i class="${a === 0 ? '' : a < 10 ? 'l1' : a < 25 ? 'l2' : 'l3'}" title="${d}: ${a}"></i>`;
+    }
+    const retired = BANK.filter(q => peekCard(q.id).status === 'retired');
+    const st = S.settings;
+    $app.innerHTML = `${topbar('Progress')}<h1>Progress</h1>
+      <div class="stats" style="margin-top:14px">
+        <div class="stat"><b>${streak()}</b><span>day streak</span></div>
+        <div class="stat"><b>${all.length}</b><span>answers</span></div>
+        <div class="stat"><b>${pct(right, all.length)}%</b><span>correct overall</span></div>
+        <div class="stat"><b>${status.learning + status.holding}</b><span>learning</span></div>
+        <div class="stat"><b>${status.mastered}</b><span>mastered (3+ weeks)</span></div>
+        <div class="stat"><b>${status.new}</b><span>not seen yet</span></div>
+      </div>
+      <h2>Last 12 weeks</h2>
+      <div class="heat">${cells}</div>
+      <h2>By subject <span class="small muted">(accuracy, last 30 days)</span></h2>
+      ${subjRows.map(r => `<div class="subjrow"><span>${r.v}<div class="small muted">${r.seen}/${r.total} seen</div></span><div class="meter"><span style="width:${r.acc ?? 0}%"></span></div><span class="small" style="text-align:right">${r.acc === null ? '–' : r.acc + '%'}</span></div>`).join('')}
+      <h2>Weekly reviews</h2>
+      ${S.weekly.length ? `<div class="list">${S.weekly.slice(-8).reverse().map(w => `<div class="item"><span>${w.date}</span><b>${w.correct}/${w.total} · ${pct(w.correct, w.total)}%</b></div>`).join('')}</div>` : '<p class="muted">No weekly reviews yet. The Home screen highlights one at the weekend, but you can take it any time.</p>'}
+      <h2>Retired questions</h2>
+      ${retired.length ? `<div class="list">${retired.map(q => `<div class="item"><span>${esc(q.prompt)}<div class="sub">${esc(SUBJECTS[q.subject])}</div></span><button class="btn ghost small" data-restore="${q.id}">Restore</button></div>`).join('')}</div>` : '<p class="muted">Nothing marked "too easy" yet.</p>'}
+      <h2>Settings</h2>
+      <div class="field"><span>Daily set size</span><select id="set-size">${[15, 20, 25, 30, 40].map(n => `<option ${n === st.sessionSize ? 'selected' : ''}>${n}</option>`).join('')}</select></div>
+      <div class="field"><span>Most new questions per day</span><select id="set-new">${[8, 10, 12, 15, 20].map(n => `<option ${n === st.newMax ? 'selected' : ''}>${n}</option>`).join('')}</select></div>
+      <h2>Backup</h2>
+      <p class="muted small">Progress is saved on this phone only. Export a backup now and then, or to move to a new device.</p>
+      <div class="row"><button class="btn" id="export">Export progress</button><label class="btn" style="position:relative">Import<input id="import" type="file" accept="application/json" style="position:absolute;inset:0;opacity:0"></label></div>
+      <p class="small muted" style="margin-top:24px">Brainfood ${VERSION} · <a href="${REPO_URL}" target="_blank" rel="noopener">GitHub</a></p>`;
+    bindBack();
+    $app.querySelectorAll('[data-restore]').forEach(b => b.addEventListener('click', () => { unretire(b.dataset.restore); toast('Restored.'); renderProgress(); }));
+    $app.querySelector('#set-size').addEventListener('change', e => { st.sessionSize = +e.target.value; save(); toast('Applies from tomorrow\'s set.'); });
+    $app.querySelector('#set-new').addEventListener('change', e => { st.newMax = +e.target.value; st.newMin = Math.min(st.newMin, st.newMax); save(); toast('Applies from tomorrow\'s set.'); });
+    on('#export', () => {
+      const blob = new Blob([JSON.stringify(S, null, 1)], { type: 'application/json' });
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `brainfood-progress-${today()}.json`; a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+    });
+    $app.querySelector('#import').addEventListener('change', async e => {
+      const f = e.target.files[0]; if (!f) return;
+      try { const data = JSON.parse(await f.text()); if (!data.cards) throw 0; S = Object.assign(DEFAULT_STATE(), data); save(); toast('Progress imported.'); renderProgress(); }
+      catch (err) { toast('That file doesn\'t look like a Brainfood backup.'); }
+    });
+  }
+
+  /* ---------- toast ---------- */
+  let toastTimer;
+  function toast(msg, actionLabel, action) {
+    clearTimeout(toastTimer);
+    $toast.innerHTML = `<span>${esc(msg)}</span>${actionLabel ? `<button>${esc(actionLabel)}</button>` : ''}`;
+    $toast.hidden = false;
+    if (actionLabel) $toast.querySelector('button').addEventListener('click', () => { action(); $toast.hidden = true; });
+    toastTimer = setTimeout(() => { $toast.hidden = true; }, 4000);
+  }
+
+  /* ---------- boot ---------- */
+  async function boot() {
+    try { await loadBank(); }
+    catch (e) { $app.innerHTML = `<h1>Brainfood</h1><p class="muted">Couldn't load the question bank. If you're offline, open the app once while connected so it can save everything for offline use.</p>`; return; }
+    if (S.session && !S.session.queue.some(id => BY_ID[id])) S.session = null;
+    render();
+    if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+    // when the day rolls over with the app open, refresh home
+    document.addEventListener('visibilitychange', () => { if (!document.hidden && view === 'home') render(); });
+  }
+  window.__brainfood = { get state() { return S; }, get bank() { return BANK; } }; // handy for debugging
+  boot();
+})();
