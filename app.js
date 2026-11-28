@@ -3,7 +3,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '1.2.0';
+  const VERSION = '1.3.0';
   const STORE_KEY = 'brainfood:v1';
   const LM_PREFIX = 'brainfood:lm:';
   const REPO_URL = 'https://github.com/ryanjmaia/brainfood';
@@ -228,6 +228,7 @@
           ${finished ? '' : `<button class="btn primary block" id="go-daily">${done ? 'Continue' : 'Start'}</button>`}
         </div>
       </div>
+      ${S.session && S.session.kind !== 'daily' && S.session.i < S.session.queue.length ? `<button class="tile hl" id="go-resume" style="width:100%;margin-bottom:10px;min-height:0"><strong>Resume ${esc(S.session.label || 'session')}</strong><span>Question ${S.session.i + 1} of ${S.session.queue.length}</span></button>` : ''}
       <div class="tiles">
         <button class="tile ${finished ? 'hl' : ''}" id="go-more"><strong>Keep going</strong><span>15 new questions across subjects</span></button>
         <button class="tile" id="go-deep"><strong>Deep dive</strong><span>Stick to one subject</span></button>
@@ -237,6 +238,7 @@
       </div>
       <p class="small muted" style="margin-top:22px;text-align:center">${BANK.length} questions in the bank · <a href="${REPO_URL}" target="_blank" rel="noopener">view on GitHub</a></p>`;
     on('#go-daily', startDaily);
+    on('#go-resume', () => go('quiz'));
     on('#go-more', () => startExtended(null));
     on('#go-deep', () => go('deep'));
     on('#go-weekly', startWeekly);
@@ -265,7 +267,13 @@
     while (s.i < s.queue.length && !BY_ID[s.queue[s.i]]) s.i++;
     if (s.i >= s.queue.length) return finishSession();
     const q = BY_ID[s.queue[s.i]];
-    if (!cur || cur.q.id !== q.id) cur = { q, perm: shuffle([0, 1, 2, 3, 4].slice(0, (q.options || []).length)), picked: new Set(), mapPick: null, answered: false, correct: false };
+    if (!cur || cur.q.id !== q.id) {
+      const saved = s.cur && s.cur.id === q.id ? s.cur : null;
+      cur = saved
+        ? { q, perm: saved.perm, picked: new Set(saved.picked || []), mapPick: saved.mapPick || null, answered: !!saved.answered, correct: !!saved.correct }
+        : { q, perm: shuffle([0, 1, 2, 3, 4].slice(0, (q.options || []).length)), picked: new Set(), mapPick: null, answered: false, correct: false };
+      if (!saved) { s.cur = { id: q.id, perm: cur.perm }; save(); }
+    }
     const n = s.queue.length;
     const label = s.kind === 'daily' ? "Today's set" : s.label;
     $app.innerHTML = `
@@ -301,7 +309,7 @@
     if (cur.answered) return;
     area.querySelectorAll('.opt').forEach(b => b.addEventListener('click', () => {
       const oi = +b.dataset.oi;
-      if (multi) { cur.picked.has(oi) ? cur.picked.delete(oi) : cur.picked.add(oi); renderOptions(q); }
+      if (multi) { cur.picked.has(oi) ? cur.picked.delete(oi) : cur.picked.add(oi); if (S.session?.cur?.id === q.id) { S.session.cur.picked = [...cur.picked]; save(); } renderOptions(q); }
       else { cur.picked = new Set([oi]); submit(oi === q.answer); }
     }));
     const sb = area.querySelector('#submit');
@@ -317,6 +325,7 @@
     grade(cur.q.id, correct, s.kind === 'daily' ? 'daily' : s.kind);
     s.results.push({ id: cur.q.id, correct });
     if (s.kind === 'daily' && S.daily && !S.daily.done.includes(cur.q.id)) S.daily.done.push(cur.q.id);
+    s.cur = { id: cur.q.id, perm: cur.perm, picked: [...cur.picked], mapPick: cur.mapPick, answered: true, correct };
     save();
     if (cur.q.type === 'map') renderMapQuestion(cur.q); else renderOptions(cur.q);
     renderAfter();
@@ -368,7 +377,7 @@
       renderAfter();
     });
     on('#keep', () => { addToReviews(q.id); toast('Added. It comes back tomorrow.'); renderAfter(); });
-    on('#next', () => { s.i += 1; cur = null; save(); renderQuiz(); window.scrollTo(0, 0); });
+    on('#next', () => { s.i += 1; s.cur = null; cur = null; save(); renderQuiz(); window.scrollTo(0, 0); });
   }
 
   function finishSession() {
@@ -468,6 +477,7 @@
       const lonlat = proj.invert([loc.x, loc.y]);
       const hit = ev.target.closest('path');
       cur.mapPick = { lonlat, country: hit ? hit.dataset.name : null };
+      if (S.session?.cur?.id === q.id) { S.session.cur.mapPick = cur.mapPick; save(); }
       renderMapQuestion(q);
     });
     area.querySelector('#submit')?.addEventListener('click', () => {
@@ -730,10 +740,13 @@
     try { await loadBank(); }
     catch (e) { $app.innerHTML = `<h1>Brainfood</h1><p class="muted">Couldn't load the question bank. If you're offline, open the app once while connected so it can save everything for offline use.</p>`; return; }
     if (S.session && !S.session.queue.some(id => BY_ID[id])) S.session = null;
+    ensureDaily(); // drops yesterday's unfinished daily set
+    if (S.session && S.session.i < S.session.queue.length) view = 'quiz'; // reopen exactly where you left off
     render();
     if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
     // when the day rolls over with the app open, refresh home
-    document.addEventListener('visibilitychange', () => { if (!document.hidden && view === 'home') render(); });
+    document.addEventListener('visibilitychange', () => { if (document.hidden) save(); else if (view === 'home') render(); });
+    window.addEventListener('pagehide', save);
   }
   window.__brainfood = { get state() { return S; }, get bank() { return BANK; }, review: id => go('review', { id }) }; // handy for debugging
   boot();
