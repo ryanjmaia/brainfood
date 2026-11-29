@@ -161,7 +161,7 @@
       "answer": 1,
       "explanation": "The AU is based in Addis Ababa, Ethiopia, which also hosted its predecessor. Ethiopia's symbolic weight comes partly from never having been colonized, apart from a brief Italian occupation from 1936 to 1941. China paid for and built the AU's headquarters, which opened in 2012.",
       "source": {"label": "Wikipedia: African Union", "url": "https://en.wikipedia.org/wiki/African_Union"},
-      "learnMore": {"wiki": "African Union"}
+      "learnMore": {"wiki": "African Union", "visuals": [{"kind": "map", "bounds": [[-20, -36], [55, 38]], "aspect": 1.0, "labels": "none", "groups": [{"names": ["Ethiopia"], "tone": "accent", "label": "Ethiopia"}], "points": [{"lat": 9.03, "lon": 38.74, "label": "Addis Ababa", "dx": 20, "dy": -12}], "caption": "Addis Ababa is home to the African Union and the UN Economic Commission for Africa."}]}
     },
     {
       "id": "pol-014", "subject": "politics", "topic": "Environmental treaties", "type": "single", "added": "2026-11-27",

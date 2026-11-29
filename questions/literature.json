@@ -49,7 +49,7 @@
       "answer": 1,
       "explanation": "The Roman poet Virgil, author of the Aeneid, leads Dante through Hell and Purgatory. Beatrice, the woman Dante loved, takes over in Paradise, and Saint Bernard guides him at the very end. Homer and Ovid appear in Limbo among the great pagan poets.",
       "source": {"label": "Wikipedia: Divine Comedy", "url": "https://en.wikipedia.org/wiki/Divine_Comedy"},
-      "learnMore": {"wiki": "Divine Comedy"}
+      "learnMore": {"wiki": "Divine Comedy", "visuals": [{"kind": "flow", "steps": [{"title": "Inferno (Hell)", "text": "Nine circles, each worse than the last. Guide: Virgil."}, {"title": "Purgatorio (Purgatory)", "text": "A mountain where souls are purified. Guide: Virgil, until near the top."}, {"title": "Paradiso (Paradise)", "text": "Nine heavenly spheres. Guide: Beatrice, then Saint Bernard for the final vision of God."}], "caption": "Each part has 33 cantos, plus one introductory canto: 100 in all."}]}
     },
     {
       "id": "lit-006", "subject": "literature", "topic": "20th-century fiction", "type": "single", "added": "2026-11-27",
@@ -79,7 +79,7 @@
       "answer": 1,
       "explanation": "Odysseus is king of Ithaca, a small island off western Greece, where his wife Penelope holds off the suitors by weaving a burial shroud by day and unpicking it at night. 'Odyssey' now means any long, eventful journey.",
       "source": {"label": "Wikipedia: Odyssey", "url": "https://en.wikipedia.org/wiki/Odyssey"},
-      "learnMore": {"wiki": "Odyssey"}
+      "learnMore": {"wiki": "Odyssey", "visuals": [{"kind": "map", "bounds": [[18, 34], [30, 42.5]], "points": [{"lat": 38.37, "lon": 20.72, "label": "Ithaca", "dx": 10, "dy": -12}, {"lat": 39.96, "lon": 26.24, "label": "Troy"}, {"lat": 37.0, "lon": 24.0, "label": "Aegean Sea", "dot": false}], "caption": "Odysseus's ten-year voyage home ran from Troy, in what's now Türkiye, to Ithaca, off Greece's west coast."}]}
     },
     {
       "id": "lit-009", "subject": "literature", "topic": "American literature", "type": "single", "added": "2026-11-27",

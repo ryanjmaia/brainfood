@@ -8,7 +8,7 @@
 
 ### What does 'sui generis' mean?
 
-*English borrows many Latin phrases whole, especially in law and academic writing.*
+*This two-word Latin phrase is common in legal and academic writing, where it's often printed in italics.*
 
 - A) In good faith
 - B) Of its own kind; unique ✅
@@ -28,7 +28,7 @@ Source: [Merriam-Webster: sui generis](https://www.merriam-webster.com/dictionar
 
 ### What does 'sanguine' mean?
 
-*Medieval medicine taught that four bodily fluids, or 'humors,' shaped a person's temperament. Several English words still carry that idea.*
+*This adjective came into English through French in the 1300s. It also has an older, literal meaning that describes a color.*
 
 - A) Bloodthirsty
 - B) Gloomy and pessimistic
@@ -46,7 +46,7 @@ Source: [Merriam-Webster: sanguine](https://www.merriam-webster.com/dictionary/s
 
 ### What does 'insouciant' mean?
 
-*English took this word straight from French, where it literally means 'not caring.'*
+*English borrowed this adjective from French in the early 1800s, along with its noun form.*
 
 - A) Showing a casual lack of concern ✅
 - B) Rude and disrespectful
@@ -66,7 +66,7 @@ Source: [Merriam-Webster: insouciant](https://www.merriam-webster.com/dictionary
 
 ### What does 'pusillanimous' mean?
 
-*Some of the most cutting English insults are long Latin-based words that sound polite.*
+*This five-syllable adjective comes from Latin and turns up most often in political commentary and editorials.*
 
 - A) Showing a lack of courage ✅
 - B) Small-minded and petty about money
@@ -84,7 +84,7 @@ Source: [Merriam-Webster: pusillanimous](https://www.merriam-webster.com/diction
 
 ### What does 'perfidious' mean?
 
-*In the 1800s, French and English writers liked to call Britain 'perfidious Albion' when accusing it of breaking its word.*
+*This adjective is rare in everyday conversation but common in historical writing about diplomacy and war.*
 
 - A) Deceitful and untrustworthy ✅
 - B) Overly formal
@@ -94,7 +94,7 @@ Source: [Merriam-Webster: pusillanimous](https://www.merriam-webster.com/diction
 **Definition:** Deceitful and untrustworthy; guilty of betraying trust.  
 **Connotation:** Strongly negative and somewhat literary. Usually used for betrayal by an ally, not everyday lying.  
 **In a sentence:** *"The general never forgave his perfidious ally, who had switched sides on the eve of battle."*  
-**Etymology:** Latin perfidia, from per ('through,' here meaning 'away from') + fides, 'faith': going back on one's faith.
+**Etymology:** Latin perfidia, from per ('through,' here meaning 'away from') + fides, 'faith': going back on one's faith. In the 1800s, French and English writers called Britain 'perfidious Albion' when accusing it of breaking its word.
 
 Source: [Merriam-Webster: perfidious](https://www.merriam-webster.com/dictionary/perfidious) · `voc-005`
 
@@ -102,7 +102,7 @@ Source: [Merriam-Webster: perfidious](https://www.merriam-webster.com/dictionary
 
 ### What does 'obsequious' mean?
 
-*There are many ways in English to describe someone who tries too hard to please people in power.*
+*This adjective has been in English since the 1400s and shares a Latin root with the word 'sequel.'*
 
 - A) Excessively eager to please or obey ✅
 - B) Quietly rebellious
@@ -120,7 +120,7 @@ Source: [Merriam-Webster: obsequious](https://www.merriam-webster.com/dictionary
 
 ### What does 'recalcitrant' mean?
 
-*This word was first used for horses that refused to obey the rider, before it was applied to people.*
+*This adjective entered English in the 1800s and shows up often in reporting on negotiations, courts and diplomacy.*
 
 - A) Stubbornly uncooperative toward authority ✅
 - B) Easily persuaded
@@ -138,7 +138,7 @@ Source: [Merriam-Webster: recalcitrant](https://www.merriam-webster.com/dictiona
 
 ### What does 'magnanimous' mean?
 
-*Nelson Mandela was widely described with this word for inviting his former jailers to his presidential inauguration in 1994.*
+*This adjective comes from Latin and has an exact opposite built from the same root word, 'animus.'*
 
 - A) Generous and forgiving, especially toward a rival ✅
 - B) Extremely large
@@ -148,7 +148,7 @@ Source: [Merriam-Webster: recalcitrant](https://www.merriam-webster.com/dictiona
 **Definition:** Generous or forgiving, especially toward a rival or someone less powerful.  
 **Connotation:** Strongly positive. It implies the moral high ground, often in victory.  
 **In a sentence:** *"In a magnanimous concession speech, she thanked her opponent and urged her supporters to give him a chance."*  
-**Etymology:** Latin magnus, 'great' + animus, 'soul': 'great-souled.' The opposite of pusillanimous.
+**Etymology:** Latin magnus, 'great' + animus, 'soul': 'great-souled.' The opposite of pusillanimous. Nelson Mandela was often described as magnanimous for inviting his former jailers to his 1994 presidential inauguration.
 
 Source: [Merriam-Webster: magnanimous](https://www.merriam-webster.com/dictionary/magnanimous) · `voc-016`
 
@@ -158,7 +158,7 @@ Source: [Merriam-Webster: magnanimous](https://www.merriam-webster.com/dictionar
 
 ### What does 'quixotic' mean?
 
-*Cervantes's Don Quixote (1605) gave English an adjective for a certain kind of person.*
+*This adjective, pronounced 'kwik-SOT-ik,' is a favorite of political journalists and book reviewers.*
 
 - A) Extremely idealistic and impractical ✅
 - B) Prone to sudden mood swings
@@ -178,7 +178,7 @@ Source: [Merriam-Webster: quixotic](https://www.merriam-webster.com/dictionary/q
 
 ### What does 'laconic' mean?
 
-*When Philip II of Macedon warned Sparta, 'If I invade Laconia, I will raze your city,' the Spartans supposedly sent back one word: 'If.'*
+*This adjective takes its name from a region of ancient Greece.*
 
 - A) Using very few words ✅
 - B) Lazy and sluggish
@@ -188,7 +188,7 @@ Source: [Merriam-Webster: quixotic](https://www.merriam-webster.com/dictionary/q
 **Definition:** Using very few words; concise to the point of seeming curt.  
 **Connotation:** Usually neutral to admiring, suggesting dry wit or cool restraint. It can shade into seeming unfriendly.  
 **In a sentence:** *"Asked how the negotiations went, the laconic ambassador said only, 'Long.'"*  
-**Etymology:** From Laconia, the region around Sparta. Spartans were famous for blunt brevity.
+**Etymology:** From Laconia, the region around Sparta. Spartans were famous for blunt brevity. Legend says that when Philip II of Macedon warned Sparta, 'If I invade Laconia, I will raze your city,' the Spartans sent back one word: 'If.'
 
 Source: [Merriam-Webster: laconic](https://www.merriam-webster.com/dictionary/laconic) · `voc-006`
 
@@ -196,7 +196,7 @@ Source: [Merriam-Webster: laconic](https://www.merriam-webster.com/dictionary/la
 
 ### What does 'obfuscate' mean?
 
-*Bureaucratic and legal writing is often accused of doing this, deliberately or not.*
+*This four-syllable verb came into English from Latin in the 1500s.*
 
 - A) To make something unclear or hard to understand ✅
 - B) To delay something on purpose
@@ -216,7 +216,7 @@ Source: [Merriam-Webster: obfuscate](https://www.merriam-webster.com/dictionary/
 
 ### What does 'ersatz' mean?
 
-*During both World Wars, German shortages led to substitutes like acorn coffee and turnip bread. English borrowed the German word for them.*
+*English borrowed this word from German, and it became widely used in English during the First World War.*
 
 - A) Made as an inferior substitute for something else ✅
 - B) Old-fashioned
@@ -226,7 +226,7 @@ Source: [Merriam-Webster: obfuscate](https://www.merriam-webster.com/dictionary/
 **Definition:** Used as an imitation or substitute, usually for something better.  
 **Connotation:** Negative. It suggests something fake, cheap or disappointing compared to the real thing.  
 **In a sentence:** *"The resort's 'authentic' Venetian canal turned out to be an ersatz copy with a painted sky."*  
-**Etymology:** German Ersatz, 'replacement,' from ersetzen, 'to replace.'
+**Etymology:** German Ersatz, 'replacement,' from ersetzen, 'to replace.' German shortages in both World Wars led to substitutes like acorn coffee and turnip bread, which made the word familiar in English.
 
 Source: [Merriam-Webster: ersatz](https://www.merriam-webster.com/dictionary/ersatz) · `voc-009`
 
@@ -236,7 +236,7 @@ Source: [Merriam-Webster: ersatz](https://www.merriam-webster.com/dictionary/ers
 
 ### What does 'perspicacious' mean?
 
-*Perspicacious and perspicuous look almost the same but mean different things, a classic trap for careful writers.*
+*This adjective has a near-twin that differs by just a few letters and means something quite different.*
 
 - A) Having keen insight and judgment ✅
 - B) Clearly expressed and easy to understand
@@ -256,7 +256,7 @@ Source: [Merriam-Webster: perspicacious](https://www.merriam-webster.com/diction
 
 ### What is a 'Pyrrhic victory'?
 
-*King Pyrrhus of Epirus beat the Romans at Heraclea and Asculum in 280 and 279 BCE, but lost so many of his best soldiers that he reportedly said one more such victory would ruin him.*
+*This phrase is named after a Greek king who fought the Roman Republic in the 3rd century BCE.*
 
 - A) A win that costs so much it's almost a defeat ✅
 - B) A victory won by trickery
@@ -266,7 +266,7 @@ Source: [Merriam-Webster: perspicacious](https://www.merriam-webster.com/diction
 **Definition:** A victory won at such great cost to the victor that it is tantamount to defeat.  
 **Connotation:** Negative and ironic. Used to warn that a win isn't worth what it costs.  
 **In a sentence:** *"Winning the lawsuit was a Pyrrhic victory: the legal fees bankrupted the company."*  
-**Etymology:** From Pyrrhus, king of Epirus in northwestern Greece.
+**Etymology:** From Pyrrhus, king of Epirus in northwestern Greece. Pyrrhus beat the Romans at Heraclea and Asculum in 280 and 279 BCE but lost so many of his best soldiers that he reportedly said one more such victory would ruin him.
 
 Source: [Merriam-Webster: Pyrrhic victory](https://www.merriam-webster.com/dictionary/Pyrrhic%20victory) · `voc-012`
 
@@ -276,7 +276,7 @@ Source: [Merriam-Webster: Pyrrhic victory](https://www.merriam-webster.com/dicti
 
 ### What does 'Sisyphean' describe?
 
-*In Greek myth, the gods punished King Sisyphus by forcing him to roll a boulder up a hill forever. Every time he neared the top, it rolled back down.*
+*This adjective comes from the name of a king in Greek mythology.*
 
 - A) A task that's endless and futile ✅
 - B) A punishment that fits the crime
@@ -286,7 +286,7 @@ Source: [Merriam-Webster: Pyrrhic victory](https://www.merriam-webster.com/dicti
 **Definition:** Of a task: requiring endless effort with no hope of completion.  
 **Connotation:** Weary and resigned, often with dark humor.  
 **In a sentence:** *"Keeping the inbox at zero during budget season felt Sisyphean."*  
-**Etymology:** From Sisyphus, founder and king of Corinth in Greek myth.
+**Etymology:** From Sisyphus, founder and king of Corinth in Greek myth. The gods punished him by making him roll a boulder up a hill forever; every time he neared the top, it rolled back down.
 
 Source: [Merriam-Webster: Sisyphean](https://www.merriam-webster.com/dictionary/Sisyphean) · `voc-013`
 
@@ -296,7 +296,7 @@ Source: [Merriam-Webster: Sisyphean](https://www.merriam-webster.com/dictionary/
 
 ### What does 'hegemony' mean?
 
-*Ancient Greek city-states used this word for the leadership of one city over its allies, like Athens in the Delian League.*
+*This noun comes from Ancient Greek and is a staple of international relations theory.*
 
 - A) Dominance of one group or state over others ✅
 - B) Rule by a small group

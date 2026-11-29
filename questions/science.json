@@ -15,7 +15,7 @@
       "explanation": "A guide RNA leads the Cas9 enzyme to a matching DNA sequence, where it makes a cut that can disable a gene or allow it to be rewritten. Copying DNA millions of times is PCR, a common mix-up. In 2023, the first CRISPR-based therapy, for sickle cell disease, was approved.",
       "eli5": "Think of your DNA as a huge cookbook. CRISPR works like a search bar and a pair of scissors. The guide RNA finds the exact sentence you want, and Cas9 snips it so the recipe can be fixed or changed.",
       "source": {"label": "Wikipedia: CRISPR gene editing", "url": "https://en.wikipedia.org/wiki/CRISPR_gene_editing"},
-      "learnMore": {"wiki": "CRISPR gene editing"}
+      "learnMore": {"wiki": "CRISPR gene editing", "visuals": [{"kind": "flow", "steps": [{"title": "Guide RNA", "text": "A short RNA strip is written to match the DNA you want to change."}, {"title": "Search", "text": "The guide leads the Cas9 enzyme along the genome until it finds the matching sequence."}, {"title": "Cut", "text": "Cas9 snips both strands of the DNA at that spot."}, {"title": "Repair", "text": "The cell patches the break, which usually disables the gene, or copies in a new sequence that scientists supply."}], "caption": "How CRISPR-Cas9 edits a gene"}]}
     },
     {
       "id": "sci-002", "subject": "science", "topic": "Physics", "type": "single", "added": "2026-11-27",
@@ -47,7 +47,7 @@
       "explanation": "The mRNA tells your cells to build a copy of one viral protein, such as the coronavirus spike protein, which your immune system then learns to recognize. The mRNA never enters the cell nucleus where DNA is kept, and it breaks down within days.",
       "eli5": "It's like sending your body a wanted poster. Your cells print the poster, which shows the virus's spike, and your immune system memorizes it so it can catch the real virus later.",
       "source": {"label": "Wikipedia: mRNA vaccine", "url": "https://en.wikipedia.org/wiki/MRNA_vaccine"},
-      "learnMore": {"wiki": "MRNA vaccine"}
+      "learnMore": {"wiki": "MRNA vaccine", "visuals": [{"kind": "flow", "steps": [{"title": "Injection", "text": "Tiny fat bubbles carry the mRNA into cells near the injection site."}, {"title": "Cells read the instructions", "text": "Ribosomes use the mRNA to build copies of the virus's spike protein."}, {"title": "Immune system learns", "text": "The spike shows up on the cell surface, and the immune system makes antibodies and memory cells against it."}, {"title": "mRNA breaks down", "text": "The mRNA is destroyed within days. It never enters the nucleus, where DNA is kept."}, {"title": "Ready for the real virus", "text": "If the actual virus shows up, memory cells recognize its spike and respond fast."}], "caption": "How an mRNA vaccine works"}]}
     },
     {
       "id": "sci-004", "subject": "science", "topic": "Earth science", "type": "single", "added": "2026-11-27",
@@ -104,7 +104,7 @@
       "answer": [0, 1],
       "explanation": "Photosynthesis takes in carbon dioxide and water and releases oxygen and sugar (glucose). Nearly all the oxygen in the atmosphere came from it. Cyanobacteria started that process more than 2.4 billion years ago, in what's called the Great Oxidation Event.",
       "source": {"label": "Wikipedia: Photosynthesis", "url": "https://en.wikipedia.org/wiki/Photosynthesis"},
-      "learnMore": {"wiki": "Photosynthesis"}
+      "learnMore": {"wiki": "Photosynthesis", "visuals": [{"kind": "flow", "steps": [{"title": "In: sunlight, carbon dioxide and water", "text": "CO₂ enters through tiny pores in leaves; water comes up from the roots."}, {"title": "Chloroplasts", "text": "Chlorophyll captures light energy and uses it to split water and build sugar."}, {"title": "Out: glucose and oxygen", "text": "Glucose feeds the plant; oxygen is released into the air."}], "caption": "6 CO₂ + 6 H₂O + light → C₆H₁₂O₆ + 6 O₂"}]}
     },
     {
       "id": "sci-008", "subject": "science", "topic": "Medicine", "type": "single", "added": "2026-11-27",
@@ -145,7 +145,7 @@
       "answer": 2,
       "explanation": "Water vapor causes the most greenhouse warming overall, but it acts as an amplifier rather than a driver. Its levels rise and fall with temperature and it leaves the air within days. Carbon dioxide stays for centuries, so it's the 'control knob' that sets the temperature, and water vapor then multiplies the effect.",
       "source": {"label": "Wikipedia: Greenhouse gas", "url": "https://en.wikipedia.org/wiki/Greenhouse_gas"},
-      "learnMore": {"wiki": "Greenhouse effect"}
+      "learnMore": {"wiki": "Greenhouse effect", "visuals": [{"kind": "flow", "steps": [{"title": "Sunlight arrives", "text": "Most of it passes straight through the atmosphere."}, {"title": "The surface warms", "text": "Land and oceans absorb sunlight and heat up."}, {"title": "The surface gives off heat", "text": "It radiates infrared energy back toward space."}, {"title": "Greenhouse gases trap some of it", "text": "Water vapor, CO₂ and methane absorb infrared and send part of it back down."}, {"title": "Earth stays warmer", "text": "About 15°C on average, instead of about −18°C."}], "caption": "The greenhouse effect, step by step"}]}
     },
     {
       "id": "sci-011", "subject": "science", "topic": "Biology", "type": "single", "added": "2026-11-27",
@@ -238,7 +238,7 @@
       "explanation": "A light-year is about 5.9 trillion miles, or 9.5 trillion kilometers. The nearest star after the Sun, Proxima Centauri, is about 4.2 light-years away, so its light left it more than four years ago. 93 million miles is the distance from Earth to the Sun, which light covers in about 8 minutes.",
       "eli5": "If you could drive a car to the edge of one light-year at highway speed, it would take you about 10 million years.",
       "source": {"label": "Wikipedia: Light-year", "url": "https://en.wikipedia.org/wiki/Light-year"},
-      "learnMore": {"wiki": "Light-year"}
+      "learnMore": {"wiki": "Light-year", "visuals": [{"kind": "bars", "title": "How long light takes to reach us", "items": [{"label": "Moon", "value": 1.3, "display": "1.3 seconds"}, {"label": "Sun", "value": 500, "display": "8.3 minutes"}, {"label": "Neptune", "value": 14800, "display": "about 4 hours"}, {"label": "Proxima Centauri", "value": 133000000, "display": "4.2 years", "key": true}], "scale": "log", "caption": "Bars use a log scale, where each step is ten times longer. Proxima Centauri is about 270,000 times farther away than the Sun."}]}
     },
     {
       "id": "sci-019", "subject": "science", "topic": "Measurement", "type": "single", "added": "2026-11-27",

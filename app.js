@@ -3,7 +3,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '1.3.0';
+  const VERSION = '1.4.0';
   const STORE_KEY = 'brainfood:v1';
   const LM_PREFIX = 'brainfood:lm:';
   const REPO_URL = 'https://github.com/ryanjmaia/brainfood';
@@ -37,15 +37,54 @@
     weekly: [],         // [{ date, correct, total }]
     settings: { sessionSize: 25, newMin: 8, newMax: 15, reviewCap: 20 }
   });
+  /* Progress is saved in two places: localStorage (fast) and an IndexedDB backup.
+     The storage key never changes between app versions, so updates don't touch it.
+     If the main copy can't be read, the app restores from the backup instead of starting over,
+     and it never writes an empty state over saved progress. */
+  let readFailed = false;
   let S = load();
+  function hydrate(s) { return Object.assign(DEFAULT_STATE(), s, { settings: Object.assign(DEFAULT_STATE().settings, s.settings || {}) }); }
   function load() {
-    try { const raw = localStorage.getItem(STORE_KEY); if (raw) { const s = JSON.parse(raw); return Object.assign(DEFAULT_STATE(), s, { settings: Object.assign(DEFAULT_STATE().settings, s.settings || {}) }); } }
-    catch (e) { console.warn('Could not read saved progress', e); }
+    try {
+      const raw = localStorage.getItem(STORE_KEY);
+      if (raw) return hydrate(JSON.parse(raw));
+    } catch (e) {
+      console.warn('Could not read saved progress', e);
+      readFailed = true;
+      try { const raw = localStorage.getItem(STORE_KEY); if (raw) localStorage.setItem(STORE_KEY + ':unreadable', raw); } catch (e2) {}
+    }
     return DEFAULT_STATE();
   }
+  const hasProgress = st => !!st && Object.keys(st.cards || {}).length > 0;
   function save() {
-    try { localStorage.setItem(STORE_KEY, JSON.stringify(S)); }
-    catch (e) { pruneLearnMore(10); try { localStorage.setItem(STORE_KEY, JSON.stringify(S)); } catch (e2) { toast('Storage is full. Export your progress from the Progress tab.'); } }
+    if (readFailed && !hasProgress(S)) return; // don't overwrite progress we couldn't read
+    const json = JSON.stringify(S);
+    try { localStorage.setItem(STORE_KEY, json); }
+    catch (e) { pruneLearnMore(10); try { localStorage.setItem(STORE_KEY, json); } catch (e2) { toast('Storage is full. Export your progress from the Progress tab.'); } }
+    backupSoon(json);
+  }
+  // IndexedDB backup copy
+  function idb() {
+    return new Promise((res, rej) => {
+      try { const r = indexedDB.open('brainfood', 1); r.onupgradeneeded = () => r.result.createObjectStore('kv'); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); }
+      catch (e) { rej(e); }
+    });
+  }
+  async function idbGet(k) { const db = await idb(); return new Promise((res, rej) => { const q = db.transaction('kv').objectStore('kv').get(k); q.onsuccess = () => res(q.result); q.onerror = () => rej(q.error); }); }
+  async function idbSet(k, v) { const db = await idb(); return new Promise((res, rej) => { const t = db.transaction('kv', 'readwrite'); t.objectStore('kv').put(v, k); t.oncomplete = res; t.onerror = () => rej(t.error); }); }
+  let backupTimer;
+  function backupSoon(json) { clearTimeout(backupTimer); backupTimer = setTimeout(() => idbSet('state', json).catch(() => {}), 400); }
+  async function restoreFromBackupIfNeeded() {
+    if (hasProgress(S)) return false;
+    try {
+      const json = await idbGet('state');
+      if (!json) return false;
+      const b = JSON.parse(json);
+      if (!hasProgress(b)) return false;
+      S = hydrate(b); readFailed = false;
+      try { localStorage.setItem(STORE_KEY, json); } catch (e) {}
+      return true;
+    } catch (e) { return false; }
   }
   function card(id) { return S.cards[id] || (S.cards[id] = { status: 'new', interval: 0, due: null, reps: 0, lapses: 0, history: [] }); }
   function peekCard(id) { return S.cards[id] || { status: 'new', interval: 0, due: null, reps: 0, lapses: 0, history: [] }; }
@@ -339,7 +378,7 @@
         <dt>${L.def}</dt><dd>${esc(v.definition)}</dd>
         <dt>${L.con}</dt><dd>${esc(v.connotation)}</dd>
         <dt>In a sentence</dt><dd class="example">“${esc(v.example)}”</dd>
-        ${q.subject === 'idioms' && v.etymology ? `<dt>Origin</dt><dd>${esc(v.etymology)}</dd>` : ''}
+        ${v.etymology ? `<dt>${L.ety}</dt><dd>${esc(v.etymology)}</dd>` : ''}
       </dl>`;
     } else {
       body = `<p>${esc(q.explanation)}</p>`;
@@ -494,7 +533,21 @@
   async function mountVisual(q) {
     const v = q.visual; if (!v) return;
     const fig = $app.querySelector(`[data-visual="${q.id}"]`); if (!fig) return;
+    return renderVisualInto(fig, v, q.id);
+  }
+  // Every visual is drawn in code (SVG/HTML), so it adds no image downloads and stays light.
+  async function renderVisualInto(fig, v, key) {
     const cap = v.caption ? `<figcaption>${esc(v.caption)}</figcaption>` : '';
+    if (v.kind === 'flow') {
+      fig.innerHTML = `<ol class="flow">${v.steps.map((st, i) => `<li><b>${esc(st.title)}</b>${st.text ? `<span>${esc(st.text)}</span>` : ''}</li>${i < v.steps.length - 1 ? '<li class="arrow" aria-hidden="true">↓</li>' : ''}`).join('')}${v.loop ? '<li class="arrow loop" aria-hidden="true">↺ and back to the start</li>' : ''}</ol>${cap}`;
+      return;
+    }
+    if (v.kind === 'bars') {
+      const f = v.scale === 'log' ? (x => Math.log10(Math.max(x, 1e-9)) - Math.log10(v.logMin || 0.1)) : (x => x);
+      const max = v.scale === 'log' ? Math.max(...v.items.map(it => f(it.value))) : (v.max || Math.max(...v.items.map(it => it.value)));
+      fig.innerHTML = `${v.title ? `<div class="vtitle">${esc(v.title)}</div>` : ''}<div class="bars">${v.items.map(it => `<div class="barrow${it.key ? ' key' : ''}"><span class="bl">${esc(it.label)}</span><span class="bt"><span style="width:${Math.max(2, (f(it.value) / max) * 100)}%"></span></span><span class="bv">${esc(it.display ?? it.value)}</span></div>`).join('')}</div>${cap}`;
+      return;
+    }
     if (v.kind === 'timeline') {
       fig.innerHTML = `<ol class="tl">${v.events.map(e => `<li class="${e.key ? 'key' : ''}"><b>${esc(e.year)}</b><span>${esc(e.label)}</span></li>`).join('')}</ol>${cap}`;
       return;
@@ -511,10 +564,10 @@
     const inView = f => { const b = path.bounds(f); return b[1][0] > 0 && b[0][0] < W && b[1][1] > 0 && b[0][1] < H; };
     const feats = world.filter(inView);
     let svg = feats.map(f => `<path class="land${tone[f.properties.name] ? ' g-' + tone[f.properties.name] : ''}" d="${path(f)}"/>`).join('');
-    svg += `<defs><marker id="arr-${q.id}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrowhead"/></marker></defs>`;
+    svg += `<defs><marker id="arr-${key}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrowhead"/></marker></defs>`;
     for (const ln of v.lines || []) {
       const d = path({ type: 'LineString', coordinates: ln.coords });
-      svg += `<path class="vline ${ln.style || 'river'}" d="${d}" ${ln.arrow ? `marker-end="url(#arr-${q.id})"` : ''}/>`;
+      svg += `<path class="vline ${ln.style || 'river'}" d="${d}" ${ln.arrow ? `marker-end="url(#arr-${key})"` : ''}/>`;
       if (ln.label) { const at = proj(ln.labelAt || ln.coords[Math.floor(ln.coords.length / 2)]); svg += `<text class="lbl line-lbl" x="${at[0] + 8}" y="${at[1]}" text-anchor="start">${esc(ln.label)}</text>`; }
     }
     // country labels: always for highlighted ones, and big neighbors for orientation
@@ -579,8 +632,10 @@
   }
   async function openLearnMore(q) {
     $sheet.hidden = false; document.body.style.overflow = 'hidden';
-    const head = (title, link) => `<div class="sheetbar"><button id="lm-close">‹ Back to question</button>${link ? `<a class="small" href="${esc(link)}" target="_blank" rel="noopener">Full article ↗</a>` : ''}</div><h1 style="font-size:26px">${esc(title)}</h1>`;
-    const close = () => $sheet.querySelector('#lm-close')?.addEventListener('click', closeSheet);
+    const lmVis = [q.visual, ...((q.learnMore && q.learnMore.visuals) || [])].filter(Boolean);
+    const head = (title, link) => `<div class="sheetbar"><button id="lm-close">‹ Back to question</button>${link ? `<a class="small" href="${esc(link)}" target="_blank" rel="noopener">Full article ↗</a>` : ''}</div><h1 style="font-size:26px">${esc(title)}</h1>${lmVis.length ? `<div class="lm-visuals">${lmVis.map((_, i) => `<figure class="visual" data-lmv="${i}"></figure>`).join('')}</div>` : ''}`;
+    const mountLM = () => $sheet.querySelectorAll('[data-lmv]').forEach(fig => renderVisualInto(fig, lmVis[+fig.dataset.lmv], q.id + '-lm' + fig.dataset.lmv));
+    const close = () => { $sheet.querySelector('#lm-close')?.addEventListener('click', closeSheet); mountLM(); };
     const lm = q.learnMore || {};
     if (q.vocab) {
       const v = q.vocab, L = vocabLabels(q);
@@ -739,14 +794,18 @@
   async function boot() {
     try { await loadBank(); }
     catch (e) { $app.innerHTML = `<h1>Brainfood</h1><p class="muted">Couldn't load the question bank. If you're offline, open the app once while connected so it can save everything for offline use.</p>`; return; }
+    const restored = await restoreFromBackupIfNeeded();
+    // ask the browser not to clear this site's storage when space runs low
+    try { navigator.storage?.persist?.(); } catch (e) {}
     if (S.session && !S.session.queue.some(id => BY_ID[id])) S.session = null;
-    ensureDaily(); // drops yesterday's unfinished daily set
+    ensureDaily();
+    if (restored) setTimeout(() => toast('Restored your progress from the backup copy.'), 300); // drops yesterday's unfinished daily set
     if (S.session && S.session.i < S.session.queue.length) view = 'quiz'; // reopen exactly where you left off
     render();
     if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
     // when the day rolls over with the app open, refresh home
     document.addEventListener('visibilitychange', () => { if (document.hidden) save(); else if (view === 'home') render(); });
-    window.addEventListener('pagehide', save);
+    window.addEventListener('pagehide', () => { save(); clearTimeout(backupTimer); try { idbSet('state', JSON.stringify(S)); } catch (e) {} });
   }
   window.__brainfood = { get state() { return S; }, get bank() { return BANK; }, review: id => go('review', { id }) }; // handy for debugging
   boot();

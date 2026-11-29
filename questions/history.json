@@ -25,7 +25,7 @@
       "answer": 1,
       "explanation": "The Peace of Westphalia was signed in the cities of Osnabrück and Münster. It is often cited as the origin of the modern idea of state sovereignty, which is why scholars still talk about the 'Westphalian system' of independent states.",
       "source": {"label": "Wikipedia: Peace of Westphalia", "url": "https://en.wikipedia.org/wiki/Peace_of_Westphalia"},
-      "learnMore": {"wiki": "Peace of Westphalia"}
+      "learnMore": {"wiki": "Peace of Westphalia", "visuals": [{"kind": "map", "bounds": [[0, 45], [20, 56]], "groups": [{"names": ["Germany"], "tone": "soft"}], "points": [{"lat": 51.96, "lon": 7.63, "label": "Münster", "dx": -10, "dy": 18}, {"lat": 52.28, "lon": 8.05, "label": "Osnabrück", "dy": -12}], "caption": "Catholic delegates met in Münster and Protestant ones in Osnabrück, about 50 km apart."}]}
     },
     {
       "id": "hist-003", "subject": "history", "topic": "Early modern Europe", "type": "single", "added": "2026-11-27",
@@ -50,7 +50,7 @@
       "answer": 2,
       "explanation": "Louverture led the revolt against slavery and French rule, but Napoleon's forces captured him, and he died in a French prison in 1803. His lieutenant Dessalines declared independence in 1804, making Haiti the first nation founded after a successful revolt by enslaved people.",
       "source": {"label": "Wikipedia: Toussaint Louverture", "url": "https://en.wikipedia.org/wiki/Toussaint_Louverture"},
-      "learnMore": {"wiki": "Haitian Revolution"}
+      "learnMore": {"wiki": "Haitian Revolution", "visuals": [{"kind": "map", "bounds": [[-80, 15.5], [-65, 22.5]], "groups": [{"names": ["Haiti"], "tone": "accent", "label": "Haiti (formerly French Saint-Domingue)"}, {"names": ["Dominican Rep."], "tone": "soft", "label": "Dominican Republic (formerly Spanish Santo Domingo)"}], "caption": "Haiti shares the island of Hispaniola with the Dominican Republic."}]}
     },
     {
       "id": "hist-005", "subject": "history", "topic": "Atlantic revolutions", "type": "single", "added": "2026-11-27",
@@ -112,7 +112,7 @@
       "answer": 2,
       "explanation": "King John sealed it under pressure and the pope annulled it within months, but it was reissued several times. It later became a symbol of the idea that rulers are bound by law, and it influenced the US Constitution and Bill of Rights.",
       "source": {"label": "Wikipedia: Magna Carta", "url": "https://en.wikipedia.org/wiki/Magna_Carta"},
-      "learnMore": {"wiki": "Magna Carta"}
+      "learnMore": {"wiki": "Magna Carta", "visuals": [{"kind": "timeline", "events": [{"year": "1215", "label": "King John seals Magna Carta at Runnymede", "key": true}, {"year": "1215", "label": "Pope Innocent III annuls it a few months later"}, {"year": "1225", "label": "Henry III reissues a shorter version, which becomes the lasting text"}, {"year": "1297", "label": "Edward I confirms it as part of English law"}, {"year": "1791", "label": "The US Bill of Rights echoes its protections"}]}]}
     },
     {
       "id": "hist-010", "subject": "history", "topic": "Byzantium and the Ottomans", "type": "single", "added": "2026-11-27",
@@ -133,7 +133,7 @@
       "answer": 3,
       "explanation": "The Nasrid kingdom of Granada, home of the Alhambra palace, surrendered in January 1492. That same year, Spain expelled its Jewish population with the Alhambra Decree and sponsored Columbus's first voyage.",
       "source": {"label": "Wikipedia: Fall of Granada", "url": "https://en.wikipedia.org/wiki/Fall_of_Granada"},
-      "learnMore": {"wiki": "Reconquista"}
+      "learnMore": {"wiki": "Reconquista", "visuals": [{"kind": "timeline", "events": [{"year": "711", "label": "Muslim forces cross from North Africa into Iberia"}, {"year": "c. 722", "label": "Christian victory at Covadonga, traditional start of the Reconquista"}, {"year": "1085", "label": "Castile takes Toledo"}, {"year": "1236", "label": "Castile takes Córdoba"}, {"year": "1248", "label": "Castile takes Seville"}, {"year": "1492", "label": "Granada falls to Ferdinand and Isabella", "key": true}]}]}
     },
     {
       "id": "hist-012", "subject": "history", "topic": "Modern Asia", "type": "single", "added": "2026-11-27",
@@ -159,7 +159,7 @@
       "answer": 0,
       "explanation": "The Treaty of Nanking (Nanjing) was the first of what China calls the 'unequal treaties,' the start of the 'century of humiliation' that still shapes Chinese politics. Britain held Hong Kong until 1997. Shimonoseki (1895) gave Taiwan to Japan.",
       "source": {"label": "Wikipedia: Treaty of Nanking", "url": "https://en.wikipedia.org/wiki/Treaty_of_Nanking"},
-      "learnMore": {"wiki": "First Opium War"}
+      "learnMore": {"wiki": "First Opium War", "visuals": [{"kind": "map", "bounds": [[100, 18], [125, 36]], "groups": [{"names": ["China"], "tone": "soft"}], "points": [{"lat": 32.06, "lon": 118.8, "label": "Nanjing (Nanking)", "dy": -12}, {"lat": 22.3, "lon": 114.17, "label": "Hong Kong", "dy": 18}, {"lat": 23.13, "lon": 113.26, "label": "Guangzhou (Canton)", "dx": -20, "dy": -12}], "caption": "The war began over the opium trade at Canton. The treaty was signed on a British warship near Nanking."}]}
     },
     {
       "id": "hist-014", "subject": "history", "topic": "20th century", "type": "single", "added": "2026-11-27",
@@ -185,7 +185,7 @@
       "answer": 0,
       "explanation": "Publicly, Khrushchev withdrew the missiles in exchange for a US promise not to invade Cuba. The Turkey deal was kept secret for years. Afterward, the two sides set up the Moscow-Washington hotline so leaders could talk directly in a crisis.",
       "source": {"label": "Wikipedia: Cuban Missile Crisis", "url": "https://en.wikipedia.org/wiki/Cuban_Missile_Crisis"},
-      "learnMore": {"wiki": "Cuban Missile Crisis"}
+      "learnMore": {"wiki": "Cuban Missile Crisis", "visuals": [{"kind": "map", "bounds": [[-90, 17], [-72, 31]], "groups": [{"names": ["Cuba"], "tone": "bad", "label": "Cuba"}], "points": [{"lat": 25.76, "lon": -80.19, "label": "Miami", "dx": -24}, {"lat": 24.55, "lon": -81.78, "label": "Key West", "dy": 16}], "caption": "Key West is about 90 miles (145 km) from Cuba, so Soviet missiles there could have reached most of the US within minutes."}]}
     },
     {
       "id": "hist-016", "subject": "history", "topic": "20th century", "type": "multi", "added": "2026-11-27",

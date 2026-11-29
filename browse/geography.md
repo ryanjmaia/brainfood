@@ -177,6 +177,14 @@ Source: [Wikipedia: Laos](https://en.wikipedia.org/wiki/Laos) · `geo-010`
 
 Counting overseas territories like French Polynesia, Réunion and New Caledonia, France uses 12 time zones (13 including its Antarctic claim). Russia has 11, and the US also has 11 counting its territories. China, despite its width, officially uses just one.
 
+**Time zones, including overseas territories**
+
+- France: 12
+- Russia: 11
+- United States: 11
+- United Kingdom: 9
+- China: 1
+
 Source: [Wikipedia: Time in France](https://en.wikipedia.org/wiki/Time_in_France) · `geo-012`
 
 ---

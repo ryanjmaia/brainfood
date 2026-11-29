@@ -8,7 +8,7 @@
 
 ### What does it mean to 'bite the bullet'?
 
-*Before anesthesia was widely available, injured soldiers were sometimes said to bite on a bullet or a piece of leather to get through surgery.*
+*This idiom appears in its modern sense in Rudyard Kipling's 1891 novel The Light That Failed.*
 
 - A) To force yourself to do something unpleasant that you've been avoiding ✅
 - B) To get hurt by your own plan
@@ -26,7 +26,7 @@ Source: [Wiktionary: bite the bullet](https://en.wiktionary.org/wiki/bite_the_bu
 
 ### What is a 'red herring'?
 
-*Smoked fish has a powerful smell. A popular story says it was once dragged across trails to distract hunting dogs.*
+*This idiom is also the name of a logical fallacy, and it's a favorite term of mystery writers.*
 
 - A) Something that misleads or distracts from the real issue ✅
 - B) An embarrassing mistake
@@ -44,7 +44,7 @@ Source: [Wiktionary: red herring](https://en.wiktionary.org/wiki/red_herring) ·
 
 ### What does it mean to 'move the goalposts'?
 
-*Imagine a soccer game where one team keeps shifting the net every time the other team gets close to scoring.*
+*This idiom comes from sports and became common in British English in the 1980s.*
 
 - A) To unfairly change the rules or criteria after a process has started ✅
 - B) To set more ambitious goals for yourself
@@ -62,7 +62,7 @@ Source: [Wiktionary: move the goalposts](https://en.wiktionary.org/wiki/move_the
 
 ### What does it mean to 'play devil's advocate'?
 
-*For centuries, the Catholic Church appointed an official whose job was to argue against declaring someone a saint, to make sure the case was tested.*
+*This idiom comes from an official role in the Catholic Church that was created in 1587.*
 
 - A) To argue against a position, not necessarily because you believe it, to test it ✅
 - B) To defend someone who's obviously guilty
@@ -80,7 +80,7 @@ Source: [Wikipedia: Devil's advocate](https://en.wikipedia.org/wiki/Devil%27s_ad
 
 ### What does it mean to 'throw the baby out with the bathwater'?
 
-*This idiom came into English from German, where it was recorded in 1512 by the satirist Thomas Murner. In the past, a whole family often shared the same bathwater, and the baby was bathed last.*
+*This idiom came into English from German, where it was first recorded in 1512.*
 
 - A) To get rid of something valuable while getting rid of something unwanted ✅
 - B) To overreact to a small problem
@@ -90,7 +90,7 @@ Source: [Wikipedia: Devil's advocate](https://en.wikipedia.org/wiki/Devil%27s_ad
 **Meaning:** To discard something good along with the bad parts you're trying to get rid of.  
 **Tone and usage:** A warning. Usually used to argue for reform instead of abolishing something.  
 **In a sentence:** *"The new program has flaws, but scrapping it entirely would be throwing the baby out with the bathwater."*  
-**Origin:** From the German 'das Kind mit dem Bade ausschütten.' Thomas Carlyle brought it into English in 1849.
+**Origin:** From the German 'das Kind mit dem Bade ausschütten.' Thomas Carlyle brought it into English in 1849. In the past, a whole family often shared the same bathwater, and the baby was bathed last.
 
 Source: [Wikipedia: Don't throw the baby out with the bathwater](https://en.wikipedia.org/wiki/Don%27t_throw_the_baby_out_with_the_bathwater) · `idi-018`
 
@@ -120,7 +120,7 @@ Source: [Wiktionary: beg the question](https://en.wiktionary.org/wiki/beg_the_qu
 
 ### What does it mean to be 'hoist with one's own petard'?
 
-*A petard was a small bomb used to blow open castle gates. The engineers who set them off sometimes got caught in the blast.*
+*This idiom comes from Shakespeare's Hamlet, and it's often misquoted.*
 
 - A) To be harmed by your own plan to harm someone else ✅
 - B) To be promoted beyond your ability
@@ -138,7 +138,7 @@ Source: [Wiktionary: hoist with one's own petard](https://en.wiktionary.org/wiki
 
 ### What is a 'Hobson's choice'?
 
-*Thomas Hobson rented out horses in Cambridge, England, in the early 1600s. To keep his best horses from being overworked, he had a strict rule for customers.*
+*This idiom is named after a man who rented out horses in Cambridge, England, in the early 1600s.*
 
 - A) A 'choice' where there's really only one option ✅
 - B) A choice between two equally bad options
@@ -156,7 +156,7 @@ Source: [Wikipedia: Hobson's choice](https://en.wikipedia.org/wiki/Hobson%27s_ch
 
 ### What does it mean to 'carry coals to Newcastle'?
 
-*Newcastle upon Tyne, in northeast England, was for centuries one of the world's great coal-mining and coal-shipping centers.*
+*This idiom names a city in northeast England and has been recorded since the 1600s.*
 
 - A) To bring something to a place that already has plenty of it ✅
 - B) To do dirty, thankless work
@@ -166,7 +166,7 @@ Source: [Wikipedia: Hobson's choice](https://en.wikipedia.org/wiki/Hobson%27s_ch
 **Meaning:** To do something pointless by supplying something where it's already abundant.  
 **Tone and usage:** Lightly mocking. More British than American, and it sounds a bit old-fashioned and witty.  
 **In a sentence:** *"Giving a bottle of wine to a family of winemakers felt like carrying coals to Newcastle."*  
-**Origin:** Recorded since the 1600s. Other languages have their own versions: the Germans say 'carrying owls to Athens,' since the owl was the symbol of Athens.
+**Origin:** Recorded since the 1600s. Other languages have their own versions: the Germans say 'carrying owls to Athens,' since the owl was the symbol of Athens. Newcastle upon Tyne was for centuries one of the world's great coal-mining and coal-shipping centers.
 
 Source: [Wiktionary: carry coals to Newcastle](https://en.wiktionary.org/wiki/carry_coals_to_Newcastle) · `idi-008`
 
@@ -174,7 +174,7 @@ Source: [Wiktionary: carry coals to Newcastle](https://en.wiktionary.org/wiki/ca
 
 ### What does it mean to 'gild the lily'?
 
-*This phrase is a misquotation. In Shakespeare's King John, a nobleman says that to 'gild refined gold' or 'paint the lily' is wasteful and ridiculous.*
+*This idiom is a misquotation of a line from Shakespeare's King John.*
 
 - A) To spoil something already beautiful by trying to improve it ✅
 - B) To flatter someone excessively
@@ -192,7 +192,7 @@ Source: [Wiktionary: gild the lily](https://en.wiktionary.org/wiki/gild_the_lily
 
 ### What is a 'curate's egg'?
 
-*In an 1895 cartoon in the British magazine Punch, a nervous young clergyman eating breakfast with his bishop is served a bad egg. Afraid to complain, he insists that 'parts of it are excellent.'*
+*This idiom comes from an 1895 cartoon in the British humor magazine Punch.*
 
 - A) Something that's partly good and partly bad ✅
 - B) A small gift given out of duty
@@ -202,7 +202,7 @@ Source: [Wiktionary: gild the lily](https://en.wiktionary.org/wiki/gild_the_lily
 **Meaning:** Something with both good and bad parts, so it's hard to judge overall.  
 **Tone and usage:** Wry and British. Strictly, the joke is that a bad egg can't be good in parts, so it can imply polite evasion of the fact that something is bad.  
 **In a sentence:** *"The new album is a curate's egg: three brilliant songs and a lot of filler."*  
-**Origin:** From the Punch cartoon 'True Humility' (1895). A curate is a junior clergyman.
+**Origin:** From the Punch cartoon 'True Humility' (1895). A curate is a junior clergyman. In the cartoon, a nervous young clergyman served a bad egg at his bishop's breakfast table insists that 'parts of it are excellent.'
 
 Source: [Wikipedia: Curate's egg](https://en.wikipedia.org/wiki/Curate%27s_egg) · `idi-010`
 
@@ -210,7 +210,7 @@ Source: [Wikipedia: Curate's egg](https://en.wikipedia.org/wiki/Curate%27s_egg) 
 
 ### What does it mean to 'damn with faint praise'?
 
-*In a 1735 poem, Alexander Pope mocked a rival writer who would never openly attack anyone, but undercut them with lukewarm compliments.*
+*This idiom comes from a 1735 poem by Alexander Pope.*
 
 - A) To criticize by praising something so weakly it sounds like disapproval ✅
 - B) To praise someone who doesn't deserve it
@@ -228,7 +228,7 @@ Source: [Wiktionary: damn with faint praise](https://en.wiktionary.org/wiki/damn
 
 ### What does it mean to 'bell the cat'?
 
-*In a medieval fable, a group of mice agree that a bell should be tied around the cat's neck so they'll always hear it coming. Then someone asks who will do it.*
+*This idiom comes from a medieval fable about a group of mice.*
 
 - A) To take on a dangerous task for the good of the group ✅
 - B) To warn people too late
@@ -238,7 +238,7 @@ Source: [Wiktionary: damn with faint praise](https://en.wiktionary.org/wiki/damn
 **Meaning:** To undertake a risky or difficult task that benefits others, especially one everyone agrees on but nobody wants to do.  
 **Tone and usage:** Admiring of whoever does it. Often used in the form 'who will bell the cat?' to point out that a plan is easy to approve but hard to carry out.  
 **In a sentence:** *"Everyone agreed the CEO's pet project was failing, but nobody wanted to bell the cat and tell him."*  
-**Origin:** From the fable 'Belling the Cat,' often attributed to Aesop but first recorded in medieval Europe.
+**Origin:** From the fable 'Belling the Cat,' often attributed to Aesop but first recorded in medieval Europe. In the fable, the mice agree that a bell should be tied around the cat's neck so they'll always hear it coming. Then someone asks who will do it.
 
 Source: [Wikipedia: Belling the Cat](https://en.wikipedia.org/wiki/Belling_the_Cat) · `idi-013`
 
@@ -246,7 +246,7 @@ Source: [Wikipedia: Belling the Cat](https://en.wikipedia.org/wiki/Belling_the_C
 
 ### What is a 'busman's holiday'?
 
-*In the 19th century, London bus drivers were said to spend their days off riding other buses, checking that their horses were being treated well.*
+*This idiom dates to the late 1800s and is more common in British English than American.*
 
 - A) Time off spent doing much the same thing as your work ✅
 - B) A very short vacation
@@ -284,7 +284,7 @@ Source: [Wiktionary: the proof of the pudding is in the eating](https://en.wikti
 
 ### What does it mean to 'cross the Rubicon'?
 
-*Roman law barred a general from bringing his army into Italy proper. In January 49 BCE, Julius Caesar led his legion across a small river marking that border, starting a civil war.*
+*This idiom refers to a small river in northern Italy.*
 
 - A) To take an irreversible step ✅
 - B) To betray a friend
@@ -294,7 +294,7 @@ Source: [Wiktionary: the proof of the pudding is in the eating](https://en.wikti
 **Meaning:** To pass a point of no return; to commit to a course of action that can't be undone.  
 **Tone and usage:** Weighty and dramatic. Used for big, risky decisions.  
 **In a sentence:** *"When the company sold its last factory, it had crossed the Rubicon: it was now purely a software firm."*  
-**Origin:** According to the historian Suetonius, Caesar said 'alea iacta est,' 'the die is cast,' as he crossed.
+**Origin:** According to the historian Suetonius, Caesar said 'alea iacta est,' 'the die is cast,' as he crossed. Roman law barred a general from bringing his army into Italy proper, and in January 49 BCE Julius Caesar led his legion across the Rubicon anyway, starting a civil war.
 
 Source: [Wikipedia: Crossing the Rubicon](https://en.wikipedia.org/wiki/Crossing_the_Rubicon) · `idi-011`
 
@@ -302,7 +302,7 @@ Source: [Wikipedia: Crossing the Rubicon](https://en.wikipedia.org/wiki/Crossing
 
 ### What does a 'Sword of Damocles' refer to?
 
-*According to an ancient story retold by Cicero, a courtier named Damocles envied the tyrant Dionysius of Syracuse. The king let him sit on the throne for a day, with a sword hanging overhead by a single horsehair.*
+*This idiom comes from a story told by the Roman writer Cicero about a courtier in the Greek city of Syracuse.*
 
 - A) A constant threat hanging over someone, especially someone in power ✅
 - B) A decisive solution to a hard problem
@@ -312,7 +312,7 @@ Source: [Wikipedia: Crossing the Rubicon](https://en.wikipedia.org/wiki/Crossing
 **Meaning:** An ever-present danger, especially one that comes with power or good fortune.  
 **Tone and usage:** Ominous and somewhat formal. Common in politics and finance.  
 **In a sentence:** *"The pending court ruling hangs like a Sword of Damocles over the merger."*  
-**Origin:** From Cicero's Tusculan Disputations (45 BCE). John F. Kennedy used it in a 1961 UN speech to describe the threat of nuclear war.
+**Origin:** From Cicero's Tusculan Disputations (45 BCE). John F. Kennedy used it in a 1961 UN speech to describe the threat of nuclear war. In the story, Damocles envies the tyrant Dionysius, who lets him sit on the throne for a day with a sword hanging overhead by a single horsehair.
 
 Source: [Wikipedia: Damocles](https://en.wikipedia.org/wiki/Damocles) · `idi-016`
 
@@ -320,7 +320,7 @@ Source: [Wikipedia: Damocles](https://en.wikipedia.org/wiki/Damocles) · `idi-01
 
 ### What does it mean to 'cut the Gordian knot'?
 
-*Legend said that whoever untied an impossibly tangled knot in the city of Gordium would rule Asia. In 333 BCE, Alexander the Great simply sliced through it with his sword.*
+*This idiom comes from a legend about Alexander the Great in 333 BCE.*
 
 - A) To solve a complicated problem with a bold, direct action ✅
 - B) To break a promise

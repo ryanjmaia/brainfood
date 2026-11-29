@@ -3,7 +3,7 @@
   "questions": [
     {
       "id": "idi-001", "subject": "idioms", "topic": "Common", "type": "single", "added": "2026-11-27",
-      "intro": "Before anesthesia was widely available, injured soldiers were sometimes said to bite on a bullet or a piece of leather to get through surgery.",
+      "intro": "This idiom appears in its modern sense in Rudyard Kipling's 1891 novel The Light That Failed.",
       "prompt": "What does it mean to 'bite the bullet'?",
       "options": [
         "To force yourself to do something unpleasant that you've been avoiding",
@@ -24,7 +24,7 @@
     },
     {
       "id": "idi-002", "subject": "idioms", "topic": "Common", "type": "single", "added": "2026-11-27",
-      "intro": "Smoked fish has a powerful smell. A popular story says it was once dragged across trails to distract hunting dogs.",
+      "intro": "This idiom is also the name of a logical fallacy, and it's a favorite term of mystery writers.",
       "prompt": "What is a 'red herring'?",
       "options": [
         "Something that misleads or distracts from the real issue",
@@ -46,7 +46,7 @@
     },
     {
       "id": "idi-003", "subject": "idioms", "topic": "Common", "type": "single", "added": "2026-11-27",
-      "intro": "Imagine a soccer game where one team keeps shifting the net every time the other team gets close to scoring.",
+      "intro": "This idiom comes from sports and became common in British English in the 1980s.",
       "prompt": "What does it mean to 'move the goalposts'?",
       "options": [
         "To unfairly change the rules or criteria after a process has started",
@@ -90,7 +90,7 @@
     },
     {
       "id": "idi-005", "subject": "idioms", "topic": "Common", "type": "single", "added": "2026-11-27",
-      "intro": "For centuries, the Catholic Church appointed an official whose job was to argue against declaring someone a saint, to make sure the case was tested.",
+      "intro": "This idiom comes from an official role in the Catholic Church that was created in 1587.",
       "prompt": "What does it mean to 'play devil's advocate'?",
       "options": [
         "To argue against a position, not necessarily because you believe it, to test it",
@@ -112,7 +112,7 @@
     },
     {
       "id": "idi-006", "subject": "idioms", "topic": "Uncommon", "type": "single", "added": "2026-11-27",
-      "intro": "A petard was a small bomb used to blow open castle gates. The engineers who set them off sometimes got caught in the blast.",
+      "intro": "This idiom comes from Shakespeare's Hamlet, and it's often misquoted.",
       "prompt": "What does it mean to be 'hoist with one's own petard'?",
       "options": [
         "To be harmed by your own plan to harm someone else",
@@ -134,7 +134,7 @@
     },
     {
       "id": "idi-007", "subject": "idioms", "topic": "Uncommon", "type": "single", "added": "2026-11-27",
-      "intro": "Thomas Hobson rented out horses in Cambridge, England, in the early 1600s. To keep his best horses from being overworked, he had a strict rule for customers.",
+      "intro": "This idiom is named after a man who rented out horses in Cambridge, England, in the early 1600s.",
       "prompt": "What is a 'Hobson's choice'?",
       "options": [
         "A 'choice' where there's really only one option",
@@ -156,7 +156,7 @@
     },
     {
       "id": "idi-008", "subject": "idioms", "topic": "Uncommon", "type": "single", "added": "2026-11-27",
-      "intro": "Newcastle upon Tyne, in northeast England, was for centuries one of the world's great coal-mining and coal-shipping centers.",
+      "intro": "This idiom names a city in northeast England and has been recorded since the 1600s.",
       "prompt": "What does it mean to 'carry coals to Newcastle'?",
       "options": [
         "To bring something to a place that already has plenty of it",
@@ -170,7 +170,7 @@
         "definition": "To do something pointless by supplying something where it's already abundant.",
         "connotation": "Lightly mocking. More British than American, and it sounds a bit old-fashioned and witty.",
         "example": "Giving a bottle of wine to a family of winemakers felt like carrying coals to Newcastle.",
-        "etymology": "Recorded since the 1600s. Other languages have their own versions: the Germans say 'carrying owls to Athens,' since the owl was the symbol of Athens.",
+        "etymology": "Recorded since the 1600s. Other languages have their own versions: the Germans say 'carrying owls to Athens,' since the owl was the symbol of Athens. Newcastle upon Tyne was for centuries one of the world's great coal-mining and coal-shipping centers.",
         "related": "A famously eccentric Massachusetts merchant, Timothy Dexter, supposedly shipped coal to Newcastle and made money because of a miners' strike."
       },
       "source": {"label": "Wiktionary: carry coals to Newcastle", "url": "https://en.wiktionary.org/wiki/carry_coals_to_Newcastle"},
@@ -178,7 +178,7 @@
     },
     {
       "id": "idi-009", "subject": "idioms", "topic": "Uncommon", "type": "single", "added": "2026-11-27",
-      "intro": "This phrase is a misquotation. In Shakespeare's King John, a nobleman says that to 'gild refined gold' or 'paint the lily' is wasteful and ridiculous.",
+      "intro": "This idiom is a misquotation of a line from Shakespeare's King John.",
       "prompt": "What does it mean to 'gild the lily'?",
       "options": [
         "To spoil something already beautiful by trying to improve it",
@@ -199,7 +199,7 @@
     },
     {
       "id": "idi-010", "subject": "idioms", "topic": "Uncommon", "type": "single", "added": "2026-11-27",
-      "intro": "In an 1895 cartoon in the British magazine Punch, a nervous young clergyman eating breakfast with his bishop is served a bad egg. Afraid to complain, he insists that 'parts of it are excellent.'",
+      "intro": "This idiom comes from an 1895 cartoon in the British humor magazine Punch.",
       "prompt": "What is a 'curate's egg'?",
       "options": [
         "Something that's partly good and partly bad",
@@ -213,7 +213,7 @@
         "definition": "Something with both good and bad parts, so it's hard to judge overall.",
         "connotation": "Wry and British. Strictly, the joke is that a bad egg can't be good in parts, so it can imply polite evasion of the fact that something is bad.",
         "example": "The new album is a curate's egg: three brilliant songs and a lot of filler.",
-        "etymology": "From the Punch cartoon 'True Humility' (1895). A curate is a junior clergyman.",
+        "etymology": "From the Punch cartoon 'True Humility' (1895). A curate is a junior clergyman. In the cartoon, a nervous young clergyman served a bad egg at his bishop's breakfast table insists that 'parts of it are excellent.'",
         "related": "Similar: mixed bag."
       },
       "source": {"label": "Wikipedia: Curate's egg", "url": "https://en.wikipedia.org/wiki/Curate%27s_egg"},
@@ -221,7 +221,7 @@
     },
     {
       "id": "idi-011", "subject": "idioms", "topic": "From history", "type": "single", "added": "2026-11-27",
-      "intro": "Roman law barred a general from bringing his army into Italy proper. In January 49 BCE, Julius Caesar led his legion across a small river marking that border, starting a civil war.",
+      "intro": "This idiom refers to a small river in northern Italy.",
       "prompt": "What does it mean to 'cross the Rubicon'?",
       "options": [
         "To take an irreversible step",
@@ -235,7 +235,7 @@
         "definition": "To pass a point of no return; to commit to a course of action that can't be undone.",
         "connotation": "Weighty and dramatic. Used for big, risky decisions.",
         "example": "When the company sold its last factory, it had crossed the Rubicon: it was now purely a software firm.",
-        "etymology": "According to the historian Suetonius, Caesar said 'alea iacta est,' 'the die is cast,' as he crossed.",
+        "etymology": "According to the historian Suetonius, Caesar said 'alea iacta est,' 'the die is cast,' as he crossed. Roman law barred a general from bringing his army into Italy proper, and in January 49 BCE Julius Caesar led his legion across the Rubicon anyway, starting a civil war.",
         "related": "Similar: burn one's boats (or bridges), the die is cast."
       },
       "source": {"label": "Wikipedia: Crossing the Rubicon", "url": "https://en.wikipedia.org/wiki/Crossing_the_Rubicon"},
@@ -243,7 +243,7 @@
     },
     {
       "id": "idi-012", "subject": "idioms", "topic": "Uncommon", "type": "single", "added": "2026-11-27",
-      "intro": "In a 1735 poem, Alexander Pope mocked a rival writer who would never openly attack anyone, but undercut them with lukewarm compliments.",
+      "intro": "This idiom comes from a 1735 poem by Alexander Pope.",
       "prompt": "What does it mean to 'damn with faint praise'?",
       "options": [
         "To criticize by praising something so weakly it sounds like disapproval",
@@ -264,7 +264,7 @@
     },
     {
       "id": "idi-013", "subject": "idioms", "topic": "Uncommon", "type": "single", "added": "2026-11-27",
-      "intro": "In a medieval fable, a group of mice agree that a bell should be tied around the cat's neck so they'll always hear it coming. Then someone asks who will do it.",
+      "intro": "This idiom comes from a medieval fable about a group of mice.",
       "prompt": "What does it mean to 'bell the cat'?",
       "options": [
         "To take on a dangerous task for the good of the group",
@@ -278,7 +278,7 @@
         "definition": "To undertake a risky or difficult task that benefits others, especially one everyone agrees on but nobody wants to do.",
         "connotation": "Admiring of whoever does it. Often used in the form 'who will bell the cat?' to point out that a plan is easy to approve but hard to carry out.",
         "example": "Everyone agreed the CEO's pet project was failing, but nobody wanted to bell the cat and tell him.",
-        "etymology": "From the fable 'Belling the Cat,' often attributed to Aesop but first recorded in medieval Europe.",
+        "etymology": "From the fable 'Belling the Cat,' often attributed to Aesop but first recorded in medieval Europe. In the fable, the mice agree that a bell should be tied around the cat's neck so they'll always hear it coming. Then someone asks who will do it.",
         "related": "Similar: stick your neck out."
       },
       "source": {"label": "Wikipedia: Belling the Cat", "url": "https://en.wikipedia.org/wiki/Belling_the_Cat"},
@@ -286,7 +286,7 @@
     },
     {
       "id": "idi-014", "subject": "idioms", "topic": "Uncommon", "type": "single", "added": "2026-11-27",
-      "intro": "In the 19th century, London bus drivers were said to spend their days off riding other buses, checking that their horses were being treated well.",
+      "intro": "This idiom dates to the late 1800s and is more common in British English than American.",
       "prompt": "What is a 'busman's holiday'?",
       "options": [
         "Time off spent doing much the same thing as your work",
@@ -328,7 +328,7 @@
     },
     {
       "id": "idi-016", "subject": "idioms", "topic": "From history", "type": "single", "added": "2026-11-27",
-      "intro": "According to an ancient story retold by Cicero, a courtier named Damocles envied the tyrant Dionysius of Syracuse. The king let him sit on the throne for a day, with a sword hanging overhead by a single horsehair.",
+      "intro": "This idiom comes from a story told by the Roman writer Cicero about a courtier in the Greek city of Syracuse.",
       "prompt": "What does a 'Sword of Damocles' refer to?",
       "options": [
         "A constant threat hanging over someone, especially someone in power",
@@ -342,7 +342,7 @@
         "definition": "An ever-present danger, especially one that comes with power or good fortune.",
         "connotation": "Ominous and somewhat formal. Common in politics and finance.",
         "example": "The pending court ruling hangs like a Sword of Damocles over the merger.",
-        "etymology": "From Cicero's Tusculan Disputations (45 BCE). John F. Kennedy used it in a 1961 UN speech to describe the threat of nuclear war.",
+        "etymology": "From Cicero's Tusculan Disputations (45 BCE). John F. Kennedy used it in a 1961 UN speech to describe the threat of nuclear war. In the story, Damocles envies the tyrant Dionysius, who lets him sit on the throne for a day with a sword hanging overhead by a single horsehair.",
         "related": "A decisive solution to a hard problem is 'cutting the Gordian knot,' another idiom from antiquity."
       },
       "source": {"label": "Wikipedia: Damocles", "url": "https://en.wikipedia.org/wiki/Damocles"},
@@ -350,7 +350,7 @@
     },
     {
       "id": "idi-017", "subject": "idioms", "topic": "From history", "type": "single", "added": "2026-11-27",
-      "intro": "Legend said that whoever untied an impossibly tangled knot in the city of Gordium would rule Asia. In 333 BCE, Alexander the Great simply sliced through it with his sword.",
+      "intro": "This idiom comes from a legend about Alexander the Great in 333 BCE.",
       "prompt": "What does it mean to 'cut the Gordian knot'?",
       "options": [
         "To solve a complicated problem with a bold, direct action",
@@ -372,7 +372,7 @@
     },
     {
       "id": "idi-018", "subject": "idioms", "topic": "Common", "type": "single", "added": "2026-11-27",
-      "intro": "This idiom came into English from German, where it was recorded in 1512 by the satirist Thomas Murner. In the past, a whole family often shared the same bathwater, and the baby was bathed last.",
+      "intro": "This idiom came into English from German, where it was first recorded in 1512.",
       "prompt": "What does it mean to 'throw the baby out with the bathwater'?",
       "options": [
         "To get rid of something valuable while getting rid of something unwanted",
@@ -386,7 +386,7 @@
         "definition": "To discard something good along with the bad parts you're trying to get rid of.",
         "connotation": "A warning. Usually used to argue for reform instead of abolishing something.",
         "example": "The new program has flaws, but scrapping it entirely would be throwing the baby out with the bathwater.",
-        "etymology": "From the German 'das Kind mit dem Bade ausschütten.' Thomas Carlyle brought it into English in 1849.",
+        "etymology": "From the German 'das Kind mit dem Bade ausschütten.' Thomas Carlyle brought it into English in 1849. In the past, a whole family often shared the same bathwater, and the baby was bathed last.",
         "related": "Similar: cut off your nose to spite your face (though that's about self-harm out of anger)."
       },
       "source": {"label": "Wikipedia: Don't throw the baby out with the bathwater", "url": "https://en.wikipedia.org/wiki/Don%27t_throw_the_baby_out_with_the_bathwater"},

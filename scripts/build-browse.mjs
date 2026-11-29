@@ -43,6 +43,11 @@ for (const file of idx.files) {
       }
       if (q.eli5) md += `> **ELI5:** ${q.eli5}\n\n`;
       if (q.visual?.kind === 'timeline') md += q.visual.events.map(e => `- **${e.year}**: ${e.label}`).join('\n') + '\n\n';
+      for (const lv of q.learnMore?.visuals || []) {
+        if (lv.kind === 'timeline') md += lv.events.map(e => `- **${e.year}**: ${e.label}`).join('\n') + '\n\n';
+        if (lv.kind === 'flow') md += lv.steps.map((st, i) => `${i + 1}. **${st.title}**${st.text ? ': ' + st.text : ''}`).join('\n') + '\n\n';
+        if (lv.kind === 'bars') md += (lv.title ? `**${lv.title}**\n\n` : '') + lv.items.map(it => `- ${it.label}: ${it.display ?? it.value}`).join('\n') + '\n\n';
+      }
       if (q.visual?.kind === 'map') md += `🗺️ *The app shows a map here${q.visual.caption ? ': ' + q.visual.caption : '.'}*\n\n`;
       md += `Source: [${q.source.label}](${q.source.url})${q.expires ? ` · expires ${q.expires}` : ''} · \`${q.id}\`\n\n---\n\n`;
     }

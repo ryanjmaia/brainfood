@@ -60,17 +60,22 @@ for (const file of idx.files) {
       for (const k of ['word', 'definition', 'connotation', 'example']) if (!v[k]) err(`vocab.${k} missing`);
     } else if (!q.explanation) err('missing explanation');
 
-    if (q.visual) {
-      const v = q.visual;
+    const checkVisual = (v, label) => {
       if (v.kind === 'map') {
-        for (const g of v.groups || []) for (const nm of g.names) if (!countryNames.has(nm)) err(`visual country "${nm}" not in map data`);
+        for (const g of v.groups || []) for (const nm of g.names) if (!countryNames.has(nm)) err(`${label}: country "${nm}" not in map data`);
         const [[w, s], [e, n]] = v.bounds || [[0, 0], [0, 0]];
         const pts = (v.points || []).map(p => [p.lon, p.lat]).concat((v.lines || []).flatMap(l => l.coords));
-        if (pts.some(([x, y]) => x < w - 1 || x > e + 1 || y < s - 3 || y > n + 3)) warn.push(`${where}: a visual point or line runs outside the map bounds`);
+        if (pts.some(([x, y]) => x < w - 1 || x > e + 1 || y < s - 3 || y > n + 3)) warn.push(`${where}: ${label} has a point or line outside the map bounds`);
       } else if (v.kind === 'timeline') {
-        if (!Array.isArray(v.events) || v.events.length < 2) err('timeline needs at least 2 events');
-      } else err(`unknown visual kind ${v.kind}`);
-    }
+        if (!Array.isArray(v.events) || v.events.length < 2) err(`${label}: timeline needs at least 2 events`);
+      } else if (v.kind === 'flow') {
+        if (!Array.isArray(v.steps) || v.steps.length < 2 || v.steps.some(st => !st.title)) err(`${label}: flow needs 2+ steps with titles`);
+      } else if (v.kind === 'bars') {
+        if (!Array.isArray(v.items) || v.items.length < 2 || v.items.some(it => typeof it.value !== 'number')) err(`${label}: bars need 2+ items with numeric values`);
+      } else err(`${label}: unknown visual kind ${v.kind}`);
+    };
+    if (q.visual) checkVisual(q.visual, 'visual');
+    (q.learnMore?.visuals || []).forEach((v, i) => checkVisual(v, `learnMore visual ${i + 1}`));
     const text = JSON.stringify(q);
     if (text.includes('—')) warn.push(`${where}: contains an em dash`);
   }

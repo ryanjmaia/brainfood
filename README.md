@@ -13,10 +13,10 @@ A daily encyclopedic quiz for your phone: history, science, vocabulary, idioms, 
 - **Keep going and Deep dive.** Extra sessions for the train or before bed. New questions from these only join your reviews if you miss them (or tap "Add to reviews"), so a long session doesn't bury you in reviews the next week.
 - **Weekly review.** Questions from the past seven days, misses first, with your score tracked week to week.
 - **Question types.** Four-option single answer, four-option select all that apply (the number of correct answers is hidden), and tap-the-map.
-- **Answers.** Every question starts with a statement of fact and ends with an explanation, a source link and Learn More (the Wikipedia article, saved for offline reading). Vocabulary and idioms show the definition, connotation and an example sentence. Hard science questions have an ELI5.
+- **Answers.** Every question starts with a statement of fact and ends with an explanation, a source link and Learn More (the Wikipedia article, saved for offline reading). Vocabulary and idioms show the definition, connotation and an example sentence. Hard science questions have an ELI5. Many answers and Learn More pages include a map, timeline, step diagram or chart, all drawn in code so they load instantly and work offline.
 - **Offline.** After the first visit, the app, the questions and the maps work without a connection.
 
-Your progress is stored only on your phone. Use **Progress → Export progress** to back it up.
+Your progress is stored only on your phone, in two places (the main copy plus a backup copy the app restores from automatically). App updates never touch it. On iPhone, Safari and the home-screen app keep separate storage, so stick to one of them. Use **Progress → Export progress** for an extra backup.
 
 ## Install on your phone
 

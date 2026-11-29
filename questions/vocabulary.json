@@ -3,7 +3,7 @@
   "questions": [
     {
       "id": "voc-001", "subject": "vocabulary", "topic": "Latin phrases", "type": "single", "added": "2026-11-27",
-      "intro": "English borrows many Latin phrases whole, especially in law and academic writing.",
+      "intro": "This two-word Latin phrase is common in legal and academic writing, where it's often printed in italics.",
       "prompt": "What does 'sui generis' mean?",
       "options": ["In good faith", "Of its own kind; unique", "After the fact", "For the time being"],
       "answer": 1,
@@ -21,7 +21,7 @@
     },
     {
       "id": "voc-002", "subject": "vocabulary", "topic": "Temperament", "type": "single", "added": "2026-11-27",
-      "intro": "Medieval medicine taught that four bodily fluids, or 'humors,' shaped a person's temperament. Several English words still carry that idea.",
+      "intro": "This adjective came into English through French in the 1300s. It also has an older, literal meaning that describes a color.",
       "prompt": "What does 'sanguine' mean?",
       "options": [
         "Bloodthirsty",
@@ -44,7 +44,7 @@
     },
     {
       "id": "voc-003", "subject": "vocabulary", "topic": "Character", "type": "single", "added": "2026-11-27",
-      "intro": "Some of the most cutting English insults are long Latin-based words that sound polite.",
+      "intro": "This five-syllable adjective comes from Latin and turns up most often in political commentary and editorials.",
       "prompt": "What does 'pusillanimous' mean?",
       "options": [
         "Showing a lack of courage",
@@ -67,7 +67,7 @@
     },
     {
       "id": "voc-004", "subject": "vocabulary", "topic": "Words from literature", "type": "single", "added": "2026-11-27",
-      "intro": "Cervantes's Don Quixote (1605) gave English an adjective for a certain kind of person.",
+      "intro": "This adjective, pronounced 'kwik-SOT-ik,' is a favorite of political journalists and book reviewers.",
       "prompt": "What does 'quixotic' mean?",
       "options": [
         "Extremely idealistic and impractical",
@@ -90,7 +90,7 @@
     },
     {
       "id": "voc-005", "subject": "vocabulary", "topic": "Character", "type": "single", "added": "2026-11-27",
-      "intro": "In the 1800s, French and English writers liked to call Britain 'perfidious Albion' when accusing it of breaking its word.",
+      "intro": "This adjective is rare in everyday conversation but common in historical writing about diplomacy and war.",
       "prompt": "What does 'perfidious' mean?",
       "options": ["Deceitful and untrustworthy", "Overly formal", "Stubbornly persistent", "Cold and unfriendly"],
       "answer": 0,
@@ -101,14 +101,14 @@
         "definition": "Deceitful and untrustworthy; guilty of betraying trust.",
         "connotation": "Strongly negative and somewhat literary. Usually used for betrayal by an ally, not everyday lying.",
         "example": "The general never forgave his perfidious ally, who had switched sides on the eve of battle.",
-        "etymology": "Latin perfidia, from per ('through,' here meaning 'away from') + fides, 'faith': going back on one's faith.",
+        "etymology": "Latin perfidia, from per ('through,' here meaning 'away from') + fides, 'faith': going back on one's faith. In the 1800s, French and English writers called Britain 'perfidious Albion' when accusing it of breaking its word.",
         "related": "Noun: perfidy. Similar: treacherous, duplicitous."
       },
       "source": {"label": "Merriam-Webster: perfidious", "url": "https://www.merriam-webster.com/dictionary/perfidious"}
     },
     {
       "id": "voc-006", "subject": "vocabulary", "topic": "Speech", "type": "single", "added": "2026-11-27",
-      "intro": "When Philip II of Macedon warned Sparta, 'If I invade Laconia, I will raze your city,' the Spartans supposedly sent back one word: 'If.'",
+      "intro": "This adjective takes its name from a region of ancient Greece.",
       "prompt": "What does 'laconic' mean?",
       "options": ["Using very few words", "Lazy and sluggish", "Harsh and severe", "Showing great emotion"],
       "answer": 0,
@@ -119,14 +119,14 @@
         "definition": "Using very few words; concise to the point of seeming curt.",
         "connotation": "Usually neutral to admiring, suggesting dry wit or cool restraint. It can shade into seeming unfriendly.",
         "example": "Asked how the negotiations went, the laconic ambassador said only, 'Long.'",
-        "etymology": "From Laconia, the region around Sparta. Spartans were famous for blunt brevity.",
+        "etymology": "From Laconia, the region around Sparta. Spartans were famous for blunt brevity. Legend says that when Philip II of Macedon warned Sparta, 'If I invade Laconia, I will raze your city,' the Spartans sent back one word: 'If.'",
         "related": "Similar: terse, succinct. Opposite: verbose, loquacious."
       },
       "source": {"label": "Merriam-Webster: laconic", "url": "https://www.merriam-webster.com/dictionary/laconic"}
     },
     {
       "id": "voc-007", "subject": "vocabulary", "topic": "Character", "type": "single", "added": "2026-11-27",
-      "intro": "There are many ways in English to describe someone who tries too hard to please people in power.",
+      "intro": "This adjective has been in English since the 1400s and shares a Latin root with the word 'sequel.'",
       "prompt": "What does 'obsequious' mean?",
       "options": [
         "Excessively eager to please or obey",
@@ -149,7 +149,7 @@
     },
     {
       "id": "voc-008", "subject": "vocabulary", "topic": "Temperament", "type": "single", "added": "2026-11-27",
-      "intro": "English took this word straight from French, where it literally means 'not caring.'",
+      "intro": "English borrowed this adjective from French in the early 1800s, along with its noun form.",
       "prompt": "What does 'insouciant' mean?",
       "options": [
         "Showing a casual lack of concern",
@@ -172,7 +172,7 @@
     },
     {
       "id": "voc-009", "subject": "vocabulary", "topic": "Borrowed words", "type": "single", "added": "2026-11-27",
-      "intro": "During both World Wars, German shortages led to substitutes like acorn coffee and turnip bread. English borrowed the German word for them.",
+      "intro": "English borrowed this word from German, and it became widely used in English during the First World War.",
       "prompt": "What does 'ersatz' mean?",
       "options": [
         "Made as an inferior substitute for something else",
@@ -188,14 +188,14 @@
         "definition": "Used as an imitation or substitute, usually for something better.",
         "connotation": "Negative. It suggests something fake, cheap or disappointing compared to the real thing.",
         "example": "The resort's 'authentic' Venetian canal turned out to be an ersatz copy with a painted sky.",
-        "etymology": "German Ersatz, 'replacement,' from ersetzen, 'to replace.'",
+        "etymology": "German Ersatz, 'replacement,' from ersetzen, 'to replace.' German shortages in both World Wars led to substitutes like acorn coffee and turnip bread, which made the word familiar in English.",
         "related": "Similar: imitation, faux, synthetic. Opposite: genuine, authentic."
       },
       "source": {"label": "Merriam-Webster: ersatz", "url": "https://www.merriam-webster.com/dictionary/ersatz"}
     },
     {
       "id": "voc-010", "subject": "vocabulary", "topic": "Character", "type": "single", "added": "2026-11-27",
-      "intro": "This word was first used for horses that refused to obey the rider, before it was applied to people.",
+      "intro": "This adjective entered English in the 1800s and shows up often in reporting on negotiations, courts and diplomacy.",
       "prompt": "What does 'recalcitrant' mean?",
       "options": ["Stubbornly uncooperative toward authority", "Easily persuaded", "Forgetful", "Shy and withdrawn"],
       "answer": 0,
@@ -213,7 +213,7 @@
     },
     {
       "id": "voc-011", "subject": "vocabulary", "topic": "Intellect", "type": "single", "added": "2026-11-27",
-      "intro": "Perspicacious and perspicuous look almost the same but mean different things, a classic trap for careful writers.",
+      "intro": "This adjective has a near-twin that differs by just a few letters and means something quite different.",
       "prompt": "What does 'perspicacious' mean?",
       "options": [
         "Having keen insight and judgment",
@@ -236,7 +236,7 @@
     },
     {
       "id": "voc-012", "subject": "vocabulary", "topic": "Words from history", "type": "single", "added": "2026-11-27",
-      "intro": "King Pyrrhus of Epirus beat the Romans at Heraclea and Asculum in 280 and 279 BCE, but lost so many of his best soldiers that he reportedly said one more such victory would ruin him.",
+      "intro": "This phrase is named after a Greek king who fought the Roman Republic in the 3rd century BCE.",
       "prompt": "What is a 'Pyrrhic victory'?",
       "options": [
         "A win that costs so much it's almost a defeat",
@@ -252,14 +252,14 @@
         "definition": "A victory won at such great cost to the victor that it is tantamount to defeat.",
         "connotation": "Negative and ironic. Used to warn that a win isn't worth what it costs.",
         "example": "Winning the lawsuit was a Pyrrhic victory: the legal fees bankrupted the company.",
-        "etymology": "From Pyrrhus, king of Epirus in northwestern Greece.",
+        "etymology": "From Pyrrhus, king of Epirus in northwestern Greece. Pyrrhus beat the Romans at Heraclea and Asculum in 280 and 279 BCE but lost so many of his best soldiers that he reportedly said one more such victory would ruin him.",
         "related": "Compare: Cadmean victory, an older Greek term for the same idea."
       },
       "source": {"label": "Merriam-Webster: Pyrrhic victory", "url": "https://www.merriam-webster.com/dictionary/Pyrrhic%20victory"}
     },
     {
       "id": "voc-013", "subject": "vocabulary", "topic": "Words from myth", "type": "single", "added": "2026-11-27",
-      "intro": "In Greek myth, the gods punished King Sisyphus by forcing him to roll a boulder up a hill forever. Every time he neared the top, it rolled back down.",
+      "intro": "This adjective comes from the name of a king in Greek mythology.",
       "prompt": "What does 'Sisyphean' describe?",
       "options": [
         "A task that's endless and futile",
@@ -275,14 +275,14 @@
         "definition": "Of a task: requiring endless effort with no hope of completion.",
         "connotation": "Weary and resigned, often with dark humor.",
         "example": "Keeping the inbox at zero during budget season felt Sisyphean.",
-        "etymology": "From Sisyphus, founder and king of Corinth in Greek myth.",
+        "etymology": "From Sisyphus, founder and king of Corinth in Greek myth. The gods punished him by making him roll a boulder up a hill forever; every time he neared the top, it rolled back down.",
         "related": "Albert Camus's essay 'The Myth of Sisyphus' (1942) argues 'one must imagine Sisyphus happy.'"
       },
       "source": {"label": "Merriam-Webster: Sisyphean", "url": "https://www.merriam-webster.com/dictionary/Sisyphean"}
     },
     {
       "id": "voc-014", "subject": "vocabulary", "topic": "Politics", "type": "single", "added": "2026-11-27",
-      "intro": "Ancient Greek city-states used this word for the leadership of one city over its allies, like Athens in the Delian League.",
+      "intro": "This noun comes from Ancient Greek and is a staple of international relations theory.",
       "prompt": "What does 'hegemony' mean?",
       "options": [
         "Dominance of one group or state over others",
@@ -305,7 +305,7 @@
     },
     {
       "id": "voc-015", "subject": "vocabulary", "topic": "Speech", "type": "single", "added": "2026-11-27",
-      "intro": "Bureaucratic and legal writing is often accused of doing this, deliberately or not.",
+      "intro": "This four-syllable verb came into English from Latin in the 1500s.",
       "prompt": "What does 'obfuscate' mean?",
       "options": [
         "To make something unclear or hard to understand",
@@ -328,7 +328,7 @@
     },
     {
       "id": "voc-016", "subject": "vocabulary", "topic": "Character", "type": "single", "added": "2026-11-27",
-      "intro": "Nelson Mandela was widely described with this word for inviting his former jailers to his presidential inauguration in 1994.",
+      "intro": "This adjective comes from Latin and has an exact opposite built from the same root word, 'animus.'",
       "prompt": "What does 'magnanimous' mean?",
       "options": [
         "Generous and forgiving, especially toward a rival",
@@ -344,7 +344,7 @@
         "definition": "Generous or forgiving, especially toward a rival or someone less powerful.",
         "connotation": "Strongly positive. It implies the moral high ground, often in victory.",
         "example": "In a magnanimous concession speech, she thanked her opponent and urged her supporters to give him a chance.",
-        "etymology": "Latin magnus, 'great' + animus, 'soul': 'great-souled.' The opposite of pusillanimous.",
+        "etymology": "Latin magnus, 'great' + animus, 'soul': 'great-souled.' The opposite of pusillanimous. Nelson Mandela was often described as magnanimous for inviting his former jailers to his 1994 presidential inauguration.",
         "related": "Noun: magnanimity. Aristotle's megalopsychia ('greatness of soul') is the Greek ancestor of the idea."
       },
       "source": {"label": "Merriam-Webster: magnanimous", "url": "https://www.merriam-webster.com/dictionary/magnanimous"}

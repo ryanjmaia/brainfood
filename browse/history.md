@@ -165,6 +165,12 @@ Source: [Wikipedia: Treaty of Tordesillas](https://en.wikipedia.org/wiki/Treaty_
 
 King John sealed it under pressure and the pope annulled it within months, but it was reissued several times. It later became a symbol of the idea that rulers are bound by law, and it influenced the US Constitution and Bill of Rights.
 
+- **1215**: King John seals Magna Carta at Runnymede
+- **1215**: Pope Innocent III annuls it a few months later
+- **1225**: Henry III reissues a shorter version, which becomes the lasting text
+- **1297**: Edward I confirms it as part of English law
+- **1791**: The US Bill of Rights echoes its protections
+
 Source: [Wikipedia: Magna Carta](https://en.wikipedia.org/wiki/Magna_Carta) · `hist-009`
 
 ---
@@ -204,6 +210,13 @@ Source: [Wikipedia: Fall of Constantinople](https://en.wikipedia.org/wiki/Fall_o
 - D) Granada ✅
 
 The Nasrid kingdom of Granada, home of the Alhambra palace, surrendered in January 1492. That same year, Spain expelled its Jewish population with the Alhambra Decree and sponsored Columbus's first voyage.
+
+- **711**: Muslim forces cross from North Africa into Iberia
+- **c. 722**: Christian victory at Covadonga, traditional start of the Reconquista
+- **1085**: Castile takes Toledo
+- **1236**: Castile takes Córdoba
+- **1248**: Castile takes Seville
+- **1492**: Granada falls to Ferdinand and Isabella
 
 Source: [Wikipedia: Fall of Granada](https://en.wikipedia.org/wiki/Fall_of_Granada) · `hist-011`
 

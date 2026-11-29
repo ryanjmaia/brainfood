@@ -34,6 +34,11 @@ Source: [Wikipedia: Five Pillars of Islam](https://en.wikipedia.org/wiki/Five_Pi
 
 Shia means 'partisans' of Ali, Muhammad's cousin and son-in-law, whom they believe should have succeeded him. Sunnis accepted the elected caliphs, starting with Abu Bakr. The killing of Ali's son Husayn at Karbala in 680 is still mourned by Shia Muslims every year on Ashura.
 
+**Share of the world's Muslims**
+
+- Sunni: about 85–90%
+- Shia: about 10–15%
+
 Source: [Wikipedia: Shia–Sunni relations](https://en.wikipedia.org/wiki/Shia%E2%80%93Sunni_relations) · `rel-004`
 
 ---
@@ -48,6 +53,11 @@ Source: [Wikipedia: Shia–Sunni relations](https://en.wikipedia.org/wiki/Shia%E
 - D) It always starts on the spring equinox
 
 The Islamic calendar has 12 lunar months adding up to about 354 days, so Ramadan moves roughly 11 days earlier every year and cycles through the seasons about every 33 years. Each month traditionally begins with the sighting of the new crescent moon.
+
+**Days in a year**
+
+- Solar year: 365 days
+- Islamic lunar year: 354 days
 
 Source: [Wikipedia: Islamic calendar](https://en.wikipedia.org/wiki/Islamic_calendar) · `rel-024`
 
@@ -134,6 +144,11 @@ Source: [Wikipedia: First Council of Nicaea](https://en.wikipedia.org/wiki/First
 
 The four truths work like a medical diagnosis: there is suffering, it has a cause (craving), it can end (nirvana), and there is a path to end it (the Noble Eightfold Path). Maya is a Hindu concept, and the Buddha didn't teach a creator God.
 
+1. **1. Suffering (dukkha)**: Life involves dissatisfaction: illness, loss, and even pleasures that don't last.
+2. **2. Its cause (samudaya)**: Craving and clinging.
+3. **3. Its end (nirodha)**: Suffering can stop when craving stops. This is nirvana.
+4. **4. The path (magga)**: The Noble Eightfold Path leads there.
+
 Source: [Wikipedia: Four Noble Truths](https://en.wikipedia.org/wiki/Four_Noble_Truths) · `rel-005`
 
 ---
@@ -148,6 +163,10 @@ Source: [Wikipedia: Four Noble Truths](https://en.wikipedia.org/wiki/Four_Noble_
 - D) A belief that the truth lies between good and evil
 
 The Middle Way, made practical in the Noble Eightfold Path (right view, intention, speech, action, livelihood, effort, mindfulness and concentration), avoids both extremes the Buddha had tried. Later Buddhist philosophers also used the term for a middle path between believing things exist permanently and believing nothing exists at all.
+
+1. **Wisdom**: Right view, right intention
+2. **Ethical conduct**: Right speech, right action, right livelihood
+3. **Mental discipline**: Right effort, right mindfulness, right concentration
 
 Source: [Wikipedia: Middle Way](https://en.wikipedia.org/wiki/Middle_Way) · `rel-006`
 
@@ -291,6 +310,10 @@ _Select all that apply._
 - D) Krishna
 
 Brahma creates, Vishnu preserves and Shiva destroys so the world can be renewed. Krishna is worshipped as an avatar (earthly form) of Vishnu, and Ganesha, the elephant-headed remover of obstacles, is Shiva's son. In practice, few Hindus worship Brahma, while Vishnu and Shiva each have huge followings.
+
+1. **Brahma creates**: The creator of the universe
+2. **Vishnu preserves**: Comes to Earth as avatars like Rama and Krishna to restore order
+3. **Shiva destroys**: Ends the universe so it can be made new
 
 Source: [Wikipedia: Trimurti](https://en.wikipedia.org/wiki/Trimurti) · `rel-015`
 

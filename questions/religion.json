@@ -55,7 +55,7 @@
       "answer": 0,
       "explanation": "Shia means 'partisans' of Ali, Muhammad's cousin and son-in-law, whom they believe should have succeeded him. Sunnis accepted the elected caliphs, starting with Abu Bakr. The killing of Ali's son Husayn at Karbala in 680 is still mourned by Shia Muslims every year on Ashura.",
       "source": {"label": "Wikipedia: Shia–Sunni relations", "url": "https://en.wikipedia.org/wiki/Shia%E2%80%93Sunni_relations"},
-      "learnMore": {"wiki": "Succession to Muhammad"}
+      "learnMore": {"wiki": "Succession to Muhammad", "visuals": [{"kind": "bars", "title": "Share of the world's Muslims", "items": [{"label": "Sunni", "value": 87.5, "display": "about 85–90%"}, {"label": "Shia", "value": 12.5, "display": "about 10–15%"}], "max": 100, "caption": "Shia Muslims are a majority in Iran, Iraq, Azerbaijan and Bahrain."}]}
     },
     {
       "id": "rel-005", "subject": "religion", "topic": "Buddhism", "type": "single", "added": "2026-11-27",
@@ -70,7 +70,7 @@
       "answer": 0,
       "explanation": "The four truths work like a medical diagnosis: there is suffering, it has a cause (craving), it can end (nirvana), and there is a path to end it (the Noble Eightfold Path). Maya is a Hindu concept, and the Buddha didn't teach a creator God.",
       "source": {"label": "Wikipedia: Four Noble Truths", "url": "https://en.wikipedia.org/wiki/Four_Noble_Truths"},
-      "learnMore": {"wiki": "Four Noble Truths"}
+      "learnMore": {"wiki": "Four Noble Truths", "visuals": [{"kind": "flow", "steps": [{"title": "1. Suffering (dukkha)", "text": "Life involves dissatisfaction: illness, loss, and even pleasures that don't last."}, {"title": "2. Its cause (samudaya)", "text": "Craving and clinging."}, {"title": "3. Its end (nirodha)", "text": "Suffering can stop when craving stops. This is nirvana."}, {"title": "4. The path (magga)", "text": "The Noble Eightfold Path leads there."}], "caption": "Often compared to a doctor's diagnosis: the illness, its cause, the cure and the treatment."}]}
     },
     {
       "id": "rel-006", "subject": "religion", "topic": "Buddhism", "type": "single", "added": "2026-11-27",
@@ -85,7 +85,7 @@
       "answer": 0,
       "explanation": "The Middle Way, made practical in the Noble Eightfold Path (right view, intention, speech, action, livelihood, effort, mindfulness and concentration), avoids both extremes the Buddha had tried. Later Buddhist philosophers also used the term for a middle path between believing things exist permanently and believing nothing exists at all.",
       "source": {"label": "Wikipedia: Middle Way", "url": "https://en.wikipedia.org/wiki/Middle_Way"},
-      "learnMore": {"wiki": "Noble Eightfold Path"}
+      "learnMore": {"wiki": "Noble Eightfold Path", "visuals": [{"kind": "flow", "steps": [{"title": "Wisdom", "text": "Right view, right intention"}, {"title": "Ethical conduct", "text": "Right speech, right action, right livelihood"}, {"title": "Mental discipline", "text": "Right effort, right mindfulness, right concentration"}], "caption": "The Noble Eightfold Path is traditionally grouped into these three parts. They're practiced together, not one after another."}]}
     },
     {
       "id": "rel-007", "subject": "religion", "topic": "Buddhism", "type": "single", "added": "2026-11-27",
@@ -190,7 +190,7 @@
       "answer": [0, 2],
       "explanation": "Brahma creates, Vishnu preserves and Shiva destroys so the world can be renewed. Krishna is worshipped as an avatar (earthly form) of Vishnu, and Ganesha, the elephant-headed remover of obstacles, is Shiva's son. In practice, few Hindus worship Brahma, while Vishnu and Shiva each have huge followings.",
       "source": {"label": "Wikipedia: Trimurti", "url": "https://en.wikipedia.org/wiki/Trimurti"},
-      "learnMore": {"wiki": "Trimurti"}
+      "learnMore": {"wiki": "Trimurti", "visuals": [{"kind": "flow", "steps": [{"title": "Brahma creates", "text": "The creator of the universe"}, {"title": "Vishnu preserves", "text": "Comes to Earth as avatars like Rama and Krishna to restore order"}, {"title": "Shiva destroys", "text": "Ends the universe so it can be made new"}], "loop": true, "caption": "In Hindu cosmology, time moves in endless cycles of creation and destruction."}]}
     },
     {
       "id": "rel-016", "subject": "religion", "topic": "Sikhism", "type": "single", "added": "2026-11-27",
@@ -200,7 +200,7 @@
       "answer": 0,
       "explanation": "Guru Nanak (1469–1539) taught devotion to one God, equality of all people and rejection of caste. He was followed by nine more human Gurus. The tenth, Guru Gobind Singh, founded the Khalsa and named the scripture, the Guru Granth Sahib, as the eternal Guru. Mahavira was a founding figure of Jainism.",
       "source": {"label": "Wikipedia: Guru Nanak", "url": "https://en.wikipedia.org/wiki/Guru_Nanak"},
-      "learnMore": {"wiki": "Sikhism"}
+      "learnMore": {"wiki": "Sikhism", "visuals": [{"kind": "map", "bounds": [[66, 24], [82, 36]], "groups": [{"names": ["India"], "tone": "soft"}, {"names": ["Pakistan"], "tone": "soft"}], "points": [{"lat": 31.62, "lon": 74.88, "label": "Amritsar (Golden Temple)"}, {"lat": 31.45, "lon": 73.7, "label": "Punjab", "dot": false, "dy": 34}], "caption": "Punjab was split between India and Pakistan in 1947. The Golden Temple in Amritsar is Sikhism's holiest site."}]}
     },
     {
       "id": "rel-017", "subject": "religion", "topic": "Judaism", "type": "single", "added": "2026-11-27",
@@ -265,7 +265,7 @@
       "answer": 0,
       "explanation": "It was founded by the prophet Zarathustra (Zoroaster) and was the state religion of the Persian empires until the Arab conquest in the 7th century. Many followers then moved to India, where their descendants are known as Parsis. Freddie Mercury was raised in a Parsi family.",
       "source": {"label": "Wikipedia: Zoroastrianism", "url": "https://en.wikipedia.org/wiki/Zoroastrianism"},
-      "learnMore": {"wiki": "Zoroastrianism"}
+      "learnMore": {"wiki": "Zoroastrianism", "visuals": [{"kind": "map", "bounds": [[40, 8], [90, 42]], "groups": [{"names": ["Iran"], "tone": "accent", "label": "Where it began"}, {"names": ["India"], "tone": "warn", "label": "Home of most Zoroastrians today (the Parsis)"}], "points": [{"lat": 19.07, "lon": 72.88, "label": "Mumbai"}]}]}
     },
     {
       "id": "rel-022", "subject": "religion", "topic": "Christianity", "type": "single", "added": "2026-11-27",
@@ -305,7 +305,7 @@
       "answer": 0,
       "explanation": "The Islamic calendar has 12 lunar months adding up to about 354 days, so Ramadan moves roughly 11 days earlier every year and cycles through the seasons about every 33 years. Each month traditionally begins with the sighting of the new crescent moon.",
       "source": {"label": "Wikipedia: Islamic calendar", "url": "https://en.wikipedia.org/wiki/Islamic_calendar"},
-      "learnMore": {"wiki": "Ramadan"}
+      "learnMore": {"wiki": "Ramadan", "visuals": [{"kind": "bars", "title": "Days in a year", "items": [{"label": "Solar year", "value": 365.24, "display": "365 days"}, {"label": "Islamic lunar year", "value": 354.37, "display": "354 days", "key": true}], "max": 366, "caption": "The 11-day gap is why Ramadan starts about 11 days earlier each year."}]}
     }
   ]
 }

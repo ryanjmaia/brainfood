@@ -112,7 +112,7 @@
       "answer": 2,
       "explanation": "Counting overseas territories like French Polynesia, Réunion and New Caledonia, France uses 12 time zones (13 including its Antarctic claim). Russia has 11, and the US also has 11 counting its territories. China, despite its width, officially uses just one.",
       "source": {"label": "Wikipedia: Time in France", "url": "https://en.wikipedia.org/wiki/Time_in_France"},
-      "learnMore": {"wiki": "Overseas France"}
+      "learnMore": {"wiki": "Overseas France", "visuals": [{"kind": "bars", "title": "Time zones, including overseas territories", "items": [{"label": "France", "value": 12, "key": true}, {"label": "Russia", "value": 11}, {"label": "United States", "value": 11}, {"label": "United Kingdom", "value": 9}, {"label": "China", "value": 1}], "caption": "China spans about five time zones' worth of longitude but uses Beijing time everywhere."}]}
     },
     {
       "id": "geo-013", "subject": "geography", "topic": "Countries", "type": "multi", "added": "2026-11-27",

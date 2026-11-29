@@ -19,6 +19,11 @@ A guide RNA leads the Cas9 enzyme to a matching DNA sequence, where it makes a c
 
 > **ELI5:** Think of your DNA as a huge cookbook. CRISPR works like a search bar and a pair of scissors. The guide RNA finds the exact sentence you want, and Cas9 snips it so the recipe can be fixed or changed.
 
+1. **Guide RNA**: A short RNA strip is written to match the DNA you want to change.
+2. **Search**: The guide leads the Cas9 enzyme along the genome until it finds the matching sequence.
+3. **Cut**: Cas9 snips both strands of the DNA at that spot.
+4. **Repair**: The cell patches the break, which usually disables the gene, or copies in a new sequence that scientists supply.
+
 Source: [Wikipedia: CRISPR gene editing](https://en.wikipedia.org/wiki/CRISPR_gene_editing) · `sci-001`
 
 ---
@@ -50,6 +55,10 @@ _Select all that apply._
 - D) Nitrogen
 
 Photosynthesis takes in carbon dioxide and water and releases oxygen and sugar (glucose). Nearly all the oxygen in the atmosphere came from it. Cyanobacteria started that process more than 2.4 billion years ago, in what's called the Great Oxidation Event.
+
+1. **In: sunlight, carbon dioxide and water**: CO₂ enters through tiny pores in leaves; water comes up from the roots.
+2. **Chloroplasts**: Chlorophyll captures light energy and uses it to split water and build sugar.
+3. **Out: glucose and oxygen**: Glucose feeds the plant; oxygen is released into the air.
 
 Source: [Wikipedia: Photosynthesis](https://en.wikipedia.org/wiki/Photosynthesis) · `sci-007`
 
@@ -138,6 +147,12 @@ The mRNA tells your cells to build a copy of one viral protein, such as the coro
 
 > **ELI5:** It's like sending your body a wanted poster. Your cells print the poster, which shows the virus's spike, and your immune system memorizes it so it can catch the real virus later.
 
+1. **Injection**: Tiny fat bubbles carry the mRNA into cells near the injection site.
+2. **Cells read the instructions**: Ribosomes use the mRNA to build copies of the virus's spike protein.
+3. **Immune system learns**: The spike shows up on the cell surface, and the immune system makes antibodies and memory cells against it.
+4. **mRNA breaks down**: The mRNA is destroyed within days. It never enters the nucleus, where DNA is kept.
+5. **Ready for the real virus**: If the actual virus shows up, memory cells recognize its spike and respond fast.
+
 Source: [Wikipedia: mRNA vaccine](https://en.wikipedia.org/wiki/MRNA_vaccine) · `sci-003`
 
 ---
@@ -204,6 +219,12 @@ Source: [Wikipedia: Himalayas](https://en.wikipedia.org/wiki/Himalayas) · `sci-
 
 Water vapor causes the most greenhouse warming overall, but it acts as an amplifier rather than a driver. Its levels rise and fall with temperature and it leaves the air within days. Carbon dioxide stays for centuries, so it's the 'control knob' that sets the temperature, and water vapor then multiplies the effect.
 
+1. **Sunlight arrives**: Most of it passes straight through the atmosphere.
+2. **The surface warms**: Land and oceans absorb sunlight and heat up.
+3. **The surface gives off heat**: It radiates infrared energy back toward space.
+4. **Greenhouse gases trap some of it**: Water vapor, CO₂ and methane absorb infrared and send part of it back down.
+5. **Earth stays warmer**: About 15°C on average, instead of about −18°C.
+
 Source: [Wikipedia: Greenhouse gas](https://en.wikipedia.org/wiki/Greenhouse_gas) · `sci-010`
 
 ---
@@ -256,6 +277,13 @@ Source: [Wikipedia: Cosmic microwave background](https://en.wikipedia.org/wiki/C
 A light-year is about 5.9 trillion miles, or 9.5 trillion kilometers. The nearest star after the Sun, Proxima Centauri, is about 4.2 light-years away, so its light left it more than four years ago. 93 million miles is the distance from Earth to the Sun, which light covers in about 8 minutes.
 
 > **ELI5:** If you could drive a car to the edge of one light-year at highway speed, it would take you about 10 million years.
+
+**How long light takes to reach us**
+
+- Moon: 1.3 seconds
+- Sun: 8.3 minutes
+- Neptune: about 4 hours
+- Proxima Centauri: 4.2 years
 
 Source: [Wikipedia: Light-year](https://en.wikipedia.org/wiki/Light-year) · `sci-018`
 

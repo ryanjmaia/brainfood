@@ -100,6 +100,10 @@ Source: [Wikipedia: Don Quixote](https://en.wikipedia.org/wiki/Don_Quixote) · `
 
 The Roman poet Virgil, author of the Aeneid, leads Dante through Hell and Purgatory. Beatrice, the woman Dante loved, takes over in Paradise, and Saint Bernard guides him at the very end. Homer and Ovid appear in Limbo among the great pagan poets.
 
+1. **Inferno (Hell)**: Nine circles, each worse than the last. Guide: Virgil.
+2. **Purgatorio (Purgatory)**: A mountain where souls are purified. Guide: Virgil, until near the top.
+3. **Paradiso (Paradise)**: Nine heavenly spheres. Guide: Beatrice, then Saint Bernard for the final vision of God.
+
 Source: [Wikipedia: Divine Comedy](https://en.wikipedia.org/wiki/Divine_Comedy) · `lit-005`
 
 ---
