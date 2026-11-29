@@ -150,6 +150,25 @@
       "explanation": "Borges's stories, collected in Ficciones (1944) and The Aleph (1949), anticipated ideas like hypertext and the multiverse. He went blind in middle age and still ran Argentina's National Library. Bioy Casares was his close friend and frequent co-author.",
       "source": {"label": "Wikipedia: Jorge Luis Borges", "url": "https://en.wikipedia.org/wiki/Jorge_Luis_Borges"},
       "learnMore": {"wiki": "Jorge Luis Borges"}
+    },
+    {
+      "id": "lit-i01", "subject": "literature", "topic": "Authors", "type": "match", "added": "2026-11-29",
+      "intro": "Each of these novels is a landmark of its country's literature.",
+      "prompt": "Match each author to their book.",
+      "pairs": [["Gabriel García Márquez", "One Hundred Years of Solitude"], ["Chinua Achebe", "Things Fall Apart"], ["Fyodor Dostoevsky", "Crime and Punishment"], ["Murasaki Shikibu", "The Tale of Genji"], ["Machado de Assis", "The Posthumous Memoirs of Brás Cubas"]],
+      "leftLabel": "Author",
+      "rightLabel": "Book",
+      "explanation": "García Márquez is Colombian, Achebe Nigerian, Dostoevsky Russian, Murasaki Shikibu Japanese (writing around 1010) and Machado de Assis Brazilian.",
+      "source": {"label": "Wikipedia: World literature", "url": "https://en.wikipedia.org/wiki/World_literature"}
+    },
+    {
+      "id": "lit-i02", "subject": "literature", "topic": "Literary history", "type": "order", "added": "2026-11-29",
+      "intro": "These five books span almost a thousand years.",
+      "prompt": "Put them in order of when they were written.",
+      "items": [{"text": "The Tale of Genji", "detail": "around 1010"}, {"text": "The Divine Comedy", "detail": "around 1320"}, {"text": "Don Quixote", "detail": "1605–1615"}, {"text": "Pride and Prejudice", "detail": "1813"}, {"text": "Things Fall Apart", "detail": "1958"}],
+      "orderLabel": {"first": "Earliest", "last": "Latest"},
+      "explanation": "The Tale of Genji (around 1010), the Divine Comedy (finished around 1320), Don Quixote (1605 and 1615), Pride and Prejudice (1813) and Things Fall Apart (1958).",
+      "source": {"label": "Wikipedia: Timeline of literature", "url": "https://en.wikipedia.org/wiki/Timeline_of_literature"}
     }
   ]
 }

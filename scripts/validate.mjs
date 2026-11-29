@@ -53,9 +53,47 @@ for (const file of idx.files) {
         const [[w, s], [e, n]] = m.bounds;
         if (t.lon < w || t.lon > e || t.lat < s || t.lat > n) err('point target is outside the map bounds');
       } else err('map target kind must be country or point');
+    } else if (q.type === 'match') {
+      if (!Array.isArray(q.pairs) || q.pairs.length < 3 || q.pairs.length > 6) err('match needs 3 to 6 pairs');
+      else if (new Set(q.pairs.map(p => p[1])).size !== q.pairs.length) err('match right-hand items must be unique');
+    } else if (q.type === 'order') {
+      if (!Array.isArray(q.items) || q.items.length < 3 || q.items.some(it => !it.text)) err('order needs 3+ items with text');
+    } else if (q.type === 'sort') {
+      if (!Array.isArray(q.groups) || q.groups.length < 2) err('sort needs 2+ groups');
+      if (!Array.isArray(q.items) || q.items.some(it => !(it.group >= 0 && it.group < q.groups.length))) err('sort items need a valid group');
+      if (q.groups.some((_, g) => !q.items.some(it => it.group === g))) err('every sort group needs at least one item');
+    } else if (q.type === 'labelmap' || q.type === 'multimap') {
+      if (!q.map?.bounds) err('map needs bounds');
+      const merge = q.map?.merge || {};
+      const names = q.type === 'labelmap' ? (q.targets || []).map(t => t.name) : (q.answer || []);
+      if (!names.length) err('map question needs targets/answer');
+      for (const nm of names) if (!countryNames.has(nm) && !Object.values(merge).includes(nm)) err(`country "${nm}" not in map data`);
+    } else if (q.type === 'estimate') {
+      for (const k of ['min', 'max', 'answer', 'tolerance']) if (typeof q[k] !== 'number') err(`estimate needs numeric ${k}`);
+      if (q.answer < q.min || q.answer > q.max) err('estimate answer outside slider range');
+      if (q.scale === 'log' && q.min <= 0) err('log scale needs min > 0');
+    } else if (q.type === 'blank') {
+      const n = (q.text || '').split('___').length - 1;
+      if (!n || n !== (q.blanks || []).length) err('blank: number of ___ must match blanks');
+      if (!(q.extra || []).length) warn.push(`${where}: blank has no distractor words`);
+    } else if (q.type === 'diagram') {
+      if (!['stack', 'rings'].includes(q.diagram?.shape) || !(q.diagram?.regions?.length >= 3)) err('diagram needs shape stack/rings and 3+ regions');
+    } else if (q.type === 'crossword') {
+      const cells = {};
+      for (const e of q.entries || []) {
+        if (!/^[A-Z]+$/.test(e.answer) || !e.clue) err(`crossword entry ${e.answer} needs A-Z answer and a clue`);
+        for (let k = 0; k < e.answer.length; k++) {
+          const r = e.r + (e.dir === 'down' ? k : 0), c = e.c + (e.dir === 'across' ? k : 0);
+          if (r >= q.size[0] || c >= q.size[1]) err(`crossword ${e.answer} runs off the grid`);
+          const key = r + ',' + c;
+          if (cells[key] && cells[key] !== e.answer[k]) err(`crossword letters clash at ${key}`);
+          cells[key] = e.answer[k];
+        }
+      }
     } else err(`unknown type ${q.type}`);
 
-    if (q.subject === 'vocabulary' || q.subject === 'idioms') {
+    const INTERACTIVE = ['match', 'order', 'sort', 'labelmap', 'multimap', 'estimate', 'blank', 'crossword', 'diagram'];
+    if ((q.subject === 'vocabulary' || q.subject === 'idioms') && !INTERACTIVE.includes(q.type)) {
       const v = q.vocab || {};
       for (const k of ['word', 'definition', 'connotation', 'example']) if (!v[k]) err(`vocab.${k} missing`);
     } else if (!q.explanation) err('missing explanation');

@@ -1,6 +1,6 @@
 # Literature
 
-15 questions. [Back to all subjects](README.md)
+17 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -258,6 +258,48 @@ _Select all that apply._
 Austen's six novels are Sense and Sensibility, Pride and Prejudice, Mansfield Park, Emma, Northanger Abbey and Persuasion. Jane Eyre is Charlotte Brontë's (1847), and Middlemarch is by George Eliot (1871–72), the pen name of Mary Ann Evans.
 
 Source: [Wikipedia: Jane Austen](https://en.wikipedia.org/wiki/Jane_Austen) · `lit-014`
+
+---
+
+## Authors
+
+### Match each author to their book.
+
+*Each of these novels is a landmark of its country's literature.*
+
+🔗 **Matching**
+
+| Author | Book |
+|---|---|
+| Gabriel García Márquez | One Hundred Years of Solitude |
+| Chinua Achebe | Things Fall Apart |
+| Fyodor Dostoevsky | Crime and Punishment |
+| Murasaki Shikibu | The Tale of Genji |
+| Machado de Assis | The Posthumous Memoirs of Brás Cubas |
+
+García Márquez is Colombian, Achebe Nigerian, Dostoevsky Russian, Murasaki Shikibu Japanese (writing around 1010) and Machado de Assis Brazilian.
+
+Source: [Wikipedia: World literature](https://en.wikipedia.org/wiki/World_literature) · `lit-i01`
+
+---
+
+## Literary history
+
+### Put them in order of when they were written.
+
+*These five books span almost a thousand years.*
+
+↕️ **Put in order** (Earliest to Latest)
+
+1. The Tale of Genji (around 1010)
+2. The Divine Comedy (around 1320)
+3. Don Quixote (1605–1615)
+4. Pride and Prejudice (1813)
+5. Things Fall Apart (1958)
+
+The Tale of Genji (around 1010), the Divine Comedy (finished around 1320), Don Quixote (1605 and 1615), Pride and Prejudice (1813) and Things Fall Apart (1958).
+
+Source: [Wikipedia: Timeline of literature](https://en.wikipedia.org/wiki/Timeline_of_literature) · `lit-i02`
 
 ---
 

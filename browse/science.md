@@ -1,6 +1,6 @@
 # Science
 
-20 questions. [Back to all subjects](README.md)
+34 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -132,6 +132,30 @@ Source: [Wikipedia: Mass–energy equivalence](https://en.wikipedia.org/wiki/Mas
 
 ---
 
+### About how fast does light travel, in kilometers per second?
+
+*Nothing in the universe travels faster than light in a vacuum.*
+
+🎚️ **Estimate:** 299792 km/s (full credit within about 12%)
+
+Light travels at 299,792 km per second, which is usually rounded to 300,000. That's fast enough to go around Earth about seven and a half times in one second.
+
+Source: [Wikipedia: Speed of light](https://en.wikipedia.org/wiki/Speed_of_light) · `sci-i06`
+
+---
+
+### Complete the sentence.
+
+*Einstein's most famous equation, E = mc², fits in a short sentence.*
+
+✍️ **Fill in the blank:** Energy equals mass times the speed of **light** squared. (decoys: sound, gravity, time)
+
+Because the speed of light squared is such a huge number, a tiny amount of mass holds an enormous amount of energy.
+
+Source: [Wikipedia: Mass–energy equivalence](https://en.wikipedia.org/wiki/Mass–energy_equivalence) · `sci-i10`
+
+---
+
 ## Medicine
 
 ### What does an mRNA vaccine actually give your body?
@@ -203,6 +227,40 @@ India broke away from the supercontinent Gondwana and drifted north until it hit
 🗺️ *The app shows a map here: India is still pushing north into Asia, which keeps lifting the Himalayas.*
 
 Source: [Wikipedia: Himalayas](https://en.wikipedia.org/wiki/Himalayas) · `sci-004`
+
+---
+
+### Label the layers of the atmosphere.
+
+*Earth's atmosphere is divided into layers by how temperature changes with height.*
+
+🧩 **Label the diagram** (top to bottom)
+
+1. **Thermosphere**: about 85 to 600 km up; auroras and the International Space Station
+2. **Mesosphere**: about 50 to 85 km; where most meteors burn up
+3. **Stratosphere**: about 12 to 50 km; contains the ozone layer
+4. **Troposphere**: surface to about 12 km; where weather happens
+
+Weather happens in the troposphere. The stratosphere holds the ozone layer. Meteors burn up in the mesosphere. The International Space Station orbits in the thermosphere, about 400 km up, where auroras also glow.
+
+Source: [Wikipedia: Atmosphere of Earth](https://en.wikipedia.org/wiki/Atmosphere_of_Earth) · `sci-i11`
+
+---
+
+### Label Earth's layers, from the outside in.
+
+*No one has ever drilled through Earth's crust. Scientists mapped the planet's insides by tracking how earthquake waves bend and slow down.*
+
+🧩 **Label the diagram** (outside in)
+
+1. **Crust**: 5 to 70 km thick
+2. **Mantle**: down to about 2,900 km; hot, slowly flowing rock
+3. **Outer core**: about 2,900 to 5,150 km; liquid iron and nickel
+4. **Inner core**: about 5,150 to 6,371 km; solid iron and nickel
+
+The crust is 5 to 70 km thick. The rocky mantle goes down to about 2,900 km. The outer core is liquid iron and nickel, and its swirling creates Earth's magnetic field. The inner core is solid, despite being about as hot as the Sun's surface, because of the immense pressure.
+
+Source: [Wikipedia: Internal structure of Earth](https://en.wikipedia.org/wiki/Internal_structure_of_Earth) · `sci-i12`
 
 ---
 
@@ -289,6 +347,36 @@ Source: [Wikipedia: Light-year](https://en.wikipedia.org/wiki/Light-year) · `sc
 
 ---
 
+### Put these in order of distance from Earth.
+
+*Distances in space grow so fast that astronomers switch units as they go: kilometers, then astronomical units, then light-years.*
+
+↕️ **Put in order** (Nearest to Farthest)
+
+1. The Moon (about 384,000 km)
+2. The Sun (about 150 million km)
+3. Neptune (about 4.5 billion km)
+4. Proxima Centauri (about 4.2 light-years)
+5. Andromeda Galaxy (about 2.5 million light-years)
+
+The Moon is about 384,000 km away, the Sun about 150 million km, Neptune about 4.5 billion km, Proxima Centauri about 4.2 light-years and the Andromeda Galaxy about 2.5 million light-years.
+
+Source: [Wikipedia: Cosmic distance ladder](https://en.wikipedia.org/wiki/Cosmic_distance_ladder) · `sci-i04`
+
+---
+
+### About how far is the Moon from Earth, on average, in kilometers?
+
+*The Moon's distance varies a little because its orbit is an ellipse.*
+
+🎚️ **Estimate:** 384400 km (full credit within 25000)
+
+The average distance is about 384,400 km. All the other planets in the solar system could fit, side by side, in the gap between Earth and the Moon.
+
+Source: [Wikipedia: Lunar distance](https://en.wikipedia.org/wiki/Lunar_distance) · `sci-i07`
+
+---
+
 ## Chemistry
 
 ### Which of these are noble gases?
@@ -305,6 +393,22 @@ _Select all that apply._
 Helium, neon and argon are all noble gases, along with krypton, xenon and radon. Argon makes up almost 1% of the air we breathe. Nitrogen and hydrogen are reactive, and both normally pair up into two-atom molecules.
 
 Source: [Wikipedia: Noble gas](https://en.wikipedia.org/wiki/Noble_gas) · `sci-014`
+
+---
+
+### Sort these elements into the right group.
+
+*The periodic table groups elements by how they behave.*
+
+🗂️ **Sort into groups**
+
+- **Noble gas:** Helium, Neon, Argon
+- **Metal:** Iron, Sodium, Mercury
+- **Other nonmetal:** Oxygen, Carbon, Nitrogen
+
+Helium, neon and argon are noble gases with full outer electron shells. Iron, sodium and mercury are metals (mercury is the only metal that's liquid at room temperature). Oxygen, carbon and nitrogen are reactive nonmetals.
+
+Source: [Wikipedia: Periodic table](https://en.wikipedia.org/wiki/Periodic_table) · `sci-i05`
 
 ---
 
@@ -367,6 +471,129 @@ Source: [Wikipedia: Mile](https://en.wikipedia.org/wiki/Mile) · `sci-019`
 The formula is °F = °C × 1.8 + 32, so 30°C is 86°F. A quick estimate is 'double it and add 30,' which gives 90°F. Handy anchors: 0°C is 32°F, 20°C is 68°F, and body temperature, 37°C, is about 98.6°F.
 
 Source: [Wikipedia: Fahrenheit](https://en.wikipedia.org/wiki/Fahrenheit) · `sci-020`
+
+---
+
+### Match each measurement to its equivalent.
+
+*These are the conversions worth having at your fingertips when you travel or read the news.*
+
+🔗 **Matching**
+
+| Measurement | Equals |
+|---|---|
+| 1 inch | 2.54 centimeters |
+| 1 mile | 1.61 kilometers |
+| 1 kilogram | 2.2 pounds |
+| 1 light-year | 5.9 trillion miles |
+| 0°C | 32°F |
+
+An inch is exactly 2.54 cm. A mile is about 1.61 km. A kilogram is about 2.2 pounds. A light-year is about 5.9 trillion miles. Water freezes at 0°C, which is 32°F.
+
+Source: [Wikipedia: Conversion of units](https://en.wikipedia.org/wiki/Conversion_of_units) · `sci-i02`
+
+---
+
+### How tall is someone who is 6 feet tall, in centimeters?
+
+*In the US, height is usually given in feet and inches. Most of the world uses centimeters.*
+
+🎚️ **Estimate:** 183 cm (full credit within 3)
+
+6 feet is 72 inches, and 72 × 2.54 = 182.88 cm, so about 183 cm. A quick rule: one foot is about 30 cm.
+
+Source: [Wikipedia: Foot (unit)](https://en.wikipedia.org/wiki/Foot_(unit)) · `sci-i08`
+
+---
+
+### About how much is 70 kilograms in pounds?
+
+*Gyms and doctors in most of the world weigh people in kilograms.*
+
+🎚️ **Estimate:** 154 lb (full credit within 4)
+
+70 kg × 2.2 = about 154 pounds. To convert quickly, double the kilograms and add 10%.
+
+Source: [Wikipedia: Kilogram](https://en.wikipedia.org/wiki/Kilogram) · `sci-i09`
+
+---
+
+## Discoveries
+
+### Match each scientist to their discovery.
+
+*Each of these scientists is tied to one landmark finding.*
+
+🔗 **Matching**
+
+| Scientist | Discovery |
+|---|---|
+| Rosalind Franklin | X-ray images of DNA |
+| Ignaz Semmelweis | Handwashing to prevent childbed fever |
+| Alexander Fleming | Penicillin |
+| Werner Heisenberg | The uncertainty principle |
+| Penzias and Wilson | The cosmic microwave background |
+
+Franklin's X-ray work revealed DNA's double helix (1952–53). Semmelweis introduced handwashing in Vienna in 1847. Fleming discovered penicillin in 1928. Heisenberg stated the uncertainty principle in 1927. Penzias and Wilson detected the cosmic microwave background in 1965.
+
+Source: [Wikipedia: Timeline of scientific discoveries](https://en.wikipedia.org/wiki/Timeline_of_scientific_discoveries) · `sci-i01`
+
+---
+
+## Scale
+
+### Put these in order of size.
+
+*Biology spans a huge range of sizes, from single atoms to things you can see with your eyes.*
+
+↕️ **Put in order** (Smallest to Largest)
+
+1. An atom (about 0.1 nm)
+2. A virus (about 100 nm)
+3. A bacterium (about 1–2 µm)
+4. A red blood cell (about 7–8 µm)
+5. Width of a human hair (about 70 µm)
+
+An atom is about 0.1 nanometers across, a typical virus about 100 nanometers, a bacterium about 1 to 2 micrometers, a red blood cell about 7 to 8 micrometers and a human hair about 70 micrometers wide.
+
+Source: [Wikipedia: Orders of magnitude (length)](https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)) · `sci-i03`
+
+---
+
+## Oceans
+
+### Label the ocean's zones, from the surface down.
+
+*Oceanographers divide the open ocean into zones by depth and how much sunlight reaches them.*
+
+🧩 **Label the diagram** (top to bottom)
+
+1. **Sunlight zone**: 0 to 200 m (epipelagic)
+2. **Twilight zone**: 200 to 1,000 m (mesopelagic)
+3. **Midnight zone**: 1,000 to 4,000 m (bathypelagic)
+4. **Abyssal zone**: 4,000 to 6,000 m
+5. **Hadal zone**: below 6,000 m, in ocean trenches
+
+Almost all photosynthesis happens in the sunlight zone. Many animals in the twilight zone swim up to the surface to feed at night, the largest daily migration on Earth. Below that is total darkness, ending in the trenches of the hadal zone, nearly 11 km deep at the Mariana Trench.
+
+Source: [Wikipedia: Pelagic zone](https://en.wikipedia.org/wiki/Pelagic_zone) · `sci-i13`
+
+---
+
+## Review
+
+### Solve the science crossword.
+
+*A mini crossword of science terms from Brainfood questions.*
+
+🔤 **Mini crossword**
+
+**Across:** Smallest unit of an element = ATOM; A particle of light = PHOTON; Unit of heredity, edited by CRISPR = GENE  
+**Down:** Noble gas that makes up almost 1% of air = ARGON; Disorder, which never decreases in an isolated system = ENTROPY; Noble gas used in glowing signs = NEON
+
+Answers: neon, argon, entropy, photon, atom and gene.
+
+Source: [Wikipedia: Glossary of physics](https://en.wikipedia.org/wiki/Glossary_of_physics) · `sci-i14`
 
 ---
 

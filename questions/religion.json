@@ -306,6 +306,70 @@
       "explanation": "The Islamic calendar has 12 lunar months adding up to about 354 days, so Ramadan moves roughly 11 days earlier every year and cycles through the seasons about every 33 years. Each month traditionally begins with the sighting of the new crescent moon.",
       "source": {"label": "Wikipedia: Islamic calendar", "url": "https://en.wikipedia.org/wiki/Islamic_calendar"},
       "learnMore": {"wiki": "Ramadan", "visuals": [{"kind": "bars", "title": "Days in a year", "items": [{"label": "Solar year", "value": 365.24, "display": "365 days"}, {"label": "Islamic lunar year", "value": 354.37, "display": "354 days", "key": true}], "max": 366, "caption": "The 11-day gap is why Ramadan starts about 11 days earlier each year."}]}
+    },
+    {
+      "id": "rel-i01", "subject": "religion", "topic": "Founders", "type": "match", "added": "2026-11-29",
+      "intro": "Several of the world's religions and philosophies trace back to a single founding teacher.",
+      "prompt": "Match each teacher to the tradition they founded.",
+      "pairs": [["Guru Nanak", "Sikhism"], ["Zarathustra", "Zoroastrianism"], ["Laozi", "Taoism"], ["Siddhartha Gautama", "Buddhism"], ["Mahavira", "Jainism"]],
+      "leftLabel": "Teacher",
+      "rightLabel": "Tradition",
+      "explanation": "Guru Nanak (1469–1539) founded Sikhism in Punjab. Zarathustra founded Zoroastrianism in ancient Iran. Laozi is the traditional author of the Tao Te Ching. Siddhartha Gautama became the Buddha. Mahavira, a contemporary of the Buddha, is the central figure of Jainism.",
+      "source": {"label": "Wikipedia: Founder of a religion", "url": "https://en.wikipedia.org/wiki/Founder_of_a_religion"}
+    },
+    {
+      "id": "rel-i02", "subject": "religion", "topic": "History", "type": "order", "added": "2026-11-29",
+      "intro": "Five moments that shaped Christianity, and one that founded a new religion.",
+      "prompt": "Put these in chronological order.",
+      "items": [{"text": "Council of Nicaea", "detail": "325"}, {"text": "The Great Schism", "detail": "1054"}, {"text": "Guru Nanak begins teaching", "detail": "around 1500"}, {"text": "Luther's Ninety-five Theses", "detail": "1517"}, {"text": "Second Vatican Council", "detail": "1962–1965"}],
+      "orderLabel": {"first": "Earliest", "last": "Latest"},
+      "explanation": "The Council of Nicaea (325), the Great Schism (1054), Guru Nanak beginning to teach and founding Sikhism (around 1500), Luther's Ninety-five Theses (1517) and the Second Vatican Council (1962–65).",
+      "source": {"label": "Wikipedia: Timeline of Christianity", "url": "https://en.wikipedia.org/wiki/Timeline_of_Christianity"}
+    },
+    {
+      "id": "rel-i03", "subject": "religion", "topic": "Islam", "type": "sort", "added": "2026-11-29",
+      "intro": "Most Muslim-majority countries are mostly Sunni, but a few have Shia majorities.",
+      "prompt": "Sort these countries by which branch of Islam most of their Muslims follow.",
+      "groups": ["Mostly Sunni", "Mostly Shia"],
+      "items": [{"text": "Iran", "group": 1}, {"text": "Iraq", "group": 1}, {"text": "Bahrain", "group": 1}, {"text": "Azerbaijan", "group": 1}, {"text": "Saudi Arabia", "group": 0}, {"text": "Egypt", "group": 0}, {"text": "Indonesia", "group": 0}, {"text": "Türkiye", "group": 0}],
+      "explanation": "Iran, Iraq, Bahrain and Azerbaijan have Shia majorities. Saudi Arabia, Egypt, Indonesia (the country with the most Muslims) and Türkiye are mostly Sunni.",
+      "source": {"label": "Wikipedia: Shia Islam", "url": "https://en.wikipedia.org/wiki/Shia_Islam"},
+      "learnMore": {"wiki": "Shia Islam"}
+    },
+    {
+      "id": "rel-i04", "subject": "religion", "topic": "Islam", "type": "estimate", "added": "2026-11-29",
+      "intro": "Islam is the world's second-largest religion, after Christianity.",
+      "prompt": "About how many Muslims are there in the world, in billions?",
+      "min": 0.2,
+      "max": 4,
+      "step": 0.1,
+      "decimals": 1,
+      "answer": 2.0,
+      "tolerance": 0.2,
+      "unit": "billion",
+      "explanation": "Pew Research estimated about 2 billion Muslims in 2020, roughly a quarter of humanity. Christians numbered about 2.3 billion.",
+      "source": {"label": "Wikipedia: Islam by country", "url": "https://en.wikipedia.org/wiki/Islam_by_country"},
+      "learnMore": {"wiki": "Islam by country"}
+    },
+    {
+      "id": "rel-i05", "subject": "religion", "topic": "Taoism", "type": "blank", "added": "2026-11-29",
+      "intro": "This saying from chapter 64 of the Tao Te Ching is one of the most quoted in the world.",
+      "prompt": "Complete the saying.",
+      "text": "The journey of a thousand miles begins with a single ___.",
+      "blanks": ["step"],
+      "extra": ["word", "breath", "thought"],
+      "explanation": "A more literal translation is 'a journey of a thousand li starts beneath one's feet.'",
+      "source": {"label": "Wikipedia: Tao Te Ching", "url": "https://en.wikipedia.org/wiki/Tao_Te_Ching"},
+      "learnMore": {"wiki": "Tao Te Ching"}
+    },
+    {
+      "id": "rel-i06", "subject": "religion", "topic": "Eastern thought", "type": "crossword", "added": "2026-11-29",
+      "intro": "A mini crossword of ideas from Buddhism, Taoism and Shinto.",
+      "prompt": "Solve the Eastern thought crossword.",
+      "size": [7, 7],
+      "entries": [{"r": 3, "c": 0, "dir": "across", "answer": "KARMA", "clue": "Cause and effect behind rebirth"}, {"r": 3, "c": 0, "dir": "down", "answer": "KOAN", "clue": "Zen riddle with no logical answer"}, {"r": 6, "c": 0, "dir": "across", "answer": "NIRVANA", "clue": "Literally 'blowing out'"}, {"r": 4, "c": 5, "dir": "down", "answer": "YIN", "clue": "Yang's partner"}, {"r": 1, "c": 3, "dir": "down", "answer": "KAMI", "clue": "Shinto spirits"}, {"r": 1, "c": 1, "dir": "across", "answer": "DUKKHA", "clue": "Suffering, in the first Noble Truth"}, {"r": 0, "c": 6, "dir": "down", "answer": "TAO", "clue": "The Way, in Chinese thought"}],
+      "explanation": "Answers: koan, nirvana, karma, Tao, dukkha, kami and yin.",
+      "source": {"label": "Wikipedia: Eastern philosophy", "url": "https://en.wikipedia.org/wiki/Eastern_philosophy"}
     }
   ]
 }

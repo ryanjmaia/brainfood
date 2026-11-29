@@ -12,7 +12,7 @@ A daily encyclopedic quiz for your phone: history, science, vocabulary, idioms, 
 - **Too easy.** Retires a question for good. You can restore it from Progress.
 - **Keep going and Deep dive.** Extra sessions for the train or before bed. New questions from these only join your reviews if you miss them (or tap "Add to reviews"), so a long session doesn't bury you in reviews the next week.
 - **Weekly review.** Questions from the past seven days, misses first, with your score tracked week to week.
-- **Question types.** Four-option single answer, four-option select all that apply (the number of correct answers is hidden), and tap-the-map.
+- **Question types.** Four-option single answer, four-option select all that apply (the number of correct answers is hidden), tap-the-map, and nine interactive types: matching, put in order, sort into groups, label the map, tap every country, estimate with a slider, fill in the blank, label the diagram and mini crosswords. Interactive questions are mixed in at about one every five or six questions, with at most one crossword per session. They give partial credit; 80% or better counts as correct for reviews.
 - **Answers.** Every question starts with a statement of fact and ends with an explanation, a source link and Learn More (the Wikipedia article, saved for offline reading). Vocabulary and idioms show the definition, connotation and an example sentence. Hard science questions have an ELI5. Many answers and Learn More pages include a map, timeline, step diagram or chart, all drawn in code so they load instantly and work offline.
 - **Offline.** After the first visit, the app, the questions and the maps work without a connection.
 
@@ -52,6 +52,16 @@ Question format:
 - `type: "map"` takes `map: { bounds: [[west, south], [east, north]], target: { kind: "country", name } }` or a point target `{ kind: "point", lat, lon, radiusKm, label }`.
 - Vocabulary and idioms use a `vocab` object (`word`, `definition`, `connotation`, `example`, `etymology`) instead of `explanation`.
 - Current-events questions need an `expires` date.
+- Interactive types (see `interactive.js` and existing examples in each subject file):
+  - `match`: `pairs` [[left, right], ...], optional `leftLabel`/`rightLabel`
+  - `order`: `items` [{text, detail}] in the correct order, `orderLabel` {first, last}
+  - `sort`: `groups` [names], `items` [{text, group}]
+  - `labelmap`: `map` {bounds, aspect, merge}, `targets` [{name, label}]
+  - `multimap`: `map` {...}, `answer` [country names]
+  - `estimate`: `min`, `max`, `step`, `answer`, `tolerance` (full credit), optional `scale: "log"`, `unit`, `format: "year"`
+  - `blank`: `text` with `___` for each blank, `blanks` [answers], `extra` [decoys]
+  - `diagram`: `diagram` {shape: "stack" or "rings", regions [{label, detail}], topLabel, bottomLabel}
+  - `crossword`: `size` [rows, cols], `entries` [{r, c, dir, answer, clue}]
 
 Found a mistake? Every answer screen has a "Something wrong with this question?" link that opens an issue here.
 

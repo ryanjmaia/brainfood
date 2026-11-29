@@ -192,6 +192,75 @@
       "explanation": "Under first-past-the-post, the candidate with the most votes in each constituency wins, even without a majority, so seat shares can be far from vote shares. Germany and New Zealand use mixed-member proportional systems, and Ireland uses the single transferable vote.",
       "source": {"label": "Wikipedia: First-past-the-post voting", "url": "https://en.wikipedia.org/wiki/First-past-the-post_voting"},
       "learnMore": {"wiki": "First-past-the-post voting"}
+    },
+    {
+      "id": "pol-i01", "subject": "politics", "topic": "International organizations", "type": "match", "added": "2026-11-29",
+      "intro": "Many international organizations are based in Europe, even when most of their members aren't.",
+      "prompt": "Match each organization to the city where it's headquartered.",
+      "pairs": [["OPEC", "Vienna"], ["African Union", "Addis Ababa"], ["NATO", "Brussels"], ["World Trade Organization", "Geneva"], ["International Criminal Court", "The Hague"]],
+      "leftLabel": "Organization",
+      "rightLabel": "Headquarters",
+      "explanation": "OPEC moved to Vienna from Geneva in 1965. The African Union is in Addis Ababa, NATO in Brussels, the WTO in Geneva and the International Criminal Court in The Hague.",
+      "source": {"label": "Wikipedia: List of international organization headquarters", "url": "https://en.wikipedia.org/wiki/List_of_international_organization_headquarters"}
+    },
+    {
+      "id": "pol-i02", "subject": "politics", "topic": "International organizations", "type": "order", "added": "2026-11-29",
+      "intro": "Today's international order was built in layers over the 20th century.",
+      "prompt": "Put these in order of when they were founded.",
+      "items": [{"text": "League of Nations", "detail": "1920"}, {"text": "United Nations", "detail": "1945"}, {"text": "NATO", "detail": "1949"}, {"text": "OPEC", "detail": "1960"}, {"text": "European Union", "detail": "1993"}],
+      "orderLabel": {"first": "Earliest", "last": "Latest"},
+      "explanation": "The League of Nations (1920), the United Nations (1945), NATO (1949), OPEC (1960) and the European Union, created by the Maastricht Treaty (1993).",
+      "source": {"label": "Wikipedia: International organization", "url": "https://en.wikipedia.org/wiki/International_organization"}
+    },
+    {
+      "id": "pol-i03", "subject": "politics", "topic": "How government works", "type": "order", "added": "2026-11-29",
+      "intro": "In the US, a bill can start in either the House or the Senate, but it follows the same basic path.",
+      "prompt": "Put the steps of a bill becoming law in order.",
+      "items": [{"text": "A member introduces the bill"}, {"text": "A committee reviews and amends it"}, {"text": "The full chamber votes on it"}, {"text": "The other chamber passes the same text"}, {"text": "The president signs it"}],
+      "orderLabel": {"first": "First", "last": "Last"},
+      "explanation": "A bill is introduced, goes to committee for hearings and changes, passes a floor vote, passes the other chamber in identical form, and is signed by the president. If the president vetoes it, Congress can override with a two-thirds vote in both chambers.",
+      "source": {"label": "Wikipedia: Act of Congress", "url": "https://en.wikipedia.org/wiki/Act_of_Congress"},
+      "learnMore": {"wiki": "Act of Congress"}
+    },
+    {
+      "id": "pol-i04", "subject": "politics", "topic": "European Union", "type": "sort", "added": "2026-11-29",
+      "intro": "EU membership and the Schengen passport-free zone overlap, but not perfectly.",
+      "prompt": "Sort these countries into the right group.",
+      "groups": ["EU and Schengen", "Schengen only", "EU only"],
+      "items": [{"text": "France", "group": 0}, {"text": "Germany", "group": 0}, {"text": "Spain", "group": 0}, {"text": "Norway", "group": 1}, {"text": "Switzerland", "group": 1}, {"text": "Iceland", "group": 1}, {"text": "Ireland", "group": 2}, {"text": "Cyprus", "group": 2}],
+      "explanation": "France, Germany and Spain are in both. Norway, Switzerland and Iceland are in Schengen without being EU members. Ireland and Cyprus are EU members outside Schengen: Ireland because of its travel area with the UK, and Cyprus because of the island's division.",
+      "source": {"label": "Wikipedia: Schengen Area", "url": "https://en.wikipedia.org/wiki/Schengen_Area"},
+      "learnMore": {"wiki": "Schengen Area"}
+    },
+    {
+      "id": "pol-i05", "subject": "politics", "topic": "Global governance", "type": "sort", "added": "2026-11-29",
+      "intro": "The G7 and BRICS are often described as rival clubs of big economies.",
+      "prompt": "Sort these countries into the group they belong to.",
+      "groups": ["G7", "BRICS"],
+      "items": [{"text": "Japan", "group": 0}, {"text": "Canada", "group": 0}, {"text": "Italy", "group": 0}, {"text": "Germany", "group": 0}, {"text": "Brazil", "group": 1}, {"text": "India", "group": 1}, {"text": "China", "group": 1}, {"text": "South Africa", "group": 1}],
+      "explanation": "Japan, Canada, Italy and Germany are G7 members, along with the US, UK and France. Brazil, India, China and South Africa are BRICS members, along with Russia and several newer members.",
+      "source": {"label": "Wikipedia: BRICS", "url": "https://en.wikipedia.org/wiki/BRICS"},
+      "learnMore": {"wiki": "BRICS"}
+    },
+    {
+      "id": "pol-i06", "subject": "politics", "topic": "Middle East", "type": "labelmap", "added": "2026-11-29",
+      "intro": "These five countries sit at the heart of the Middle East.",
+      "prompt": "Label these countries.",
+      "map": {"bounds": [[33, 23], [60, 40]]},
+      "targets": [{"name": "Iraq"}, {"name": "Syria"}, {"name": "Jordan"}, {"name": "Iran"}, {"name": "Saudi Arabia"}],
+      "explanation": "Iraq and Syria share the Euphrates River. Jordan has only a tiny coastline, at Aqaba on the Red Sea. Iran, the largest of the five by population, is Persian-speaking, while the other four are Arabic-speaking.",
+      "source": {"label": "Wikipedia: Middle East", "url": "https://en.wikipedia.org/wiki/Middle_East"},
+      "learnMore": {"wiki": "Middle East"}
+    },
+    {
+      "id": "pol-i07", "subject": "politics", "topic": "Regional blocs", "type": "multimap", "added": "2026-11-29",
+      "intro": "Mercosur has grown beyond its four founding members.",
+      "prompt": "Tap every current full member of Mercosur.",
+      "map": {"bounds": [[-82, -56], [-34, 13]], "aspect": 1.25},
+      "answer": ["Argentina", "Brazil", "Paraguay", "Uruguay", "Bolivia"],
+      "explanation": "The full members are Argentina, Brazil, Paraguay, Uruguay and Bolivia, which joined in 2024. Venezuela joined in 2012 but has been suspended since 2016. Chile, Colombia, Peru and others are associate states.",
+      "source": {"label": "Wikipedia: Mercosur", "url": "https://en.wikipedia.org/wiki/Mercosur"},
+      "learnMore": {"wiki": "Mercosur"}
     }
   ]
 }

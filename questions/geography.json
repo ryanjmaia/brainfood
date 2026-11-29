@@ -154,6 +154,184 @@
       "explanation": "Australia, at about 7.7 million square kilometers, is the sixth-largest country in the world. The equator crosses Brazil near the mouth of the Amazon, and Indonesia also straddles it.",
       "source": {"label": "Wikipedia: Australia", "url": "https://en.wikipedia.org/wiki/Australia"},
       "learnMore": {"wiki": "Geography of Australia"}
+    },
+    {
+      "id": "geo-i01", "subject": "geography", "topic": "Capitals", "type": "match", "added": "2026-11-29",
+      "intro": "In several countries, the capital isn't the biggest or best-known city.",
+      "prompt": "Match each country to its capital.",
+      "pairs": [["Australia", "Canberra"], ["Canada", "Ottawa"], ["Türkiye", "Ankara"], ["Brazil", "Brasília"], ["Nigeria", "Abuja"]],
+      "leftLabel": "Country",
+      "rightLabel": "Capital",
+      "explanation": "The biggest cities are Sydney, Toronto, Istanbul, São Paulo and Lagos. Several of these capitals were chosen or built as compromises between rival cities or regions: Canberra sits between Sydney and Melbourne, and Ottawa between English- and French-speaking Canada.",
+      "source": {"label": "Wikipedia: List of national capitals", "url": "https://en.wikipedia.org/wiki/List_of_national_capitals"},
+      "learnMore": {"wiki": "List of national capitals"}
+    },
+    {
+      "id": "geo-i02", "subject": "geography", "topic": "Languages", "type": "sort", "added": "2026-11-29",
+      "intro": "Most European languages belong to the Indo-European family, which splits into branches.",
+      "prompt": "Sort these languages into their branch.",
+      "groups": ["Romance", "Germanic", "Slavic"],
+      "items": [{"text": "Portuguese", "group": 0}, {"text": "Romanian", "group": 0}, {"text": "Catalan", "group": 0}, {"text": "Dutch", "group": 1}, {"text": "Swedish", "group": 1}, {"text": "English", "group": 1}, {"text": "Polish", "group": 2}, {"text": "Czech", "group": 2}, {"text": "Bulgarian", "group": 2}],
+      "explanation": "Portuguese, Romanian and Catalan come from Latin. Dutch, Swedish and English are Germanic. Polish, Czech and Bulgarian are Slavic. Romanian is the odd one out geographically: a Romance language surrounded by Slavic and Hungarian speakers.",
+      "source": {"label": "Wikipedia: Indo-European languages", "url": "https://en.wikipedia.org/wiki/Indo-European_languages"},
+      "learnMore": {"wiki": "Indo-European languages"}
+    },
+    {
+      "id": "geo-i03", "subject": "geography", "topic": "Countries", "type": "sort", "added": "2026-11-29",
+      "intro": "About 44 countries have no coastline on the open sea.",
+      "prompt": "Sort these countries.",
+      "groups": ["Landlocked", "Has a sea coast"],
+      "items": [{"text": "Bolivia", "group": 0}, {"text": "Ethiopia", "group": 0}, {"text": "Kazakhstan", "group": 0}, {"text": "Laos", "group": 0}, {"text": "Eritrea", "group": 1}, {"text": "Chile", "group": 1}, {"text": "Vietnam", "group": 1}, {"text": "Croatia", "group": 1}],
+      "explanation": "Bolivia lost its coast to Chile in the War of the Pacific (1879–84), and Ethiopia became landlocked when Eritrea became independent in 1993. Kazakhstan borders the Caspian, but that's a lake, so it still counts as landlocked. Laos is Southeast Asia's only landlocked country.",
+      "source": {"label": "Wikipedia: Landlocked country", "url": "https://en.wikipedia.org/wiki/Landlocked_country"},
+      "learnMore": {"wiki": "Landlocked country"}
+    },
+    {
+      "id": "geo-i04", "subject": "geography", "topic": "Central Asia", "type": "labelmap", "added": "2026-11-29",
+      "intro": "All five of Central Asia's 'stans' became independent when the Soviet Union broke up in 1991.",
+      "prompt": "Label the five Central Asian countries.",
+      "map": {"bounds": [[46, 35], [88, 55]]},
+      "targets": [{"name": "Kazakhstan"}, {"name": "Uzbekistan"}, {"name": "Turkmenistan"}, {"name": "Kyrgyzstan"}, {"name": "Tajikistan"}],
+      "explanation": "Kazakhstan is by far the largest, the ninth-largest country in the world. Uzbekistan is the most populous. Kyrgyzstan and Tajikistan are the most mountainous, and Turkmenistan is mostly desert.",
+      "source": {"label": "Wikipedia: Central Asia", "url": "https://en.wikipedia.org/wiki/Central_Asia"},
+      "learnMore": {"wiki": "Central Asia"}
+    },
+    {
+      "id": "geo-i05", "subject": "geography", "topic": "Horn of Africa", "type": "labelmap", "added": "2026-11-29",
+      "intro": "The Horn of Africa juts into the Arabian Sea, across from Yemen and the Arabian Peninsula.",
+      "prompt": "Label these countries.",
+      "map": {"bounds": [[31, -5], [52, 19]], "aspect": 1.0, "merge": {"Somaliland": "Somalia"}},
+      "targets": [{"name": "Ethiopia"}, {"name": "Somalia"}, {"name": "Eritrea"}, {"name": "Djibouti"}, {"name": "Kenya"}],
+      "explanation": "Ethiopia is the region's giant, with more than 120 million people. Somalia has Africa's longest mainland coastline. Eritrea and Djibouti face the Red Sea and the Bab-el-Mandeb strait.",
+      "source": {"label": "Wikipedia: Horn of Africa", "url": "https://en.wikipedia.org/wiki/Horn_of_Africa"},
+      "learnMore": {"wiki": "Horn of Africa"}
+    },
+    {
+      "id": "geo-i06", "subject": "geography", "topic": "Caucasus", "type": "labelmap", "added": "2026-11-29",
+      "intro": "The Caucasus mountains run between the Black Sea and the Caspian Sea, and they're often treated as the border between Europe and Asia.",
+      "prompt": "Label these countries.",
+      "map": {"bounds": [[34, 36], [52, 46]]},
+      "targets": [{"name": "Georgia"}, {"name": "Armenia"}, {"name": "Azerbaijan"}, {"name": "Turkey", "label": "Türkiye"}],
+      "explanation": "Georgia sits on the Black Sea, Azerbaijan on the Caspian, and Armenia is landlocked between them and Türkiye. Armenia and Azerbaijan fought over Nagorno-Karabakh for decades, until Azerbaijan retook it in 2023.",
+      "source": {"label": "Wikipedia: Caucasus", "url": "https://en.wikipedia.org/wiki/Caucasus"},
+      "learnMore": {"wiki": "Caucasus"}
+    },
+    {
+      "id": "geo-i07", "subject": "geography", "topic": "Southeast Asia", "type": "labelmap", "added": "2026-11-29",
+      "intro": "Mainland Southeast Asia is sometimes called Indochina, a name from the French colonial era.",
+      "prompt": "Label these countries.",
+      "map": {"bounds": [[90, 7], [112, 28]], "aspect": 1.0},
+      "targets": [{"name": "Myanmar"}, {"name": "Thailand"}, {"name": "Laos"}, {"name": "Cambodia"}, {"name": "Vietnam"}],
+      "explanation": "Vietnam, Laos and Cambodia made up French Indochina. Thailand was never colonized, partly because Britain and France found it useful as a buffer between their empires. Myanmar, formerly Burma, was part of British India.",
+      "source": {"label": "Wikipedia: Mainland Southeast Asia", "url": "https://en.wikipedia.org/wiki/Mainland_Southeast_Asia"},
+      "learnMore": {"wiki": "Mainland Southeast Asia"}
+    },
+    {
+      "id": "geo-i08", "subject": "geography", "topic": "South America", "type": "labelmap", "added": "2026-11-29",
+      "intro": "The southern part of South America is often called the Southern Cone.",
+      "prompt": "Label these countries.",
+      "map": {"bounds": [[-80, -56], [-48, -9]], "aspect": 1.3},
+      "targets": [{"name": "Argentina"}, {"name": "Chile"}, {"name": "Uruguay"}, {"name": "Paraguay"}, {"name": "Bolivia"}],
+      "explanation": "Chile stretches more than 4,000 km along the Pacific but is on average only about 180 km wide. Bolivia and Paraguay are South America's two landlocked countries, and Uruguay is the smallest Spanish-speaking country on the continent.",
+      "source": {"label": "Wikipedia: Southern Cone", "url": "https://en.wikipedia.org/wiki/Southern_Cone"},
+      "learnMore": {"wiki": "Southern Cone"}
+    },
+    {
+      "id": "geo-i09", "subject": "geography", "topic": "Balkans", "type": "labelmap", "added": "2026-11-29",
+      "intro": "Yugoslavia broke apart in a series of wars between 1991 and 2001, leaving several new countries in the western Balkans.",
+      "prompt": "Label these countries.",
+      "map": {"bounds": [[13, 39], [24, 47]]},
+      "targets": [{"name": "Croatia"}, {"name": "Bosnia and Herz.", "label": "Bosnia and Herzegovina"}, {"name": "Serbia"}, {"name": "Albania"}, {"name": "Macedonia", "label": "North Macedonia"}],
+      "explanation": "Croatia, Bosnia and Herzegovina, Serbia and North Macedonia were all part of Yugoslavia, along with Slovenia, Montenegro and Kosovo. Albania was never part of it.",
+      "source": {"label": "Wikipedia: Balkans", "url": "https://en.wikipedia.org/wiki/Balkans"},
+      "learnMore": {"wiki": "Balkans"}
+    },
+    {
+      "id": "geo-i10", "subject": "geography", "topic": "Rivers", "type": "multimap", "added": "2026-11-29",
+      "intro": "The Mekong rises on the Tibetan Plateau and reaches the sea through a huge delta.",
+      "prompt": "Tap every country the Mekong flows through or along.",
+      "map": {"bounds": [[92, 8], [112, 34]], "aspect": 1.25, "lines": [{"coords": [[94.7, 33.4], [96.5, 32.2], [97.2, 31.1], [98.6, 29.2], [99.0, 27.6], [99.3, 26.2], [99.9, 24.7], [100.4, 23.3], [100.8, 22.0], [100.1, 20.35], [101.0, 20.0], [102.1, 19.9], [101.6, 19.2], [101.4, 18.4], [101.65, 17.9], [102.6, 17.97], [103.65, 18.38], [104.78, 17.4], [104.72, 16.54], [105.8, 15.12], [105.93, 13.95], [105.97, 13.53], [106.02, 12.49], [104.92, 11.56], [105.4, 10.6], [105.78, 10.03], [106.5, 9.6]]}]},
+      "answer": ["China", "Myanmar", "Laos", "Thailand", "Cambodia", "Vietnam"],
+      "explanation": "The Mekong passes through or along China, Myanmar, Laos, Thailand, Cambodia and Vietnam. Much of the Laos-Thailand border follows the river.",
+      "source": {"label": "Wikipedia: Mekong", "url": "https://en.wikipedia.org/wiki/Mekong"},
+      "learnMore": {"wiki": "Mekong"}
+    },
+    {
+      "id": "geo-i11", "subject": "geography", "topic": "Rivers", "type": "multimap", "added": "2026-11-29",
+      "intro": "The Danube flows about 2,850 km from Germany's Black Forest to the Black Sea, through or along more countries than any other river.",
+      "prompt": "Tap every country the Danube flows through or along.",
+      "map": {"bounds": [[6, 40], [32, 52]]},
+      "answer": ["Germany", "Austria", "Slovakia", "Hungary", "Croatia", "Serbia", "Romania", "Bulgaria", "Moldova", "Ukraine"],
+      "explanation": "The Danube passes through or along ten countries: Germany, Austria, Slovakia, Hungary, Croatia, Serbia, Romania, Bulgaria, Moldova and Ukraine. It flows through four capitals: Vienna, Bratislava, Budapest and Belgrade.",
+      "source": {"label": "Wikipedia: Danube", "url": "https://en.wikipedia.org/wiki/Danube"},
+      "learnMore": {"wiki": "Danube"}
+    },
+    {
+      "id": "geo-i12", "subject": "geography", "topic": "Seas", "type": "multimap", "added": "2026-11-29",
+      "intro": "The Caspian is the world's largest inland body of water. Whether it counts legally as a sea or a lake was argued over for decades.",
+      "prompt": "Tap every country that borders the Caspian Sea.",
+      "map": {"bounds": [[40, 33], [62, 50]]},
+      "answer": ["Russia", "Kazakhstan", "Turkmenistan", "Iran", "Azerbaijan"],
+      "explanation": "Five countries border it: Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan. In 2018 they signed a convention giving it a special legal status, neither fully a sea nor a lake.",
+      "source": {"label": "Wikipedia: Caspian Sea", "url": "https://en.wikipedia.org/wiki/Caspian_Sea"},
+      "learnMore": {"wiki": "Caspian Sea"}
+    },
+    {
+      "id": "geo-i13", "subject": "geography", "topic": "South America", "type": "multimap", "added": "2026-11-29",
+      "intro": "Brazil covers nearly half of South America and borders almost every other country on the continent.",
+      "prompt": "Tap every country that borders Brazil.",
+      "map": {"bounds": [[-82, -36], [-32, 13]], "aspect": 1.0},
+      "answer": ["Uruguay", "Argentina", "Paraguay", "Bolivia", "Peru", "Colombia", "Venezuela", "Guyana", "Suriname", "France"],
+      "explanation": "Brazil borders ten countries: Uruguay, Argentina, Paraguay, Bolivia, Peru, Colombia, Venezuela, Guyana, Suriname and France, through French Guiana, which is part of France. Only Chile and Ecuador don't border it.",
+      "source": {"label": "Wikipedia: Borders of Brazil", "url": "https://en.wikipedia.org/wiki/Borders_of_Brazil"},
+      "learnMore": {"wiki": "Brazil"}
+    },
+    {
+      "id": "geo-i14", "subject": "geography", "topic": "Central Asia", "type": "multimap", "added": "2026-11-29",
+      "intro": "Afghanistan sits at a crossroads between Central Asia, South Asia and the Middle East.",
+      "prompt": "Tap every country that borders Afghanistan.",
+      "map": {"bounds": [[55, 26], [80, 41]]},
+      "answer": ["Iran", "Turkmenistan", "Uzbekistan", "Tajikistan", "Pakistan", "China"],
+      "explanation": "Afghanistan borders six countries: Iran, Turkmenistan, Uzbekistan, Tajikistan, Pakistan and China, which it touches only at the end of the narrow Wakhan Corridor.",
+      "source": {"label": "Wikipedia: Afghanistan", "url": "https://en.wikipedia.org/wiki/Afghanistan"},
+      "learnMore": {"wiki": "Afghanistan"}
+    },
+    {
+      "id": "geo-i15", "subject": "geography", "topic": "Mountains", "type": "estimate", "added": "2026-11-29",
+      "intro": "Mount Everest sits on the border between Nepal and China.",
+      "prompt": "How tall is Mount Everest, in meters?",
+      "min": 5000,
+      "max": 12000,
+      "step": 10,
+      "answer": 8849,
+      "tolerance": 150,
+      "unit": "m",
+      "explanation": "The official height, agreed by Nepal and China in 2020, is 8,848.86 meters. That's about 29,032 feet, roughly the cruising altitude of a passenger jet.",
+      "source": {"label": "Wikipedia: Mount Everest", "url": "https://en.wikipedia.org/wiki/Mount_Everest"}
+    },
+    {
+      "id": "geo-i16", "subject": "geography", "topic": "Population", "type": "estimate", "added": "2026-11-29",
+      "intro": "The world's population passed 8 billion in November 2022, according to the UN.",
+      "prompt": "About how many people live on Earth today, in billions?",
+      "min": 1,
+      "max": 15,
+      "step": 0.1,
+      "decimals": 1,
+      "answer": 8.2,
+      "tolerance": 0.3,
+      "unit": "billion",
+      "explanation": "The UN estimated about 8.2 billion people in 2025. India passed China as the most populous country in 2023, and each has about 1.4 billion people.",
+      "source": {"label": "Wikipedia: World population", "url": "https://en.wikipedia.org/wiki/World_population"},
+      "learnMore": {"wiki": "World population"}
+    },
+    {
+      "id": "geo-i17", "subject": "geography", "topic": "Capitals", "type": "crossword", "added": "2026-11-29",
+      "intro": "A mini crossword of world capitals.",
+      "prompt": "Solve the capitals crossword.",
+      "size": [8, 8],
+      "entries": [{"r": 4, "c": 0, "dir": "across", "answer": "OSLO", "clue": "Capital of Norway"}, {"r": 1, "c": 0, "dir": "down", "answer": "HANOI", "clue": "Capital of Vietnam"}, {"r": 4, "c": 2, "dir": "down", "answer": "LIMA", "clue": "Capital of Peru"}, {"r": 0, "c": 3, "dir": "down", "answer": "CAIRO", "clue": "Capital of Egypt"}, {"r": 7, "c": 2, "dir": "across", "answer": "ATHENS", "clue": "Capital of Greece"}, {"r": 1, "c": 3, "dir": "across", "answer": "ABUJA", "clue": "Capital of Nigeria"}, {"r": 0, "c": 7, "dir": "down", "answer": "BAKU", "clue": "Capital of Azerbaijan"}, {"r": 0, "c": 5, "dir": "down", "answer": "QUITO", "clue": "Capital of Ecuador"}],
+      "explanation": "Answers: Cairo (Egypt), Lima (Peru), Oslo (Norway), Hanoi (Vietnam), Abuja (Nigeria), Quito (Ecuador), Athens (Greece) and Baku (Azerbaijan).",
+      "source": {"label": "Wikipedia: List of national capitals", "url": "https://en.wikipedia.org/wiki/List_of_national_capitals"}
     }
   ]
 }

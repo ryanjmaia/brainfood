@@ -259,6 +259,156 @@
       "explanation": "The formula is °F = °C × 1.8 + 32, so 30°C is 86°F. A quick estimate is 'double it and add 30,' which gives 90°F. Handy anchors: 0°C is 32°F, 20°C is 68°F, and body temperature, 37°C, is about 98.6°F.",
       "source": {"label": "Wikipedia: Fahrenheit", "url": "https://en.wikipedia.org/wiki/Fahrenheit"},
       "learnMore": {"wiki": "Fahrenheit"}
+    },
+    {
+      "id": "sci-i01", "subject": "science", "topic": "Discoveries", "type": "match", "added": "2026-11-29",
+      "intro": "Each of these scientists is tied to one landmark finding.",
+      "prompt": "Match each scientist to their discovery.",
+      "pairs": [["Rosalind Franklin", "X-ray images of DNA"], ["Ignaz Semmelweis", "Handwashing to prevent childbed fever"], ["Alexander Fleming", "Penicillin"], ["Werner Heisenberg", "The uncertainty principle"], ["Penzias and Wilson", "The cosmic microwave background"]],
+      "leftLabel": "Scientist",
+      "rightLabel": "Discovery",
+      "explanation": "Franklin's X-ray work revealed DNA's double helix (1952–53). Semmelweis introduced handwashing in Vienna in 1847. Fleming discovered penicillin in 1928. Heisenberg stated the uncertainty principle in 1927. Penzias and Wilson detected the cosmic microwave background in 1965.",
+      "source": {"label": "Wikipedia: Timeline of scientific discoveries", "url": "https://en.wikipedia.org/wiki/Timeline_of_scientific_discoveries"}
+    },
+    {
+      "id": "sci-i02", "subject": "science", "topic": "Measurement", "type": "match", "added": "2026-11-29",
+      "intro": "These are the conversions worth having at your fingertips when you travel or read the news.",
+      "prompt": "Match each measurement to its equivalent.",
+      "pairs": [["1 inch", "2.54 centimeters"], ["1 mile", "1.61 kilometers"], ["1 kilogram", "2.2 pounds"], ["1 light-year", "5.9 trillion miles"], ["0°C", "32°F"]],
+      "leftLabel": "Measurement",
+      "rightLabel": "Equals",
+      "explanation": "An inch is exactly 2.54 cm. A mile is about 1.61 km. A kilogram is about 2.2 pounds. A light-year is about 5.9 trillion miles. Water freezes at 0°C, which is 32°F.",
+      "source": {"label": "Wikipedia: Conversion of units", "url": "https://en.wikipedia.org/wiki/Conversion_of_units"},
+      "learnMore": {"wiki": "Conversion of units"}
+    },
+    {
+      "id": "sci-i03", "subject": "science", "topic": "Scale", "type": "order", "added": "2026-11-29",
+      "intro": "Biology spans a huge range of sizes, from single atoms to things you can see with your eyes.",
+      "prompt": "Put these in order of size.",
+      "items": [{"text": "An atom", "detail": "about 0.1 nm"}, {"text": "A virus", "detail": "about 100 nm"}, {"text": "A bacterium", "detail": "about 1–2 µm"}, {"text": "A red blood cell", "detail": "about 7–8 µm"}, {"text": "Width of a human hair", "detail": "about 70 µm"}],
+      "orderLabel": {"first": "Smallest", "last": "Largest"},
+      "explanation": "An atom is about 0.1 nanometers across, a typical virus about 100 nanometers, a bacterium about 1 to 2 micrometers, a red blood cell about 7 to 8 micrometers and a human hair about 70 micrometers wide.",
+      "source": {"label": "Wikipedia: Orders of magnitude (length)", "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)"},
+      "learnMore": {"wiki": "Orders of magnitude (length)"}
+    },
+    {
+      "id": "sci-i04", "subject": "science", "topic": "Astronomy", "type": "order", "added": "2026-11-29",
+      "intro": "Distances in space grow so fast that astronomers switch units as they go: kilometers, then astronomical units, then light-years.",
+      "prompt": "Put these in order of distance from Earth.",
+      "items": [{"text": "The Moon", "detail": "about 384,000 km"}, {"text": "The Sun", "detail": "about 150 million km"}, {"text": "Neptune", "detail": "about 4.5 billion km"}, {"text": "Proxima Centauri", "detail": "about 4.2 light-years"}, {"text": "Andromeda Galaxy", "detail": "about 2.5 million light-years"}],
+      "orderLabel": {"first": "Nearest", "last": "Farthest"},
+      "explanation": "The Moon is about 384,000 km away, the Sun about 150 million km, Neptune about 4.5 billion km, Proxima Centauri about 4.2 light-years and the Andromeda Galaxy about 2.5 million light-years.",
+      "source": {"label": "Wikipedia: Cosmic distance ladder", "url": "https://en.wikipedia.org/wiki/Cosmic_distance_ladder"}
+    },
+    {
+      "id": "sci-i05", "subject": "science", "topic": "Chemistry", "type": "sort", "added": "2026-11-29",
+      "intro": "The periodic table groups elements by how they behave.",
+      "prompt": "Sort these elements into the right group.",
+      "groups": ["Noble gas", "Metal", "Other nonmetal"],
+      "items": [{"text": "Helium", "group": 0}, {"text": "Neon", "group": 0}, {"text": "Argon", "group": 0}, {"text": "Iron", "group": 1}, {"text": "Sodium", "group": 1}, {"text": "Mercury", "group": 1}, {"text": "Oxygen", "group": 2}, {"text": "Carbon", "group": 2}, {"text": "Nitrogen", "group": 2}],
+      "explanation": "Helium, neon and argon are noble gases with full outer electron shells. Iron, sodium and mercury are metals (mercury is the only metal that's liquid at room temperature). Oxygen, carbon and nitrogen are reactive nonmetals.",
+      "source": {"label": "Wikipedia: Periodic table", "url": "https://en.wikipedia.org/wiki/Periodic_table"},
+      "learnMore": {"wiki": "Periodic table"}
+    },
+    {
+      "id": "sci-i06", "subject": "science", "topic": "Physics", "type": "estimate", "added": "2026-11-29",
+      "intro": "Nothing in the universe travels faster than light in a vacuum.",
+      "prompt": "About how fast does light travel, in kilometers per second?",
+      "min": 1000,
+      "max": 10000000,
+      "scale": "log",
+      "answer": 299792,
+      "tolerance": 0.05,
+      "unit": "km/s",
+      "explanation": "Light travels at 299,792 km per second, which is usually rounded to 300,000. That's fast enough to go around Earth about seven and a half times in one second.",
+      "source": {"label": "Wikipedia: Speed of light", "url": "https://en.wikipedia.org/wiki/Speed_of_light"},
+      "learnMore": {"wiki": "Speed of light"}
+    },
+    {
+      "id": "sci-i07", "subject": "science", "topic": "Astronomy", "type": "estimate", "added": "2026-11-29",
+      "intro": "The Moon's distance varies a little because its orbit is an ellipse.",
+      "prompt": "About how far is the Moon from Earth, on average, in kilometers?",
+      "min": 10000,
+      "max": 1000000,
+      "step": 1000,
+      "answer": 384400,
+      "tolerance": 25000,
+      "unit": "km",
+      "explanation": "The average distance is about 384,400 km. All the other planets in the solar system could fit, side by side, in the gap between Earth and the Moon.",
+      "source": {"label": "Wikipedia: Lunar distance", "url": "https://en.wikipedia.org/wiki/Lunar_distance"},
+      "learnMore": {"wiki": "Lunar distance"}
+    },
+    {
+      "id": "sci-i08", "subject": "science", "topic": "Measurement", "type": "estimate", "added": "2026-11-29",
+      "intro": "In the US, height is usually given in feet and inches. Most of the world uses centimeters.",
+      "prompt": "How tall is someone who is 6 feet tall, in centimeters?",
+      "min": 120,
+      "max": 240,
+      "step": 1,
+      "answer": 183,
+      "tolerance": 3,
+      "unit": "cm",
+      "explanation": "6 feet is 72 inches, and 72 × 2.54 = 182.88 cm, so about 183 cm. A quick rule: one foot is about 30 cm.",
+      "source": {"label": "Wikipedia: Foot (unit)", "url": "https://en.wikipedia.org/wiki/Foot_(unit)"}
+    },
+    {
+      "id": "sci-i09", "subject": "science", "topic": "Measurement", "type": "estimate", "added": "2026-11-29",
+      "intro": "Gyms and doctors in most of the world weigh people in kilograms.",
+      "prompt": "About how much is 70 kilograms in pounds?",
+      "min": 50,
+      "max": 300,
+      "step": 1,
+      "answer": 154,
+      "tolerance": 4,
+      "unit": "lb",
+      "explanation": "70 kg × 2.2 = about 154 pounds. To convert quickly, double the kilograms and add 10%.",
+      "source": {"label": "Wikipedia: Kilogram", "url": "https://en.wikipedia.org/wiki/Kilogram"}
+    },
+    {
+      "id": "sci-i10", "subject": "science", "topic": "Physics", "type": "blank", "added": "2026-11-29",
+      "intro": "Einstein's most famous equation, E = mc², fits in a short sentence.",
+      "prompt": "Complete the sentence.",
+      "text": "Energy equals mass times the speed of ___ squared.",
+      "blanks": ["light"],
+      "extra": ["sound", "gravity", "time"],
+      "explanation": "Because the speed of light squared is such a huge number, a tiny amount of mass holds an enormous amount of energy.",
+      "source": {"label": "Wikipedia: Mass–energy equivalence", "url": "https://en.wikipedia.org/wiki/Mass–energy_equivalence"}
+    },
+    {
+      "id": "sci-i11", "subject": "science", "topic": "Earth science", "type": "diagram", "added": "2026-11-29",
+      "intro": "Earth's atmosphere is divided into layers by how temperature changes with height.",
+      "prompt": "Label the layers of the atmosphere.",
+      "diagram": {"shape": "stack", "topLabel": "Space", "bottomLabel": "Earth's surface", "regions": [{"label": "Thermosphere", "detail": "about 85 to 600 km up; auroras and the International Space Station"}, {"label": "Mesosphere", "detail": "about 50 to 85 km; where most meteors burn up"}, {"label": "Stratosphere", "detail": "about 12 to 50 km; contains the ozone layer"}, {"label": "Troposphere", "detail": "surface to about 12 km; where weather happens"}]},
+      "explanation": "Weather happens in the troposphere. The stratosphere holds the ozone layer. Meteors burn up in the mesosphere. The International Space Station orbits in the thermosphere, about 400 km up, where auroras also glow.",
+      "source": {"label": "Wikipedia: Atmosphere of Earth", "url": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth"},
+      "learnMore": {"wiki": "Atmosphere of Earth"}
+    },
+    {
+      "id": "sci-i12", "subject": "science", "topic": "Earth science", "type": "diagram", "added": "2026-11-29",
+      "intro": "No one has ever drilled through Earth's crust. Scientists mapped the planet's insides by tracking how earthquake waves bend and slow down.",
+      "prompt": "Label Earth's layers, from the outside in.",
+      "diagram": {"shape": "rings", "regions": [{"label": "Crust", "detail": "5 to 70 km thick"}, {"label": "Mantle", "detail": "down to about 2,900 km; hot, slowly flowing rock"}, {"label": "Outer core", "detail": "about 2,900 to 5,150 km; liquid iron and nickel"}, {"label": "Inner core", "detail": "about 5,150 to 6,371 km; solid iron and nickel"}]},
+      "explanation": "The crust is 5 to 70 km thick. The rocky mantle goes down to about 2,900 km. The outer core is liquid iron and nickel, and its swirling creates Earth's magnetic field. The inner core is solid, despite being about as hot as the Sun's surface, because of the immense pressure.",
+      "source": {"label": "Wikipedia: Internal structure of Earth", "url": "https://en.wikipedia.org/wiki/Internal_structure_of_Earth"},
+      "learnMore": {"wiki": "Internal structure of Earth"}
+    },
+    {
+      "id": "sci-i13", "subject": "science", "topic": "Oceans", "type": "diagram", "added": "2026-11-29",
+      "intro": "Oceanographers divide the open ocean into zones by depth and how much sunlight reaches them.",
+      "prompt": "Label the ocean's zones, from the surface down.",
+      "diagram": {"shape": "stack", "theme": "ocean", "topLabel": "Surface", "regions": [{"label": "Sunlight zone", "detail": "0 to 200 m (epipelagic)"}, {"label": "Twilight zone", "detail": "200 to 1,000 m (mesopelagic)"}, {"label": "Midnight zone", "detail": "1,000 to 4,000 m (bathypelagic)"}, {"label": "Abyssal zone", "detail": "4,000 to 6,000 m"}, {"label": "Hadal zone", "detail": "below 6,000 m, in ocean trenches"}]},
+      "explanation": "Almost all photosynthesis happens in the sunlight zone. Many animals in the twilight zone swim up to the surface to feed at night, the largest daily migration on Earth. Below that is total darkness, ending in the trenches of the hadal zone, nearly 11 km deep at the Mariana Trench.",
+      "source": {"label": "Wikipedia: Pelagic zone", "url": "https://en.wikipedia.org/wiki/Pelagic_zone"},
+      "learnMore": {"wiki": "Pelagic zone"}
+    },
+    {
+      "id": "sci-i14", "subject": "science", "topic": "Review", "type": "crossword", "added": "2026-11-29",
+      "intro": "A mini crossword of science terms from Brainfood questions.",
+      "prompt": "Solve the science crossword.",
+      "size": [7, 6],
+      "entries": [{"r": 2, "c": 2, "dir": "across", "answer": "ATOM", "clue": "Smallest unit of an element"}, {"r": 2, "c": 2, "dir": "down", "answer": "ARGON", "clue": "Noble gas that makes up almost 1% of air"}, {"r": 5, "c": 0, "dir": "across", "answer": "PHOTON", "clue": "A particle of light"}, {"r": 0, "c": 0, "dir": "down", "answer": "ENTROPY", "clue": "Disorder, which never decreases in an isolated system"}, {"r": 0, "c": 4, "dir": "down", "answer": "NEON", "clue": "Noble gas used in glowing signs"}, {"r": 0, "c": 2, "dir": "across", "answer": "GENE", "clue": "Unit of heredity, edited by CRISPR"}],
+      "explanation": "Answers: neon, argon, entropy, photon, atom and gene.",
+      "source": {"label": "Wikipedia: Glossary of physics", "url": "https://en.wikipedia.org/wiki/Glossary_of_physics"}
     }
   ]
 }

@@ -201,6 +201,60 @@
       "explanation": "The conference created the IMF and the International Bank for Reconstruction and Development, the core of today's World Bank, and pegged currencies to the US dollar, which was tied to gold. The UN came from the San Francisco conference in 1945, and the WTO only arrived in 1995.",
       "source": {"label": "Wikipedia: Bretton Woods Conference", "url": "https://en.wikipedia.org/wiki/Bretton_Woods_Conference"},
       "learnMore": {"wiki": "Bretton Woods system"}
+    },
+    {
+      "id": "hist-i01", "subject": "history", "topic": "Treaties", "type": "match", "added": "2026-11-29",
+      "intro": "Treaties are often named after the city where they were signed, which makes them easy to mix up.",
+      "prompt": "Match each treaty to the war it ended.",
+      "pairs": [["Peace of Westphalia", "Thirty Years' War"], ["Treaty of Nanking", "First Opium War"], ["Treaty of Versailles", "First World War"], ["Treaty of Paris (1783)", "American Revolutionary War"], ["Treaty of Portsmouth", "Russo-Japanese War"]],
+      "leftLabel": "Treaty",
+      "rightLabel": "War",
+      "explanation": "Westphalia (1648) ended the Thirty Years' War. Nanking (1842) ended the First Opium War. Versailles (1919) ended the First World War between the Allies and Germany. The Treaty of Paris (1783) ended the American Revolutionary War. The Treaty of Portsmouth (1905), negotiated in New Hampshire with Theodore Roosevelt's help, ended the Russo-Japanese War.",
+      "source": {"label": "Wikipedia: List of treaties", "url": "https://en.wikipedia.org/wiki/List_of_treaties"}
+    },
+    {
+      "id": "hist-i02", "subject": "history", "topic": "Big picture", "type": "order", "added": "2026-11-29",
+      "intro": "Five turning points from medieval and early modern Europe.",
+      "prompt": "Put these events in chronological order.",
+      "items": [{"text": "Magna Carta", "detail": "1215"}, {"text": "Fall of Constantinople", "detail": "1453"}, {"text": "Treaty of Tordesillas", "detail": "1494"}, {"text": "Peace of Westphalia", "detail": "1648"}, {"text": "Congress of Vienna", "detail": "1814–1815"}],
+      "orderLabel": {"first": "Earliest", "last": "Latest"},
+      "explanation": "Magna Carta (1215), the fall of Constantinople (1453), the Treaty of Tordesillas (1494), the Peace of Westphalia (1648) and the Congress of Vienna (1815).",
+      "source": {"label": "Wikipedia: Timeline of European history", "url": "https://en.wikipedia.org/wiki/Timeline_of_European_history"}
+    },
+    {
+      "id": "hist-i03", "subject": "history", "topic": "Big picture", "type": "order", "added": "2026-11-29",
+      "intro": "Five events that reshaped the modern world.",
+      "prompt": "Put these events in chronological order.",
+      "items": [{"text": "Meiji Restoration", "detail": "1868"}, {"text": "Berlin Conference", "detail": "1884–1885"}, {"text": "Partition of India", "detail": "1947"}, {"text": "Cuban Missile Crisis", "detail": "1962"}, {"text": "Fall of the Berlin Wall", "detail": "1989"}],
+      "orderLabel": {"first": "Earliest", "last": "Latest"},
+      "explanation": "The Meiji Restoration (1868), the Berlin Conference (1884–85), the Partition of India (1947), the Cuban Missile Crisis (1962) and the fall of the Berlin Wall (1989).",
+      "source": {"label": "Wikipedia: Timeline of modern history", "url": "https://en.wikipedia.org/wiki/Timeline_of_modern_history"}
+    },
+    {
+      "id": "hist-i04", "subject": "history", "topic": "Dates", "type": "estimate", "added": "2026-11-29",
+      "intro": "Rebel barons forced King John to seal Magna Carta at Runnymede, near Windsor.",
+      "prompt": "In what year was Magna Carta sealed?",
+      "min": 1000,
+      "max": 1600,
+      "step": 1,
+      "answer": 1215,
+      "tolerance": 10,
+      "format": "year",
+      "explanation": "Magna Carta was sealed in June 1215. The pope annulled it within months, but it was reissued several times and became a symbol of the rule of law.",
+      "source": {"label": "Wikipedia: Magna Carta", "url": "https://en.wikipedia.org/wiki/Magna_Carta"}
+    },
+    {
+      "id": "hist-i05", "subject": "history", "topic": "Dates", "type": "estimate", "added": "2026-11-29",
+      "intro": "The Peace of Westphalia ended the Thirty Years' War and is often called the birth of the modern state system.",
+      "prompt": "In what year was it signed?",
+      "min": 1450,
+      "max": 1850,
+      "step": 1,
+      "answer": 1648,
+      "tolerance": 5,
+      "format": "year",
+      "explanation": "It was signed in 1648 in Osnabrück and Münster. A handy anchor: it ended a war that started 30 years earlier, in 1618.",
+      "source": {"label": "Wikipedia: Peace of Westphalia", "url": "https://en.wikipedia.org/wiki/Peace_of_Westphalia"}
     }
   ]
 }

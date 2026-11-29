@@ -23,7 +23,17 @@ for (const file of idx.files) {
     for (const q of qs) {
       md += `### ${q.prompt}\n\n`;
       md += `*${q.intro}*\n\n`;
-      if (q.type === 'map') {
+      const L4 = 'ABCD';
+      if (q.type === 'match') md += `🔗 **Matching**\n\n| ${q.leftLabel || ''} | ${q.rightLabel || ''} |\n|---|---|\n` + q.pairs.map(p => `| ${p[0]} | ${p[1]} |`).join('\n') + '\n\n';
+      else if (q.type === 'order') md += `↕️ **Put in order** (${q.orderLabel?.first || 'first'} to ${q.orderLabel?.last || 'last'})\n\n` + q.items.map((it, i) => `${i + 1}. ${it.text}${it.detail ? ` (${it.detail})` : ''}`).join('\n') + '\n\n';
+      else if (q.type === 'sort') md += `🗂️ **Sort into groups**\n\n` + q.groups.map((g, gi) => `- **${g}:** ${q.items.filter(it => it.group === gi).map(it => it.text).join(', ')}`).join('\n') + '\n\n';
+      else if (q.type === 'labelmap') md += `🗺️ **Label the map:** ${q.targets.map(t => t.label || t.name).join(', ')}\n\n`;
+      else if (q.type === 'multimap') md += `🗺️ **Tap every country:** ${q.answer.join(', ')}\n\n`;
+      else if (q.type === 'estimate') md += `🎚️ **Estimate:** ${q.answer}${q.unit ? ' ' + q.unit : ''} (full credit within ${q.scale === 'log' ? 'about ' + Math.round((Math.pow(10, q.tolerance) - 1) * 100) + '%' : q.tolerance})\n\n`;
+      else if (q.type === 'blank') { let k = 0; md += `✍️ **Fill in the blank:** ${q.text.replace(/___/g, () => '**' + q.blanks[k++] + '**')} (decoys: ${(q.extra || []).join(', ')})\n\n`; }
+      else if (q.type === 'diagram') md += `🧩 **Label the diagram** (${q.diagram.shape === 'rings' ? 'outside in' : 'top to bottom'})\n\n` + q.diagram.regions.map((r, i) => `${i + 1}. **${r.label}**${r.detail ? ': ' + r.detail : ''}`).join('\n') + '\n\n';
+      else if (q.type === 'crossword') md += `🔤 **Mini crossword**\n\n` + ['across', 'down'].map(d => `**${d === 'across' ? 'Across' : 'Down'}:** ` + q.entries.filter(e => e.dir === d).map(e => `${e.clue} = ${e.answer}`).join('; ')).join('  \n') + '\n\n';
+      else if (q.type === 'map') {
         const t = q.map.target;
         md += `🗺️ **Map question.** Answer: **${t.kind === 'country' ? t.name : t.label}**\n\n`;
       } else {

@@ -1,6 +1,6 @@
 # Religion
 
-24 questions. [Back to all subjects](README.md)
+30 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -60,6 +60,33 @@ The Islamic calendar has 12 lunar months adding up to about 354 days, so Ramadan
 - Islamic lunar year: 354 days
 
 Source: [Wikipedia: Islamic calendar](https://en.wikipedia.org/wiki/Islamic_calendar) · `rel-024`
+
+---
+
+### Sort these countries by which branch of Islam most of their Muslims follow.
+
+*Most Muslim-majority countries are mostly Sunni, but a few have Shia majorities.*
+
+🗂️ **Sort into groups**
+
+- **Mostly Sunni:** Saudi Arabia, Egypt, Indonesia, Türkiye
+- **Mostly Shia:** Iran, Iraq, Bahrain, Azerbaijan
+
+Iran, Iraq, Bahrain and Azerbaijan have Shia majorities. Saudi Arabia, Egypt, Indonesia (the country with the most Muslims) and Türkiye are mostly Sunni.
+
+Source: [Wikipedia: Shia Islam](https://en.wikipedia.org/wiki/Shia_Islam) · `rel-i03`
+
+---
+
+### About how many Muslims are there in the world, in billions?
+
+*Islam is the world's second-largest religion, after Christianity.*
+
+🎚️ **Estimate:** 2 billion (full credit within 0.2)
+
+Pew Research estimated about 2 billion Muslims in 2020, roughly a quarter of humanity. Christians numbered about 2.3 billion.
+
+Source: [Wikipedia: Islam by country](https://en.wikipedia.org/wiki/Islam_by_country) · `rel-i04`
 
 ---
 
@@ -296,6 +323,18 @@ Source: [Wikipedia: Yin and yang](https://en.wikipedia.org/wiki/Yin_and_yang) ·
 
 ---
 
+### Complete the saying.
+
+*This saying from chapter 64 of the Tao Te Ching is one of the most quoted in the world.*
+
+✍️ **Fill in the blank:** The journey of a thousand miles begins with a single **step**. (decoys: word, breath, thought)
+
+A more literal translation is 'a journey of a thousand li starts beneath one's feet.'
+
+Source: [Wikipedia: Tao Te Ching](https://en.wikipedia.org/wiki/Tao_Te_Ching) · `rel-i05`
+
+---
+
 ## Hinduism
 
 ### Which gods make up the Trimurti?
@@ -416,6 +455,65 @@ Source: [Wikipedia: Analects](https://en.wikipedia.org/wiki/Analects) · `rel-02
 It was founded by the prophet Zarathustra (Zoroaster) and was the state religion of the Persian empires until the Arab conquest in the 7th century. Many followers then moved to India, where their descendants are known as Parsis. Freddie Mercury was raised in a Parsi family.
 
 Source: [Wikipedia: Zoroastrianism](https://en.wikipedia.org/wiki/Zoroastrianism) · `rel-021`
+
+---
+
+## Founders
+
+### Match each teacher to the tradition they founded.
+
+*Several of the world's religions and philosophies trace back to a single founding teacher.*
+
+🔗 **Matching**
+
+| Teacher | Tradition |
+|---|---|
+| Guru Nanak | Sikhism |
+| Zarathustra | Zoroastrianism |
+| Laozi | Taoism |
+| Siddhartha Gautama | Buddhism |
+| Mahavira | Jainism |
+
+Guru Nanak (1469–1539) founded Sikhism in Punjab. Zarathustra founded Zoroastrianism in ancient Iran. Laozi is the traditional author of the Tao Te Ching. Siddhartha Gautama became the Buddha. Mahavira, a contemporary of the Buddha, is the central figure of Jainism.
+
+Source: [Wikipedia: Founder of a religion](https://en.wikipedia.org/wiki/Founder_of_a_religion) · `rel-i01`
+
+---
+
+## History
+
+### Put these in chronological order.
+
+*Five moments that shaped Christianity, and one that founded a new religion.*
+
+↕️ **Put in order** (Earliest to Latest)
+
+1. Council of Nicaea (325)
+2. The Great Schism (1054)
+3. Guru Nanak begins teaching (around 1500)
+4. Luther's Ninety-five Theses (1517)
+5. Second Vatican Council (1962–1965)
+
+The Council of Nicaea (325), the Great Schism (1054), Guru Nanak beginning to teach and founding Sikhism (around 1500), Luther's Ninety-five Theses (1517) and the Second Vatican Council (1962–65).
+
+Source: [Wikipedia: Timeline of Christianity](https://en.wikipedia.org/wiki/Timeline_of_Christianity) · `rel-i02`
+
+---
+
+## Eastern thought
+
+### Solve the Eastern thought crossword.
+
+*A mini crossword of ideas from Buddhism, Taoism and Shinto.*
+
+🔤 **Mini crossword**
+
+**Across:** Cause and effect behind rebirth = KARMA; Literally 'blowing out' = NIRVANA; Suffering, in the first Noble Truth = DUKKHA  
+**Down:** Zen riddle with no logical answer = KOAN; Yang's partner = YIN; Shinto spirits = KAMI; The Way, in Chinese thought = TAO
+
+Answers: koan, nirvana, karma, Tao, dukkha, kami and yin.
+
+Source: [Wikipedia: Eastern philosophy](https://en.wikipedia.org/wiki/Eastern_philosophy) · `rel-i06`
 
 ---
 

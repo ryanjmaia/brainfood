@@ -1,6 +1,6 @@
 # Idioms
 
-18 questions. [Back to all subjects](README.md)
+23 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -93,6 +93,18 @@ Source: [Wikipedia: Devil's advocate](https://en.wikipedia.org/wiki/Devil%27s_ad
 **Origin:** From the German 'das Kind mit dem Bade ausschütten.' Thomas Carlyle brought it into English in 1849. In the past, a whole family often shared the same bathwater, and the baby was bathed last.
 
 Source: [Wikipedia: Don't throw the baby out with the bathwater](https://en.wikipedia.org/wiki/Don%27t_throw_the_baby_out_with_the_bathwater) · `idi-018`
+
+---
+
+### Complete the idiom.
+
+*This idiom warns against getting rid of something good along with the bad.*
+
+✍️ **Fill in the blank:** Don't throw the **baby** out with the **bathwater**. (decoys: dishes, child, towel)
+
+It came into English from German, where it was recorded in 1512.
+
+Source: [Wikipedia: Don't throw the baby out with the bathwater](https://en.wikipedia.org/wiki/Don%27t_throw_the_baby_out_with_the_bathwater) · `idi-i02`
 
 ---
 
@@ -280,6 +292,30 @@ Source: [Wiktionary: the proof of the pudding is in the eating](https://en.wikti
 
 ---
 
+### Complete the proverb.
+
+*This proverb means you can only judge something by using it.*
+
+✍️ **Fill in the blank:** The proof of the **pudding** is in the **eating**. (decoys: cake, baking, tasting)
+
+'Proof' here means 'test,' as in a proving ground. The shortened 'the proof is in the pudding' is common but doesn't quite make sense.
+
+Source: [Wiktionary](https://en.wiktionary.org/wiki/the_proof_of_the_pudding_is_in_the_eating) · `idi-i03`
+
+---
+
+### Complete the idiom.
+
+*This line from Hamlet describes being hurt by your own scheme.*
+
+✍️ **Fill in the blank:** The plotter was hoist with his own **petard**. (decoys: rope, sword, flag)
+
+A petard was a small bomb used to blow open gates, and 'hoist' meant 'lifted,' as in blown up.
+
+Source: [Wikipedia: Hoist with his own petard](https://en.wikipedia.org/wiki/Hoist_with_his_own_petard) · `idi-i04`
+
+---
+
 ## From history
 
 ### What does it mean to 'cross the Rubicon'?
@@ -333,6 +369,40 @@ Source: [Wikipedia: Damocles](https://en.wikipedia.org/wiki/Damocles) · `idi-01
 **Origin:** From the legend of Alexander at Gordium, in what is now central Türkiye.
 
 Source: [Wikipedia: Gordian Knot](https://en.wikipedia.org/wiki/Gordian_Knot) · `idi-017`
+
+---
+
+### Complete the phrase.
+
+*Julius Caesar supposedly said this as he crossed the Rubicon in 49 BCE.*
+
+✍️ **Fill in the blank:** The **die** is cast. (decoys: net, spell, vote)
+
+In Latin it's 'alea iacta est.' It means a decision has been made and can't be undone.
+
+Source: [Wikipedia: Alea iacta est](https://en.wikipedia.org/wiki/Alea_iacta_est) · `idi-i05`
+
+---
+
+## Review
+
+### Match each idiom to its meaning.
+
+*Each of these idioms comes from a specific story, place or person.*
+
+🔗 **Matching**
+
+| Idiom | Meaning |
+|---|---|
+| A curate's egg | Partly good, partly bad |
+| A busman's holiday | Time off spent doing your usual work |
+| Bell the cat | Take on a risky task for the group |
+| A red herring | A misleading distraction |
+| The Sword of Damocles | A constant looming threat |
+
+A curate's egg comes from an 1895 Punch cartoon, a busman's holiday from London's horse-bus drivers, belling the cat from a medieval fable, a red herring from a story about distracting hunting dogs, and the Sword of Damocles from Cicero.
+
+Source: [Wikipedia: English-language idioms](https://en.wikipedia.org/wiki/English-language_idioms) · `idi-i01`
 
 ---
 

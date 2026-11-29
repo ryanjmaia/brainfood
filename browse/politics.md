@@ -1,6 +1,6 @@
 # Global politics
 
-15 questions. [Back to all subjects](README.md)
+22 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -37,6 +37,18 @@ Source: [Wikipedia: Mercosur](https://en.wikipedia.org/wiki/Mercosur) · `pol-00
 The AU is based in Addis Ababa, Ethiopia, which also hosted its predecessor. Ethiopia's symbolic weight comes partly from never having been colonized, apart from a brief Italian occupation from 1936 to 1941. China paid for and built the AU's headquarters, which opened in 2012.
 
 Source: [Wikipedia: African Union](https://en.wikipedia.org/wiki/African_Union) · `pol-013`
+
+---
+
+### Tap every current full member of Mercosur.
+
+*Mercosur has grown beyond its four founding members.*
+
+🗺️ **Tap every country:** Argentina, Brazil, Paraguay, Uruguay, Bolivia
+
+The full members are Argentina, Brazil, Paraguay, Uruguay and Bolivia, which joined in 2024. Venezuela joined in 2012 but has been suspended since 2016. Chile, Colombia, Peru and others are associate states.
+
+Source: [Wikipedia: Mercosur](https://en.wikipedia.org/wiki/Mercosur) · `pol-i07`
 
 ---
 
@@ -109,6 +121,22 @@ Norway, Iceland, Switzerland and Liechtenstein are in Schengen without being EU 
 🗺️ *The app shows a map here: Most other countries on this map, such as France, Germany and Spain, are in both. Non-EU countries in the east and the Balkans, like Ukraine and Serbia, are in neither.*
 
 Source: [Wikipedia: Schengen Area](https://en.wikipedia.org/wiki/Schengen_Area) · `pol-007`
+
+---
+
+### Sort these countries into the right group.
+
+*EU membership and the Schengen passport-free zone overlap, but not perfectly.*
+
+🗂️ **Sort into groups**
+
+- **EU and Schengen:** France, Germany, Spain
+- **Schengen only:** Norway, Switzerland, Iceland
+- **EU only:** Ireland, Cyprus
+
+France, Germany and Spain are in both. Norway, Switzerland and Iceland are in Schengen without being EU members. Ireland and Cyprus are EU members outside Schengen: Ireland because of its travel area with the UK, and Cyprus because of the island's division.
+
+Source: [Wikipedia: Schengen Area](https://en.wikipedia.org/wiki/Schengen_Area) · `pol-i04`
 
 ---
 
@@ -201,6 +229,21 @@ Source: [Wikipedia: G7](https://en.wikipedia.org/wiki/G7) · `pol-010`
 
 ---
 
+### Sort these countries into the group they belong to.
+
+*The G7 and BRICS are often described as rival clubs of big economies.*
+
+🗂️ **Sort into groups**
+
+- **G7:** Japan, Canada, Italy, Germany
+- **BRICS:** Brazil, India, China, South Africa
+
+Japan, Canada, Italy and Germany are G7 members, along with the US, UK and France. Brazil, India, China and South Africa are BRICS members, along with Russia and several newer members.
+
+Source: [Wikipedia: BRICS](https://en.wikipedia.org/wiki/BRICS) · `pol-i05`
+
+---
+
 ## Energy
 
 ### Where is OPEC headquartered?
@@ -264,6 +307,80 @@ Source: [Wikipedia: First-past-the-post voting](https://en.wikipedia.org/wiki/Fi
 It phased out chlorofluorocarbons (CFCs) and other ozone-depleting chemicals once used in aerosols and refrigerators. The ozone hole over Antarctica is expected to recover to 1980 levels by around 2066. Its 2016 Kigali Amendment also phases down HFCs, which are powerful greenhouse gases.
 
 Source: [Wikipedia: Montreal Protocol](https://en.wikipedia.org/wiki/Montreal_Protocol) · `pol-014`
+
+---
+
+## International organizations
+
+### Match each organization to the city where it's headquartered.
+
+*Many international organizations are based in Europe, even when most of their members aren't.*
+
+🔗 **Matching**
+
+| Organization | Headquarters |
+|---|---|
+| OPEC | Vienna |
+| African Union | Addis Ababa |
+| NATO | Brussels |
+| World Trade Organization | Geneva |
+| International Criminal Court | The Hague |
+
+OPEC moved to Vienna from Geneva in 1965. The African Union is in Addis Ababa, NATO in Brussels, the WTO in Geneva and the International Criminal Court in The Hague.
+
+Source: [Wikipedia: List of international organization headquarters](https://en.wikipedia.org/wiki/List_of_international_organization_headquarters) · `pol-i01`
+
+---
+
+### Put these in order of when they were founded.
+
+*Today's international order was built in layers over the 20th century.*
+
+↕️ **Put in order** (Earliest to Latest)
+
+1. League of Nations (1920)
+2. United Nations (1945)
+3. NATO (1949)
+4. OPEC (1960)
+5. European Union (1993)
+
+The League of Nations (1920), the United Nations (1945), NATO (1949), OPEC (1960) and the European Union, created by the Maastricht Treaty (1993).
+
+Source: [Wikipedia: International organization](https://en.wikipedia.org/wiki/International_organization) · `pol-i02`
+
+---
+
+## How government works
+
+### Put the steps of a bill becoming law in order.
+
+*In the US, a bill can start in either the House or the Senate, but it follows the same basic path.*
+
+↕️ **Put in order** (First to Last)
+
+1. A member introduces the bill
+2. A committee reviews and amends it
+3. The full chamber votes on it
+4. The other chamber passes the same text
+5. The president signs it
+
+A bill is introduced, goes to committee for hearings and changes, passes a floor vote, passes the other chamber in identical form, and is signed by the president. If the president vetoes it, Congress can override with a two-thirds vote in both chambers.
+
+Source: [Wikipedia: Act of Congress](https://en.wikipedia.org/wiki/Act_of_Congress) · `pol-i03`
+
+---
+
+## Middle East
+
+### Label these countries.
+
+*These five countries sit at the heart of the Middle East.*
+
+🗺️ **Label the map:** Iraq, Syria, Jordan, Iran, Saudi Arabia
+
+Iraq and Syria share the Euphrates River. Jordan has only a tiny coastline, at Aqaba on the Red Sea. Iran, the largest of the five by population, is Persian-speaking, while the other four are Arabic-speaking.
+
+Source: [Wikipedia: Middle East](https://en.wikipedia.org/wiki/Middle_East) · `pol-i06`
 
 ---
 

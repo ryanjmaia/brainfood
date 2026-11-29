@@ -1,6 +1,6 @@
 # Vocabulary
 
-16 questions. [Back to all subjects](README.md)
+22 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -309,6 +309,98 @@ Source: [Merriam-Webster: Sisyphean](https://www.merriam-webster.com/dictionary/
 **Etymology:** Greek hēgemonia, 'leadership,' from hēgemōn, 'leader.'
 
 Source: [Merriam-Webster: hegemony](https://www.merriam-webster.com/dictionary/hegemony) · `voc-014`
+
+---
+
+## Review
+
+### Match each word to its meaning.
+
+*All five of these words have appeared in Brainfood's vocabulary questions.*
+
+🔗 **Matching**
+
+| Word | Meaning |
+|---|---|
+| Laconic | Using very few words |
+| Sanguine | Optimistic, even in a hard situation |
+| Obsequious | Too eager to please |
+| Ersatz | An inferior substitute |
+| Insouciant | Casually unconcerned |
+
+Laconic comes from Laconia, the region around Sparta. Sanguine comes from the Latin for blood, linked in medieval medicine to a cheerful temperament. Ersatz is German for 'replacement.'
+
+Source: [Merriam-Webster](https://www.merriam-webster.com/) · `voc-i01`
+
+---
+
+### Solve the vocabulary crossword.
+
+*A mini crossword built from Brainfood's vocabulary words.*
+
+🔤 **Mini crossword**
+
+**Across:** Optimistic in a hard situation = SANGUINE; An inferior substitute = ERSATZ  
+**Down:** Make deliberately unclear = OBFUSCATE; Using very few words = LACONIC; Dominance of one state over others = HEGEMONY
+
+Answers: laconic, ersatz, sanguine, hegemony and obfuscate.
+
+Source: [Merriam-Webster](https://www.merriam-webster.com/) · `voc-i06`
+
+---
+
+## Connotation
+
+### Sort these words by whether they're usually a compliment or a criticism.
+
+*Knowing a word's connotation matters as much as knowing its definition.*
+
+🗂️ **Sort into groups**
+
+- **Compliment:** Magnanimous, Perspicacious, Sanguine
+- **Criticism:** Perfidious, Obsequious, Pusillanimous
+
+Magnanimous, perspicacious and sanguine describe generosity, insight and optimism. Perfidious, obsequious and pusillanimous describe betrayal, fawning and cowardice.
+
+Source: [Merriam-Webster](https://www.merriam-webster.com/) · `voc-i02`
+
+---
+
+## In context
+
+### Fill in the blank.
+
+*Use a word from Brainfood's vocabulary questions.*
+
+✍️ **Fill in the blank:** Her colleagues were gloomy about the talks, but the minister remained **sanguine**. (decoys: laconic, perfidious, obsequious)
+
+Sanguine means confidently optimistic, especially in a difficult situation.
+
+Source: [Merriam-Webster: sanguine](https://www.merriam-webster.com/dictionary/sanguine) · `voc-i03`
+
+---
+
+### Fill in the blank.
+
+*Use a word from Brainfood's vocabulary questions.*
+
+✍️ **Fill in the blank:** The witness gave **laconic** answers, saying little more than 'yes' and 'no.' (decoys: magnanimous, quixotic, ersatz)
+
+Laconic means using very few words.
+
+Source: [Merriam-Webster: laconic](https://www.merriam-webster.com/dictionary/laconic) · `voc-i04`
+
+---
+
+### Fill in the blanks.
+
+*Some of English's most vivid adjectives come from Greek myth and history.*
+
+✍️ **Fill in the blank:** Clearing the backlog felt **Sisyphean**, and winning the lawsuit was a **Pyrrhic** victory that bankrupted the firm. (decoys: Herculean, Spartan, Homeric)
+
+A Sisyphean task is endless; a Pyrrhic victory costs too much to be worth it.
+
+Source: [Merriam-Webster](https://www.merriam-webster.com/) · `voc-i05`
 
 ---
 

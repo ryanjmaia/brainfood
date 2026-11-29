@@ -391,6 +391,59 @@
       },
       "source": {"label": "Wikipedia: Don't throw the baby out with the bathwater", "url": "https://en.wikipedia.org/wiki/Don%27t_throw_the_baby_out_with_the_bathwater"},
       "learnMore": {"wiki": "Don't throw the baby out with the bathwater"}
+    },
+    {
+      "id": "idi-i01", "subject": "idioms", "topic": "Review", "type": "match", "added": "2026-11-29",
+      "intro": "Each of these idioms comes from a specific story, place or person.",
+      "prompt": "Match each idiom to its meaning.",
+      "pairs": [["A curate's egg", "Partly good, partly bad"], ["A busman's holiday", "Time off spent doing your usual work"], ["Bell the cat", "Take on a risky task for the group"], ["A red herring", "A misleading distraction"], ["The Sword of Damocles", "A constant looming threat"]],
+      "leftLabel": "Idiom",
+      "rightLabel": "Meaning",
+      "explanation": "A curate's egg comes from an 1895 Punch cartoon, a busman's holiday from London's horse-bus drivers, belling the cat from a medieval fable, a red herring from a story about distracting hunting dogs, and the Sword of Damocles from Cicero.",
+      "source": {"label": "Wikipedia: English-language idioms", "url": "https://en.wikipedia.org/wiki/English-language_idioms"}
+    },
+    {
+      "id": "idi-i02", "subject": "idioms", "topic": "Common", "type": "blank", "added": "2026-11-29",
+      "intro": "This idiom warns against getting rid of something good along with the bad.",
+      "prompt": "Complete the idiom.",
+      "text": "Don't throw the ___ out with the ___.",
+      "blanks": ["baby", "bathwater"],
+      "extra": ["dishes", "child", "towel"],
+      "explanation": "It came into English from German, where it was recorded in 1512.",
+      "source": {"label": "Wikipedia: Don't throw the baby out with the bathwater", "url": "https://en.wikipedia.org/wiki/Don%27t_throw_the_baby_out_with_the_bathwater"},
+      "learnMore": {"wiki": "Don't throw the baby out with the bathwater"}
+    },
+    {
+      "id": "idi-i03", "subject": "idioms", "topic": "Uncommon", "type": "blank", "added": "2026-11-29",
+      "intro": "This proverb means you can only judge something by using it.",
+      "prompt": "Complete the proverb.",
+      "text": "The proof of the ___ is in the ___.",
+      "blanks": ["pudding", "eating"],
+      "extra": ["cake", "baking", "tasting"],
+      "explanation": "'Proof' here means 'test,' as in a proving ground. The shortened 'the proof is in the pudding' is common but doesn't quite make sense.",
+      "source": {"label": "Wiktionary", "url": "https://en.wiktionary.org/wiki/the_proof_of_the_pudding_is_in_the_eating"}
+    },
+    {
+      "id": "idi-i04", "subject": "idioms", "topic": "Uncommon", "type": "blank", "added": "2026-11-29",
+      "intro": "This line from Hamlet describes being hurt by your own scheme.",
+      "prompt": "Complete the idiom.",
+      "text": "The plotter was hoist with his own ___.",
+      "blanks": ["petard"],
+      "extra": ["rope", "sword", "flag"],
+      "explanation": "A petard was a small bomb used to blow open gates, and 'hoist' meant 'lifted,' as in blown up.",
+      "source": {"label": "Wikipedia: Hoist with his own petard", "url": "https://en.wikipedia.org/wiki/Hoist_with_his_own_petard"},
+      "learnMore": {"wiki": "Hoist with his own petard"}
+    },
+    {
+      "id": "idi-i05", "subject": "idioms", "topic": "From history", "type": "blank", "added": "2026-11-29",
+      "intro": "Julius Caesar supposedly said this as he crossed the Rubicon in 49 BCE.",
+      "prompt": "Complete the phrase.",
+      "text": "The ___ is cast.",
+      "blanks": ["die"],
+      "extra": ["net", "spell", "vote"],
+      "explanation": "In Latin it's 'alea iacta est.' It means a decision has been made and can't be undone.",
+      "source": {"label": "Wikipedia: Alea iacta est", "url": "https://en.wikipedia.org/wiki/Alea_iacta_est"},
+      "learnMore": {"wiki": "Alea iacta est"}
     }
   ]
 }

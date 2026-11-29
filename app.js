@@ -3,7 +3,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '1.4.0';
+  const VERSION = '2.0.0';
   const STORE_KEY = 'brainfood:v1';
   const LM_PREFIX = 'brainfood:lm:';
   const REPO_URL = 'https://github.com/ryanjmaia/brainfood';
@@ -167,17 +167,45 @@
     }
     return a;
   }
+  // Interactive questions are mixed in at about one every five or six questions,
+  // spread evenly through the session, with at most one crossword per session.
+  const IA_EVERY = 5.5;
+  const isIAid = id => isIA(BY_ID[id]);
+  function mixIn(regular, ia) {
+    const reg = interleave(regular), total = reg.length + ia.length, out = [];
+    const slots = new Set(ia.map((_, k) => Math.min(total - 1, Math.round((k + 1) * total / (ia.length + 1)) - 1)));
+    let r = 0, k = 0;
+    for (let pos = 0; pos < total; pos++) out.push((slots.has(pos) && k < ia.length) || r >= reg.length ? ia[k++] : reg[r++]);
+    return out.filter(Boolean);
+  }
+  function buildMixed(dueIds, nNew, filter = () => true) {
+    const total = dueIds.length + nNew;
+    const dueIA = dueIds.filter(isIAid), dueReg = dueIds.filter(id => !isIAid(id));
+    const needIA = Math.max(0, Math.round(total / IA_EVERY) - dueIA.length);
+    let hasCw = dueIA.some(id => BY_ID[id].type === 'crossword');
+    const newIA = [], seenTypes = new Set();
+    // prefer a variety of interactive types
+    const cands = pickNew(needIA * 4, q => filter(q) && isIA(q)).sort((a, b) => (seenTypes.has(BY_ID[a].type) - seenTypes.has(BY_ID[b].type)));
+    for (const id of cands) {
+      if (newIA.length >= needIA) break;
+      const t = BY_ID[id].type;
+      if (t === 'crossword') { if (hasCw) continue; hasCw = true; }
+      if (seenTypes.has(t) && cands.some(c => !newIA.includes(c) && c !== id && !seenTypes.has(BY_ID[c].type) && (BY_ID[c].type !== 'crossword' || !hasCw))) continue;
+      seenTypes.add(t); newIA.push(id);
+    }
+    const newReg = pickNew(Math.max(0, nNew - newIA.length), q => filter(q) && !isIA(q));
+    return mixIn([...dueReg, ...newReg], shuffle([...dueIA, ...newIA]));
+  }
   function buildDaily() {
     const st = S.settings;
     const due = dueReviews().slice(0, st.reviewCap);
     const nNew = Math.max(st.newMin, Math.min(st.newMax, st.sessionSize - due.length));
-    const fresh = pickNew(nNew);
-    return interleave([...due, ...fresh]);
+    return buildMixed(due, nNew);
   }
   function ensureDaily() {
-    const stale = S.daily && S.daily.v !== 2 && !S.daily.done.length; // built by an older version, untouched
+    const stale = S.daily && S.daily.v !== 3 && !S.daily.done.length; // built by an older version, untouched
     if (!S.daily || S.daily.date !== today() || stale) {
-      S.daily = { date: today(), queue: buildDaily(), done: [], v: 2 };
+      S.daily = { date: today(), queue: buildDaily(), done: [], v: 3 };
       if (S.session?.kind === 'daily') S.session = null;
       save();
     }
@@ -198,7 +226,7 @@
   }
   function startExtended(subject) {
     const filter = subject ? (q => q.subject === subject) : (() => true);
-    let q = pickNew(15, filter);
+    let q = buildMixed([], 15, filter);
     if (q.length < 15) {
       // out of new questions: fall back to ones you've seen, least recently first
       const seen = BANK.filter(x => live(x) && filter(x) && ['holding', 'learning'].includes(peekCard(x.id).status) && !q.includes(x.id))
@@ -206,7 +234,7 @@
       q = q.concat(seen.slice(0, 15 - q.length));
     }
     if (!q.length) { toast('Nothing left to ask here yet. New batches are on the way.'); return; }
-    startSession(subject ? 'deep' : 'extended', subject ? q : interleave(q), { label: subject ? SUBJECTS[subject] : 'Keep going', subject });
+    startSession(subject ? 'deep' : 'extended', q, { label: subject ? SUBJECTS[subject] : 'Keep going', subject });
   }
   function lastSeen(id) { const h = peekCard(id).history; return h.length ? h[h.length - 1][0] : null; }
   function startWeekly() {
@@ -309,9 +337,10 @@
     if (!cur || cur.q.id !== q.id) {
       const saved = s.cur && s.cur.id === q.id ? s.cur : null;
       cur = saved
-        ? { q, perm: saved.perm, picked: new Set(saved.picked || []), mapPick: saved.mapPick || null, answered: !!saved.answered, correct: !!saved.correct }
+        ? { q, perm: saved.perm, picked: new Set(saved.picked || []), mapPick: saved.mapPick || null, answered: !!saved.answered, correct: !!saved.correct, ia: saved.ia, result: saved.result }
         : { q, perm: shuffle([0, 1, 2, 3, 4].slice(0, (q.options || []).length)), picked: new Set(), mapPick: null, answered: false, correct: false };
-      if (!saved) { s.cur = { id: q.id, perm: cur.perm }; save(); }
+      if (isIA(q) && !cur.ia) cur.ia = Interactive.initState(q);
+      if (!saved) { s.cur = { id: q.id, perm: cur.perm, ia: cur.ia }; save(); }
     }
     const n = s.queue.length;
     const label = s.kind === 'daily' ? "Today's set" : s.label;
@@ -322,10 +351,10 @@
       ${q.intro ? `<p class="intro">${esc(q.intro)}</p>` : ''}
       <p class="prompt">${esc(q.prompt)}</p>
       ${q.type === 'multi' ? '<p class="hint">Select all that apply</p>' : ''}
-      <div id="answer-area"></div>
+      <div id="answer-area" class="${isIA(q) ? 'ia ia-' + q.type : ''}"></div>
       <div id="after"></div>`;
     bindBack();
-    if (q.type === 'map') renderMapQuestion(q); else renderOptions(q);
+    if (isIA(q)) renderInteractive(q); else if (q.type === 'map') renderMapQuestion(q); else renderOptions(q);
     if (cur.answered) renderAfter();
   }
 
@@ -358,16 +387,29 @@
     });
   }
 
-  function submit(correct) {
-    cur.answered = true; cur.correct = correct;
+  function submit(correct, result) {
+    cur.answered = true; cur.correct = correct; cur.result = result || null;
     const s = S.session;
     grade(cur.q.id, correct, s.kind === 'daily' ? 'daily' : s.kind);
-    s.results.push({ id: cur.q.id, correct });
+    s.results.push({ id: cur.q.id, correct, score: result ? Math.round(result.score * 100) / 100 : undefined });
     if (s.kind === 'daily' && S.daily && !S.daily.done.includes(cur.q.id)) S.daily.done.push(cur.q.id);
-    s.cur = { id: cur.q.id, perm: cur.perm, picked: [...cur.picked], mapPick: cur.mapPick, answered: true, correct };
+    s.cur = { id: cur.q.id, perm: cur.perm, picked: [...cur.picked], mapPick: cur.mapPick, answered: true, correct, ia: cur.ia, result: cur.result };
     save();
-    if (cur.q.type === 'map') renderMapQuestion(cur.q); else renderOptions(cur.q);
+    if (isIA(cur.q)) renderInteractive(cur.q); else if (cur.q.type === 'map') renderMapQuestion(cur.q); else renderOptions(cur.q);
     renderAfter();
+  }
+
+  /* ---------- interactive questions (see interactive.js) ---------- */
+  const isIA = q => !!q && window.Interactive && Interactive.TYPES.has(q.type);
+  function renderInteractive(q, opts = {}) {
+    const area = opts.area || $app.querySelector('#answer-area');
+    Interactive.render(q, opts.state || cur.ia, {
+      area,
+      reveal: opts.reveal ?? cur.answered,
+      loadWorld, toast,
+      onChange: st => { if (opts.readOnly) return; cur.ia = st; if (S.session?.cur?.id === q.id) { S.session.cur.ia = st; save(); } },
+      onSubmit: res => submit(res.score >= Interactive.PASS, res)
+    });
   }
 
   function explanationHTML(q) {
@@ -397,7 +439,9 @@
     const last = s.i + 1 >= s.queue.length;
     const hasLM = !!(q.learnMore || q.vocab);
     $app.querySelector('#after').innerHTML = `
-      <div class="verdict ${cur.correct ? 'good' : 'bad'}">${cur.correct ? 'Correct.' : (q.type === 'map' ? 'Not quite. The answer is highlighted.' : 'Not quite.')}</div>
+      <div class="verdict ${cur.correct ? 'good' : 'bad'}">${isIA(q) && cur.result
+        ? (cur.result.score >= 0.999 ? 'Perfect. ' : cur.correct ? 'Nearly. ' : 'Not quite. ') + `<span class="vsum">${esc(cur.result.text)}</span>`
+        : cur.correct ? 'Correct.' : (q.type === 'map' ? 'Not quite. The answer is highlighted.' : 'Not quite.')}</div>
       ${explanationHTML(q)}
       <div class="actions">
         ${q.source?.url ? `<a class="btn" href="${esc(q.source.url)}" target="_blank" rel="noopener">Source ↗</a>` : '<span></span>'}
@@ -708,7 +752,8 @@
     on('#lm', () => openLearnMore(q));
     mountVisual(q);
     const area = $app.querySelector('#answer-area');
-    if (q.type === 'map') renderMapQuestion(q, { area, reveal: true, pick: null });
+    if (isIA(q)) { area.className = 'ia ia-' + q.type; renderInteractive(q, { area, reveal: true, state: Interactive.solvedState(q), readOnly: true }); }
+    else if (q.type === 'map') renderMapQuestion(q, { area, reveal: true, pick: null });
     else {
       const right = new Set(q.type === 'multi' ? q.answer : [q.answer]);
       area.innerHTML = `<div class="opts">${q.options.map((o, i) => `<div class="opt ${right.has(i) ? 'right' : ''}"><span class="key">${LETTERS[i]}</span><span>${esc(o)}</span></div>`).join('')}</div>`;
@@ -807,6 +852,6 @@
     document.addEventListener('visibilitychange', () => { if (document.hidden) save(); else if (view === 'home') render(); });
     window.addEventListener('pagehide', () => { save(); clearTimeout(backupTimer); try { idbSet('state', JSON.stringify(S)); } catch (e) {} });
   }
-  window.__brainfood = { get state() { return S; }, get bank() { return BANK; }, review: id => go('review', { id }) }; // handy for debugging
+  window.__brainfood = { get state() { return S; }, get bank() { return BANK; }, review: id => go('review', { id }), play: ids => startSession('extended', [].concat(ids), { label: 'Test' }) }; // handy for debugging
   boot();
 })();

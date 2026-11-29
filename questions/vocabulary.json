@@ -348,6 +348,64 @@
         "related": "Noun: magnanimity. Aristotle's megalopsychia ('greatness of soul') is the Greek ancestor of the idea."
       },
       "source": {"label": "Merriam-Webster: magnanimous", "url": "https://www.merriam-webster.com/dictionary/magnanimous"}
+    },
+    {
+      "id": "voc-i01", "subject": "vocabulary", "topic": "Review", "type": "match", "added": "2026-11-29",
+      "intro": "All five of these words have appeared in Brainfood's vocabulary questions.",
+      "prompt": "Match each word to its meaning.",
+      "pairs": [["Laconic", "Using very few words"], ["Sanguine", "Optimistic, even in a hard situation"], ["Obsequious", "Too eager to please"], ["Ersatz", "An inferior substitute"], ["Insouciant", "Casually unconcerned"]],
+      "leftLabel": "Word",
+      "rightLabel": "Meaning",
+      "explanation": "Laconic comes from Laconia, the region around Sparta. Sanguine comes from the Latin for blood, linked in medieval medicine to a cheerful temperament. Ersatz is German for 'replacement.'",
+      "source": {"label": "Merriam-Webster", "url": "https://www.merriam-webster.com/"}
+    },
+    {
+      "id": "voc-i02", "subject": "vocabulary", "topic": "Connotation", "type": "sort", "added": "2026-11-29",
+      "intro": "Knowing a word's connotation matters as much as knowing its definition.",
+      "prompt": "Sort these words by whether they're usually a compliment or a criticism.",
+      "groups": ["Compliment", "Criticism"],
+      "items": [{"text": "Magnanimous", "group": 0}, {"text": "Perspicacious", "group": 0}, {"text": "Sanguine", "group": 0}, {"text": "Perfidious", "group": 1}, {"text": "Obsequious", "group": 1}, {"text": "Pusillanimous", "group": 1}],
+      "explanation": "Magnanimous, perspicacious and sanguine describe generosity, insight and optimism. Perfidious, obsequious and pusillanimous describe betrayal, fawning and cowardice.",
+      "source": {"label": "Merriam-Webster", "url": "https://www.merriam-webster.com/"}
+    },
+    {
+      "id": "voc-i03", "subject": "vocabulary", "topic": "In context", "type": "blank", "added": "2026-11-29",
+      "intro": "Use a word from Brainfood's vocabulary questions.",
+      "prompt": "Fill in the blank.",
+      "text": "Her colleagues were gloomy about the talks, but the minister remained ___.",
+      "blanks": ["sanguine"],
+      "extra": ["laconic", "perfidious", "obsequious"],
+      "explanation": "Sanguine means confidently optimistic, especially in a difficult situation.",
+      "source": {"label": "Merriam-Webster: sanguine", "url": "https://www.merriam-webster.com/dictionary/sanguine"}
+    },
+    {
+      "id": "voc-i04", "subject": "vocabulary", "topic": "In context", "type": "blank", "added": "2026-11-29",
+      "intro": "Use a word from Brainfood's vocabulary questions.",
+      "prompt": "Fill in the blank.",
+      "text": "The witness gave ___ answers, saying little more than 'yes' and 'no.'",
+      "blanks": ["laconic"],
+      "extra": ["magnanimous", "quixotic", "ersatz"],
+      "explanation": "Laconic means using very few words.",
+      "source": {"label": "Merriam-Webster: laconic", "url": "https://www.merriam-webster.com/dictionary/laconic"}
+    },
+    {
+      "id": "voc-i05", "subject": "vocabulary", "topic": "In context", "type": "blank", "added": "2026-11-29",
+      "intro": "Some of English's most vivid adjectives come from Greek myth and history.",
+      "prompt": "Fill in the blanks.",
+      "text": "Clearing the backlog felt ___, and winning the lawsuit was a ___ victory that bankrupted the firm.",
+      "blanks": ["Sisyphean", "Pyrrhic"],
+      "extra": ["Herculean", "Spartan", "Homeric"],
+      "explanation": "A Sisyphean task is endless; a Pyrrhic victory costs too much to be worth it.",
+      "source": {"label": "Merriam-Webster", "url": "https://www.merriam-webster.com/"}
+    },
+    {
+      "id": "voc-i06", "subject": "vocabulary", "topic": "Review", "type": "crossword", "added": "2026-11-29",
+      "intro": "A mini crossword built from Brainfood's vocabulary words.",
+      "prompt": "Solve the vocabulary crossword.",
+      "size": [9, 8],
+      "entries": [{"r": 4, "c": 0, "dir": "across", "answer": "SANGUINE", "clue": "Optimistic in a hard situation"}, {"r": 0, "c": 0, "dir": "down", "answer": "OBFUSCATE", "clue": "Make deliberately unclear"}, {"r": 0, "c": 2, "dir": "down", "answer": "LACONIC", "clue": "Using very few words"}, {"r": 1, "c": 7, "dir": "down", "answer": "HEGEMONY", "clue": "Dominance of one state over others"}, {"r": 8, "c": 0, "dir": "across", "answer": "ERSATZ", "clue": "An inferior substitute"}],
+      "explanation": "Answers: laconic, ersatz, sanguine, hegemony and obfuscate.",
+      "source": {"label": "Merriam-Webster", "url": "https://www.merriam-webster.com/"}
     }
   ]
 }

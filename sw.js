@@ -1,8 +1,8 @@
 // Offline support: the app shell and map are cached; questions are fetched fresh when online
 // and fall back to the cached copy on the train.
-const CACHE = 'brainfood-v5';
+const CACHE = 'brainfood-v6';
 const SHELL = [
-  './', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest',
+  './', 'index.html', 'styles.css', 'app.js', 'interactive.js', 'manifest.webmanifest',
   'vendor/d3-array.min.js', 'vendor/d3-geo.min.js', 'vendor/topojson-client.min.js',
   'data/countries-50m.json', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-180.png'
 ];
@@ -18,7 +18,7 @@ self.addEventListener('activate', e => {
 self.addEventListener('fetch', e => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== location.origin) return; // Wikipedia etc. handled by the app
-  const fresh = /\/questions\/|\/app\.js$|\/styles\.css$|\/index\.html$|\/$/.test(url.pathname);
+  const fresh = /\/questions\/|\/app\.js$|\/interactive\.js$|\/styles\.css$|\/index\.html$|\/$/.test(url.pathname);
   if (fresh) {
     // network first, so new question batches and app updates show up right away
     e.respondWith(

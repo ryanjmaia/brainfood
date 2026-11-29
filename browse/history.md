@@ -1,6 +1,6 @@
 # History
 
-16 questions. [Back to all subjects](README.md)
+21 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -311,6 +311,92 @@ Source: [Wikipedia: Bretton Woods Conference](https://en.wikipedia.org/wiki/Bret
 Publicly, Khrushchev withdrew the missiles in exchange for a US promise not to invade Cuba. The Turkey deal was kept secret for years. Afterward, the two sides set up the Moscow-Washington hotline so leaders could talk directly in a crisis.
 
 Source: [Wikipedia: Cuban Missile Crisis](https://en.wikipedia.org/wiki/Cuban_Missile_Crisis) · `hist-015`
+
+---
+
+## Treaties
+
+### Match each treaty to the war it ended.
+
+*Treaties are often named after the city where they were signed, which makes them easy to mix up.*
+
+🔗 **Matching**
+
+| Treaty | War |
+|---|---|
+| Peace of Westphalia | Thirty Years' War |
+| Treaty of Nanking | First Opium War |
+| Treaty of Versailles | First World War |
+| Treaty of Paris (1783) | American Revolutionary War |
+| Treaty of Portsmouth | Russo-Japanese War |
+
+Westphalia (1648) ended the Thirty Years' War. Nanking (1842) ended the First Opium War. Versailles (1919) ended the First World War between the Allies and Germany. The Treaty of Paris (1783) ended the American Revolutionary War. The Treaty of Portsmouth (1905), negotiated in New Hampshire with Theodore Roosevelt's help, ended the Russo-Japanese War.
+
+Source: [Wikipedia: List of treaties](https://en.wikipedia.org/wiki/List_of_treaties) · `hist-i01`
+
+---
+
+## Big picture
+
+### Put these events in chronological order.
+
+*Five turning points from medieval and early modern Europe.*
+
+↕️ **Put in order** (Earliest to Latest)
+
+1. Magna Carta (1215)
+2. Fall of Constantinople (1453)
+3. Treaty of Tordesillas (1494)
+4. Peace of Westphalia (1648)
+5. Congress of Vienna (1814–1815)
+
+Magna Carta (1215), the fall of Constantinople (1453), the Treaty of Tordesillas (1494), the Peace of Westphalia (1648) and the Congress of Vienna (1815).
+
+Source: [Wikipedia: Timeline of European history](https://en.wikipedia.org/wiki/Timeline_of_European_history) · `hist-i02`
+
+---
+
+### Put these events in chronological order.
+
+*Five events that reshaped the modern world.*
+
+↕️ **Put in order** (Earliest to Latest)
+
+1. Meiji Restoration (1868)
+2. Berlin Conference (1884–1885)
+3. Partition of India (1947)
+4. Cuban Missile Crisis (1962)
+5. Fall of the Berlin Wall (1989)
+
+The Meiji Restoration (1868), the Berlin Conference (1884–85), the Partition of India (1947), the Cuban Missile Crisis (1962) and the fall of the Berlin Wall (1989).
+
+Source: [Wikipedia: Timeline of modern history](https://en.wikipedia.org/wiki/Timeline_of_modern_history) · `hist-i03`
+
+---
+
+## Dates
+
+### In what year was Magna Carta sealed?
+
+*Rebel barons forced King John to seal Magna Carta at Runnymede, near Windsor.*
+
+🎚️ **Estimate:** 1215 (full credit within 10)
+
+Magna Carta was sealed in June 1215. The pope annulled it within months, but it was reissued several times and became a symbol of the rule of law.
+
+Source: [Wikipedia: Magna Carta](https://en.wikipedia.org/wiki/Magna_Carta) · `hist-i04`
+
+---
+
+### In what year was it signed?
+
+*The Peace of Westphalia ended the Thirty Years' War and is often called the birth of the modern state system.*
+
+🎚️ **Estimate:** 1648 (full credit within 5)
+
+It was signed in 1648 in Osnabrück and Münster. A handy anchor: it ended a war that started 30 years earlier, in 1618.
+
+Source: [Wikipedia: Peace of Westphalia](https://en.wikipedia.org/wiki/Peace_of_Westphalia) · `hist-i05`
 
 ---
 
