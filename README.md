@@ -52,6 +52,7 @@ Question format:
 - `type: "map"` takes `map: { bounds: [[west, south], [east, north]], target: { kind: "country", name } }` or a point target `{ kind: "point", lat, lon, radiusKm, label }`.
 - Vocabulary and idioms use a `vocab` object (`word`, `definition`, `connotation`, `example`, `etymology`) instead of `explanation`.
 - Current-events questions need an `expires` date.
+- Vocabulary and idiom review questions (matching, sorting, fill in the blank, crosswords) automatically wait until you've answered the question that teaches each word they use. Add `requires: [question ids]` for any link the app can't detect from the wording.
 - Interactive types (see `interactive.js` and existing examples in each subject file):
   - `match`: `pairs` [[left, right], ...], optional `leftLabel`/`rightLabel`
   - `order`: `items` [{text, detail}] in the correct order, `orderLabel` {first, last}

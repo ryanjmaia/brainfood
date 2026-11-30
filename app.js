@@ -3,7 +3,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '2.3.0';
+  const VERSION = '2.4.0';
   const STORE_KEY = 'brainfood:v1';
   const LM_PREFIX = 'brainfood:lm:';
   const REPO_URL = 'https://github.com/ryanjmaia/brainfood';
@@ -97,7 +97,34 @@
     const files = await Promise.all(idx.files.map(f => fetch('questions/' + f, { cache: 'no-cache' }).then(r => r.json())));
     BANK = files.flatMap(f => f.questions);
     BY_ID = Object.fromEntries(BANK.map(q => [q.id, q]));
+    computeRequirements();
   }
+  /* Review questions for vocabulary and idioms (matching, sorting, fill in the blank, crosswords)
+     only appear once you've answered the question that teaches each word they use. */
+  let REQ = {};
+  function computeRequirements() {
+    REQ = {};
+    const IA_TYPES = ['match', 'order', 'sort', 'labelmap', 'multimap', 'estimate', 'blank', 'crossword', 'diagram'];
+    const norm = w => String(w).toLowerCase().replace(/[’]/g, "'").replace(/^(a|an|the)\s+/, '')
+      .replace(/\b(your|one's|someone's|his|her)\b/g, '').replace(/\s+/g, ' ').trim();
+    const teach = BANK.filter(q => q.vocab && !IA_TYPES.includes(q.type));
+    const byWord = {}; teach.forEach(q => { byWord[norm(q.vocab.word)] = q.id; });
+    for (const q of BANK) {
+      if (!IA_TYPES.includes(q.type) || !['vocabulary', 'idioms'].includes(q.subject)) continue;
+      const ids = new Set();
+      [...(q.pairs || []).map(p => p[0]), ...(q.items || []).map(i => i.text), ...(q.entries || []).map(e => e.answer)]
+        .forEach(w => { const id = byWord[norm(w)]; if (id) ids.add(id); });
+      // fill-in-the-blank answers are single words inside a longer idiom ("petard", "Pandora")
+      for (const b of q.blanks || []) {
+        const nb = norm(b);
+        const hit = teach.find(t => norm(t.vocab.word) === nb || new RegExp('\\b' + nb.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + "('s)?\\b").test(norm(t.vocab.word)));
+        if (hit) ids.add(hit.id);
+      }
+      (q.requires || []).forEach(id => { if (BY_ID[id]) ids.add(id); });
+      if (ids.size) REQ[q.id] = [...ids];
+    }
+  }
+  const ready = q => !REQ[q.id] || REQ[q.id].every(id => peekCard(id).history.length > 0);
   const isExpired = q => q.expires && q.expires < today();
   const live = q => !isExpired(q);
 
@@ -139,7 +166,7 @@
   /* ---------- building sessions ---------- */
   function pickNew(n, filter = () => true) {
     // shuffled so new questions come in a random order, not the order they're written in the files
-    const pool = shuffle(BANK.filter(q => live(q) && filter(q) && peekCard(q.id).status === 'new'));
+    const pool = shuffle(BANK.filter(q => live(q) && ready(q) && filter(q) && peekCard(q.id).status === 'new'));
     const bySubj = {};
     for (const q of pool) (bySubj[q.subject] ||= []).push(q);
     const seenCount = s => BANK.filter(q => q.subject === s && peekCard(q.id).status !== 'new').length;
@@ -152,7 +179,8 @@
   }
   function dueReviews() {
     const d = today();
-    return BANK.filter(q => live(q)).map(q => [q, peekCard(q.id)])
+    // a review question whose words you haven't learned yet waits until you have
+    return BANK.filter(q => live(q) && ready(q)).map(q => [q, peekCard(q.id)])
       .filter(([, c]) => c.status === 'learning' && c.due && c.due <= d)
       .sort((a, b) => a[1].due.localeCompare(b[1].due)).map(([q]) => q.id);
   }
@@ -863,6 +891,6 @@
     document.addEventListener('visibilitychange', () => { if (document.hidden) save(); else if (view === 'home') render(); });
     window.addEventListener('pagehide', () => { save(); clearTimeout(backupTimer); try { idbSet('state', JSON.stringify(S)); } catch (e) {} });
   }
-  window.__brainfood = { get state() { return S; }, get bank() { return BANK; }, review: id => go('review', { id }), play: ids => startSession('extended', [].concat(ids), { label: 'Test' }) }; // handy for debugging
+  window.__brainfood = { get state() { return S; }, get bank() { return BANK; }, get req() { return REQ; }, review: id => go('review', { id }), play: ids => startSession('extended', [].concat(ids), { label: 'Test' }) }; // handy for debugging
   boot();
 })();

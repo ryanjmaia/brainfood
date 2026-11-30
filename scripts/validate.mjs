@@ -118,11 +118,14 @@ for (const file of idx.files) {
     };
     [].concat(q.visual || []).forEach((vv, i) => checkVisual(vv, `visual ${i + 1}`));
     (q.learnMore?.visuals || []).forEach((v, i) => checkVisual(v, `learnMore visual ${i + 1}`));
+    if (q.requires && !Array.isArray(q.requires)) err('requires must be a list of question ids');
     const text = JSON.stringify(q);
     if (text.includes('—')) warn.push(`${where}: contains an em dash`);
   }
 }
 
+const allIds = new Set(); for (const file of idx.files) for (const q of JSON.parse(readFileSync(join(root, 'questions', file), 'utf8')).questions) allIds.add(q.id);
+for (const file of idx.files) for (const q of JSON.parse(readFileSync(join(root, 'questions', file), 'utf8')).questions) for (const r of q.requires || []) if (!allIds.has(r)) errors.push(`${q.id}: requires unknown question ${r}`);
 console.log(`${total} questions in ${idx.files.length} files`);
 console.log(Object.entries(counts).map(([k, v]) => `  ${k}: ${v}`).join('\n'));
 if (warn.length) console.log('\nWarnings:\n' + warn.join('\n'));

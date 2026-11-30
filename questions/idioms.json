@@ -443,7 +443,8 @@
       "extra": ["net", "spell", "vote"],
       "explanation": "In Latin it's 'alea iacta est.' It means a decision has been made and can't be undone.",
       "source": {"label": "Wikipedia: Alea iacta est", "url": "https://en.wikipedia.org/wiki/Alea_iacta_est"},
-      "learnMore": {"wiki": "Alea iacta est"}
+      "learnMore": {"wiki": "Alea iacta est"},
+      "requires": ["idi-011"]
     },
     {
       "id": "idi-019", "subject": "idioms", "topic": "From myth", "type": "single", "added": "2026-11-30",
@@ -760,7 +761,8 @@
       "items": [{"text": "The writing on the wall", "group": 0}, {"text": "By the skin of your teeth", "group": 0}, {"text": "A fly in the ointment", "group": 0}, {"text": "An Achilles' heel", "group": 1}, {"text": "Pandora's box", "group": 1}, {"text": "A Trojan horse", "group": 1}, {"text": "A wild-goose chase", "group": 2}, {"text": "Wear your heart on your sleeve", "group": 2}, {"text": "A sorry sight", "group": 2}],
       "explanation": "The writing on the wall, by the skin of your teeth and a fly in the ointment come from the Bible. An Achilles' heel, Pandora's box and a Trojan horse come from Greek myth. A wild-goose chase (Romeo and Juliet), wearing your heart on your sleeve (Othello) and 'a sorry sight' (Macbeth) come from Shakespeare.",
       "source": {"label": "Wikipedia: English-language idioms", "url": "https://en.wikipedia.org/wiki/English-language_idioms"},
-      "learnMore": {"wiki": "English-language idioms"}
+      "learnMore": {"wiki": "English-language idioms"},
+      "requires": ["idi-020"]
     },
     {
       "id": "idi-i07", "subject": "idioms", "topic": "Origins", "type": "match", "added": "2026-11-30",
