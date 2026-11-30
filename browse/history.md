@@ -169,7 +169,7 @@ Source: [Wikipedia: Berlin Conference](https://en.wikipedia.org/wiki/Berlin_Conf
 - C) Treaty of Utrecht
 - D) Inter caetera
 
-Spain got lands west of the line and Portugal got those to the east. The line cut through the eastern bulge of South America, which is why Brazil speaks Portuguese while most of the continent speaks Spanish. Inter caetera was the papal bull of 1493 that drew an earlier line, and Zaragoza (1529) set the matching line in Asia.
+The treaty is named after Tordesillas, a small town in Castile, near Valladolid, where it was signed. Spain got lands west of the line and Portugal got those to the east. The line cut through the eastern bulge of South America, which is why Brazil speaks Portuguese while most of the continent speaks Spanish. Inter caetera was the papal bull of 1493 that drew an earlier line, and Zaragoza (1529) set the matching line in Asia.
 
 🗺️ *The app shows a map here: Portugal got everything east of the line. Brazil later grew far past it as Portuguese settlers and explorers pushed west.*
 

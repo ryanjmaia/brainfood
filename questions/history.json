@@ -99,7 +99,7 @@
       "prompt": "What was that 1494 agreement called?",
       "options": ["Treaty of Tordesillas", "Treaty of Zaragoza", "Treaty of Utrecht", "Inter caetera"],
       "answer": 0,
-      "explanation": "Spain got lands west of the line and Portugal got those to the east. The line cut through the eastern bulge of South America, which is why Brazil speaks Portuguese while most of the continent speaks Spanish. Inter caetera was the papal bull of 1493 that drew an earlier line, and Zaragoza (1529) set the matching line in Asia.",
+      "explanation": "The treaty is named after Tordesillas, a small town in Castile, near Valladolid, where it was signed. Spain got lands west of the line and Portugal got those to the east. The line cut through the eastern bulge of South America, which is why Brazil speaks Portuguese while most of the continent speaks Spanish. Inter caetera was the papal bull of 1493 that drew an earlier line, and Zaragoza (1529) set the matching line in Asia.",
       "visual": {"kind": "map", "bounds": [[-90, -42], [-20, 15]], "aspect": 1.0, "groups": [{"names": ["Brazil"], "tone": "warn", "label": "Brazil today (Portuguese-speaking)"}], "lines": [{"style": "border", "coords": [[-46.6, 13], [-46.6, -40]], "label": "Tordesillas line", "labelAt": [-46.6, -36], "legend": "Line agreed in 1494 (about 46°W)"}], "caption": "Portugal got everything east of the line. Brazil later grew far past it as Portuguese settlers and explorers pushed west."},
       "source": {"label": "Wikipedia: Treaty of Tordesillas", "url": "https://en.wikipedia.org/wiki/Treaty_of_Tordesillas"},
       "learnMore": {"wiki": "Treaty of Tordesillas"}
