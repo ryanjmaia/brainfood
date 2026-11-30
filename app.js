@@ -3,7 +3,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '2.4.0';
+  const VERSION = '2.5.0';
   const STORE_KEY = 'brainfood:v1';
   const LM_PREFIX = 'brainfood:lm:';
   const REPO_URL = 'https://github.com/ryanjmaia/brainfood';
@@ -35,6 +35,7 @@
     session: null,      // the in-progress session (any kind), so you can leave and come back
     daily: null,        // { date, queue } today's daily set
     weekly: [],         // [{ date, correct, total }]
+    saved: [],          // [{ id, at, note }] questions saved to research later
     settings: { sessionSize: 25, newMin: 8, newMax: 15, reviewCap: 20 }
   });
   /* Progress is saved in two places: localStorage (fast) and an IndexedDB backup.
@@ -43,7 +44,7 @@
      and it never writes an empty state over saved progress. */
   let readFailed = false;
   let S = load();
-  function hydrate(s) { return Object.assign(DEFAULT_STATE(), s, { settings: Object.assign(DEFAULT_STATE().settings, s.settings || {}) }); }
+  function hydrate(s) { return Object.assign(DEFAULT_STATE(), s, { settings: Object.assign(DEFAULT_STATE().settings, s.settings || {}), saved: Array.isArray(s.saved) ? s.saved : [] }); }
   function load() {
     try {
       const raw = localStorage.getItem(STORE_KEY);
@@ -289,12 +290,53 @@
     return (!last || daysBetween(last.date, today()) >= 6) && (dow === 0 || dow === 6 || (last && daysBetween(last.date, today()) >= 8));
   }
 
+  /* ---------- saved for later ---------- */
+  const savedEntry = id => S.saved.find(x => x.id === id);
+  function toggleSaved(id) {
+    if (savedEntry(id)) { S.saved = S.saved.filter(x => x.id !== id); save(); toast('Removed from your saved list.'); return false; }
+    S.saved.unshift({ id, at: today(), note: '' }); save(); toast('Saved. Find it under Saved on the Home screen.'); return true;
+  }
+  const saveBtnHTML = id => `<button class="btn save ${savedEntry(id) ? 'on' : ''}" id="save">${savedEntry(id) ? '★ Saved' : '☆ Save for later'}</button>`;
+  function bindSave(id) {
+    on('#save', () => { toggleSaved(id); const b = $app.querySelector('#save'); if (b) { const wide = b.classList.contains('wide'); b.outerHTML = wide ? saveBtnHTML(id).replace('class="btn save', 'class="btn wide save') : saveBtnHTML(id); bindSave(id); } const n = $app.querySelector('#note-wrap'); if (n) renderNoteBox(id); });
+  }
+  function renderNoteBox(id) {
+    const wrap = $app.querySelector('#note-wrap'); if (!wrap) return;
+    const e = savedEntry(id);
+    if (!e) { wrap.innerHTML = ''; return; }
+    wrap.innerHTML = `<label class="notes"><span>Your notes</span><textarea id="note" rows="3" placeholder="What do you want to look into?">${esc(e.note || '')}</textarea></label>`;
+    let t; wrap.querySelector('#note').addEventListener('input', ev => { e.note = ev.target.value; clearTimeout(t); t = setTimeout(save, 400); });
+  }
+  function savedAsText() {
+    return S.saved.map(e => {
+      const q = BY_ID[e.id]; if (!q) return '';
+      const ans = q.type === 'single' ? q.options[q.answer] : q.type === 'multi' ? q.answer.map(i => q.options[i]).join(', ') : '';
+      return `• ${q.prompt}${ans ? `\n  Answer: ${ans}` : ''}\n  ${SUBJECTS[q.subject]}${q.topic ? ', ' + q.topic : ''}${q.source?.url ? `\n  Source: ${q.source.url}` : ''}${(() => { if (!q.learnMore?.wiki) return ''; const u = 'https://en.wikipedia.org/wiki/' + encodeURIComponent(q.learnMore.wiki.replace(/ /g, '_')); return decodeURI(u) === decodeURI(q.source?.url || '') ? '' : `\n  Read more: ${u}`; })()}${e.note ? `\n  My notes: ${e.note}` : ''}`;
+    }).filter(Boolean).join('\n\n');
+  }
+  function renderSaved() {
+    const items = S.saved.filter(e => BY_ID[e.id]);
+    $app.innerHTML = `${topbar('Saved')}<h1>Saved</h1>
+      <p class="muted">Questions you saved to research later. Tap one to see the answer, source and Learn More, and to add notes.</p>
+      ${items.length ? `<div class="row" style="margin:6px 0 16px"><button class="btn" id="share-saved">Share or copy list</button></div>
+      <div class="list">${items.map(e => { const q = BY_ID[e.id]; return `<button class="item" data-id="${q.id}"><span>${esc(q.prompt)}<div class="sub">${esc(SUBJECTS[q.subject])}${q.topic ? ' · ' + esc(q.topic) : ''} · saved ${esc(e.at)}</div>${e.note ? `<div class="sub note-prev">✎ ${esc(e.note)}</div>` : ''}</span><span>›</span></button>`; }).join('')}</div>`
+      : '<p class="muted">Nothing saved yet. Tap “☆ Save for later” on any answer screen.</p>'}`;
+    bindBack();
+    $app.querySelectorAll('[data-id]').forEach(b => b.addEventListener('click', () => go('review', { id: b.dataset.id, back: 'saved' })));
+    on('#share-saved', async () => {
+      const text = 'Brainfood: questions to research\n\n' + savedAsText();
+      try { if (navigator.share) { await navigator.share({ title: 'Brainfood saved questions', text }); return; } } catch (e) { if (e && e.name === 'AbortError') return; }
+      try { await navigator.clipboard.writeText(text); toast('Copied. Paste it into Notes or an email.'); }
+      catch (e) { toast('Couldn\'t copy here. Try from the app on your phone.'); }
+    });
+  }
+
   /* ---------- router ---------- */
   let view = 'home', params = {};
   function go(v, p = {}) { view = v; params = p; render(); window.scrollTo(0, 0); }
   function render() {
     closeSheet();
-    ({ home: renderHome, quiz: renderQuiz, results: renderResults, progress: renderProgress, browse: renderBrowse, browseSubject: renderBrowseSubject, review: renderReviewOne, deep: renderDeepPicker }[view] || renderHome)();
+    ({ home: renderHome, quiz: renderQuiz, results: renderResults, progress: renderProgress, browse: renderBrowse, browseSubject: renderBrowseSubject, review: renderReviewOne, saved: renderSaved, deep: renderDeepPicker }[view] || renderHome)();
   }
 
   /* ---------- home ---------- */
@@ -329,7 +371,8 @@
         <button class="tile" id="go-deep"><strong>Deep dive</strong><span>Stick to one subject</span></button>
         <button class="tile ${wk ? 'hl' : ''}" id="go-weekly"><strong>Weekly review</strong><span>${wk ? 'Ready for this week' : 'This week\'s questions, misses first'}</span></button>
         <button class="tile" id="go-browse"><strong>Browse</strong><span>Reread answers and Learn More</span></button>
-        <button class="tile" id="go-progress" style="grid-column:1/-1"><strong>Progress</strong><span>Streak, accuracy by subject, retired questions</span></button>
+        <button class="tile" id="go-saved"><strong>Saved</strong><span>${S.saved.length ? `${S.saved.length} question${S.saved.length === 1 ? '' : 's'} to research` : 'Questions to research later'}</span></button>
+        <button class="tile" id="go-progress"><strong>Progress</strong><span>Streak, accuracy by subject, retired questions</span></button>
       </div>
       <p class="small muted" style="margin-top:22px;text-align:center">${BANK.length} questions in the bank · <a href="${REPO_URL}" target="_blank" rel="noopener">view on GitHub</a></p>`;
     on('#go-daily', startDaily);
@@ -339,6 +382,7 @@
     on('#go-weekly', startWeekly);
     on('#go-browse', () => go('browse'));
     on('#go-progress', () => go('progress'));
+    on('#go-saved', () => go('saved'));
   }
   function on(sel, fn) { const el = $app.querySelector(sel); if (el) el.addEventListener('click', fn); }
 
@@ -475,12 +519,15 @@
         ${q.source?.url ? `<a class="btn" href="${esc(q.source.url)}" target="_blank" rel="noopener">Source ↗</a>` : '<span></span>'}
         ${hasLM ? `<button class="btn" id="lm">Learn more</button>` : '<span></span>'}
         <button class="btn easy ${retired ? 'done' : ''}" id="easy">${retired ? 'Retired · undo' : 'Too easy'}</button>
-        ${canKeep ? `<button class="btn" id="keep">Add to reviews</button>` : (c.status === 'learning' && !retired ? `<span class="small muted" style="align-self:center;text-align:center">Back in ${c.interval} day${c.interval === 1 ? '' : 's'}</span>` : '<span></span>')}
+        ${saveBtnHTML(q.id)}
+        ${canKeep ? `<button class="btn wide" id="keep">Add to reviews</button>` : ''}
         <button class="btn primary wide" id="next">${last ? 'Finish' : 'Next'}</button>
       </div>
+      ${!canKeep && c.status === 'learning' && !retired ? `<p class="small muted" style="margin:10px 0 0;text-align:center">This question comes back in ${c.interval} day${c.interval === 1 ? '' : 's'}.</p>` : ''}
       ${q.source?.label ? `<p class="small muted" style="margin:10px 0 0">Source: ${esc(q.source.label)}</p>` : ''}
       <a class="report" href="${REPO_URL}/issues/new?title=${encodeURIComponent('Question ' + q.id + ': ')}&body=${encodeURIComponent('Question: ' + q.prompt + '\n\nWhat looks wrong:\n')}" target="_blank" rel="noopener">Something wrong with this question?</a>`;
     mountVisual(q);
+    bindSave(q.id);
     on('#lm', () => openLearnMore(q));
     on('#easy', () => {
       if (peekCard(q.id).status === 'retired') { unretire(q.id); toast('Restored.'); }
@@ -786,9 +833,12 @@
       <div class="actions">
         ${q.source?.url ? `<a class="btn" href="${esc(q.source.url)}" target="_blank" rel="noopener">Source ↗</a>` : '<span></span>'}
         ${(q.learnMore || q.vocab) ? `<button class="btn" id="lm">Learn more</button>` : '<span></span>'}
-      </div>`;
+        ${saveBtnHTML(q.id).replace('class="btn save', 'class="btn wide save')}
+      </div>
+      <div id="note-wrap"></div>`;
     on('#back', () => go(back, { s: params.s }));
     on('#lm', () => openLearnMore(q));
+    bindSave(q.id); renderNoteBox(q.id);
     mountVisual(q);
     const area = $app.querySelector('#answer-area');
     if (isIA(q)) { area.className = 'ia ia-' + q.type; renderInteractive(q, { area, reveal: true, state: Interactive.solvedState(q), readOnly: true }); }
