@@ -143,7 +143,7 @@
     if (ctx.reveal) {
       ctx.area.innerHTML = `<div class="ia-result">${range(n).map(i => {
         const got = st.pairs[i], ok = got === i;
-        return `<div class="mrow ${ok ? 'ok' : 'bad'}"><b>${esc(q.pairs[i][0])}</b><span class="arrow">→</span><span>${esc(q.pairs[i][1])}${ok ? ' <i class="tick">✓</i>' : `<small>You chose: ${got === undefined ? 'nothing' : esc(q.pairs[got][1])}</small>`}</span></div>`;
+        return `<div class="mrow ${ok ? 'ok' : 'bad'}"><b>${esc(q.pairs[i][0])}</b><span class="arrow">→</span><span>${esc(q.pairs[i][1])}${ok ? ' <i class="tick">✓</i>' : `<small>You chose: ${got === undefined ? 'nothing' : esc(q.pairs[got][1])}</small>`}</span>${q.pairAbout?.[i] ? `<small class="about">${esc(q.pairAbout[i])}</small>` : ''}</div>`;
       }).join('')}</div>`;
       return;
     }
@@ -172,7 +172,7 @@
     if (ctx.reveal) {
       ctx.area.innerHTML = `<p class="hint ia-hint">${esc(q.orderLabel?.first || 'First')} at the top</p><ol class="ia-result olist">${range(n).map(k => {
         const ok = st.seq[k] === k;
-        return `<li class="${ok ? 'ok' : 'bad'}"><span class="onum">${k + 1}</span><span><b>${esc(q.items[k].text)}</b>${q.items[k].detail ? `<small class="detail">${esc(q.items[k].detail)}</small>` : ''}${ok ? '' : `<small>You put: ${st.seq[k] === undefined ? 'nothing' : esc(q.items[st.seq[k]].text)}</small>`}</span>${ok ? '<i class="tick">✓</i>' : ''}</li>`;
+        return `<li class="${ok ? 'ok' : 'bad'}"><span class="onum">${k + 1}</span><span><b>${esc(q.items[k].text)}</b>${q.items[k].detail ? `<small class="detail">${esc(q.items[k].detail)}</small>` : ''}${q.items[k].about ? `<small class="about">${esc(q.items[k].about)}</small>` : ''}${ok ? '' : `<small>You put: ${st.seq[k] === undefined ? 'nothing' : esc(q.items[st.seq[k]].text)}</small>`}</span>${ok ? '<i class="tick">✓</i>' : ''}</li>`;
       }).join('')}</ol>`;
       return;
     }

@@ -767,6 +767,7 @@
       "intro": "Each of these idioms comes from a specific story or event.",
       "prompt": "Match each idiom to where it comes from.",
       "pairs": [["An Achilles' heel", "Greek myth"], ["The writing on the wall", "The Book of Daniel"], ["Tilt at windmills", "Don Quixote"], ["Meet your Waterloo", "Napoleon's last battle"], ["A Potemkin village", "Catherine the Great's Crimea tour"]],
+      "pairAbout": ["Thetis held him by the heel when dipping him in the River Styx", "A hand wrote a warning at Belshazzar's feast", "The would-be knight charges windmills he takes for giants", "Napoleon's final defeat in 1815", "Fake villages supposedly built to impress the empress in 1787"],
       "leftLabel": "Idiom",
       "rightLabel": "Source",
       "explanation": "An Achilles' heel comes from Greek myth, the writing on the wall from the Book of Daniel, tilting at windmills from Don Quixote, meeting your Waterloo from Napoleon's 1815 defeat and a Potemkin village from Catherine the Great's tour of Crimea.",

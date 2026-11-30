@@ -754,11 +754,11 @@ Source: [Wikipedia: English-language idioms](https://en.wikipedia.org/wiki/Engli
 
 | Idiom | Source |
 |---|---|
-| An Achilles' heel | Greek myth |
-| The writing on the wall | The Book of Daniel |
-| Tilt at windmills | Don Quixote |
-| Meet your Waterloo | Napoleon's last battle |
-| A Potemkin village | Catherine the Great's Crimea tour |
+| An Achilles' heel | Greek myth (Thetis held him by the heel when dipping him in the River Styx) |
+| The writing on the wall | The Book of Daniel (A hand wrote a warning at Belshazzar's feast) |
+| Tilt at windmills | Don Quixote (The would-be knight charges windmills he takes for giants) |
+| Meet your Waterloo | Napoleon's last battle (Napoleon's final defeat in 1815) |
+| A Potemkin village | Catherine the Great's Crimea tour (Fake villages supposedly built to impress the empress in 1787) |
 
 An Achilles' heel comes from Greek myth, the writing on the wall from the Book of Daniel, tilting at windmills from Don Quixote, meeting your Waterloo from Napoleon's 1815 defeat and a Potemkin village from Catherine the Great's tour of Crimea.
 

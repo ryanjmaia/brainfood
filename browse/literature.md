@@ -441,11 +441,11 @@ Source: [Wikipedia: Jane Austen](https://en.wikipedia.org/wiki/Jane_Austen) · `
 
 | Author | Book |
 |---|---|
-| Gabriel García Márquez | One Hundred Years of Solitude |
-| Chinua Achebe | Things Fall Apart |
-| Fyodor Dostoevsky | Crime and Punishment |
-| Murasaki Shikibu | The Tale of Genji |
-| Machado de Assis | The Posthumous Memoirs of Brás Cubas |
+| Gabriel García Márquez | One Hundred Years of Solitude (Colombian; magical realism) |
+| Chinua Achebe | Things Fall Apart (Nigerian; colonialism and Igbo life) |
+| Fyodor Dostoevsky | Crime and Punishment (Russian; guilt and redemption) |
+| Murasaki Shikibu | The Tale of Genji (Japanese court lady, around 1010) |
+| Machado de Assis | The Posthumous Memoirs of Brás Cubas (Brazilian; a novel narrated by a dead man) |
 
 García Márquez is Colombian, Achebe Nigerian, Dostoevsky Russian, Murasaki Shikibu Japanese (writing around 1010) and Machado de Assis Brazilian.
 
@@ -481,11 +481,11 @@ Source: [Wikipedia: World literature](https://en.wikipedia.org/wiki/World_litera
 
 ↕️ **Put in order** (Earliest to Latest)
 
-1. The Tale of Genji (around 1010)
-2. The Divine Comedy (around 1320)
-3. Don Quixote (1605–1615)
-4. Pride and Prejudice (1813)
-5. Things Fall Apart (1958)
+1. **The Tale of Genji** (around 1010): Murasaki Shikibu's tale of an emperor's son, often called the first novel
+2. **The Divine Comedy** (around 1320): Dante's journey through Hell, Purgatory and Paradise
+3. **Don Quixote** (1605–1615): Cervantes's would-be knight, often called the first modern novel
+4. **Pride and Prejudice** (1813): Jane Austen's comedy of manners about Elizabeth Bennet and Mr. Darcy
+5. **Things Fall Apart** (1958): Chinua Achebe's story of an Igbo leader facing colonial rule
 
 The Tale of Genji (around 1010), the Divine Comedy (finished around 1320), Don Quixote (1605 and 1615), Pride and Prejudice (1813) and Things Fall Apart (1958).
 
@@ -499,11 +499,11 @@ Source: [Wikipedia: Timeline of literature](https://en.wikipedia.org/wiki/Timeli
 
 ↕️ **Put in order** (Earliest to Latest)
 
-1. The Iliad (8th century BCE)
-2. The Aeneid (19 BCE)
-3. Hamlet (around 1600)
-4. Frankenstein (1818)
-5. Ulysses (1922)
+1. **The Iliad** (8th century BCE): Homer's epic of the rage of Achilles in the Trojan War
+2. **The Aeneid** (19 BCE): Virgil's epic of Aeneas, a Trojan who founds the line of Rome
+3. **Hamlet** (around 1600): Shakespeare's tragedy of a Danish prince avenging his father
+4. **Frankenstein** (1818): Mary Shelley's novel about a scientist who creates life
+5. **Ulysses** (1922): James Joyce's retelling of the Odyssey over one day in Dublin
 
 The Iliad (around the 8th century BCE), the Aeneid (19 BCE), Hamlet (around 1600), Frankenstein (1818) and Ulysses (1922).
 
@@ -636,11 +636,11 @@ Source: [Wikipedia: Rabindranath Tagore](https://en.wikipedia.org/wiki/Rabindran
 
 | Character | Novel |
 |---|---|
-| Jean Valjean | Les Misérables |
-| Elizabeth Bennet | Pride and Prejudice |
-| Captain Ahab | Moby-Dick |
-| Leopold Bloom | Ulysses |
-| Count Vronsky | Anna Karenina |
+| Jean Valjean | Les Misérables (An ex-convict hunted by Inspector Javert) |
+| Elizabeth Bennet | Pride and Prejudice (Jane Austen's sharp-witted heroine) |
+| Captain Ahab | Moby-Dick (Melville's captain hunting the white whale) |
+| Leopold Bloom | Ulysses (Joyce's Dublin advertising salesman) |
+| Count Vronsky | Anna Karenina (The cavalry officer who becomes Anna's lover) |
 
 Jean Valjean is from Les Misérables, Elizabeth Bennet from Pride and Prejudice, Captain Ahab from Moby-Dick, Leopold Bloom from Ulysses and Count Vronsky, Anna's lover, from Anna Karenina.
 

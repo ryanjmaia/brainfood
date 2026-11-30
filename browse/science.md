@@ -683,11 +683,11 @@ Source: [Wikipedia: Light-year](https://en.wikipedia.org/wiki/Light-year) · `sc
 
 ↕️ **Put in order** (Nearest to Farthest)
 
-1. The Moon (about 384,000 km)
-2. The Sun (about 150 million km)
-3. Neptune (about 4.5 billion km)
-4. Proxima Centauri (about 4.2 light-years)
-5. Andromeda Galaxy (about 2.5 million light-years)
+1. **The Moon** (about 384,000 km): Earth's only natural satellite, about 384,000 km away
+2. **The Sun** (about 150 million km): Our star, about 150 million km away; its light takes about 8 minutes to reach us
+3. **Neptune** (about 4.5 billion km): The farthest planet from the Sun, about 4.5 billion km from Earth
+4. **Proxima Centauri** (about 4.2 light-years): The nearest star to the Sun, a small red dwarf about 4.2 light-years away
+5. **Andromeda Galaxy** (about 2.5 million light-years): The nearest large galaxy, about 2.5 million light-years away and headed toward the Milky Way
 
 The Moon is about 384,000 km away, the Sun about 150 million km, Neptune about 4.5 billion km, Proxima Centauri about 4.2 light-years and the Andromeda Galaxy about 2.5 million light-years.
 
@@ -1016,11 +1016,11 @@ Source: [Wikipedia: Kilogram](https://en.wikipedia.org/wiki/Kilogram) · `sci-i0
 
 | Scientist | Discovery |
 |---|---|
-| Rosalind Franklin | X-ray images of DNA |
-| Ignaz Semmelweis | Handwashing to prevent childbed fever |
-| Alexander Fleming | Penicillin |
-| Werner Heisenberg | The uncertainty principle |
-| Penzias and Wilson | The cosmic microwave background |
+| Rosalind Franklin | X-ray images of DNA (Photo 51 from her lab revealed DNA's helix shape) |
+| Ignaz Semmelweis | Handwashing to prevent childbed fever (Cut maternal deaths in Vienna in 1847) |
+| Alexander Fleming | Penicillin (Found mold killing bacteria in 1928) |
+| Werner Heisenberg | The uncertainty principle (Stated in 1927 that position and momentum can't both be known exactly) |
+| Penzias and Wilson | The cosmic microwave background (Detected the Big Bang's afterglow in 1965) |
 
 Franklin's X-ray work revealed DNA's double helix (1952–53). Semmelweis introduced handwashing in Vienna in 1847. Fleming discovered penicillin in 1928. Heisenberg stated the uncertainty principle in 1927. Penzias and Wilson detected the cosmic microwave background in 1965.
 
@@ -1036,11 +1036,11 @@ Source: [Wikipedia: Timeline of scientific discoveries](https://en.wikipedia.org
 
 ↕️ **Put in order** (Smallest to Largest)
 
-1. An atom (about 0.1 nm)
-2. A virus (about 100 nm)
-3. A bacterium (about 1–2 µm)
-4. A red blood cell (about 7–8 µm)
-5. Width of a human hair (about 70 µm)
+1. **An atom** (about 0.1 nm): The basic unit of a chemical element, about 0.1 nanometers across
+2. **A virus** (about 100 nm): A package of genes in a protein coat that can only reproduce inside cells
+3. **A bacterium** (about 1–2 µm): A single-celled organism with no nucleus
+4. **A red blood cell** (about 7–8 µm): The disk-shaped cell that carries oxygen in your blood
+5. **Width of a human hair** (about 70 µm): A strand of hair is roughly 70 micrometers thick, about the limit of what you can see
 
 An atom is about 0.1 nanometers across, a typical virus about 100 nanometers, a bacterium about 1 to 2 micrometers, a red blood cell about 7 to 8 micrometers and a human hair about 70 micrometers wide.
 
@@ -1110,11 +1110,11 @@ Source: [Wikipedia: Median](https://en.wikipedia.org/wiki/Median) · `sci-035`
 
 ↕️ **Put in order** (Earliest to Most recent)
 
-1. First life on Earth (at least 3.5 billion years ago)
-2. Oxygen builds up in the atmosphere (about 2.4 billion years ago)
-3. First complex animals (about 600 million years ago)
-4. Dinosaurs die out (66 million years ago)
-5. First Homo sapiens (about 300,000 years ago)
+1. **First life on Earth** (at least 3.5 billion years ago): Single-celled microbes, known from fossils and chemical traces
+2. **Oxygen builds up in the atmosphere** (about 2.4 billion years ago): The Great Oxidation Event, caused by photosynthesizing cyanobacteria
+3. **First complex animals** (about 600 million years ago): Multicellular animals appeared in the Ediacaran period, just before the Cambrian explosion
+4. **Dinosaurs die out** (66 million years ago): An asteroid impact near Mexico's Yucatán Peninsula wiped out non-bird dinosaurs
+5. **First Homo sapiens** (about 300,000 years ago): Our species first appeared in Africa; the oldest known fossils come from Morocco
 
 The first life appeared at least 3.5 billion years ago. Oxygen built up in the air about 2.4 billion years ago. Complex animals appeared about 600 million years ago. The dinosaurs (except birds) died out 66 million years ago, and Homo sapiens appeared about 300,000 years ago.
 

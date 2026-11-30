@@ -392,3 +392,7 @@ span.tok { cursor: default; display: inline-block; }
 .mapwrap .hit.right { fill: color-mix(in srgb, var(--good) 25%, transparent); stroke: var(--good); stroke-dasharray: none; }
 .mapwrap .hit.missed { stroke: var(--good); }
 .mapwrap .hit.wrong { fill: color-mix(in srgb, var(--bad) 25%, transparent); stroke: var(--bad); stroke-dasharray: none; }
+
+/* one-line descriptions on order and matching answers */
+.olist small.about, .mrow small.about { display: block; color: var(--ink); opacity: .82; font-size: 14px; line-height: 1.35; margin-top: 4px; }
+.mrow small.about { grid-column: 1 / -1; margin-top: 2px; }

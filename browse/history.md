@@ -398,11 +398,11 @@ Source: [Wikipedia: Bretton Woods Conference](https://en.wikipedia.org/wiki/Bret
 
 ↕️ **Put in order** (Earliest to Latest)
 
-1. Russian Revolution (1917)
-2. Treaty of Versailles (1919)
-3. Spanish Civil War begins (1936)
-4. Suez Crisis (1956)
-5. Iranian Revolution (1979)
+1. **Russian Revolution** (1917): Lenin's Bolsheviks seized power and created the world's first communist state
+2. **Treaty of Versailles** (1919): The peace settlement that blamed Germany for World War I and demanded reparations
+3. **Spanish Civil War begins** (1936): Franco's Nationalists rose against the Spanish Republic; Franco ruled until 1975
+4. **Suez Crisis** (1956): Britain, France and Israel invaded Egypt after Nasser nationalized the canal, then withdrew under US pressure
+5. **Iranian Revolution** (1979): Mass protests toppled the Shah, and Khomeini founded an Islamic republic
 
 The Russian Revolution (1917), the Treaty of Versailles (1919), the Spanish Civil War begins (1936), the Suez Crisis (1956) and the Iranian Revolution (1979).
 
@@ -496,11 +496,11 @@ Source: [Wikipedia: Iron Curtain](https://en.wikipedia.org/wiki/Iron_Curtain) ·
 
 | Treaty | War |
 |---|---|
-| Peace of Westphalia | Thirty Years' War |
-| Treaty of Nanking | First Opium War |
-| Treaty of Versailles | First World War |
-| Treaty of Paris (1783) | American Revolutionary War |
-| Treaty of Portsmouth | Russo-Japanese War |
+| Peace of Westphalia | Thirty Years' War (Signed in 1648 in Osnabrück and Münster) |
+| Treaty of Nanking | First Opium War (Signed in 1842; ceded Hong Kong Island to Britain) |
+| Treaty of Versailles | First World War (Signed in 1919; blamed Germany and imposed reparations) |
+| Treaty of Paris (1783) | American Revolutionary War (Signed in 1783; Britain recognized US independence) |
+| Treaty of Portsmouth | Russo-Japanese War (Signed in 1905 in New Hampshire, mediated by Theodore Roosevelt) |
 
 Westphalia (1648) ended the Thirty Years' War. Nanking (1842) ended the First Opium War. Versailles (1919) ended the First World War between the Allies and Germany. The Treaty of Paris (1783) ended the American Revolutionary War. The Treaty of Portsmouth (1905), negotiated in New Hampshire with Theodore Roosevelt's help, ended the Russo-Japanese War.
 
@@ -516,11 +516,11 @@ Source: [Wikipedia: List of treaties](https://en.wikipedia.org/wiki/List_of_trea
 
 ↕️ **Put in order** (Earliest to Latest)
 
-1. Magna Carta (1215)
-2. Fall of Constantinople (1453)
-3. Treaty of Tordesillas (1494)
-4. Peace of Westphalia (1648)
-5. Congress of Vienna (1814–1815)
+1. **Magna Carta** (1215): English barons forced King John to accept limits on royal power
+2. **Fall of Constantinople** (1453): The Ottoman Turks captured the Byzantine capital, ending the Eastern Roman Empire
+3. **Treaty of Tordesillas** (1494): Spain and Portugal divided newly encountered lands along a line through the Atlantic
+4. **Peace of Westphalia** (1648): Ended the Thirty Years' War and set the pattern of sovereign states
+5. **Congress of Vienna** (1814–1815): Europe's powers redrew the map and restored a balance of power after Napoleon
 
 Magna Carta (1215), the fall of Constantinople (1453), the Treaty of Tordesillas (1494), the Peace of Westphalia (1648) and the Congress of Vienna (1815).
 
@@ -534,11 +534,11 @@ Source: [Wikipedia: Timeline of European history](https://en.wikipedia.org/wiki/
 
 ↕️ **Put in order** (Earliest to Latest)
 
-1. Meiji Restoration (1868)
-2. Berlin Conference (1884–1885)
-3. Partition of India (1947)
-4. Cuban Missile Crisis (1962)
-5. Fall of the Berlin Wall (1989)
+1. **Meiji Restoration** (1868): Japan restored imperial rule and modernized rapidly on Western lines
+2. **Berlin Conference** (1884–1885): European powers set the rules for carving up Africa
+3. **Partition of India** (1947): British India split into India and Pakistan amid mass migration and violence
+4. **Cuban Missile Crisis** (1962): The US and USSR came close to nuclear war over Soviet missiles in Cuba
+5. **Fall of the Berlin Wall** (1989): Crowds tore down the barrier dividing East and West Berlin, a symbol of the Cold War's end
 
 The Meiji Restoration (1868), the Berlin Conference (1884–85), the Partition of India (1947), the Cuban Missile Crisis (1962) and the fall of the Berlin Wall (1989).
 
@@ -853,11 +853,11 @@ Source: [Wikipedia: Genghis Khan](https://en.wikipedia.org/wiki/Genghis_Khan) ·
 
 ↕️ **Put in order** (Earliest to Latest)
 
-1. Alexander conquers Persia (330s BCE)
-2. Augustus becomes Rome's first emperor (27 BCE)
-3. Fall of the Western Roman Empire (476)
-4. Genghis Khan founds the Mongol Empire (1206)
-5. Ottomans take Constantinople (1453)
+1. **Alexander conquers Persia** (330s BCE): The Macedonian king defeated Darius III and took over the vast Persian Empire
+2. **Augustus becomes Rome's first emperor** (27 BCE): Octavian took the title Augustus, ending the Roman Republic
+3. **Fall of the Western Roman Empire** (476): The Germanic leader Odoacer deposed the last western emperor, Romulus Augustulus
+4. **Genghis Khan founds the Mongol Empire** (1206): Temüjin was proclaimed Genghis Khan and united the Mongol tribes
+5. **Ottomans take Constantinople** (1453): Mehmed II's cannons broke Constantinople's walls, ending the Byzantine Empire
 
 Alexander conquers Persia (330s BCE), Augustus becomes emperor (27 BCE), the fall of the Western Roman Empire (476), Genghis Khan founds the Mongol Empire (1206) and the Ottomans take Constantinople (1453).
 
@@ -892,11 +892,11 @@ Source: [Wikipedia: Allies of World War II](https://en.wikipedia.org/wiki/Allies
 
 | Revolution | Leader |
 |---|---|
-| Russian (1917) | Vladimir Lenin |
-| Chinese (1949) | Mao Zedong |
-| Cuban (1959) | Fidel Castro |
-| Iranian (1979) | Ruhollah Khomeini |
-| Haitian (1791–1804) | Toussaint Louverture |
+| Russian (1917) | Vladimir Lenin (Created the Soviet state) |
+| Chinese (1949) | Mao Zedong (Founded the People's Republic of China) |
+| Cuban (1959) | Fidel Castro (Overthrew the Batista dictatorship) |
+| Iranian (1979) | Ruhollah Khomeini (Founded the Islamic Republic of Iran) |
+| Haitian (1791–1804) | Toussaint Louverture (Ended slavery and French rule in Haiti) |
 
 Lenin led the Bolsheviks in 1917. Mao proclaimed the People's Republic of China in 1949. Fidel Castro took power in Cuba in 1959. Khomeini led Iran's revolution in 1979. Toussaint Louverture led the Haitian Revolution in the 1790s.
 

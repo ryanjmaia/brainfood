@@ -357,11 +357,11 @@ Source: [Wikipedia: Responsibility to protect](https://en.wikipedia.org/wiki/Res
 
 ↕️ **Put in order** (Earliest to Latest)
 
-1. Universal Declaration of Human Rights (1948)
-2. Geneva Conventions (1949)
-3. Treaty of Rome (1957)
-4. Kyoto Protocol (1997)
-5. Paris Agreement (2015)
+1. **Universal Declaration of Human Rights** (1948): The UN's founding statement of the rights every person should have
+2. **Geneva Conventions** (1949): Four treaties protecting civilians, the wounded and prisoners of war
+3. **Treaty of Rome** (1957): Created the European Economic Community, the forerunner of the EU
+4. **Kyoto Protocol** (1997): The first treaty setting binding emissions cuts, for rich countries only
+5. **Paris Agreement** (2015): The climate deal in which every country sets its own targets
 
 The Universal Declaration of Human Rights (1948), the Geneva Conventions (1949), the Treaty of Rome founding the European Economic Community (1957), the Kyoto Protocol (1997) and the Paris Agreement (2015).
 
@@ -506,11 +506,11 @@ Source: [Wikipedia: Montreal Protocol](https://en.wikipedia.org/wiki/Montreal_Pr
 
 | Organization | Headquarters |
 |---|---|
-| OPEC | Vienna |
-| African Union | Addis Ababa |
-| NATO | Brussels |
-| World Trade Organization | Geneva |
-| International Criminal Court | The Hague |
+| OPEC | Vienna (The oil producers' organization) |
+| African Union | Addis Ababa (The union of 55 African states) |
+| NATO | Brussels (The North Atlantic military alliance) |
+| World Trade Organization | Geneva (Sets and enforces global trade rules) |
+| International Criminal Court | The Hague (Prosecutes individuals for war crimes and genocide) |
 
 OPEC moved to Vienna from Geneva in 1965. The African Union is in Addis Ababa, NATO in Brussels, the WTO in Geneva and the International Criminal Court in The Hague.
 
@@ -524,11 +524,11 @@ Source: [Wikipedia: List of international organization headquarters](https://en.
 
 ↕️ **Put in order** (Earliest to Latest)
 
-1. League of Nations (1920)
-2. United Nations (1945)
-3. NATO (1949)
-4. OPEC (1960)
-5. European Union (1993)
+1. **League of Nations** (1920): Created after World War I to prevent another war; it failed to stop World War II
+2. **United Nations** (1945): Founded after World War II to keep peace; now has 193 members
+3. **NATO** (1949): The Western military alliance built on Article 5 collective defense
+4. **OPEC** (1960): The oil producers' cartel, founded in Baghdad
+5. **European Union** (1993): Created by the Maastricht Treaty, building on the European communities
 
 The League of Nations (1920), the United Nations (1945), NATO (1949), OPEC (1960) and the European Union, created by the Maastricht Treaty (1993).
 
@@ -544,11 +544,11 @@ Source: [Wikipedia: International organization](https://en.wikipedia.org/wiki/In
 
 ↕️ **Put in order** (First to Last)
 
-1. A member introduces the bill
-2. A committee reviews and amends it
-3. The full chamber votes on it
-4. The other chamber passes the same text
-5. The president signs it
+1. **A member introduces the bill**: Only members of Congress can formally introduce a bill
+2. **A committee reviews and amends it**: Committees hold hearings and 'mark up' the text; most bills die here
+3. **The full chamber votes on it**: Members debate and vote; in the Senate, a filibuster can require 60 votes
+4. **The other chamber passes the same text**: Both chambers must pass identical text, often after a conference to merge versions
+5. **The president signs it**: The president signs it into law or vetoes it; Congress can override with two-thirds in each chamber
 
 A bill is introduced, goes to committee for hearings and changes, passes a floor vote, passes the other chamber in identical form, and is signed by the president. If the president vetoes it, Congress can override with a two-thirds vote in both chambers.
 
@@ -595,11 +595,11 @@ Source: [Wikipedia: Separation of powers](https://en.wikipedia.org/wiki/Separati
 
 | Thinker | Idea |
 |---|---|
-| Thomas Hobbes | A strong sovereign to escape chaos |
-| John Locke | Natural rights to life, liberty and property |
-| Montesquieu | Separation of powers |
-| Jean-Jacques Rousseau | The general will |
-| Karl Marx | History as class struggle |
+| Thomas Hobbes | A strong sovereign to escape chaos (Leviathan (1651)) |
+| John Locke | Natural rights to life, liberty and property (Two Treatises of Government (1689)) |
+| Montesquieu | Separation of powers (The Spirit of the Laws (1748)) |
+| Jean-Jacques Rousseau | The general will (The Social Contract (1762)) |
+| Karl Marx | History as class struggle (The Communist Manifesto (1848, with Engels)) |
 
 Hobbes argued that without government, life would be 'nasty, brutish, and short.' Locke argued for natural rights to life, liberty and property. Montesquieu proposed separating powers. Rousseau wrote about the 'general will.' Marx saw history as class struggle.
 
@@ -762,11 +762,11 @@ Source: [Wikipedia: Tragedy of the commons](https://en.wikipedia.org/wiki/Traged
 
 | Country | Legislature |
 |---|---|
-| Israel | Knesset |
-| Russia | Duma |
-| Japan | Diet |
-| Iceland | Althing |
-| Spain | Cortes Generales |
+| Israel | Knesset (Hebrew for 'assembly'; 120 members) |
+| Russia | Duma (Its lower house, the State Duma) |
+| Japan | Diet (Its two-chamber National Diet) |
+| Iceland | Althing (Founded in 930, among the oldest parliaments) |
+| Spain | Cortes Generales (Its two-chamber national parliament) |
 
 Israel's parliament is the Knesset, Russia's lower house the State Duma, Japan's the National Diet, Iceland's the Althing (founded in 930, one of the oldest) and Spain's the Cortes Generales.
 

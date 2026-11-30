@@ -728,11 +728,11 @@ Source: [Wikipedia: Zoroastrianism](https://en.wikipedia.org/wiki/Zoroastrianism
 
 | Teacher | Tradition |
 |---|---|
-| Guru Nanak | Sikhism |
-| Zarathustra | Zoroastrianism |
-| Laozi | Taoism |
-| Siddhartha Gautama | Buddhism |
-| Mahavira | Jainism |
+| Guru Nanak | Sikhism (Taught in Punjab around 1500; first of the ten Sikh Gurus) |
+| Zarathustra | Zoroastrianism (Prophet of ancient Iran) |
+| Laozi | Taoism (Traditional author of the Tao Te Ching) |
+| Siddhartha Gautama | Buddhism (Became the Buddha, 'the awakened one') |
+| Mahavira | Jainism (Last of the 24 Jain spiritual teachers, a contemporary of the Buddha) |
 
 Guru Nanak (1469–1539) founded Sikhism in Punjab. Zarathustra founded Zoroastrianism in ancient Iran. Laozi is the traditional author of the Tao Te Ching. Siddhartha Gautama became the Buddha. Mahavira, a contemporary of the Buddha, is the central figure of Jainism.
 
@@ -746,11 +746,11 @@ Source: [Wikipedia: Founder of a religion](https://en.wikipedia.org/wiki/Founder
 
 ↕️ **Put in order** (Earliest to Latest)
 
-1. The Buddha (around the 5th century BCE)
-2. Jesus (around 4 BCE – 30 CE)
-3. Muhammad (570–632)
-4. Guru Nanak (1469–1539)
-5. Bahá'u'lláh (1817–1892)
+1. **The Buddha** (around the 5th century BCE): Siddhartha Gautama, who founded Buddhism in northern India
+2. **Jesus** (around 4 BCE – 30 CE): The central figure of Christianity, born in Roman-ruled Judea
+3. **Muhammad** (570–632): The prophet of Islam, born in Mecca
+4. **Guru Nanak** (1469–1539): The founder of Sikhism, born in Punjab
+5. **Bahá'u'lláh** (1817–1892): The founder of the Bahá'í Faith, born in Tehran
 
 The Buddha (around the 5th century BCE), Jesus (around 4 BCE to 30 CE), Muhammad (570–632), Guru Nanak (1469–1539) and Bahá'u'lláh (1817–1892).
 
@@ -766,11 +766,11 @@ Source: [Wikipedia: Founder of a religion](https://en.wikipedia.org/wiki/Founder
 
 ↕️ **Put in order** (Earliest to Latest)
 
-1. Council of Nicaea (325)
-2. The Great Schism (1054)
-3. Guru Nanak begins teaching (around 1500)
-4. Luther's Ninety-five Theses (1517)
-5. Second Vatican Council (1962–1965)
+1. **Council of Nicaea** (325): Bishops met under Constantine and wrote the Nicene Creed
+2. **The Great Schism** (1054): Rome and Constantinople split into Catholic and Orthodox churches
+3. **Guru Nanak begins teaching** (around 1500): Guru Nanak founded Sikhism in Punjab
+4. **Luther's Ninety-five Theses** (1517): Martin Luther's attack on indulgences launched the Protestant Reformation
+5. **Second Vatican Council** (1962–1965): The Catholic Church modernized, allowing Mass in local languages
 
 The Council of Nicaea (325), the Great Schism (1054), Guru Nanak beginning to teach and founding Sikhism (around 1500), Luther's Ninety-five Theses (1517) and the Second Vatican Council (1962–65).
 
@@ -873,11 +873,11 @@ Source: [Wikipedia: Joseph Smith](https://en.wikipedia.org/wiki/Joseph_Smith) ·
 
 | Text | Religion |
 |---|---|
-| The Vedas | Hinduism |
-| The Torah | Judaism |
-| The Quran | Islam |
-| Guru Granth Sahib | Sikhism |
-| Tao Te Ching | Taoism |
+| The Vedas | Hinduism (Ancient Sanskrit hymns, the oldest Hindu scriptures) |
+| The Torah | Judaism (The first five books of the Hebrew Bible) |
+| The Quran | Islam (Revealed to Muhammad, in 114 surahs) |
+| Guru Granth Sahib | Sikhism (The Sikh scripture, treated as a living Guru) |
+| Tao Te Ching | Taoism (About 5,000 characters in 81 short chapters) |
 
 The Vedas are Hindu, the Torah is Jewish, the Quran is Islamic, the Guru Granth Sahib is Sikh (and treated as a living Guru) and the Tao Te Ching is the foundational Taoist text.
 
@@ -895,11 +895,11 @@ Source: [Wikipedia: Religious text](https://en.wikipedia.org/wiki/Religious_text
 
 | City | Religion |
 |---|---|
-| Varanasi | Hinduism |
-| Mecca | Islam |
-| Amritsar | Sikhism |
-| Bodh Gaya | Buddhism |
-| Vatican City | Catholicism |
+| Varanasi | Hinduism (Pilgrims bathe in the Ganges here) |
+| Mecca | Islam (Destination of the Hajj pilgrimage) |
+| Amritsar | Sikhism (Home of the Golden Temple) |
+| Bodh Gaya | Buddhism (Where the Buddha reached enlightenment) |
+| Vatican City | Catholicism (Home of the pope and St. Peter's Basilica) |
 
 Varanasi, on the Ganges, is Hinduism's holiest city. Mecca is the destination of the Hajj. Amritsar has Sikhism's Golden Temple. Bodh Gaya is where the Buddha attained enlightenment. Vatican City is the center of the Catholic Church.
 

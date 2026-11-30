@@ -56,6 +56,7 @@ for (const file of idx.files) {
     } else if (q.type === 'match') {
       if (!Array.isArray(q.pairs) || q.pairs.length < 3 || q.pairs.length > 6) err('match needs 3 to 6 pairs');
       else if (new Set(q.pairs.map(p => p[1])).size !== q.pairs.length) err('match right-hand items must be unique');
+      if (q.pairAbout && q.pairAbout.length !== q.pairs.length) err('pairAbout must have one entry per pair');
     } else if (q.type === 'order') {
       if (!Array.isArray(q.items) || q.items.length < 3 || q.items.some(it => !it.text)) err('order needs 3+ items with text');
     } else if (q.type === 'sort') {

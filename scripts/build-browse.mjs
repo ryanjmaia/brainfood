@@ -24,8 +24,8 @@ for (const file of idx.files) {
       md += `### ${q.prompt}\n\n`;
       md += `*${q.intro}*\n\n`;
       const L4 = 'ABCD';
-      if (q.type === 'match') md += `🔗 **Matching**\n\n| ${q.leftLabel || ''} | ${q.rightLabel || ''} |\n|---|---|\n` + q.pairs.map(p => `| ${p[0]} | ${p[1]} |`).join('\n') + '\n\n';
-      else if (q.type === 'order') md += `↕️ **Put in order** (${q.orderLabel?.first || 'first'} to ${q.orderLabel?.last || 'last'})\n\n` + q.items.map((it, i) => `${i + 1}. ${it.text}${it.detail ? ` (${it.detail})` : ''}`).join('\n') + '\n\n';
+      if (q.type === 'match') md += `🔗 **Matching**\n\n| ${q.leftLabel || ''} | ${q.rightLabel || ''} |\n|---|---|\n` + q.pairs.map((p, i) => `| ${p[0]} | ${p[1]}${q.pairAbout?.[i] ? ` (${q.pairAbout[i]})` : ''} |`).join('\n') + '\n\n';
+      else if (q.type === 'order') md += `↕️ **Put in order** (${q.orderLabel?.first || 'first'} to ${q.orderLabel?.last || 'last'})\n\n` + q.items.map((it, i) => `${i + 1}. **${it.text}**${it.detail ? ` (${it.detail})` : ''}${it.about ? `: ${it.about}` : ''}`).join('\n') + '\n\n';
       else if (q.type === 'sort') md += `🗂️ **Sort into groups**\n\n` + q.groups.map((g, gi) => `- **${g}:** ${q.items.filter(it => it.group === gi).map(it => it.text).join(', ')}`).join('\n') + '\n\n';
       else if (q.type === 'labelmap') md += `🗺️ **Label the map:** ${q.targets.map(t => t.label || t.name).join(', ')}\n\n`;
       else if (q.type === 'multimap') md += `🗺️ **Tap every country:** ${q.answer.join(', ')}\n\n`;
