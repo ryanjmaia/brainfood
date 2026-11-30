@@ -94,6 +94,12 @@ Entropy is roughly a measure of disorder, and without outside energy it only goe
 
 > **ELI5:** Your room gets messy on its own, but it never cleans itself. Keeping it tidy takes energy. The universe works the same way: things drift toward disorder unless something spends energy to keep them in order.
 
+**The three laws of thermodynamics**
+
+- E **First law**: Energy is conserved: never created or destroyed
+- S↑ **Second law**: Entropy in an isolated system never goes down
+- 0 K **Third law**: Absolute zero can never be reached
+
 Source: [Wikipedia: Second law of thermodynamics](https://en.wikipedia.org/wiki/Second_law_of_thermodynamics) · `sci-002`
 
 ---
@@ -127,6 +133,10 @@ Source: [Wikipedia: Uncertainty principle](https://en.wikipedia.org/wiki/Uncerta
 E is energy, m is mass and c is the speed of light. Because c² is so huge, converting even a gram of mass releases about as much energy as the Hiroshima bomb. The same principle powers the Sun and nuclear reactors.
 
 > **ELI5:** Mass is like energy packed down really tightly. If you could unpack a single raisin completely, you'd get enough energy to power a city for a while.
+
+- E **Energy**
+- m **Mass**
+- c² **Speed of light, squared**: about 9 × 10¹⁶ m²/s²
 
 Source: [Wikipedia: Mass–energy equivalence](https://en.wikipedia.org/wiki/Mass%E2%80%93energy_equivalence) · `sci-009`
 
@@ -392,6 +402,15 @@ _Select all that apply._
 
 Helium, neon and argon are all noble gases, along with krypton, xenon and radon. Argon makes up almost 1% of the air we breathe. Nitrogen and hydrogen are reactive, and both normally pair up into two-atom molecules.
 
+**The noble gases**
+
+- He **Helium**: Balloons; cools MRI magnets
+- Ne **Neon**: Red-orange glowing signs
+- Ar **Argon**: Almost 1% of the air
+- Kr **Krypton**: Some lighting and lasers
+- Xe **Xenon**: Car headlights and spacecraft ion engines
+- Rn **Radon**: Radioactive gas that seeps from rocks
+
 Source: [Wikipedia: Noble gas](https://en.wikipedia.org/wiki/Noble_gas) · `sci-014`
 
 ---
@@ -425,6 +444,10 @@ Source: [Wikipedia: Periodic table](https://en.wikipedia.org/wiki/Periodic_table
 
 One kilogram is about 2.2 pounds (2.2046, to be precise). A quick trick: to turn kilograms into pounds, double the number and add 10%. So 70 kg is about 140 + 14 = 154 lb.
 
+- 1 kg **2.2 lb**
+- 70 kg **154 lb**: a typical adult
+- ×2 +10% **Quick trick**: 70 → 140 → 154
+
 Source: [Wikipedia: Kilogram](https://en.wikipedia.org/wiki/Kilogram) · `sci-016`
 
 ---
@@ -439,6 +462,10 @@ Source: [Wikipedia: Kilogram](https://en.wikipedia.org/wiki/Kilogram) · `sci-01
 - D) 3.28 cm
 
 An inch is exactly 2.54 centimeters, by definition. That makes a foot 30.48 cm, so a 6-foot person is about 183 cm tall. The distractors are other conversions worth knowing: a mile is about 1.6 km, and a meter is about 3.28 feet.
+
+- 1 in **2.54 cm**: exactly, by definition
+- 1 ft **30.48 cm**
+- 6 ft **about 183 cm**
 
 Source: [Wikipedia: Inch](https://en.wikipedia.org/wiki/Inch) · `sci-017`
 
@@ -455,6 +482,10 @@ Source: [Wikipedia: Inch](https://en.wikipedia.org/wiki/Inch) · `sci-017`
 
 One mile is about 1.61 kilometers, so a 10K race is about 6.2 miles and a marathon (42.2 km) is 26.2 miles. To go from kilometers to miles, multiply by about 0.6.
 
+- 1 mi **1.61 km**
+- 10 km **6.2 miles**: a 10K race
+- 42.2 km **26.2 miles**: a marathon
+
 Source: [Wikipedia: Mile](https://en.wikipedia.org/wiki/Mile) · `sci-019`
 
 ---
@@ -469,6 +500,13 @@ Source: [Wikipedia: Mile](https://en.wikipedia.org/wiki/Mile) · `sci-019`
 - D) 95°F
 
 The formula is °F = °C × 1.8 + 32, so 30°C is 86°F. A quick estimate is 'double it and add 30,' which gives 90°F. Handy anchors: 0°C is 32°F, 20°C is 68°F, and body temperature, 37°C, is about 98.6°F.
+
+**Temperatures worth knowing**
+
+- 0°C **32°F**: Water freezes
+- 20°C **68°F**: Room temperature
+- 37°C **98.6°F**: Body temperature
+- 100°C **212°F**: Water boils at sea level
 
 Source: [Wikipedia: Fahrenheit](https://en.wikipedia.org/wiki/Fahrenheit) · `sci-020`
 

@@ -298,6 +298,11 @@ _Select all that apply._
 
 Liechtenstein (between Switzerland and Austria) and Uzbekistan (surrounded by Kazakhstan, Kyrgyzstan, Tajikistan, Afghanistan and Turkmenistan) are the only two in the world. Mongolia is landlocked but borders China, which has a coast.
 
+**The world's only doubly landlocked countries**
+
+- 🇱🇮 **Liechtenstein**: Between Switzerland and Austria
+- 🇺🇿 **Uzbekistan**: Surrounded by Kazakhstan, Kyrgyzstan, Tajikistan, Afghanistan and Turkmenistan
+
 Source: [Wikipedia: Landlocked country](https://en.wikipedia.org/wiki/Landlocked_country) · `geo-013`
 
 ---

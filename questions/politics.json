@@ -34,6 +34,7 @@
       "options": ["France", "Germany", "China", "United Kingdom"],
       "answer": [0, 2, 3],
       "explanation": "The P5 are the United States, the United Kingdom, France, China and Russia, the main victors of World War II. Germany, India, Japan and Brazil (the 'G4') have long campaigned for permanent seats, but any reform needs the P5's approval.",
+      "visual": {"kind": "cards", "items": [{"title": "United States", "symbol": "🇺🇸"}, {"title": "United Kingdom", "symbol": "🇬🇧"}, {"title": "France", "symbol": "🇫🇷"}, {"title": "China", "symbol": "🇨🇳"}, {"title": "Russia", "symbol": "🇷🇺"}], "title": "The P5, each with a veto", "caption": "Ten more members are elected for two-year terms and have no veto."},
       "source": {"label": "Wikipedia: Permanent members of the UN Security Council", "url": "https://en.wikipedia.org/wiki/Permanent_members_of_the_United_Nations_Security_Council"},
       "learnMore": {"wiki": "United Nations Security Council"}
     },
@@ -49,6 +50,7 @@
       ],
       "answer": 0,
       "explanation": "The Commission proposes legislation. The Parliament (directly elected) and the Council of the EU (government ministers) then amend and pass it. The European Council, made up of heads of state and government, sets overall direction but doesn't pass laws. The Council of Europe, a separate organization, isn't part of the EU at all.",
+      "visual": {"kind": "cards", "items": [{"title": "European Commission", "text": "Proposes new laws", "key": true}, {"title": "European Parliament", "text": "Amends and passes them; directly elected"}, {"title": "Council of the EU", "text": "Amends and passes them; national ministers"}, {"title": "European Council", "text": "Sets overall direction; heads of government"}, {"title": "Court of Justice", "text": "Interprets EU law"}], "title": "Who does what in the EU"},
       "source": {"label": "Wikipedia: European Commission", "url": "https://en.wikipedia.org/wiki/European_Commission"},
       "learnMore": {"wiki": "Institutions of the European Union"}
     },
@@ -74,6 +76,7 @@
       "options": ["Brazil", "Russia", "India", "South Africa"],
       "answer": [0, 1, 2],
       "explanation": "The fourth original member was China. South Africa joined in 2010, adding the 'S.' The group has since expanded further, with countries including Egypt, Ethiopia, Iran, the UAE and Indonesia joining, and it now presents itself as a voice for the Global South.",
+      "visual": {"kind": "cards", "items": [{"title": "Brazil", "symbol": "🇧🇷"}, {"title": "Russia", "symbol": "🇷🇺"}, {"title": "India", "symbol": "🇮🇳"}, {"title": "China", "symbol": "🇨🇳"}, {"title": "South Africa", "symbol": "🇿🇦", "text": "joined in 2010", "tone": "warn"}], "title": "B·R·I·C·S"},
       "source": {"label": "Wikipedia: BRICS", "url": "https://en.wikipedia.org/wiki/BRICS"},
       "learnMore": {"wiki": "BRICS"}
     },
@@ -100,6 +103,7 @@
       ],
       "answer": 0,
       "explanation": "The ICC, created by the Rome Statute in 2002, prosecutes people. The ICJ, the UN's main court, settles disputes between states, such as South Africa's genocide case against Israel. The US, Russia, China and India are not members of the ICC.",
+      "visual": {"kind": "cards", "items": [{"title": "International Criminal Court", "symbol": "⚖", "text": "Tries individual people for genocide, war crimes and crimes against humanity", "tone": "warn"}, {"title": "International Court of Justice", "symbol": "⚖", "text": "Settles disputes between countries; the UN's main court"}], "caption": "Both sit in The Hague, in the Netherlands."},
       "source": {"label": "Wikipedia: International Criminal Court", "url": "https://en.wikipedia.org/wiki/International_Criminal_Court"},
       "learnMore": {"wiki": "International Criminal Court"}
     },
@@ -125,6 +129,7 @@
       "options": ["Japan", "China", "Canada", "Russia"],
       "answer": [0, 2],
       "explanation": "The G7 is the US, Japan, Germany, the UK, France, Italy and Canada, with the EU also taking part. Russia joined in 1997 to make it the G8 but was suspended in 2014 after annexing Crimea. China has never been a member. The broader G20 includes both.",
+      "visual": {"kind": "cards", "items": [{"title": "United States", "symbol": "🇺🇸"}, {"title": "Japan", "symbol": "🇯🇵"}, {"title": "Germany", "symbol": "🇩🇪"}, {"title": "United Kingdom", "symbol": "🇬🇧"}, {"title": "France", "symbol": "🇫🇷"}, {"title": "Italy", "symbol": "🇮🇹"}, {"title": "Canada", "symbol": "🇨🇦"}], "title": "The G7", "columns": 4, "caption": "The EU also takes part. Russia was a member from 1997 until its suspension in 2014."},
       "source": {"label": "Wikipedia: G7", "url": "https://en.wikipedia.org/wiki/G7"},
       "learnMore": {"wiki": "G7"}
     },

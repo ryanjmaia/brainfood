@@ -61,7 +61,7 @@
       "explanation": "Days later, locked out of their meeting hall, the deputies swore the Tennis Court Oath not to disband until France had a constitution. The other options came later: the Committee of Public Safety ran the Terror (1793–94), the Directory governed from 1795, and the Consulate began with Napoleon's coup in 1799.",
       "visual": {"kind": "timeline", "events": [{"year": "May 1789", "label": "Estates-General meets at Versailles"}, {"year": "Jun 1789", "label": "Third Estate declares itself the National Assembly; Tennis Court Oath", "key": true}, {"year": "Jul 1789", "label": "Storming of the Bastille"}, {"year": "1793", "label": "Louis XVI executed; the Terror begins"}, {"year": "1795", "label": "The Directory takes power"}, {"year": "1799", "label": "Napoleon's coup creates the Consulate"}]},
       "source": {"label": "Wikipedia: National Assembly (French Revolution)", "url": "https://en.wikipedia.org/wiki/National_Assembly_(French_Revolution)"},
-      "learnMore": {"wiki": "Tennis Court Oath"}
+      "learnMore": {"wiki": "Tennis Court Oath", "visuals": [{"kind": "cards", "items": [{"title": "First Estate", "symbol": "✝", "text": "The clergy"}, {"title": "Second Estate", "symbol": "⚜", "text": "The nobility"}, {"title": "Third Estate", "symbol": "✊", "text": "Everyone else, about 98% of the population", "key": true}], "title": "The three estates of France in 1789", "caption": "Each estate had one vote, so the clergy and nobility could outvote the Third Estate."}]}
     },
     {
       "id": "hist-006", "subject": "history", "topic": "19th-century Europe", "type": "single", "added": "2026-11-27",
@@ -199,6 +199,7 @@
       ],
       "answer": [0, 2],
       "explanation": "The conference created the IMF and the International Bank for Reconstruction and Development, the core of today's World Bank, and pegged currencies to the US dollar, which was tied to gold. The UN came from the San Francisco conference in 1945, and the WTO only arrived in 1995.",
+      "visual": {"kind": "cards", "items": [{"title": "IMF", "symbol": "$", "text": "Lends to countries in a currency or debt crisis"}, {"title": "World Bank", "symbol": "🏗", "text": "Funds development; began by financing postwar rebuilding"}, {"title": "Dollar pegged to gold", "symbol": "Au", "text": "$35 an ounce, with other currencies pegged to the dollar"}], "title": "What Bretton Woods set up", "caption": "The US ended the dollar's link to gold in 1971."},
       "source": {"label": "Wikipedia: Bretton Woods Conference", "url": "https://en.wikipedia.org/wiki/Bretton_Woods_Conference"},
       "learnMore": {"wiki": "Bretton Woods system"}
     },

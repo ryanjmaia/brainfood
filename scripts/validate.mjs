@@ -108,11 +108,14 @@ for (const file of idx.files) {
         if (!Array.isArray(v.events) || v.events.length < 2) err(`${label}: timeline needs at least 2 events`);
       } else if (v.kind === 'flow') {
         if (!Array.isArray(v.steps) || v.steps.length < 2 || v.steps.some(st => !st.title)) err(`${label}: flow needs 2+ steps with titles`);
+      } else if (v.kind === 'cards') {
+        if (!Array.isArray(v.items) || v.items.length < 2 || v.items.some(it => !it.title)) err(`${label}: cards need 2+ items with titles`);
+        if (v.style === 'equation' && (v.ops || []).length !== v.items.length - 1) err(`${label}: equation needs one operator between each card`);
       } else if (v.kind === 'bars') {
         if (!Array.isArray(v.items) || v.items.length < 2 || v.items.some(it => typeof it.value !== 'number')) err(`${label}: bars need 2+ items with numeric values`);
       } else err(`${label}: unknown visual kind ${v.kind}`);
     };
-    if (q.visual) checkVisual(q.visual, 'visual');
+    [].concat(q.visual || []).forEach((vv, i) => checkVisual(vv, `visual ${i + 1}`));
     (q.learnMore?.visuals || []).forEach((v, i) => checkVisual(v, `learnMore visual ${i + 1}`));
     const text = JSON.stringify(q);
     if (text.includes('—')) warn.push(`${where}: contains an em dash`);

@@ -153,6 +153,8 @@ Source: [Wikipedia: The Metamorphosis](https://en.wikipedia.org/wiki/The_Metamor
 
 Odysseus is king of Ithaca, a small island off western Greece, where his wife Penelope holds off the suitors by weaving a burial shroud by day and unpicking it at night. 'Odyssey' now means any long, eventful journey.
 
+🗺️ *The app shows a map here: Odysseus's ten-year voyage home ran from Troy, in what's now Türkiye, to Ithaca, off Greece's west coast.*
+
 Source: [Wikipedia: Odyssey](https://en.wikipedia.org/wiki/Odyssey) · `lit-008`
 
 ---
@@ -256,6 +258,12 @@ _Select all that apply._
 - D) Persuasion ✅
 
 Austen's six novels are Sense and Sensibility, Pride and Prejudice, Mansfield Park, Emma, Northanger Abbey and Persuasion. Jane Eyre is Charlotte Brontë's (1847), and Middlemarch is by George Eliot (1871–72), the pen name of Mary Ann Evans.
+
+- **1811**: Sense and Sensibility
+- **1813**: Pride and Prejudice
+- **1814**: Mansfield Park
+- **1815**: Emma
+- **1817**: Northanger Abbey and Persuasion, published after her death
 
 Source: [Wikipedia: Jane Austen](https://en.wikipedia.org/wiki/Jane_Austen) · `lit-014`
 

@@ -40,6 +40,13 @@ Source: [Merriam-Webster: sui generis](https://www.merriam-webster.com/dictionar
 **In a sentence:** *"The minister was sanguine about the talks, though few of her colleagues shared her confidence."*  
 **Etymology:** From Latin sanguis, 'blood.' Blood was the humor linked to a cheerful, hopeful temperament.
 
+**The four humors and the temperaments they named**
+
+- **Blood → sanguine**: Cheerful, hopeful
+- **Yellow bile → choleric**: Quick-tempered
+- **Black bile → melancholic**: Sad, brooding
+- **Phlegm → phlegmatic**: Calm, unexcitable
+
 Source: [Merriam-Webster: sanguine](https://www.merriam-webster.com/dictionary/sanguine) · `voc-002`
 
 ---
@@ -149,6 +156,11 @@ Source: [Merriam-Webster: recalcitrant](https://www.merriam-webster.com/dictiona
 **Connotation:** Strongly positive. It implies the moral high ground, often in victory.  
 **In a sentence:** *"In a magnanimous concession speech, she thanked her opponent and urged her supporters to give him a chance."*  
 **Etymology:** Latin magnus, 'great' + animus, 'soul': 'great-souled.' The opposite of pusillanimous. Nelson Mandela was often described as magnanimous for inviting his former jailers to his 1994 presidential inauguration.
+
+**Two words from the same root**
+
+- **Magnanimous**: magnus (great) + animus (soul)
+- **Pusillanimous**: pusillus (very small) + animus (soul)
 
 Source: [Merriam-Webster: magnanimous](https://www.merriam-webster.com/dictionary/magnanimous) · `voc-016`
 

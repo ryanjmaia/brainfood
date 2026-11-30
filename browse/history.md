@@ -39,6 +39,8 @@ Source: [Wikipedia: Thirty Years' War](https://en.wikipedia.org/wiki/Thirty_Year
 
 The Peace of Westphalia was signed in the cities of Osnabrück and Münster. It is often cited as the origin of the modern idea of state sovereignty, which is why scholars still talk about the 'Westphalian system' of independent states.
 
+🗺️ *The app shows a map here: Catholic delegates met in Münster and Protestant ones in Osnabrück, about 50 km apart.*
+
 Source: [Wikipedia: Peace of Westphalia](https://en.wikipedia.org/wiki/Peace_of_Westphalia) · `hist-002`
 
 ---
@@ -71,6 +73,8 @@ Source: [Wikipedia: Cuius regio, eius religio](https://en.wikipedia.org/wiki/Cui
 
 Louverture led the revolt against slavery and French rule, but Napoleon's forces captured him, and he died in a French prison in 1803. His lieutenant Dessalines declared independence in 1804, making Haiti the first nation founded after a successful revolt by enslaved people.
 
+🗺️ *The app shows a map here: Haiti shares the island of Hispaniola with the Dominican Republic.*
+
 Source: [Wikipedia: Toussaint Louverture](https://en.wikipedia.org/wiki/Toussaint_Louverture) · `hist-004`
 
 ---
@@ -92,6 +96,12 @@ Days later, locked out of their meeting hall, the deputies swore the Tennis Cour
 - **1793**: Louis XVI executed; the Terror begins
 - **1795**: The Directory takes power
 - **1799**: Napoleon's coup creates the Consulate
+
+**The three estates of France in 1789**
+
+- ✝ **First Estate**: The clergy
+- ⚜ **Second Estate**: The nobility
+- ✊ **Third Estate**: Everyone else, about 98% of the population
 
 Source: [Wikipedia: National Assembly (French Revolution)](https://en.wikipedia.org/wiki/National_Assembly_(French_Revolution)) · `hist-005`
 
@@ -257,6 +267,8 @@ Source: [Wikipedia: Meiji Restoration](https://en.wikipedia.org/wiki/Meiji_Resto
 
 The Treaty of Nanking (Nanjing) was the first of what China calls the 'unequal treaties,' the start of the 'century of humiliation' that still shapes Chinese politics. Britain held Hong Kong until 1997. Shimonoseki (1895) gave Taiwan to Japan.
 
+🗺️ *The app shows a map here: The war began over the opium trade at Canton. The treaty was signed on a British warship near Nanking.*
+
 Source: [Wikipedia: Treaty of Nanking](https://en.wikipedia.org/wiki/Treaty_of_Nanking) · `hist-013`
 
 ---
@@ -293,6 +305,12 @@ _Select all that apply._
 
 The conference created the IMF and the International Bank for Reconstruction and Development, the core of today's World Bank, and pegged currencies to the US dollar, which was tied to gold. The UN came from the San Francisco conference in 1945, and the WTO only arrived in 1995.
 
+**What Bretton Woods set up**
+
+- $ **IMF**: Lends to countries in a currency or debt crisis
+- 🏗 **World Bank**: Funds development; began by financing postwar rebuilding
+- Au **Dollar pegged to gold**: $35 an ounce, with other currencies pegged to the dollar
+
 Source: [Wikipedia: Bretton Woods Conference](https://en.wikipedia.org/wiki/Bretton_Woods_Conference) · `hist-016`
 
 ---
@@ -309,6 +327,8 @@ Source: [Wikipedia: Bretton Woods Conference](https://en.wikipedia.org/wiki/Bret
 - D) Pull its troops out of West Berlin
 
 Publicly, Khrushchev withdrew the missiles in exchange for a US promise not to invade Cuba. The Turkey deal was kept secret for years. Afterward, the two sides set up the Moscow-Washington hotline so leaders could talk directly in a crisis.
+
+🗺️ *The app shows a map here: Key West is about 90 miles (145 km) from Cuba, so Soviet missiles there could have reached most of the US within minutes.*
 
 Source: [Wikipedia: Cuban Missile Crisis](https://en.wikipedia.org/wiki/Cuban_Missile_Crisis) · `hist-015`
 

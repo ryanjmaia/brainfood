@@ -19,6 +19,14 @@ _Select all that apply._
 
 The five are the declaration of faith (shahada), daily prayer (salat), almsgiving (zakat), fasting during Ramadan (sawm) and the pilgrimage to Mecca (hajj). Jihad and tawhid (the oneness of God) are central concepts, but they aren't pillars.
 
+**The Five Pillars**
+
+- ☝ **Shahada**: Declaring faith in one God and his prophet Muhammad
+- 5× **Salat**: Prayer five times a day, facing Mecca
+- 2.5% **Zakat**: Giving about 2.5% of savings to those in need each year
+- ☾ **Sawm**: Fasting from dawn to sunset during Ramadan
+- 🕋 **Hajj**: The pilgrimage to Mecca, once in a lifetime for those able
+
 Source: [Wikipedia: Five Pillars of Islam](https://en.wikipedia.org/wiki/Five_Pillars_of_Islam) · `rel-001`
 
 ---
@@ -227,6 +235,12 @@ _Select all that apply._
 
 Everything changes (anicca). Because everything changes, clinging to anything brings dissatisfaction (dukkha). And there is no permanent, unchanging self at our core (anatta). Seeing these three clearly is meant to loosen craving. Karma is the law of cause and effect behind rebirth, and nirvana is the goal.
 
+**The three marks of existence**
+
+- ↻ **Anicca**: Impermanence: everything changes
+- ≈ **Dukkha**: Unsatisfactoriness: clinging to what changes brings suffering
+- ∅ **Anatta**: Non-self: there is no fixed, permanent self
+
 Source: [Wikipedia: Three marks of existence](https://en.wikipedia.org/wiki/Three_marks_of_existence) · `rel-008`
 
 ---
@@ -319,6 +333,9 @@ Source: [Wikipedia: Zhuangzi (book)](https://en.wikipedia.org/wiki/Zhuangzi_(boo
 
 Yin (dark, cool, receptive) and yang (bright, warm, active) aren't good and evil. Each contains the seed of the other and needs the other to exist, like night and day or rest and activity. The idea runs through Taoism, Chinese medicine and the I Ching.
 
+- ☾ **Yin**: Dark, cool, receptive, still; linked with the moon and water
+- ☀ **Yang**: Bright, warm, active, moving; linked with the sun and fire
+
 Source: [Wikipedia: Yin and yang](https://en.wikipedia.org/wiki/Yin_and_yang) · `rel-014`
 
 ---
@@ -350,6 +367,10 @@ _Select all that apply._
 
 Brahma creates, Vishnu preserves and Shiva destroys so the world can be renewed. Krishna is worshipped as an avatar (earthly form) of Vishnu, and Ganesha, the elephant-headed remover of obstacles, is Shiva's son. In practice, few Hindus worship Brahma, while Vishnu and Shiva each have huge followings.
 
+- 🪷 **Brahma**: The creator; sits on a lotus
+- 🐚 **Vishnu**: The preserver; holds a conch
+- 🔱 **Shiva**: The destroyer; holds a trident
+
 1. **Brahma creates**: The creator of the universe
 2. **Vishnu preserves**: Comes to Earth as avatars like Rama and Krishna to restore order
 3. **Shiva destroys**: Ends the universe so it can be made new
@@ -371,6 +392,16 @@ Source: [Wikipedia: Trimurti](https://en.wikipedia.org/wiki/Trimurti) · `rel-01
 
 Guru Nanak (1469–1539) taught devotion to one God, equality of all people and rejection of caste. He was followed by nine more human Gurus. The tenth, Guru Gobind Singh, founded the Khalsa and named the scripture, the Guru Granth Sahib, as the eternal Guru. Mahavira was a founding figure of Jainism.
 
+**The Five Ks worn by initiated Sikhs**
+
+- **Kesh**: Uncut hair, usually covered by a turban
+- **Kara**: A steel bracelet
+- **Kanga**: A small wooden comb
+- **Kachera**: Cotton undershorts
+- **Kirpan**: A small sword
+
+🗺️ *The app shows a map here: Punjab was split between India and Pakistan in 1947. The Golden Temple in Amritsar is Sikhism's holiest site.*
+
 Source: [Wikipedia: Guru Nanak](https://en.wikipedia.org/wiki/Guru_Nanak) · `rel-016`
 
 ---
@@ -387,6 +418,10 @@ Source: [Wikipedia: Guru Nanak](https://en.wikipedia.org/wiki/Guru_Nanak) · `re
 - D) The main text of Jewish mysticism
 
 The Talmud combines the Mishnah (an early collection of oral law, around 200 CE) with the Gemara, centuries of rabbinic debate about it. The Babylonian Talmud runs to over 2,700 pages, and arguments are often recorded without a final ruling. The first five books are the Torah, the prayer book is the Siddur and the main mystical text is the Zohar.
+
+- **Mishnah**: Jewish oral law, written down around 200 CE
+- **Gemara**: Centuries of rabbinic debate about the Mishnah
+- **Talmud**: The two together
 
 Source: [Wikipedia: Talmud](https://en.wikipedia.org/wiki/Talmud) · `rel-017`
 
@@ -453,6 +488,8 @@ Source: [Wikipedia: Analects](https://en.wikipedia.org/wiki/Analects) · `rel-02
 - D) The Arabian Peninsula
 
 It was founded by the prophet Zarathustra (Zoroaster) and was the state religion of the Persian empires until the Arab conquest in the 7th century. Many followers then moved to India, where their descendants are known as Parsis. Freddie Mercury was raised in a Parsi family.
+
+🗺️ *The app shows a map here.*
 
 Source: [Wikipedia: Zoroastrianism](https://en.wikipedia.org/wiki/Zoroastrianism) · `rel-021`
 

@@ -40,6 +40,7 @@
         "etymology": "From Latin sanguis, 'blood.' Blood was the humor linked to a cheerful, hopeful temperament.",
         "related": "Melancholy comes from 'black bile,' the humor linked to sadness, and phlegmatic (calm, unexcitable) from phlegm."
       },
+      "visual": {"kind": "cards", "items": [{"title": "Blood → sanguine", "text": "Cheerful, hopeful", "key": true}, {"title": "Yellow bile → choleric", "text": "Quick-tempered"}, {"title": "Black bile → melancholic", "text": "Sad, brooding"}, {"title": "Phlegm → phlegmatic", "text": "Calm, unexcitable"}], "title": "The four humors and the temperaments they named"},
       "source": {"label": "Merriam-Webster: sanguine", "url": "https://www.merriam-webster.com/dictionary/sanguine"}
     },
     {
@@ -347,6 +348,7 @@
         "etymology": "Latin magnus, 'great' + animus, 'soul': 'great-souled.' The opposite of pusillanimous. Nelson Mandela was often described as magnanimous for inviting his former jailers to his 1994 presidential inauguration.",
         "related": "Noun: magnanimity. Aristotle's megalopsychia ('greatness of soul') is the Greek ancestor of the idea."
       },
+      "visual": {"kind": "cards", "items": [{"title": "Magnanimous", "text": "magnus (great) + animus (soul)", "tone": "good"}, {"title": "Pusillanimous", "text": "pusillus (very small) + animus (soul)", "tone": "bad"}], "title": "Two words from the same root"},
       "source": {"label": "Merriam-Webster: magnanimous", "url": "https://www.merriam-webster.com/dictionary/magnanimous"}
     },
     {

@@ -36,6 +36,8 @@ Source: [Wikipedia: Mercosur](https://en.wikipedia.org/wiki/Mercosur) · `pol-00
 
 The AU is based in Addis Ababa, Ethiopia, which also hosted its predecessor. Ethiopia's symbolic weight comes partly from never having been colonized, apart from a brief Italian occupation from 1936 to 1941. China paid for and built the AU's headquarters, which opened in 2012.
 
+🗺️ *The app shows a map here: Addis Ababa is home to the African Union and the UN Economic Commission for Africa.*
+
 Source: [Wikipedia: African Union](https://en.wikipedia.org/wiki/African_Union) · `pol-013`
 
 ---
@@ -84,6 +86,14 @@ _Select all that apply._
 
 The P5 are the United States, the United Kingdom, France, China and Russia, the main victors of World War II. Germany, India, Japan and Brazil (the 'G4') have long campaigned for permanent seats, but any reform needs the P5's approval.
 
+**The P5, each with a veto**
+
+- 🇺🇸 **United States**
+- 🇬🇧 **United Kingdom**
+- 🇫🇷 **France**
+- 🇨🇳 **China**
+- 🇷🇺 **Russia**
+
 Source: [Wikipedia: Permanent members of the UN Security Council](https://en.wikipedia.org/wiki/Permanent_members_of_the_United_Nations_Security_Council) · `pol-003`
 
 ---
@@ -100,6 +110,14 @@ Source: [Wikipedia: Permanent members of the UN Security Council](https://en.wik
 - D) The European Council
 
 The Commission proposes legislation. The Parliament (directly elected) and the Council of the EU (government ministers) then amend and pass it. The European Council, made up of heads of state and government, sets overall direction but doesn't pass laws. The Council of Europe, a separate organization, isn't part of the EU at all.
+
+**Who does what in the EU**
+
+- **European Commission**: Proposes new laws
+- **European Parliament**: Amends and passes them; directly elected
+- **Council of the EU**: Amends and passes them; national ministers
+- **European Council**: Sets overall direction; heads of government
+- **Court of Justice**: Interprets EU law
 
 Source: [Wikipedia: European Commission](https://en.wikipedia.org/wiki/European_Commission) · `pol-004`
 
@@ -172,6 +190,14 @@ _Select all that apply._
 
 The fourth original member was China. South Africa joined in 2010, adding the 'S.' The group has since expanded further, with countries including Egypt, Ethiopia, Iran, the UAE and Indonesia joining, and it now presents itself as a voice for the Global South.
 
+**B·R·I·C·S**
+
+- 🇧🇷 **Brazil**
+- 🇷🇺 **Russia**
+- 🇮🇳 **India**
+- 🇨🇳 **China**
+- 🇿🇦 **South Africa**: joined in 2010
+
 Source: [Wikipedia: BRICS](https://en.wikipedia.org/wiki/BRICS) · `pol-006`
 
 ---
@@ -188,6 +214,9 @@ Source: [Wikipedia: BRICS](https://en.wikipedia.org/wiki/BRICS) · `pol-006`
 - D) The Permanent Court of Arbitration
 
 The ICC, created by the Rome Statute in 2002, prosecutes people. The ICJ, the UN's main court, settles disputes between states, such as South Africa's genocide case against Israel. The US, Russia, China and India are not members of the ICC.
+
+- ⚖ **International Criminal Court**: Tries individual people for genocide, war crimes and crimes against humanity
+- ⚖ **International Court of Justice**: Settles disputes between countries; the UN's main court
 
 Source: [Wikipedia: International Criminal Court](https://en.wikipedia.org/wiki/International_Criminal_Court) · `pol-008`
 
@@ -224,6 +253,16 @@ _Select all that apply._
 - D) Russia
 
 The G7 is the US, Japan, Germany, the UK, France, Italy and Canada, with the EU also taking part. Russia joined in 1997 to make it the G8 but was suspended in 2014 after annexing Crimea. China has never been a member. The broader G20 includes both.
+
+**The G7**
+
+- 🇺🇸 **United States**
+- 🇯🇵 **Japan**
+- 🇩🇪 **Germany**
+- 🇬🇧 **United Kingdom**
+- 🇫🇷 **France**
+- 🇮🇹 **Italy**
+- 🇨🇦 **Canada**
 
 Source: [Wikipedia: G7](https://en.wikipedia.org/wiki/G7) · `pol-010`
 

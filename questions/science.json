@@ -30,6 +30,7 @@
       "answer": 1,
       "explanation": "Entropy is roughly a measure of disorder, and without outside energy it only goes up. That's why heat flows from hot to cold (the 'cold to hot' option has it backwards), and why physicists link the law to the 'arrow of time.' The energy option is the first law, and the absolute-zero option is the third.",
       "eli5": "Your room gets messy on its own, but it never cleans itself. Keeping it tidy takes energy. The universe works the same way: things drift toward disorder unless something spends energy to keep them in order.",
+      "visual": {"kind": "cards", "items": [{"title": "First law", "symbol": "E", "text": "Energy is conserved: never created or destroyed"}, {"title": "Second law", "symbol": "S↑", "text": "Entropy in an isolated system never goes down", "key": true}, {"title": "Third law", "symbol": "0 K", "text": "Absolute zero can never be reached"}], "title": "The three laws of thermodynamics"},
       "source": {"label": "Wikipedia: Second law of thermodynamics", "url": "https://en.wikipedia.org/wiki/Second_law_of_thermodynamics"},
       "learnMore": {"wiki": "Second law of thermodynamics"}
     },
@@ -134,6 +135,7 @@
       "answer": 0,
       "explanation": "E is energy, m is mass and c is the speed of light. Because c² is so huge, converting even a gram of mass releases about as much energy as the Hiroshima bomb. The same principle powers the Sun and nuclear reactors.",
       "eli5": "Mass is like energy packed down really tightly. If you could unpack a single raisin completely, you'd get enough energy to power a city for a while.",
+      "visual": {"kind": "cards", "items": [{"title": "Energy", "symbol": "E"}, {"title": "Mass", "symbol": "m"}, {"title": "Speed of light, squared", "symbol": "c²", "text": "about 9 × 10¹⁶ m²/s²"}], "style": "equation", "ops": ["=", "×"]},
       "source": {"label": "Wikipedia: Mass–energy equivalence", "url": "https://en.wikipedia.org/wiki/Mass%E2%80%93energy_equivalence"},
       "learnMore": {"wiki": "Mass–energy equivalence"}
     },
@@ -190,6 +192,7 @@
       "options": ["Helium", "Nitrogen", "Neon", "Hydrogen"],
       "answer": [0, 2],
       "explanation": "Helium, neon and argon are all noble gases, along with krypton, xenon and radon. Argon makes up almost 1% of the air we breathe. Nitrogen and hydrogen are reactive, and both normally pair up into two-atom molecules.",
+      "visual": {"kind": "cards", "items": [{"title": "Helium", "symbol": "He", "text": "Balloons; cools MRI magnets", "small": "2"}, {"title": "Neon", "symbol": "Ne", "text": "Red-orange glowing signs", "small": "10"}, {"title": "Argon", "symbol": "Ar", "text": "Almost 1% of the air", "small": "18"}, {"title": "Krypton", "symbol": "Kr", "text": "Some lighting and lasers", "small": "36"}, {"title": "Xenon", "symbol": "Xe", "text": "Car headlights and spacecraft ion engines", "small": "54"}, {"title": "Radon", "symbol": "Rn", "text": "Radioactive gas that seeps from rocks", "small": "86"}], "style": "element", "title": "The noble gases", "caption": "The small number is each element's atomic number."},
       "source": {"label": "Wikipedia: Noble gas", "url": "https://en.wikipedia.org/wiki/Noble_gas"},
       "learnMore": {"wiki": "Noble gas"}
     },
@@ -216,6 +219,7 @@
       "options": ["1.5 pounds", "2.2 pounds", "2.5 pounds", "3.3 pounds"],
       "answer": 1,
       "explanation": "One kilogram is about 2.2 pounds (2.2046, to be precise). A quick trick: to turn kilograms into pounds, double the number and add 10%. So 70 kg is about 140 + 14 = 154 lb.",
+      "visual": {"kind": "cards", "items": [{"title": "2.2 lb", "symbol": "1 kg"}, {"title": "154 lb", "symbol": "70 kg", "text": "a typical adult"}, {"title": "Quick trick", "symbol": "×2 +10%", "text": "70 → 140 → 154"}]},
       "source": {"label": "Wikipedia: Kilogram", "url": "https://en.wikipedia.org/wiki/Kilogram"},
       "learnMore": {"wiki": "Kilogram"}
     },
@@ -226,6 +230,7 @@
       "options": ["1.6 cm", "2.0 cm", "2.54 cm", "3.28 cm"],
       "answer": 2,
       "explanation": "An inch is exactly 2.54 centimeters, by definition. That makes a foot 30.48 cm, so a 6-foot person is about 183 cm tall. The distractors are other conversions worth knowing: a mile is about 1.6 km, and a meter is about 3.28 feet.",
+      "visual": {"kind": "cards", "items": [{"title": "2.54 cm", "symbol": "1 in", "text": "exactly, by definition"}, {"title": "30.48 cm", "symbol": "1 ft"}, {"title": "about 183 cm", "symbol": "6 ft"}]},
       "source": {"label": "Wikipedia: Inch", "url": "https://en.wikipedia.org/wiki/Inch"},
       "learnMore": {"wiki": "Inch"}
     },
@@ -247,6 +252,7 @@
       "options": ["1.2 km", "1.6 km", "2.0 km", "2.54 km"],
       "answer": 1,
       "explanation": "One mile is about 1.61 kilometers, so a 10K race is about 6.2 miles and a marathon (42.2 km) is 26.2 miles. To go from kilometers to miles, multiply by about 0.6.",
+      "visual": {"kind": "cards", "items": [{"title": "1.61 km", "symbol": "1 mi"}, {"title": "6.2 miles", "symbol": "10 km", "text": "a 10K race"}, {"title": "26.2 miles", "symbol": "42.2 km", "text": "a marathon"}]},
       "source": {"label": "Wikipedia: Mile", "url": "https://en.wikipedia.org/wiki/Mile"},
       "learnMore": {"wiki": "Mile"}
     },
@@ -257,6 +263,7 @@
       "options": ["54°F", "68°F", "86°F", "95°F"],
       "answer": 2,
       "explanation": "The formula is °F = °C × 1.8 + 32, so 30°C is 86°F. A quick estimate is 'double it and add 30,' which gives 90°F. Handy anchors: 0°C is 32°F, 20°C is 68°F, and body temperature, 37°C, is about 98.6°F.",
+      "visual": {"kind": "cards", "items": [{"title": "32°F", "symbol": "0°C", "text": "Water freezes"}, {"title": "68°F", "symbol": "20°C", "text": "Room temperature"}, {"title": "98.6°F", "symbol": "37°C", "text": "Body temperature"}, {"title": "212°F", "symbol": "100°C", "text": "Water boils at sea level"}], "title": "Temperatures worth knowing"},
       "source": {"label": "Wikipedia: Fahrenheit", "url": "https://en.wikipedia.org/wiki/Fahrenheit"},
       "learnMore": {"wiki": "Fahrenheit"}
     },

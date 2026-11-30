@@ -138,6 +138,7 @@
       "options": ["Pride and Prejudice", "Jane Eyre", "Middlemarch", "Persuasion"],
       "answer": [0, 3],
       "explanation": "Austen's six novels are Sense and Sensibility, Pride and Prejudice, Mansfield Park, Emma, Northanger Abbey and Persuasion. Jane Eyre is Charlotte Brontë's (1847), and Middlemarch is by George Eliot (1871–72), the pen name of Mary Ann Evans.",
+      "visual": {"kind": "timeline", "events": [{"year": "1811", "label": "Sense and Sensibility"}, {"year": "1813", "label": "Pride and Prejudice", "key": true}, {"year": "1814", "label": "Mansfield Park"}, {"year": "1815", "label": "Emma"}, {"year": "1817", "label": "Northanger Abbey and Persuasion, published after her death", "key": true}], "caption": "Jane Austen's six novels"},
       "source": {"label": "Wikipedia: Jane Austen", "url": "https://en.wikipedia.org/wiki/Jane_Austen"},
       "learnMore": {"wiki": "Jane Austen"}
     },

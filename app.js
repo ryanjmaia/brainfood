@@ -3,7 +3,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '2.0.0';
+  const VERSION = '2.1.0';
   const STORE_KEY = 'brainfood:v1';
   const LM_PREFIX = 'brainfood:lm:';
   const REPO_URL = 'https://github.com/ryanjmaia/brainfood';
@@ -425,7 +425,7 @@
     } else {
       body = `<p>${esc(q.explanation)}</p>`;
     }
-    if (q.visual) body += `<figure class="visual" data-visual="${esc(q.id)}"></figure>`;
+    [].concat(q.visual || []).forEach((_, i) => { body += `<figure class="visual" data-visual="${esc(q.id)}-${i}"></figure>`; });
     if (q.eli5) body += `<details class="eli5"><summary>ELI5</summary><p>${esc(q.eli5)}</p></details>`;
     return `<div class="explain">${body}</div>`;
   }
@@ -575,15 +575,26 @@
      kind "map": highlighted country groups, lines (rivers, borders), points, with a legend.
      kind "timeline": a short vertical timeline. */
   async function mountVisual(q) {
-    const v = q.visual; if (!v) return;
-    const fig = $app.querySelector(`[data-visual="${q.id}"]`); if (!fig) return;
-    return renderVisualInto(fig, v, q.id);
+    [].concat(q.visual || []).forEach((v, i) => {
+      const fig = $app.querySelector(`[data-visual="${q.id}-${i}"]`);
+      if (fig) renderVisualInto(fig, v, q.id + '-' + i);
+    });
   }
   // Every visual is drawn in code (SVG/HTML), so it adds no image downloads and stays light.
   async function renderVisualInto(fig, v, key) {
     const cap = v.caption ? `<figcaption>${esc(v.caption)}</figcaption>` : '';
     if (v.kind === 'flow') {
       fig.innerHTML = `<ol class="flow">${v.steps.map((st, i) => `<li><b>${esc(st.title)}</b>${st.text ? `<span>${esc(st.text)}</span>` : ''}</li>${i < v.steps.length - 1 ? '<li class="arrow" aria-hidden="true">↓</li>' : ''}`).join('')}${v.loop ? '<li class="arrow loop" aria-hidden="true">↺ and back to the start</li>' : ''}</ol>${cap}`;
+      return;
+    }
+    if (v.kind === 'cards') {
+      // A few things side by side, each with a symbol. style: "element" (periodic-table tiles) or "equation" (cards joined by v.ops)
+      const card = it => `<div class="vcard${it.tone ? ' t-' + esc(it.tone) : ''}${it.key ? ' key' : ''}">${it.small ? `<i class="vsmall">${esc(it.small)}</i>` : ''}${it.symbol ? `<div class="vsym">${esc(it.symbol)}</div>` : ''}<b>${esc(it.title)}</b>${it.text ? `<span>${esc(it.text)}</span>` : ''}</div>`;
+      const body = v.style === 'equation'
+        ? v.items.map((it, i) => card(it) + (i < v.items.length - 1 ? `<div class="vop">${esc((v.ops || [])[i] || '+')}</div>` : '')).join('')
+        : v.items.map(card).join('');
+      const cols = v.columns || Math.min(v.items.length, v.items.length === 4 ? 2 : 3);
+      fig.innerHTML = `${v.title ? `<div class="vtitle">${esc(v.title)}</div>` : ''}<div class="vcards ${esc(v.style || '')}" style="--cols:${cols}">${body}</div>${cap}`;
       return;
     }
     if (v.kind === 'bars') {
@@ -676,7 +687,7 @@
   }
   async function openLearnMore(q) {
     $sheet.hidden = false; document.body.style.overflow = 'hidden';
-    const lmVis = [q.visual, ...((q.learnMore && q.learnMore.visuals) || [])].filter(Boolean);
+    const lmVis = [...[].concat(q.visual || []), ...((q.learnMore && q.learnMore.visuals) || [])].filter(Boolean);
     const head = (title, link) => `<div class="sheetbar"><button id="lm-close">‹ Back to question</button>${link ? `<a class="small" href="${esc(link)}" target="_blank" rel="noopener">Full article ↗</a>` : ''}</div><h1 style="font-size:26px">${esc(title)}</h1>${lmVis.length ? `<div class="lm-visuals">${lmVis.map((_, i) => `<figure class="visual" data-lmv="${i}"></figure>`).join('')}</div>` : ''}`;
     const mountLM = () => $sheet.querySelectorAll('[data-lmv]').forEach(fig => renderVisualInto(fig, lmVis[+fig.dataset.lmv], q.id + '-lm' + fig.dataset.lmv));
     const close = () => { $sheet.querySelector('#lm-close')?.addEventListener('click', closeSheet); mountLM(); };

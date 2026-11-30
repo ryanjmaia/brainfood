@@ -368,3 +368,21 @@ span.tok { cursor: default; display: inline-block; }
 .ia-map .lbl.youlbl { font-size: 14px; }
 .diagram .dlbl { font-size: 27px; } .diagram .dlbl.empty { font-size: 32px; }
 .diagram .dsub { font-size: 19px; } .diagram .dcap { font-size: 21px; }
+
+/* Symbol cards */
+.vcards { display: grid; grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr)); gap: 8px; }
+.vcard { position: relative; background: var(--card); border: 1.5px solid var(--line); border-radius: 12px; padding: 12px 8px 10px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 3px; }
+.vcard .vsym { font-size: 30px; line-height: 1.15; font-family: var(--serif); color: var(--accent); margin-bottom: 2px; }
+.vcard b { font-size: 14.5px; line-height: 1.25; }
+.vcard span { font-size: 13px; line-height: 1.3; color: var(--muted); }
+.vcard.key { border-color: var(--accent); background: var(--accent-soft); }
+.vcard.t-good { border-color: var(--good); } .vcard.t-good .vsym { color: var(--good); }
+.vcard.t-bad { border-color: var(--bad); } .vcard.t-bad .vsym { color: var(--bad); }
+.vcard.t-warn { border-color: var(--warn); } .vcard.t-warn .vsym { color: var(--warn); }
+.vcard .vsmall { position: absolute; top: 5px; left: 8px; font-style: normal; font-size: 11px; font-weight: 700; color: var(--muted); }
+.vcards.element .vcard { border-radius: 6px; border-width: 2px; padding-top: 16px; }
+.vcards.element .vsym { font-family: var(--sans); font-weight: 700; font-size: 28px; color: var(--ink); }
+.vcards.equation { display: flex; align-items: stretch; gap: 6px; }
+.vcards.equation .vcard { flex: 1; justify-content: center; }
+.vcards.equation .vop { align-self: center; font-size: 22px; font-weight: 700; color: var(--muted); }
+@media (max-width: 360px) { .vcards { grid-template-columns: repeat(min(var(--cols, 3), 2), minmax(0, 1fr)); } }

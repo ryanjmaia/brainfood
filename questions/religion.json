@@ -8,6 +8,7 @@
       "options": ["Shahada", "Zakat", "Jihad", "Hajj"],
       "answer": [0, 1, 3],
       "explanation": "The five are the declaration of faith (shahada), daily prayer (salat), almsgiving (zakat), fasting during Ramadan (sawm) and the pilgrimage to Mecca (hajj). Jihad and tawhid (the oneness of God) are central concepts, but they aren't pillars.",
+      "visual": {"kind": "cards", "items": [{"title": "Shahada", "symbol": "☝", "text": "Declaring faith in one God and his prophet Muhammad"}, {"title": "Salat", "symbol": "5×", "text": "Prayer five times a day, facing Mecca"}, {"title": "Zakat", "symbol": "2.5%", "text": "Giving about 2.5% of savings to those in need each year"}, {"title": "Sawm", "symbol": "☾", "text": "Fasting from dawn to sunset during Ramadan"}, {"title": "Hajj", "symbol": "🕋", "text": "The pilgrimage to Mecca, once in a lifetime for those able"}], "title": "The Five Pillars"},
       "source": {"label": "Wikipedia: Five Pillars of Islam", "url": "https://en.wikipedia.org/wiki/Five_Pillars_of_Islam"},
       "learnMore": {"wiki": "Five Pillars of Islam"}
     },
@@ -104,6 +105,7 @@
       "options": ["Impermanence (anicca)", "Karma", "Suffering or unsatisfactoriness (dukkha)", "Non-self (anatta)"],
       "answer": [0, 2, 3],
       "explanation": "Everything changes (anicca). Because everything changes, clinging to anything brings dissatisfaction (dukkha). And there is no permanent, unchanging self at our core (anatta). Seeing these three clearly is meant to loosen craving. Karma is the law of cause and effect behind rebirth, and nirvana is the goal.",
+      "visual": {"kind": "cards", "items": [{"title": "Anicca", "symbol": "↻", "text": "Impermanence: everything changes"}, {"title": "Dukkha", "symbol": "≈", "text": "Unsatisfactoriness: clinging to what changes brings suffering"}, {"title": "Anatta", "symbol": "∅", "text": "Non-self: there is no fixed, permanent self"}], "title": "The three marks of existence"},
       "source": {"label": "Wikipedia: Three marks of existence", "url": "https://en.wikipedia.org/wiki/Three_marks_of_existence"},
       "learnMore": {"wiki": "Three marks of existence"}
     },
@@ -179,6 +181,7 @@
       ],
       "answer": 0,
       "explanation": "Yin (dark, cool, receptive) and yang (bright, warm, active) aren't good and evil. Each contains the seed of the other and needs the other to exist, like night and day or rest and activity. The idea runs through Taoism, Chinese medicine and the I Ching.",
+      "visual": {"kind": "cards", "items": [{"title": "Yin", "symbol": "☾", "text": "Dark, cool, receptive, still; linked with the moon and water"}, {"title": "Yang", "symbol": "☀", "text": "Bright, warm, active, moving; linked with the sun and fire"}], "caption": "Each contains the seed of the other, like the dot of the opposite color in the symbol ☯."},
       "source": {"label": "Wikipedia: Yin and yang", "url": "https://en.wikipedia.org/wiki/Yin_and_yang"},
       "learnMore": {"wiki": "Yin and yang"}
     },
@@ -189,6 +192,7 @@
       "options": ["Brahma", "Ganesha", "Vishnu", "Krishna"],
       "answer": [0, 2],
       "explanation": "Brahma creates, Vishnu preserves and Shiva destroys so the world can be renewed. Krishna is worshipped as an avatar (earthly form) of Vishnu, and Ganesha, the elephant-headed remover of obstacles, is Shiva's son. In practice, few Hindus worship Brahma, while Vishnu and Shiva each have huge followings.",
+      "visual": {"kind": "cards", "items": [{"title": "Brahma", "symbol": "🪷", "text": "The creator; sits on a lotus"}, {"title": "Vishnu", "symbol": "🐚", "text": "The preserver; holds a conch"}, {"title": "Shiva", "symbol": "🔱", "text": "The destroyer; holds a trident"}]},
       "source": {"label": "Wikipedia: Trimurti", "url": "https://en.wikipedia.org/wiki/Trimurti"},
       "learnMore": {"wiki": "Trimurti", "visuals": [{"kind": "flow", "steps": [{"title": "Brahma creates", "text": "The creator of the universe"}, {"title": "Vishnu preserves", "text": "Comes to Earth as avatars like Rama and Krishna to restore order"}, {"title": "Shiva destroys", "text": "Ends the universe so it can be made new"}], "loop": true, "caption": "In Hindu cosmology, time moves in endless cycles of creation and destruction."}]}
     },
@@ -200,7 +204,7 @@
       "answer": 0,
       "explanation": "Guru Nanak (1469–1539) taught devotion to one God, equality of all people and rejection of caste. He was followed by nine more human Gurus. The tenth, Guru Gobind Singh, founded the Khalsa and named the scripture, the Guru Granth Sahib, as the eternal Guru. Mahavira was a founding figure of Jainism.",
       "source": {"label": "Wikipedia: Guru Nanak", "url": "https://en.wikipedia.org/wiki/Guru_Nanak"},
-      "learnMore": {"wiki": "Sikhism", "visuals": [{"kind": "map", "bounds": [[66, 24], [82, 36]], "groups": [{"names": ["India"], "tone": "soft"}, {"names": ["Pakistan"], "tone": "soft"}], "points": [{"lat": 31.62, "lon": 74.88, "label": "Amritsar (Golden Temple)"}, {"lat": 31.45, "lon": 73.7, "label": "Punjab", "dot": false, "dy": 34}], "caption": "Punjab was split between India and Pakistan in 1947. The Golden Temple in Amritsar is Sikhism's holiest site."}]}
+      "learnMore": {"wiki": "Sikhism", "visuals": [{"kind": "cards", "items": [{"title": "Kesh", "text": "Uncut hair, usually covered by a turban"}, {"title": "Kara", "text": "A steel bracelet"}, {"title": "Kanga", "text": "A small wooden comb"}, {"title": "Kachera", "text": "Cotton undershorts"}, {"title": "Kirpan", "text": "A small sword"}], "title": "The Five Ks worn by initiated Sikhs"}, {"kind": "map", "bounds": [[66, 24], [82, 36]], "groups": [{"names": ["India"], "tone": "soft"}, {"names": ["Pakistan"], "tone": "soft"}], "points": [{"lat": 31.62, "lon": 74.88, "label": "Amritsar (Golden Temple)"}, {"lat": 31.45, "lon": 73.7, "label": "Punjab", "dot": false, "dy": 34}], "caption": "Punjab was split between India and Pakistan in 1947. The Golden Temple in Amritsar is Sikhism's holiest site."}]}
     },
     {
       "id": "rel-017", "subject": "religion", "topic": "Judaism", "type": "single", "added": "2026-11-27",
@@ -214,6 +218,7 @@
       ],
       "answer": 0,
       "explanation": "The Talmud combines the Mishnah (an early collection of oral law, around 200 CE) with the Gemara, centuries of rabbinic debate about it. The Babylonian Talmud runs to over 2,700 pages, and arguments are often recorded without a final ruling. The first five books are the Torah, the prayer book is the Siddur and the main mystical text is the Zohar.",
+      "visual": {"kind": "cards", "items": [{"title": "Mishnah", "text": "Jewish oral law, written down around 200 CE"}, {"title": "Gemara", "text": "Centuries of rabbinic debate about the Mishnah"}, {"title": "Talmud", "text": "The two together", "key": true}], "style": "equation", "ops": ["+", "="]},
       "source": {"label": "Wikipedia: Talmud", "url": "https://en.wikipedia.org/wiki/Talmud"},
       "learnMore": {"wiki": "Talmud"}
     },
