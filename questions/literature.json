@@ -170,6 +170,270 @@
       "orderLabel": {"first": "Earliest", "last": "Latest"},
       "explanation": "The Tale of Genji (around 1010), the Divine Comedy (finished around 1320), Don Quixote (1605 and 1615), Pride and Prejudice (1813) and Things Fall Apart (1958).",
       "source": {"label": "Wikipedia: Timeline of literature", "url": "https://en.wikipedia.org/wiki/Timeline_of_literature"}
+    },
+    {
+      "id": "lit-016", "subject": "literature", "topic": "Russian literature", "type": "single", "added": "2026-11-30",
+      "intro": "Leo Tolstoy's War and Peace (1869) follows five aristocratic families over about a decade and runs to more than 1,200 pages.",
+      "prompt": "Which historical event is at the center of the novel?",
+      "options": [
+        "Napoleon's invasion of Russia in 1812",
+        "The Russian Revolution of 1917",
+        "The Crimean War",
+        "The Decembrist revolt of 1825"
+      ],
+      "answer": 0,
+      "explanation": "The novel builds up to Napoleon's 1812 invasion, the Battle of Borodino and the burning of Moscow. Tolstoy himself had served in the Crimean War, which he wrote about in his earlier Sevastopol Sketches.",
+      "source": {"label": "Wikipedia: War and Peace", "url": "https://en.wikipedia.org/wiki/War_and_Peace"},
+      "learnMore": {"wiki": "War and Peace"}
+    },
+    {
+      "id": "lit-017", "subject": "literature", "topic": "Russian literature", "type": "single", "added": "2026-11-30",
+      "intro": "One of the most famous first lines in literature reads, in Constance Garnett's 1901 translation: 'Happy families are all alike; every unhappy family is unhappy in its own way.'",
+      "prompt": "Which novel opens with this line?",
+      "options": ["Anna Karenina", "War and Peace", "The Brothers Karamazov", "Fathers and Sons"],
+      "answer": 0,
+      "explanation": "Tolstoy's Anna Karenina (1878) follows a married woman's affair with Count Vronsky alongside the landowner Levin's search for meaning. The line has given its name to the 'Anna Karenina principle': success requires many things going right, while failure can come from any one of them.",
+      "source": {"label": "Wikipedia: Anna Karenina", "url": "https://en.wikipedia.org/wiki/Anna_Karenina"},
+      "learnMore": {"wiki": "Anna Karenina"}
+    },
+    {
+      "id": "lit-018", "subject": "literature", "topic": "Russian literature", "type": "single", "added": "2026-11-30",
+      "intro": "A writing principle named after a Russian playwright says that every element in a story should matter.",
+      "prompt": "What does 'Chekhov's gun' mean?",
+      "options": [
+        "If a gun appears early in a story, it should be fired later",
+        "A twist ending that undoes the story",
+        "A character who narrates their own death",
+        "A short story with no plot"
+      ],
+      "answer": 0,
+      "explanation": "Anton Chekhov wrote in letters that if you show a rifle hanging on the wall in the first act, it must go off by the end; otherwise, leave it out. Writers use the idea to cut details that set up nothing.",
+      "source": {"label": "Wikipedia: Chekhov's gun", "url": "https://en.wikipedia.org/wiki/Chekhov%27s_gun"},
+      "learnMore": {"wiki": "Chekhov's gun"}
+    },
+    {
+      "id": "lit-019", "subject": "literature", "topic": "Ancient Greece", "type": "single", "added": "2026-11-30",
+      "intro": "Homer's Iliad covers only a few weeks in the tenth and final year of the Trojan War.",
+      "prompt": "What is its opening subject, named in the first line?",
+      "options": ["The rage of Achilles", "The beauty of Helen", "The journey of Odysseus", "The fall of Troy"],
+      "answer": 0,
+      "explanation": "The poem opens by asking the goddess to sing of the rage of Achilles, who withdraws from battle after a quarrel with Agamemnon. It ends with the funeral of the Trojan hero Hector, before the wooden horse and the fall of Troy.",
+      "source": {"label": "Wikipedia: Iliad", "url": "https://en.wikipedia.org/wiki/Iliad"},
+      "learnMore": {"wiki": "Iliad"}
+    },
+    {
+      "id": "lit-020", "subject": "literature", "topic": "Ancient Rome", "type": "single", "added": "2026-11-30",
+      "intro": "Virgil wrote his epic poem for the emperor Augustus in the 20s BCE, partly to give Rome a heroic origin story.",
+      "prompt": "Who is the hero of the Aeneid?",
+      "options": [
+        "A Trojan prince who escapes the fall of Troy and travels to Italy",
+        "A Greek king returning from war",
+        "The twin founders of Rome",
+        "A Roman general fighting Carthage"
+      ],
+      "answer": 0,
+      "explanation": "Aeneas carries his father out of burning Troy and, after years of wandering, including a doomed love affair with Queen Dido of Carthage, founds the line that leads to Rome. Romulus and Remus come generations later.",
+      "source": {"label": "Wikipedia: Aeneid", "url": "https://en.wikipedia.org/wiki/Aeneid"},
+      "learnMore": {"wiki": "Aeneid"}
+    },
+    {
+      "id": "lit-021", "subject": "literature", "topic": "Ancient Greece", "type": "single", "added": "2026-11-30",
+      "intro": "In a Greek tragedy from around 429 BCE, a king investigating a plague in his city discovers he is the cause of it.",
+      "prompt": "Who wrote Oedipus Rex?",
+      "options": ["Sophocles", "Euripides", "Aeschylus", "Aristophanes"],
+      "answer": 0,
+      "explanation": "Sophocles' play follows Oedipus as he learns he has unknowingly killed his father and married his mother. Aristotle held it up as the model tragedy. Aeschylus and Euripides were the other great tragedians, and Aristophanes wrote comedies.",
+      "source": {"label": "Wikipedia: Oedipus Rex", "url": "https://en.wikipedia.org/wiki/Oedipus_Rex"},
+      "learnMore": {"wiki": "Oedipus Rex"}
+    },
+    {
+      "id": "lit-022", "subject": "literature", "topic": "German literature", "type": "single", "added": "2026-11-30",
+      "intro": "In a two-part German drama, a scholar frustrated by the limits of knowledge makes a pact with the devil's agent, Mephistopheles.",
+      "prompt": "Who wrote Faust?",
+      "options": ["Johann Wolfgang von Goethe", "Friedrich Schiller", "Thomas Mann", "Heinrich Heine"],
+      "answer": 0,
+      "explanation": "Goethe worked on Faust for about 60 years; Part Two was published in 1832, just after his death. Thomas Mann wrote his own Faust novel, Doctor Faustus, in 1947.",
+      "source": {"label": "Wikipedia: Goethe's Faust", "url": "https://en.wikipedia.org/wiki/Goethe%27s_Faust"},
+      "learnMore": {"wiki": "Goethe's Faust"}
+    },
+    {
+      "id": "lit-023", "subject": "literature", "topic": "French literature", "type": "single", "added": "2026-11-30",
+      "intro": "A convict who spent 19 years in prison for stealing bread becomes a factory owner and mayor, pursued for decades by a relentless police inspector.",
+      "prompt": "What is the name of the hero of Les Misérables?",
+      "options": ["Jean Valjean", "Javert", "Marius", "Quasimodo"],
+      "answer": 0,
+      "explanation": "Victor Hugo's novel (1862) follows Valjean, hunted by Inspector Javert, through to the Paris uprising of 1832. Marius is the young revolutionary who marries Cosette, and Quasimodo is the hunchback in Hugo's Notre-Dame de Paris.",
+      "source": {"label": "Wikipedia: Les Misérables", "url": "https://en.wikipedia.org/wiki/Les_Misérables"},
+      "learnMore": {"wiki": "Les Misérables"}
+    },
+    {
+      "id": "lit-024", "subject": "literature", "topic": "French literature", "type": "single", "added": "2026-11-30",
+      "intro": "In a famous scene from a seven-volume French novel, the taste of a small cake dipped in tea floods the narrator with childhood memories.",
+      "prompt": "Who wrote In Search of Lost Time?",
+      "options": ["Marcel Proust", "Gustave Flaubert", "Albert Camus", "Émile Zola"],
+      "answer": 0,
+      "explanation": "Proust published the novel between 1913 and 1927. The madeleine scene is why 'Proustian' now describes involuntary memories triggered by a smell or taste. It's one of the longest novels ever written, at well over a million words.",
+      "source": {"label": "Wikipedia: In Search of Lost Time", "url": "https://en.wikipedia.org/wiki/In_Search_of_Lost_Time"},
+      "learnMore": {"wiki": "In Search of Lost Time"}
+    },
+    {
+      "id": "lit-025", "subject": "literature", "topic": "Irish literature", "type": "single", "added": "2026-11-30",
+      "intro": "James Joyce's Ulysses (1922) retells the Odyssey through ordinary people in a single city.",
+      "prompt": "When and where is Ulysses set?",
+      "options": ["One day, June 16, 1904, in Dublin", "One year in Paris", "A month at sea", "One night in London"],
+      "answer": 0,
+      "explanation": "The novel follows Leopold Bloom, Stephen Dedalus and Molly Bloom through one Dublin day. Fans celebrate June 16 as 'Bloomsday' with readings and walks around the city.",
+      "source": {"label": "Wikipedia: Ulysses (novel)", "url": "https://en.wikipedia.org/wiki/Ulysses_(novel)"},
+      "learnMore": {"wiki": "Ulysses (novel)"}
+    },
+    {
+      "id": "lit-026", "subject": "literature", "topic": "English literature", "type": "single", "added": "2026-11-30",
+      "intro": "In a 1929 essay based on lectures she gave at Cambridge, Virginia Woolf imagined Shakespeare having an equally gifted sister.",
+      "prompt": "What did Woolf argue a woman needs in order to write fiction?",
+      "options": ["Money and a room of her own", "A university degree", "A famous patron", "A male pen name"],
+      "answer": 0,
+      "explanation": "In A Room of One's Own, Woolf argued that women's absence from literary history came from lack of money, privacy and education, not lack of talent. Shakespeare's imagined sister, Judith, never gets the chance to write.",
+      "source": {"label": "Wikipedia: A Room of One's Own", "url": "https://en.wikipedia.org/wiki/A_Room_of_One%27s_Own"},
+      "learnMore": {"wiki": "A Room of One's Own"}
+    },
+    {
+      "id": "lit-027", "subject": "literature", "topic": "African literature", "type": "single", "added": "2026-11-30",
+      "intro": "In 1986, a Nigerian playwright became the first African to win the Nobel Prize in Literature.",
+      "prompt": "Who was it?",
+      "options": ["Wole Soyinka", "Chinua Achebe", "Ngũgĩ wa Thiong'o", "Naguib Mahfouz"],
+      "answer": 0,
+      "explanation": "Soyinka, a playwright, poet and activist who was imprisoned during Nigeria's civil war, won in 1986. Egypt's Naguib Mahfouz followed in 1988. Achebe never won the prize.",
+      "source": {"label": "Wikipedia: Wole Soyinka", "url": "https://en.wikipedia.org/wiki/Wole_Soyinka"},
+      "learnMore": {"wiki": "Wole Soyinka"}
+    },
+    {
+      "id": "lit-028", "subject": "literature", "topic": "Poetry", "type": "single", "added": "2026-11-30",
+      "intro": "A 13th-century Persian poet and Sufi mystic is today one of the best-selling poets in the United States, in translation.",
+      "prompt": "Who is he?",
+      "options": ["Rumi", "Hafez", "Omar Khayyam", "Ferdowsi"],
+      "answer": 0,
+      "explanation": "Jalal al-Din Rumi wrote the Masnavi, a vast spiritual poem, and thousands of lyric poems. His followers founded the Mevlevi order, known for its whirling dervishes. Ferdowsi wrote Iran's national epic, the Shahnameh.",
+      "source": {"label": "Wikipedia: Rumi", "url": "https://en.wikipedia.org/wiki/Rumi"},
+      "learnMore": {"wiki": "Rumi"}
+    },
+    {
+      "id": "lit-029", "subject": "literature", "topic": "Poetry", "type": "single", "added": "2026-11-30",
+      "intro": "In 1913, a Bengali poet became the first person from outside Europe to win the Nobel Prize in Literature.",
+      "prompt": "Who was it?",
+      "options": ["Rabindranath Tagore", "Mahatma Gandhi", "R. K. Narayan", "Muhammad Iqbal"],
+      "answer": 0,
+      "explanation": "Tagore won for Gitanjali, a collection of devotional poems. He also wrote the national anthems of India and Bangladesh and founded a university at Santiniketan.",
+      "source": {"label": "Wikipedia: Rabindranath Tagore", "url": "https://en.wikipedia.org/wiki/Rabindranath_Tagore"},
+      "learnMore": {"wiki": "Rabindranath Tagore"}
+    },
+    {
+      "id": "lit-030", "subject": "literature", "topic": "Latin American literature", "type": "single", "added": "2026-11-30",
+      "intro": "In 1945, a Chilean poet and teacher became the first Latin American to win the Nobel Prize in Literature.",
+      "prompt": "Who was it?",
+      "options": ["Gabriela Mistral", "Pablo Neruda", "Isabel Allende", "Octavio Paz"],
+      "answer": 0,
+      "explanation": "Gabriela Mistral was a poet, educator and diplomat. Her fellow Chilean Pablo Neruda won in 1971, and Mexico's Octavio Paz in 1990. Isabel Allende is a best-selling novelist who hasn't won the prize.",
+      "source": {"label": "Wikipedia: Gabriela Mistral", "url": "https://en.wikipedia.org/wiki/Gabriela_Mistral"},
+      "learnMore": {"wiki": "Gabriela Mistral"}
+    },
+    {
+      "id": "lit-031", "subject": "literature", "topic": "English literature", "type": "single", "added": "2026-11-30",
+      "intro": "Mary Shelley began writing Frankenstein in 1816 during a ghost-story contest with Lord Byron and Percy Shelley at a villa near Lake Geneva. She was 18.",
+      "prompt": "What is the full title of her novel?",
+      "options": [
+        "Frankenstein; or, The Modern Prometheus",
+        "Frankenstein; or, The Monster's Revenge",
+        "Frankenstein; or, The Vampyre",
+        "Frankenstein; or, The Doctor's Secret"
+      ],
+      "answer": 0,
+      "explanation": "Prometheus stole fire from the gods to give to humans and was punished for it, a parallel to Victor Frankenstein's overreaching creation of life. Frankenstein is the scientist, not the creature, which has no name.",
+      "source": {"label": "Wikipedia: Frankenstein", "url": "https://en.wikipedia.org/wiki/Frankenstein"},
+      "learnMore": {"wiki": "Frankenstein"}
+    },
+    {
+      "id": "lit-032", "subject": "literature", "topic": "Shakespeare", "type": "single", "added": "2026-11-30",
+      "intro": "In Shakespeare's last solo play, a magician-duke stranded on an island raises a storm to bring his enemies to him.",
+      "prompt": "Which play is it?",
+      "options": ["The Tempest", "A Midsummer Night's Dream", "The Winter's Tale", "Twelfth Night"],
+      "answer": 0,
+      "explanation": "Prospero, with the spirit Ariel and the enslaved Caliban, rules the island in The Tempest (about 1611). Many readers see Prospero's farewell to his magic as Shakespeare's farewell to the stage.",
+      "source": {"label": "Wikipedia: The Tempest", "url": "https://en.wikipedia.org/wiki/The_Tempest"},
+      "learnMore": {"wiki": "The Tempest"}
+    },
+    {
+      "id": "lit-i03", "subject": "literature", "topic": "Authors", "type": "match", "added": "2026-11-30",
+      "intro": "Each of these writers is closely tied to their home country.",
+      "prompt": "Match each writer to their country.",
+      "pairs": [["Leo Tolstoy", "Russia"], ["Marcel Proust", "France"], ["James Joyce", "Ireland"], ["Wole Soyinka", "Nigeria"], ["Rabindranath Tagore", "India"]],
+      "leftLabel": "Writer",
+      "rightLabel": "Country",
+      "explanation": "Tolstoy was Russian, Proust French, Joyce Irish, Soyinka Nigerian and Tagore Indian (from Bengal).",
+      "source": {"label": "Wikipedia: World literature", "url": "https://en.wikipedia.org/wiki/World_literature"},
+      "learnMore": {"wiki": "World literature"}
+    },
+    {
+      "id": "lit-i04", "subject": "literature", "topic": "Characters", "type": "match", "added": "2026-11-30",
+      "intro": "These characters are among the most famous in the novel.",
+      "prompt": "Match each character to their novel.",
+      "pairs": [["Jean Valjean", "Les Misérables"], ["Elizabeth Bennet", "Pride and Prejudice"], ["Captain Ahab", "Moby-Dick"], ["Leopold Bloom", "Ulysses"], ["Count Vronsky", "Anna Karenina"]],
+      "leftLabel": "Character",
+      "rightLabel": "Novel",
+      "explanation": "Jean Valjean is from Les Misérables, Elizabeth Bennet from Pride and Prejudice, Captain Ahab from Moby-Dick, Leopold Bloom from Ulysses and Count Vronsky, Anna's lover, from Anna Karenina.",
+      "source": {"label": "Wikipedia: List of literary characters", "url": "https://en.wikipedia.org/wiki/List_of_literary_characters"},
+      "learnMore": {"wiki": "List of literary characters"}
+    },
+    {
+      "id": "lit-i05", "subject": "literature", "topic": "Literary history", "type": "order", "added": "2026-11-30",
+      "intro": "These works span nearly 3,000 years.",
+      "prompt": "Put them in order of when they were written.",
+      "items": [{"text": "The Iliad", "detail": "8th century BCE"}, {"text": "The Aeneid", "detail": "19 BCE"}, {"text": "Hamlet", "detail": "around 1600"}, {"text": "Frankenstein", "detail": "1818"}, {"text": "Ulysses", "detail": "1922"}],
+      "orderLabel": {"first": "Earliest", "last": "Latest"},
+      "explanation": "The Iliad (around the 8th century BCE), the Aeneid (19 BCE), Hamlet (around 1600), Frankenstein (1818) and Ulysses (1922).",
+      "source": {"label": "Wikipedia: Timeline of literature", "url": "https://en.wikipedia.org/wiki/Timeline_of_literature"},
+      "learnMore": {"wiki": "Timeline of literature"}
+    },
+    {
+      "id": "lit-i06", "subject": "literature", "topic": "Languages", "type": "sort", "added": "2026-11-30",
+      "intro": "Many classics are read in translation.",
+      "prompt": "Sort these novels by the language they were originally written in.",
+      "groups": ["Russian", "French", "Spanish"],
+      "items": [{"text": "War and Peace", "group": 0}, {"text": "Crime and Punishment", "group": 0}, {"text": "Les Misérables", "group": 1}, {"text": "The Stranger", "group": 1}, {"text": "Don Quixote", "group": 2}, {"text": "One Hundred Years of Solitude", "group": 2}],
+      "explanation": "War and Peace and Crime and Punishment were written in Russian, Les Misérables and The Stranger in French, and Don Quixote and One Hundred Years of Solitude in Spanish.",
+      "source": {"label": "Wikipedia: World literature", "url": "https://en.wikipedia.org/wiki/World_literature"},
+      "learnMore": {"wiki": "World literature"}
+    },
+    {
+      "id": "lit-i07", "subject": "literature", "topic": "First lines", "type": "blank", "added": "2026-11-30",
+      "intro": "This is one of the most famous opening lines in American literature, from Herman Melville's 1851 novel about a whaling voyage.",
+      "prompt": "Complete the first line of Moby-Dick.",
+      "text": "Call me ___.",
+      "blanks": ["Ishmael"],
+      "extra": ["Ahab", "Queequeg", "Starbuck"],
+      "explanation": "The narrator, Ishmael, signs on to the whaling ship Pequod, commanded by Captain Ahab, who is obsessed with hunting the white whale that took his leg.",
+      "source": {"label": "Wikipedia: Moby-Dick", "url": "https://en.wikipedia.org/wiki/Moby-Dick"},
+      "learnMore": {"wiki": "Moby-Dick"}
+    },
+    {
+      "id": "lit-i08", "subject": "literature", "topic": "Shakespeare", "type": "blank", "added": "2026-11-30",
+      "intro": "Hamlet's most famous soliloquy opens Act 3, Scene 1.",
+      "prompt": "Complete the line.",
+      "text": "To be, or not to be: that is the ___.",
+      "blanks": ["question"],
+      "extra": ["answer", "problem", "choice"],
+      "explanation": "Hamlet weighs whether it's nobler to endure life's troubles or to end them, and decides that fear of what comes after death makes cowards of us all.",
+      "source": {"label": "Wikipedia: To be, or not to be", "url": "https://en.wikipedia.org/wiki/To_be,_or_not_to_be"},
+      "learnMore": {"wiki": "To be, or not to be"}
+    },
+    {
+      "id": "lit-i09", "subject": "literature", "topic": "Review", "type": "crossword", "added": "2026-11-30",
+      "intro": "A mini crossword of famous characters and writers.",
+      "prompt": "Solve the literature crossword.",
+      "size": [11, 6],
+      "entries": [{"r": 1, "c": 1, "dir": "across", "answer": "HOMER", "clue": "Poet of the Iliad"}, {"r": 0, "c": 1, "dir": "down", "answer": "AHAB", "clue": "Captain obsessed with a white whale"}, {"r": 0, "c": 4, "dir": "down", "answer": "OEDIPUS", "clue": "King who solved the Sphinx's riddle"}, {"r": 6, "c": 1, "dir": "across", "answer": "FAUST", "clue": "Scholar who bargains with Mephistopheles"}, {"r": 5, "c": 2, "dir": "down", "answer": "HAMLET", "clue": "Prince of Denmark"}, {"r": 8, "c": 2, "dir": "across", "answer": "LEAR", "clue": "King who divides his kingdom"}, {"r": 10, "c": 0, "dir": "across", "answer": "GATSBY", "clue": "Fitzgerald's mysterious millionaire"}],
+      "explanation": "Answers: Hamlet, Ahab, Gatsby, Lear, Faust, Oedipus and Homer.",
+      "source": {"label": "Wikipedia: World literature", "url": "https://en.wikipedia.org/wiki/World_literature"},
+      "learnMore": {"wiki": "World literature"}
     }
   ]
 }

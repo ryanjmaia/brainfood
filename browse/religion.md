@@ -1,6 +1,6 @@
 # Religion
 
-30 questions. [Back to all subjects](README.md)
+54 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -98,6 +98,51 @@ Source: [Wikipedia: Islam by country](https://en.wikipedia.org/wiki/Islam_by_cou
 
 ---
 
+### How many chapters (surahs) does the Quran have?
+
+*Muslims believe the Quran was revealed to Muhammad by the angel Gabriel over about 23 years.*
+
+- A) 114 ✅
+- B) 40
+- C) 99
+- D) 150
+
+The Quran has 114 surahs, arranged roughly from longest to shortest rather than in the order they were revealed. Muslims consider only the Arabic original to be the Quran itself; translations are seen as interpretations.
+
+Source: [Wikipedia: Quran](https://en.wikipedia.org/wiki/Quran) · `rel-034`
+
+---
+
+### Why does that journey, the Hijra, matter for the Islamic calendar?
+
+*In 622 CE, Muhammad and his followers left Mecca for the city of Medina.*
+
+- A) It marks year 1 of the Islamic calendar ✅
+- B) It's when Ramadan was established
+- C) It's when the Quran was completed
+- D) It marks the start of the Hajj
+
+The Hijra marks the founding of the first Muslim community, so years are counted from it, labeled AH, 'in the year of the Hijra.' The year 2026 CE falls mostly in 1447–1448 AH.
+
+Source: [Wikipedia: Hijrah](https://en.wikipedia.org/wiki/Hijrah) · `rel-035`
+
+---
+
+### What is it called?
+
+*This mystical tradition within Islam seeks a direct, personal experience of God through practices like chanting and meditation.*
+
+- A) Sufism ✅
+- B) Wahhabism
+- C) Salafism
+- D) Ismailism
+
+Sufis have produced some of Islam's greatest poetry, including Rumi's. The Mevlevi order, founded by Rumi's followers, is known for the whirling ceremony of its dervishes. Wahhabism and Salafism are strict reform movements often hostile to Sufi practices.
+
+Source: [Wikipedia: Sufism](https://en.wikipedia.org/wiki/Sufism) · `rel-036`
+
+---
+
 ## Christianity
 
 ### The Great Schism of 1054 split Christianity into which two branches?
@@ -163,6 +208,63 @@ Source: [Wikipedia: Second Vatican Council](https://en.wikipedia.org/wiki/Second
 Constantine, the first emperor to support Christianity, wanted religious unity across his empire. The council rejected Arianism, the view that Jesus was created by God and not equal to him. Theodosius made Christianity the official state religion in 380, and Diocletian led the last great persecution of Christians.
 
 Source: [Wikipedia: First Council of Nicaea](https://en.wikipedia.org/wiki/First_Council_of_Nicaea) · `rel-022`
+
+---
+
+### How is the date of Easter set in Western churches?
+
+*Christmas is always on December 25 in the Western calendar, but Easter moves from year to year.*
+
+- A) The first Sunday after the first full moon on or after the spring equinox ✅
+- B) The first Sunday in April
+- C) Forty days after Ash Wednesday
+- D) The Sunday closest to Passover
+
+The rule, set at the Council of Nicaea in 325, puts Easter between March 22 and April 25. Orthodox churches use the older Julian calendar, so their Easter usually falls later.
+
+Source: [Wikipedia: Date of Easter](https://en.wikipedia.org/wiki/Date_of_Easter) · `rel-031`
+
+---
+
+### Who founded Methodism?
+
+*In the 1700s, an Anglican priest started a movement of small groups and open-air preaching that later became one of the largest Protestant denominations.*
+
+- A) John Wesley ✅
+- B) John Calvin
+- C) Martin Luther
+- D) John Knox
+
+John Wesley and his brother Charles, who wrote thousands of hymns, led the movement. The name came from their 'methodical' approach to prayer and study at Oxford. Calvin shaped Reformed churches and Knox founded Scottish Presbyterianism.
+
+Source: [Wikipedia: Methodism](https://en.wikipedia.org/wiki/Methodism) · `rel-032`
+
+---
+
+### What made his election a first?
+
+*In May 2025, the cardinals in the Sistine Chapel elected Robert Prevost as pope. He took the name Leo XIV.*
+
+- A) He is the first pope from the United States ✅
+- B) He is the first pope from Latin America
+- C) He is the first Jesuit pope
+- D) He is the first pope elected in the 21st century
+
+Leo XIV was born in Chicago and spent many years as a missionary and bishop in Peru, where he also holds citizenship. His predecessor, Francis, from Argentina, was the first pope from Latin America and the first Jesuit pope.
+
+Source: [Wikipedia: Pope Leo XIV](https://en.wikipedia.org/wiki/Pope_Leo_XIV) · `rel-033`
+
+---
+
+### About how many Christians are there in the world, in billions?
+
+*Christianity is the world's largest religion.*
+
+🎚️ **Estimate:** 2.3 billion (full credit within 0.2)
+
+Pew Research estimated about 2.3 billion Christians in 2020, just under a third of humanity. The largest Christian populations are in the United States, Brazil and Mexico.
+
+Source: [Wikipedia: Christianity by country](https://en.wikipedia.org/wiki/Christianity_by_country) · `rel-i11`
 
 ---
 
@@ -260,6 +362,52 @@ Source: [Wikipedia: Kōan](https://en.wikipedia.org/wiki/K%C5%8Dan) · `rel-009`
 
 ---
 
+### The Dalai Lama is the spiritual leader of which form of Buddhism?
+
+*Buddhism split into several main branches as it spread across Asia.*
+
+- A) Tibetan Buddhism ✅
+- B) Zen Buddhism
+- C) Theravada Buddhism
+- D) Pure Land Buddhism
+
+Tibetan Buddhism belongs to the Vajrayana tradition. The 14th Dalai Lama, Tenzin Gyatso, has lived in exile in Dharamsala, India, since 1959 and won the Nobel Peace Prize in 1989. Theravada dominates in Sri Lanka and Southeast Asia, while Zen and Pure Land are Mahayana schools.
+
+Source: [Wikipedia: Tibetan Buddhism](https://en.wikipedia.org/wiki/Tibetan_Buddhism) · `rel-037`
+
+---
+
+### What is a bodhisattva?
+
+*Mahayana Buddhism places a special ideal at the center of the spiritual path.*
+
+- A) Someone who delays their own final nirvana to help all beings reach enlightenment ✅
+- B) A Buddhist monk who has taken a vow of silence
+- C) A sacred text read at funerals
+- D) A temple built over the Buddha's relics
+
+Bodhisattvas are driven by compassion. The most popular, Avalokiteshvara (Guanyin in China, Kannon in Japan), is believed to hear the cries of the world. A temple built over relics is a stupa.
+
+Source: [Wikipedia: Bodhisattva](https://en.wikipedia.org/wiki/Bodhisattva) · `rel-038`
+
+---
+
+### Sort these countries by their main Buddhist tradition.
+
+*Buddhism's three main branches dominate different parts of Asia.*
+
+🗂️ **Sort into groups**
+
+- **Theravada:** Sri Lanka, Thailand, Myanmar
+- **Mahayana:** Japan, China, Vietnam
+- **Vajrayana:** Bhutan, Mongolia
+
+Sri Lanka, Thailand and Myanmar follow Theravada. Japan, China and Vietnam follow Mahayana schools like Zen and Pure Land. Bhutan and Mongolia follow Vajrayana, the Tibetan tradition.
+
+Source: [Wikipedia: Schools of Buddhism](https://en.wikipedia.org/wiki/Schools_of_Buddhism) · `rel-i09`
+
+---
+
 ## Taoism
 
 ### What does the Taoist idea of 'wu wei' mean?
@@ -352,6 +500,21 @@ Source: [Wikipedia: Tao Te Ching](https://en.wikipedia.org/wiki/Tao_Te_Ching) ·
 
 ---
 
+### About how long is it?
+
+*The Tao Te Ching, traditionally attributed to Laozi, is one of the most translated books in the world.*
+
+- A) About 5,000 Chinese characters, in 81 short chapters ✅
+- B) About 500 pages
+- C) About 50 pages of prose
+- D) Several volumes
+
+Its 81 chapters are short, poetic and open to many readings, which partly explains why there are so many translations. It's divided into two parts, on the Tao (the Way) and on Te (virtue or power).
+
+Source: [Wikipedia: Tao Te Ching](https://en.wikipedia.org/wiki/Tao_Te_Ching) · `rel-039`
+
+---
+
 ## Hinduism
 
 ### Which gods make up the Trimurti?
@@ -376,6 +539,36 @@ Brahma creates, Vishnu preserves and Shiva destroys so the world can be renewed.
 3. **Shiva destroys**: Ends the universe so it can be made new
 
 Source: [Wikipedia: Trimurti](https://en.wikipedia.org/wiki/Trimurti) · `rel-015`
+
+---
+
+### What are Hinduism's oldest scriptures called?
+
+*Hinduism has no single founder or single holy book, but one collection of hymns and rituals is considered its oldest scripture.*
+
+- A) The Vedas ✅
+- B) The Upanishads
+- C) The Puranas
+- D) The Bhagavad Gita
+
+The four Vedas, starting with the Rigveda (composed around 1500–1200 BCE), were passed down orally in Sanskrit for centuries before being written. The Upanishads are later philosophical texts attached to them.
+
+Source: [Wikipedia: Vedas](https://en.wikipedia.org/wiki/Vedas) · `rel-025`
+
+---
+
+### Who are the two speakers in the Bhagavad Gita?
+
+*Part of the epic Mahabharata, this 700-verse poem is set on a battlefield just before a great war between cousins.*
+
+- A) The warrior Arjuna and the god Krishna, acting as his charioteer ✅
+- B) Rama and his wife Sita
+- C) Shiva and Parvati
+- D) The Buddha and his disciple Ananda
+
+Arjuna loses heart at the thought of fighting his own relatives, and Krishna teaches him about duty (dharma), action without attachment to results, and devotion. Gandhi called it his 'spiritual dictionary.'
+
+Source: [Wikipedia: Bhagavad Gita](https://en.wikipedia.org/wiki/Bhagavad_Gita) · `rel-026`
 
 ---
 
@@ -439,6 +632,36 @@ Source: [Wikipedia: Talmud](https://en.wikipedia.org/wiki/Talmud) · `rel-017`
 The scrolls date from about the 3rd century BCE to the 1st century CE, roughly a thousand years older than the previous oldest Hebrew Bible manuscripts. They show the text was copied with remarkable accuracy over that time, and they reveal a lot about Jewish life around the time of Jesus.
 
 Source: [Wikipedia: Dead Sea Scrolls](https://en.wikipedia.org/wiki/Dead_Sea_Scrolls) · `rel-023`
+
+---
+
+### What is Yom Kippur?
+
+*The holiest day of the Jewish year is marked by a 25-hour fast and long services in synagogue.*
+
+- A) The Day of Atonement ✅
+- B) The Jewish New Year
+- C) The festival of lights
+- D) The festival of booths
+
+Yom Kippur comes ten days after Rosh Hashanah, the New Year. Hanukkah is the festival of lights, and Sukkot is the harvest festival of booths.
+
+Source: [Wikipedia: Yom Kippur](https://en.wikipedia.org/wiki/Yom_Kippur) · `rel-029`
+
+---
+
+### What does Passover commemorate?
+
+*At this spring holiday, Jewish families hold a ritual meal called a Seder and eat matzah, unleavened bread.*
+
+- A) The Exodus of the Israelites from slavery in Egypt ✅
+- B) The giving of the Torah at Sinai
+- C) The rededication of the Temple in Jerusalem
+- D) The Jewish return from Babylon
+
+The name comes from the story that the angel of death 'passed over' Israelite homes. Matzah recalls that the Israelites left in such a hurry their bread had no time to rise. The Temple's rededication is Hanukkah, and Sinai is Shavuot.
+
+Source: [Wikipedia: Passover](https://en.wikipedia.org/wiki/Passover) · `rel-030`
 
 ---
 
@@ -517,6 +740,24 @@ Source: [Wikipedia: Founder of a religion](https://en.wikipedia.org/wiki/Founder
 
 ---
 
+### Put them in order of when they lived.
+
+*These five founding figures lived across more than 2,000 years.*
+
+↕️ **Put in order** (Earliest to Latest)
+
+1. The Buddha (around the 5th century BCE)
+2. Jesus (around 4 BCE – 30 CE)
+3. Muhammad (570–632)
+4. Guru Nanak (1469–1539)
+5. Bahá'u'lláh (1817–1892)
+
+The Buddha (around the 5th century BCE), Jesus (around 4 BCE to 30 CE), Muhammad (570–632), Guru Nanak (1469–1539) and Bahá'u'lláh (1817–1892).
+
+Source: [Wikipedia: Founder of a religion](https://en.wikipedia.org/wiki/Founder_of_a_religion) · `rel-i10`
+
+---
+
 ## History
 
 ### Put these in chronological order.
@@ -551,6 +792,149 @@ Source: [Wikipedia: Timeline of Christianity](https://en.wikipedia.org/wiki/Time
 Answers: koan, nirvana, karma, Tao, dukkha, kami and yin.
 
 Source: [Wikipedia: Eastern philosophy](https://en.wikipedia.org/wiki/Eastern_philosophy) · `rel-i06`
+
+---
+
+## Jainism
+
+### What core Jain principle does this reflect?
+
+*Jain monks may sweep the ground ahead of them and wear cloths over their mouths to avoid harming even tiny insects.*
+
+- A) Ahimsa, non-violence toward all living things ✅
+- B) Karma yoga, selfless action
+- C) Wu wei, effortless action
+- D) Bhakti, devotion to God
+
+Ahimsa is central to Jainism and shapes a strictly vegetarian diet, often avoiding root vegetables too. The idea deeply influenced Gandhi, who grew up in Gujarat around Jain neighbors. Wu wei is Taoist.
+
+Source: [Wikipedia: Ahimsa](https://en.wikipedia.org/wiki/Ahimsa) · `rel-027`
+
+---
+
+## Festivals
+
+### Which communities celebrate Diwali?
+
+*Diwali, the festival of lights, is celebrated each autumn with lamps, sweets and fireworks.*
+
+_Select all that apply._
+
+- A) Hindus ✅
+- B) Sikhs ✅
+- C) Jains ✅
+- D) Muslims
+
+Hindus celebrate Rama's return to Ayodhya and the goddess Lakshmi. Sikhs mark Bandi Chhor Divas, the release of Guru Hargobind from prison. Jains mark the day Mahavira attained nirvana.
+
+Source: [Wikipedia: Diwali](https://en.wikipedia.org/wiki/Diwali) · `rel-028`
+
+---
+
+## Newer religions
+
+### Which religion is it?
+
+*This faith, founded in 19th-century Persia, teaches the unity of God, of religion and of humanity. Its world center is in Haifa, Israel.*
+
+- A) The Bahá'í Faith ✅
+- B) Zoroastrianism
+- C) Sikhism
+- D) Druze faith
+
+Bahá'u'lláh founded the Bahá'í Faith in the 1860s. Bahá'ís have faced severe persecution in Iran. Zoroastrianism is far older, also from Iran, and the Druze faith emerged in 11th-century Egypt.
+
+Source: [Wikipedia: Baháʼí Faith](https://en.wikipedia.org/wiki/Baháʼí_Faith) · `rel-040`
+
+---
+
+### Who founded the Church of Jesus Christ of Latter-day Saints?
+
+*In 1830, a young man in upstate New York published a book he said he'd translated from golden plates revealed by an angel.*
+
+- A) Joseph Smith ✅
+- B) Brigham Young
+- C) Mary Baker Eddy
+- D) Charles Taze Russell
+
+Joseph Smith published the Book of Mormon and founded the church. After he was killed in 1844, Brigham Young led most members west to Utah. Eddy founded Christian Science, and Russell started the movement that became the Jehovah's Witnesses.
+
+Source: [Wikipedia: Joseph Smith](https://en.wikipedia.org/wiki/Joseph_Smith) · `rel-041`
+
+---
+
+## Sacred texts
+
+### Match each text to its religion.
+
+*Each of these religions has a central scripture.*
+
+🔗 **Matching**
+
+| Text | Religion |
+|---|---|
+| The Vedas | Hinduism |
+| The Torah | Judaism |
+| The Quran | Islam |
+| Guru Granth Sahib | Sikhism |
+| Tao Te Ching | Taoism |
+
+The Vedas are Hindu, the Torah is Jewish, the Quran is Islamic, the Guru Granth Sahib is Sikh (and treated as a living Guru) and the Tao Te Ching is the foundational Taoist text.
+
+Source: [Wikipedia: Religious text](https://en.wikipedia.org/wiki/Religious_text) · `rel-i07`
+
+---
+
+## Sacred places
+
+### Match each holy city to its religion.
+
+*Pilgrims travel to these cities from around the world.*
+
+🔗 **Matching**
+
+| City | Religion |
+|---|---|
+| Varanasi | Hinduism |
+| Mecca | Islam |
+| Amritsar | Sikhism |
+| Bodh Gaya | Buddhism |
+| Vatican City | Catholicism |
+
+Varanasi, on the Ganges, is Hinduism's holiest city. Mecca is the destination of the Hajj. Amritsar has Sikhism's Golden Temple. Bodh Gaya is where the Buddha attained enlightenment. Vatican City is the center of the Catholic Church.
+
+Source: [Wikipedia: Holy city](https://en.wikipedia.org/wiki/Holy_city) · `rel-i08`
+
+---
+
+## Ethics
+
+### Complete the commandment.
+
+*Jesus called this the second great commandment, quoting the Book of Leviticus.*
+
+✍️ **Fill in the blank:** Love your **neighbor** as yourself. (decoys: family, country, friend)
+
+In the Gospels, Jesus pairs it with loving God with all your heart, soul and mind, and says all the law hangs on these two. Versions of this 'golden rule' appear in Judaism, Confucianism, Islam and many other traditions.
+
+Source: [Wikipedia: Great Commandment](https://en.wikipedia.org/wiki/Great_Commandment) · `rel-i12`
+
+---
+
+## Review
+
+### Solve the religion crossword.
+
+*A mini crossword of words from the world's religions.*
+
+🔤 **Mini crossword**
+
+**Across:** Festival of lights = DIWALI; Day of rest = SABBATH; Spiritual teacher = GURU; Pilgrimage to Mecca = HAJJ  
+**Down:** Sacred phrase repeated in meditation = MANTRA; Muslim place of worship = MOSQUE; First five books of the Hebrew Bible = TORAH
+
+Answers: Torah, Hajj, Sabbath, mantra, guru, mosque and Diwali.
+
+Source: [Wikipedia: Religion](https://en.wikipedia.org/wiki/Religion) · `rel-i13`
 
 ---
 

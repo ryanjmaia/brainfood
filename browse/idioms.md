@@ -1,6 +1,6 @@
 # Idioms
 
-23 questions. [Back to all subjects](README.md)
+43 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -105,6 +105,30 @@ Source: [Wikipedia: Don't throw the baby out with the bathwater](https://en.wiki
 It came into English from German, where it was recorded in 1512.
 
 Source: [Wikipedia: Don't throw the baby out with the bathwater](https://en.wikipedia.org/wiki/Don%27t_throw_the_baby_out_with_the_bathwater) · `idi-i02`
+
+---
+
+### Complete the idiom.
+
+*This idiom describes taking an action that unleashes trouble you can't take back.*
+
+✍️ **Fill in the blank:** Changing the rule now would open **Pandora**'s box. (decoys: Hobson, Damocles, Achilles)
+
+Pandora opened a jar (later called a box) that released all the world's evils, leaving only hope inside.
+
+Source: [Wikipedia: Pandora's box](https://en.wikipedia.org/wiki/Pandora%27s_box) · `idi-i09`
+
+---
+
+### Complete the idiom.
+
+*This idiom means getting through something by the narrowest margin.*
+
+✍️ **Fill in the blank:** She passed the exam by the skin of her **teeth**. (decoys: nose, hands, heart)
+
+It comes from the Book of Job, where Job says he has escaped 'with the skin of my teeth.'
+
+Source: [Wikipedia: Book of Job](https://en.wikipedia.org/wiki/Book_of_Job) · `idi-i10`
 
 ---
 
@@ -384,6 +408,114 @@ Source: [Wikipedia: Alea iacta est](https://en.wikipedia.org/wiki/Alea_iacta_est
 
 ---
 
+### What does it mean to 'meet your Waterloo'?
+
+*This idiom refers to a battle fought in present-day Belgium in 1815.*
+
+- A) To suffer a final, decisive defeat ✅
+- B) To win against the odds
+- C) To arrive just in time
+- D) To change sides
+
+**Meaning:** To experience a decisive, final defeat.  
+**Tone and usage:** Dramatic and often a little ironic.  
+**In a sentence:** *"The champion had won 40 straight matches before meeting his Waterloo in the final."*  
+**Origin:** Napoleon's defeat at Waterloo by the Duke of Wellington and the Prussian army ended his rule for good. He was exiled to the remote island of Saint Helena, where he died in 1821.
+
+Source: [Wiktionary: meet one's Waterloo](https://en.wiktionary.org/wiki/meet_one%27s_Waterloo) · `idi-022`
+
+---
+
+### What does 'beyond the pale' mean?
+
+*This idiom dates back to the 1600s, when 'pale' meant a fence or a fenced-off area.*
+
+- A) Outside the bounds of acceptable behavior ✅
+- B) Very sickly
+- C) Too far away to reach
+- D) Exceptionally brilliant
+
+**Meaning:** Outside the bounds of acceptable behavior; unacceptable.  
+**Tone and usage:** Strongly disapproving, and a bit formal.  
+**In a sentence:** *"Disagreeing with the senator is fair game, but threatening her family is beyond the pale."*  
+**Origin:** 'Pale' comes from Latin palus, 'stake,' as in a fence of stakes. The Pale in Ireland was the area around Dublin under direct English control in the late Middle Ages.
+
+Source: [Wiktionary: beyond the pale](https://en.wiktionary.org/wiki/beyond_the_pale) · `idi-023`
+
+---
+
+### What is a 'white elephant'?
+
+*This idiom comes from a story about the kings of Siam, now Thailand.*
+
+- A) A possession that costs more to keep than it's worth ✅
+- B) A rare and lucky find
+- C) An obvious problem everyone ignores
+- D) A harmless lie
+
+**Meaning:** A possession or project that is expensive to maintain and hard to get rid of.  
+**Tone and usage:** Critical. Often used for big public projects like stadiums built for one event.  
+**In a sentence:** *"The Olympic stadium became a white elephant, costing millions a year with almost nothing to host."*  
+**Origin:** White elephants were sacred and couldn't be put to work. According to legend, a king would give one to a courtier he disliked, who would be ruined by the cost of its upkeep.
+
+Source: [Wiktionary: white elephant](https://en.wiktionary.org/wiki/white_elephant) · `idi-024`
+
+---
+
+### What is a 'Potemkin village'?
+
+*This idiom is named after a favorite of the Russian Empress Catherine the Great.*
+
+- A) An impressive facade built to hide a bad situation ✅
+- B) A town built for workers by their employer
+- C) A remote, isolated place
+- D) A village that moves with the seasons
+
+**Meaning:** Something built or arranged only to make a situation look better than it is.  
+**Tone and usage:** Critical. Common in political and business commentary.  
+**In a sentence:** *"Critics called the showcase hospital a Potemkin village while rural clinics went without supplies."*  
+**Origin:** The story goes that Grigory Potemkin set up fake villages along the Dnieper River to impress Catherine on her 1787 tour of Crimea. Historians think the tale is greatly exaggerated.
+
+Source: [Wiktionary: Potemkin village](https://en.wiktionary.org/wiki/Potemkin_village) · `idi-025`
+
+---
+
+### What does it mean to 'steal someone's thunder'?
+
+*This idiom comes from an English playwright in the early 1700s who invented a new stage effect.*
+
+- A) To take attention or credit away from them ✅
+- B) To scare them into silence
+- C) To copy their style
+- D) To ruin their plans with bad weather
+
+**Meaning:** To win praise or attention that someone else expected, especially by doing their idea first.  
+**Tone and usage:** Mildly negative. Common in office and political settings.  
+**In a sentence:** *"The minister stole her rival's thunder by announcing the plan a day before his speech."*  
+**Origin:** John Dennis invented a new way to make thunder sounds for his play in 1709. The play flopped, but another theater used his thunder effect soon after, and he reportedly complained, 'They will not let my play run, but they steal my thunder.'
+
+Source: [Wiktionary: steal someone's thunder](https://en.wiktionary.org/wiki/steal_someone%27s_thunder) · `idi-027`
+
+---
+
+### What is 'red tape'?
+
+*This idiom has been used for centuries to criticize government and bureaucracy.*
+
+- A) Excessive bureaucracy and paperwork ✅
+- B) Rules that protect workers
+- C) A warning sign
+- D) Censorship of the press
+
+**Meaning:** Excessive bureaucracy or adherence to rules and formalities.  
+**Tone and usage:** Negative. Common in business and policy debates.  
+**In a sentence:** *"Small businesses say it takes months of red tape just to get a permit for a sidewalk table."*  
+**Origin:** Government documents in England and elsewhere were literally bound with red ribbon from as early as the 1500s. Charles Dickens and Thomas Carlyle helped popularize the phrase in the 1800s.
+
+Source: [Wiktionary: red tape](https://en.wiktionary.org/wiki/red_tape) · `idi-028`
+
+---
+
 ## Review
 
 ### Match each idiom to its meaning.
@@ -403,6 +535,234 @@ Source: [Wikipedia: Alea iacta est](https://en.wikipedia.org/wiki/Alea_iacta_est
 A curate's egg comes from an 1895 Punch cartoon, a busman's holiday from London's horse-bus drivers, belling the cat from a medieval fable, a red herring from a story about distracting hunting dogs, and the Sword of Damocles from Cicero.
 
 Source: [Wikipedia: English-language idioms](https://en.wikipedia.org/wiki/English-language_idioms) · `idi-i01`
+
+---
+
+### Match each idiom to its meaning.
+
+*All five of these idioms are new to Brainfood.*
+
+🔗 **Matching**
+
+| Idiom | Meaning |
+|---|---|
+| A white elephant | A costly, useless possession |
+| Beyond the pale | Unacceptable |
+| A Faustian bargain | Selling out your values |
+| Red tape | Bureaucratic hassle |
+| A Cassandra | An ignored prophet of doom |
+
+A white elephant is a costly burden, beyond the pale means unacceptable, a Faustian bargain trades your values for gain, red tape is bureaucracy and a Cassandra is an ignored prophet of doom.
+
+Source: [Wikipedia: English-language idioms](https://en.wikipedia.org/wiki/English-language_idioms) · `idi-i08`
+
+---
+
+## From myth
+
+### What is someone's 'Achilles' heel'?
+
+*This idiom comes from Greek mythology, from the story of a hero at Troy.*
+
+- A) A small but fatal weakness ✅
+- B) A hidden talent
+- C) A habit of running away
+- D) A lucky charm
+
+**Meaning:** A weakness in spite of overall strength, which can lead to downfall.  
+**Tone and usage:** Neutral. Common in sports, business and politics.  
+**In a sentence:** *"The team's defense is excellent, but penalty kicks remain its Achilles' heel."*  
+**Origin:** His mother, Thetis, dipped the baby Achilles in the River Styx to make him invulnerable, holding him by the heel, which stayed vulnerable. He was killed by an arrow to that heel.
+
+Source: [Wiktionary: Achilles' heel](https://en.wiktionary.org/wiki/Achilles%27_heel) · `idi-019`
+
+---
+
+### What does it mean to 'open Pandora's box'?
+
+*This idiom comes from an ancient Greek myth recorded by the poet Hesiod around 700 BCE.*
+
+- A) To start something that causes many unforeseen problems ✅
+- B) To reveal a pleasant surprise
+- C) To solve a long-standing mystery
+- D) To betray a secret
+
+**Meaning:** To do something that causes many unforeseen troubles.  
+**Tone and usage:** Warning or regretful. Used for actions that can't easily be undone.  
+**In a sentence:** *"Critics warned that changing the rules for one company would open Pandora's box."*  
+**Origin:** Zeus gave Pandora, the first woman, a container she was told never to open. When she did, all the evils of the world escaped; only hope remained inside. In the oldest version it was a jar, not a box.
+
+Source: [Wiktionary: open Pandora's box](https://en.wiktionary.org/wiki/open_Pandora%27s_box) · `idi-020`
+
+---
+
+### What is a 'Trojan horse'?
+
+*This idiom comes from the end of the Trojan War, as told in Virgil's Aeneid.*
+
+- A) Something that looks harmless but hides a threat ✅
+- B) A gift that's too generous to refuse
+- C) A long, exhausting struggle
+- D) A leader who changes sides
+
+**Meaning:** Someone or something that appears harmless but is designed to undermine from within.  
+**Tone and usage:** Negative. Also the name of a kind of malware that disguises itself as useful software.  
+**In a sentence:** *"Critics called the bill's small tax break a Trojan horse for deep spending cuts."*  
+**Origin:** The Greeks built a giant wooden horse, hid soldiers inside and pretended to sail away. The Trojans pulled it into the city, and that night the soldiers opened the gates.
+
+Source: [Wiktionary: Trojan horse](https://en.wiktionary.org/wiki/Trojan_horse) · `idi-021`
+
+---
+
+### What is a 'Cassandra'?
+
+*This idiom refers to a Trojan princess in Greek mythology.*
+
+- A) Someone whose accurate warnings are ignored ✅
+- B) Someone who spreads false rumors
+- C) A person who brings bad luck
+- D) A charismatic leader
+
+**Meaning:** A person whose accurate predictions of disaster are not believed.  
+**Tone and usage:** Sympathetic, with a hint of tragedy.  
+**In a sentence:** *"The economist was the Cassandra of the housing bubble, warning for years before it burst."*  
+**Origin:** Apollo gave Cassandra the gift of prophecy, then cursed her so that no one would believe her. She foresaw the fall of Troy, including the danger of the wooden horse, and was ignored.
+
+Source: [Wiktionary: a Cassandra](https://en.wiktionary.org/wiki/a_Cassandra) · `idi-032`
+
+---
+
+## From literature
+
+### What is a 'Faustian bargain'?
+
+*This idiom refers to a German legend made famous by Christopher Marlowe and later by Goethe.*
+
+- A) A deal that trades long-term values for short-term gain ✅
+- B) A bargain that benefits both sides equally
+- C) A deal made in secret
+- D) An offer too good to be true
+
+**Meaning:** A deal in which someone gives up something of lasting moral value for power, knowledge or wealth.  
+**Tone and usage:** Ominous. It implies the price will eventually come due.  
+**In a sentence:** *"Taking money from the casino lobby was a Faustian bargain the mayor came to regret."*  
+**Origin:** In the legend, the scholar Faust sells his soul to the devil, through the demon Mephistopheles, in exchange for knowledge and pleasure.
+
+Source: [Wiktionary: Faustian bargain](https://en.wiktionary.org/wiki/Faustian_bargain) · `idi-026`
+
+---
+
+### What does it mean to 'tilt at windmills'?
+
+*This idiom comes from a 17th-century Spanish novel about a would-be knight.*
+
+- A) To fight imaginary enemies or hopeless battles ✅
+- B) To work very hard with no pay
+- C) To change your mind often
+- D) To be easily distracted
+
+**Meaning:** To attack imaginary enemies or wrongs, or to fight a battle that can't be won.  
+**Tone and usage:** Gently mocking, often with some sympathy for the idealist.  
+**In a sentence:** *"Some say the senator is tilting at windmills with her plan to abolish the filibuster."*  
+**Origin:** In Don Quixote, the hero mistakes windmills for giants and charges them on horseback. 'Tilt' means to charge with a lance, as in a jousting tournament.
+
+Source: [Wiktionary: tilt at windmills](https://en.wiktionary.org/wiki/tilt_at_windmills) · `idi-033`
+
+---
+
+## From the Bible
+
+### What does 'the writing on the wall' mean?
+
+*This idiom comes from the Book of Daniel, set at a royal feast in Babylon.*
+
+- A) A clear sign that something bad is coming ✅
+- B) Graffiti or vandalism
+- C) An official public announcement
+- D) A forgotten piece of history
+
+**Meaning:** A clear sign that something unpleasant or disastrous is about to happen.  
+**Tone and usage:** Ominous. Often used about failing companies or careers.  
+**In a sentence:** *"When the CEO stopped coming to meetings, employees saw the writing on the wall."*  
+**Origin:** At King Belshazzar's feast, a disembodied hand wrote 'Mene, mene, tekel, upharsin' on the wall. Daniel interpreted it to mean the kingdom would fall, and that night Belshazzar was killed.
+
+Source: [Wiktionary: the writing on the wall](https://en.wiktionary.org/wiki/the_writing_on_the_wall) · `idi-029`
+
+---
+
+### What does 'by the skin of your teeth' mean?
+
+*This idiom comes from the Book of Job, about a man who loses almost everything.*
+
+- A) Only just; by a very narrow margin ✅
+- B) With great difficulty and pain
+- C) Through dishonest means
+- D) With a forced smile
+
+**Meaning:** By a very narrow margin; barely.  
+**Tone and usage:** Neutral to relieved.  
+**In a sentence:** *"She caught the last train by the skin of her teeth."*  
+**Origin:** In Job 19:20, Job says he has escaped 'with the skin of my teeth.' Since teeth have no skin, it suggests a margin so thin it barely exists.
+
+Source: [Wiktionary: by the skin of one's teeth](https://en.wiktionary.org/wiki/by_the_skin_of_one%27s_teeth) · `idi-030`
+
+---
+
+## Numbers
+
+### How many is a 'baker's dozen'?
+
+*This idiom dates to medieval England, when bakers faced strict laws about the weight of bread.*
+
+- A) Thirteen ✅
+- B) Twelve
+- C) Eleven
+- D) Fourteen
+
+**Meaning:** Thirteen.  
+**Tone and usage:** Friendly and a bit old-fashioned.  
+**In a sentence:** *"The shop threw in an extra bagel, so we ended up with a baker's dozen."*  
+**Origin:** A 1266 law, the Assize of Bread and Ale, set heavy penalties for selling underweight bread. Bakers added a thirteenth loaf to be safe.
+
+Source: [Wiktionary: baker's dozen](https://en.wiktionary.org/wiki/baker%27s_dozen) · `idi-031`
+
+---
+
+## Origins
+
+### Sort these idioms by where they come from.
+
+*Many common English idioms come from just a few old sources.*
+
+🗂️ **Sort into groups**
+
+- **The Bible:** The writing on the wall, By the skin of your teeth, A fly in the ointment
+- **Greek myth:** An Achilles' heel, Pandora's box, A Trojan horse
+- **Shakespeare:** A wild-goose chase, Wear your heart on your sleeve, A sorry sight
+
+The writing on the wall, by the skin of your teeth and a fly in the ointment come from the Bible. An Achilles' heel, Pandora's box and a Trojan horse come from Greek myth. A wild-goose chase (Romeo and Juliet), wearing your heart on your sleeve (Othello) and 'a sorry sight' (Macbeth) come from Shakespeare.
+
+Source: [Wikipedia: English-language idioms](https://en.wikipedia.org/wiki/English-language_idioms) · `idi-i06`
+
+---
+
+### Match each idiom to where it comes from.
+
+*Each of these idioms comes from a specific story or event.*
+
+🔗 **Matching**
+
+| Idiom | Source |
+|---|---|
+| An Achilles' heel | Greek myth |
+| The writing on the wall | The Book of Daniel |
+| Tilt at windmills | Don Quixote |
+| Meet your Waterloo | Napoleon's last battle |
+| A Potemkin village | Catherine the Great's Crimea tour |
+
+An Achilles' heel comes from Greek myth, the writing on the wall from the Book of Daniel, tilting at windmills from Don Quixote, meeting your Waterloo from Napoleon's 1815 defeat and a Potemkin village from Catherine the Great's tour of Crimea.
+
+Source: [Wikipedia: English-language idioms](https://en.wikipedia.org/wiki/English-language_idioms) · `idi-i07`
 
 ---
 

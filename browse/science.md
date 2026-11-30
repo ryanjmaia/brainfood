@@ -1,6 +1,6 @@
 # Science
 
-34 questions. [Back to all subjects](README.md)
+64 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -76,6 +76,83 @@ Source: [Wikipedia: Photosynthesis](https://en.wikipedia.org/wiki/Photosynthesis
 Photo 51 came from Rosalind Franklin's lab at King's College London, and her colleague Maurice Wilkins showed it to Watson without her knowledge. Franklin died in 1958, and Watson, Crick and Wilkins shared the 1962 Nobel Prize, which isn't awarded after death.
 
 Source: [Wikipedia: Rosalind Franklin](https://en.wikipedia.org/wiki/Rosalind_Franklin) · `sci-011`
+
+---
+
+### In DNA, adenine always pairs with which base?
+
+*DNA's double helix is held together by pairs of chemical bases, like rungs on a twisted ladder. There are four bases: adenine, thymine, guanine and cytosine.*
+
+- A) Thymine ✅
+- B) Guanine
+- C) Cytosine
+- D) Uracil
+
+Adenine pairs with thymine, and guanine pairs with cytosine. Because each base has exactly one partner, either strand can serve as a template to copy the other. In RNA, uracil takes thymine's place.
+
+> **ELI5:** DNA's two strands are like a zipper where only matching teeth can click together: A only fits T, and G only fits C.
+
+- **A ↔ T**: Adenine pairs with thymine
+- **G ↔ C**: Guanine pairs with cytosine
+
+Source: [Wikipedia: Base pair](https://en.wikipedia.org/wiki/Base_pair) · `sci-021`
+
+---
+
+### What do mitochondria mainly do?
+
+*Almost every cell in your body contains hundreds or thousands of small structures that have their own DNA, inherited only from your mother.*
+
+- A) Produce ATP, the cell's energy currency ✅
+- B) Store the cell's genetic instructions
+- C) Build proteins
+- D) Break down waste
+
+Mitochondria use oxygen to turn food into ATP. They were probably once free-living bacteria that were absorbed by an ancestral cell about 2 billion years ago, which is why they still have their own DNA. Ribosomes build proteins, and lysosomes break down waste.
+
+Source: [Wikipedia: Mitochondrion](https://en.wikipedia.org/wiki/Mitochondrion) · `sci-022`
+
+---
+
+### Which of these is caused by bacteria?
+
+*Viruses, bacteria and fungi are all microbes, but they're built very differently.*
+
+- A) Tuberculosis ✅
+- B) Influenza
+- C) Athlete's foot
+- D) Malaria
+
+Tuberculosis is caused by Mycobacterium tuberculosis and is treated with antibiotics. Flu is a virus, athlete's foot is a fungus and malaria is a single-celled parasite spread by mosquitoes.
+
+Source: [Wikipedia: Tuberculosis](https://en.wikipedia.org/wiki/Tuberculosis) · `sci-040`
+
+---
+
+### About what share of DNA do humans and chimpanzees have in common?
+
+*Humans share a common ancestor with chimpanzees that lived roughly 6 to 7 million years ago.*
+
+- A) About 98–99% ✅
+- B) About 50%
+- C) About 75%
+- D) About 90%
+
+Comparing sequences that can be lined up, human and chimp DNA differ by only about 1.2%. Small differences in when and how genes are switched on account for much of what makes us different.
+
+Source: [Wikipedia: Chimpanzee genome project](https://en.wikipedia.org/wiki/Chimpanzee_genome_project) · `sci-042`
+
+---
+
+### Complete the phrase.
+
+*A phrase from a 1957 Scientific American article became one of the most quoted lines in high school biology.*
+
+✍️ **Fill in the blank:** The mitochondria are the **powerhouse** of the cell. (decoys: brain, storehouse, skeleton)
+
+Mitochondria produce most of the cell's ATP, its usable energy, which is why they're called the powerhouse of the cell.
+
+Source: [Wikipedia: Mitochondrion](https://en.wikipedia.org/wiki/Mitochondrion) · `sci-i21`
 
 ---
 
@@ -166,6 +243,104 @@ Source: [Wikipedia: Mass–energy equivalence](https://en.wikipedia.org/wiki/Mas
 
 ---
 
+### What does Newton's first law say?
+
+*Isaac Newton published his three laws of motion in the Principia in 1687.*
+
+- A) An object keeps its state of motion unless a force acts on it ✅
+- B) Force equals mass times acceleration
+- C) Every action has an equal and opposite reaction
+- D) Objects attract each other in proportion to their mass
+
+The first law is the law of inertia: a moving object keeps moving and a still object stays still unless something pushes or pulls it. F = ma is the second law, and action-reaction is the third. The attraction option describes his separate law of universal gravitation.
+
+- 1 **First law**: Inertia: things keep doing what they're doing
+- F=ma **Second law**: Force = mass × acceleration
+- ⇄ **Third law**: Every action has an equal and opposite reaction
+
+Source: [Wikipedia: Newton's laws of motion](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion) · `sci-024`
+
+---
+
+### What is absolute zero in degrees Celsius?
+
+*Nothing can be cooled below a certain temperature, where particles have the least possible motion.*
+
+- A) −273.15°C ✅
+- B) −100°C
+- C) −459.67°C
+- D) −196°C
+
+Absolute zero is 0 kelvin, or −273.15°C (−459.67°F, the decoy above, which is the same point in Fahrenheit). Liquid nitrogen boils at about −196°C. Scientists have cooled atoms to within a billionth of a degree of it, but never all the way.
+
+Source: [Wikipedia: Absolute zero](https://en.wikipedia.org/wiki/Absolute_zero) · `sci-025`
+
+---
+
+### Where was the Higgs boson finally detected, in 2012?
+
+*In 1964, Peter Higgs and others predicted a particle that would explain how fundamental particles get their mass.*
+
+- A) CERN's Large Hadron Collider near Geneva ✅
+- B) Fermilab near Chicago
+- C) The Hubble Space Telescope
+- D) Japan's Super-Kamiokande detector
+
+The LHC is a 27 km ring under the French-Swiss border. Higgs and François Englert shared the 2013 Nobel Prize in Physics. The Higgs field, which fills all of space, gives particles their mass as they move through it.
+
+> **ELI5:** Imagine walking through a crowded party. Famous people get swarmed and move slowly, while nobodies zip through. The Higgs field is the crowd, and mass is how much it slows a particle down.
+
+Source: [Wikipedia: Higgs boson](https://en.wikipedia.org/wiki/Higgs_boson) · `sci-036`
+
+---
+
+### Why do you see lightning before you hear thunder?
+
+*Sound needs something to travel through, like air or water. Light doesn't.*
+
+- A) Light travels about a million times faster than sound ✅
+- B) Thunder is made after the lightning ends
+- C) Sound bends around clouds
+- D) Your eyes react faster than your ears
+
+Light reaches you almost instantly, while sound covers about 1 km every 3 seconds (1 mile every 5). Count the seconds between flash and rumble and divide by 3 to get the distance in kilometers.
+
+Source: [Wikipedia: Speed of sound](https://en.wikipedia.org/wiki/Speed_of_sound) · `sci-041`
+
+---
+
+### Match each unit to what it measures.
+
+*Many units in the metric system are named after scientists.*
+
+🔗 **Matching**
+
+| Unit | Measures |
+|---|---|
+| Newton | Force |
+| Joule | Energy |
+| Watt | Power |
+| Pascal | Pressure |
+| Hertz | Frequency |
+
+A newton measures force, a joule energy, a watt power (energy per second), a pascal pressure and a hertz frequency (cycles per second).
+
+Source: [Wikipedia: International System of Units](https://en.wikipedia.org/wiki/International_System_of_Units) · `sci-i17`
+
+---
+
+### About how fast does sound travel through air at room temperature, in meters per second?
+
+*Sound travels as a pressure wave, and its speed depends on what it moves through.*
+
+🎚️ **Estimate:** 343 m/s (full credit within 25)
+
+About 343 m/s, or roughly 1 km every 3 seconds. Sound moves about four times faster in water and more than 15 times faster in steel.
+
+Source: [Wikipedia: Speed of sound](https://en.wikipedia.org/wiki/Speed_of_sound) · `sci-i19`
+
+---
+
 ## Medicine
 
 ### What does an mRNA vaccine actually give your body?
@@ -218,6 +393,66 @@ Source: [Wikipedia: Antibiotic](https://en.wikipedia.org/wiki/Antibiotic) · `sc
 Semmelweis noticed that doctors came straight from autopsies to the delivery room. His handwashing rule in 1847 brought deaths down sharply, but colleagues rejected the idea, and germ theory only caught up with him decades later through Pasteur and Koch. Lister pioneered antiseptic surgery in the 1860s.
 
 Source: [Wikipedia: Ignaz Semmelweis](https://en.wikipedia.org/wiki/Ignaz_Semmelweis) · `sci-013`
+
+---
+
+### Edward Jenner's experiment led to the first vaccine against which disease?
+
+*In 1796, an English country doctor noticed that milkmaids who had caught a mild disease from cows seemed protected from a deadly one.*
+
+- A) Smallpox ✅
+- B) Polio
+- C) Measles
+- D) Rabies
+
+Jenner infected a boy with cowpox and then showed he was immune to smallpox. 'Vaccine' comes from the Latin vacca, 'cow.' Smallpox was declared eradicated in 1980, the only human disease ever wiped out.
+
+Source: [Wikipedia: Edward Jenner](https://en.wikipedia.org/wiki/Edward_Jenner) · `sci-023`
+
+---
+
+### What kind of agent causes mad cow disease?
+
+*In the 1980s and '90s, 'mad cow disease' spread through British cattle, and some people who ate infected beef developed a fatal brain disease.*
+
+- A) A prion, a misfolded protein ✅
+- B) A virus
+- C) A bacterium
+- D) A parasite
+
+Prions are misfolded proteins that make normal proteins misfold too, slowly destroying brain tissue. They contain no DNA or RNA, which is why cooking and normal sterilization don't stop them. Stanley Prusiner won the 1997 Nobel Prize for discovering them.
+
+Source: [Wikipedia: Prion](https://en.wikipedia.org/wiki/Prion) · `sci-033`
+
+---
+
+### What is the 'placebo effect'?
+
+*In drug trials, some patients get the real medicine and others get a sugar pill, and neither group knows which is which.*
+
+- A) Real improvement from a treatment with no active ingredient, because people expect it to work ✅
+- B) A side effect caused by a fake pill
+- C) The point at which a drug stops working
+- D) When a disease goes away on its own
+
+Placebos can measurably reduce pain, nausea and fatigue. That's why good trials are double-blind and compare a drug against a placebo, not against nothing. The opposite, getting worse because you expect harm, is the 'nocebo' effect.
+
+Source: [Wikipedia: Placebo](https://en.wikipedia.org/wiki/Placebo) · `sci-034`
+
+---
+
+### Which blood type is the universal red-cell donor?
+
+*In an emergency, when there's no time to check a patient's blood type, doctors reach for one type of red blood cells.*
+
+- A) O negative ✅
+- B) AB positive
+- C) A positive
+- D) B negative
+
+O-negative red cells lack A, B and Rh markers, so they can go to almost anyone. AB-positive patients are universal recipients: they can receive red cells of any type.
+
+Source: [Wikipedia: Blood type](https://en.wikipedia.org/wiki/Blood_type) · `sci-038`
 
 ---
 
@@ -274,6 +509,76 @@ Source: [Wikipedia: Internal structure of Earth](https://en.wikipedia.org/wiki/I
 
 ---
 
+### What kind of plate boundary is it?
+
+*California's San Andreas Fault runs about 1,200 km, marking where two of Earth's tectonic plates meet.*
+
+- A) A transform boundary, where plates slide past each other ✅
+- B) A divergent boundary, where plates pull apart
+- C) A convergent boundary, where one plate sinks under another
+- D) A hotspot
+
+The Pacific Plate is grinding northwest past the North American Plate at a few centimeters a year. Stress builds up and releases in earthquakes. The Mid-Atlantic Ridge is a divergent boundary, and the Andes sit on a convergent one.
+
+**The three kinds of plate boundary**
+
+- ← → **Divergent**: Plates pull apart; new crust forms
+- → ← **Convergent**: Plates collide; one may sink under the other
+- ⇅ **Transform**: Plates slide past each other
+
+Source: [Wikipedia: San Andreas Fault](https://en.wikipedia.org/wiki/San_Andreas_Fault) · `sci-028`
+
+---
+
+### Roughly how much more energy does a magnitude 7 earthquake release than a magnitude 6?
+
+*Earthquakes are now measured on the moment magnitude scale, which replaced the Richter scale for large quakes.*
+
+- A) About 32 times as much ✅
+- B) Twice as much
+- C) 10% more
+- D) About 1,000 times as much
+
+Each whole step on the scale means about 32 times more energy, so a magnitude 8 releases about 1,000 times the energy of a 6. The ground shaking itself is about 10 times bigger per step.
+
+> **ELI5:** Going up one number on the earthquake scale isn't like adding one more step on a staircase. It's more like going from a firecracker to a box of 32 firecrackers.
+
+Source: [Wikipedia: Moment magnitude scale](https://en.wikipedia.org/wiki/Moment_magnitude_scale) · `sci-029`
+
+---
+
+### What causes the seasons?
+
+*Many people assume it's summer when Earth is closest to the Sun. But Earth is actually closest in early January.*
+
+- A) The tilt of Earth's axis ✅
+- B) Earth's changing distance from the Sun
+- C) Changes in the Sun's output
+- D) Ocean currents
+
+Earth's axis is tilted about 23.4°. When your hemisphere leans toward the Sun, sunlight hits more directly and days are longer, so it's summer. That's why seasons are reversed in the Southern Hemisphere.
+
+> **ELI5:** Shine a flashlight straight down and you get a small, bright spot. Tilt it and the same light spreads out and gets weaker. Earth's tilt does that to sunlight.
+
+Source: [Wikipedia: Season](https://en.wikipedia.org/wiki/Season) · `sci-031`
+
+---
+
+### What mainly causes the tides?
+
+*Most coastlines see two high tides and two low tides roughly every day.*
+
+- A) The Moon's gravity ✅
+- B) Wind blowing across the ocean
+- C) Earth's rotation alone
+- D) The Sun's heat
+
+The Moon pulls the ocean into bulges on both the near and far sides of Earth, and Earth rotates through them. The Sun matters too: when Sun and Moon line up at new and full moon, we get extra-large 'spring tides.'
+
+Source: [Wikipedia: Tide](https://en.wikipedia.org/wiki/Tide) · `sci-032`
+
+---
+
 ## Climate
 
 ### Which greenhouse gas is the most abundant in Earth's atmosphere?
@@ -294,6 +599,21 @@ Water vapor causes the most greenhouse warming overall, but it acts as an amplif
 5. **Earth stays warmer**: About 15°C on average, instead of about −18°C.
 
 Source: [Wikipedia: Greenhouse gas](https://en.wikipedia.org/wiki/Greenhouse_gas) · `sci-010`
+
+---
+
+### What is the famous graph of those measurements called?
+
+*Since 1958, scientists have measured carbon dioxide in the air from an observatory on a Hawaiian volcano.*
+
+- A) The Keeling Curve ✅
+- B) The hockey stick graph
+- C) The Mauna Loa Index
+- D) The Hadley Curve
+
+Charles David Keeling started the measurements at Mauna Loa. CO₂ has risen from about 315 parts per million in 1958 to over 420 today, with a yearly zigzag as Northern Hemisphere plants grow and die back. The 'hockey stick' is a different graph, of temperature over the past millennium.
+
+Source: [Wikipedia: Keeling Curve](https://en.wikipedia.org/wiki/Keeling_Curve) · `sci-037`
 
 ---
 
@@ -387,6 +707,95 @@ Source: [Wikipedia: Lunar distance](https://en.wikipedia.org/wiki/Lunar_distance
 
 ---
 
+### Why is Venus hotter than Mercury?
+
+*Venus is about twice as far from the Sun as Mercury.*
+
+- A) Its thick carbon dioxide atmosphere traps heat ✅
+- B) Its core is much hotter
+- C) It spins much faster
+- D) It has active volcanoes covering its surface
+
+Venus's atmosphere is about 96% CO₂ and roughly 90 times as dense as Earth's, creating a runaway greenhouse effect. Its surface is about 465°C, hot enough to melt lead. Mercury has almost no atmosphere, so its night side drops to about −180°C.
+
+Source: [Wikipedia: Venus](https://en.wikipedia.org/wiki/Venus) · `sci-030`
+
+---
+
+### What did Edwin Hubble's discovery of this, published in 1929, show?
+
+*Light from distant galaxies is stretched toward the red end of the spectrum, and the farther away a galaxy is, the more it's stretched.*
+
+- A) The universe is expanding ✅
+- B) The universe is shrinking
+- C) The Sun is at the center of the Milky Way
+- D) Light slows down over long distances
+
+Hubble found that galaxies are moving away from us at speeds proportional to their distance. Run that expansion backward and everything converges, which pointed toward the Big Bang. The space telescope was named after him.
+
+Source: [Wikipedia: Expansion of the universe](https://en.wikipedia.org/wiki/Expansion_of_the_universe) · `sci-039`
+
+---
+
+### About how long does sunlight take to reach Earth?
+
+*Earth orbits the Sun at an average distance that astronomers use as a unit: the astronomical unit (AU).*
+
+- A) About 8 minutes ✅
+- B) About 8 seconds
+- C) About 8 hours
+- D) About 1 second
+
+Sunlight takes about 8 minutes 20 seconds to cover 150 million km. So when you look at the Sun, you see it as it was about 8 minutes ago. Moonlight takes only about 1.3 seconds.
+
+Source: [Wikipedia: Astronomical unit](https://en.wikipedia.org/wiki/Astronomical_unit) · `sci-043`
+
+---
+
+### Sort the planets.
+
+*The eight planets fall into two very different families.*
+
+🗂️ **Sort into groups**
+
+- **Rocky:** Mercury, Venus, Earth, Mars
+- **Giant:** Jupiter, Saturn, Uranus, Neptune
+
+Mercury, Venus, Earth and Mars are small and rocky. Jupiter and Saturn are gas giants, and Uranus and Neptune are ice giants. Pluto was reclassified as a dwarf planet in 2006.
+
+Source: [Wikipedia: Planet](https://en.wikipedia.org/wiki/Planet) · `sci-i15`
+
+---
+
+### Label the Sun's layers, from the outside in.
+
+*The Sun's energy is made in its core and takes a very long time to reach the surface.*
+
+🧩 **Label the diagram** (outside in)
+
+1. **Photosphere**: the visible surface, about 5,500°C
+2. **Convective zone**: hot gas rises and sinks
+3. **Radiative zone**: energy slowly bounces outward
+4. **Core**: nuclear fusion, about 15 million°C
+
+Energy from fusion in the core can take tens of thousands of years or more to work its way out through the radiative zone, where it bounces from particle to particle. In the convective zone, hot gas rises and sinks like boiling water. The photosphere is the visible surface, at about 5,500°C.
+
+Source: [Wikipedia: Sun](https://en.wikipedia.org/wiki/Sun) · `sci-i18`
+
+---
+
+### About how old is the universe, in billions of years?
+
+*Measurements of the cosmic microwave background let cosmologists calculate how long ago the Big Bang happened.*
+
+🎚️ **Estimate:** 13.8 billion years (full credit within 0.5)
+
+About 13.8 billion years. Earth is about 4.5 billion years old, so the universe had already existed for about two-thirds of its history before our planet formed.
+
+Source: [Wikipedia: Age of the universe](https://en.wikipedia.org/wiki/Age_of_the_universe) · `sci-i20`
+
+---
+
 ## Chemistry
 
 ### Which of these are noble gases?
@@ -428,6 +837,47 @@ Source: [Wikipedia: Noble gas](https://en.wikipedia.org/wiki/Noble_gas) · `sci-
 Helium, neon and argon are noble gases with full outer electron shells. Iron, sodium and mercury are metals (mercury is the only metal that's liquid at room temperature). Oxygen, carbon and nitrogen are reactive nonmetals.
 
 Source: [Wikipedia: Periodic table](https://en.wikipedia.org/wiki/Periodic_table) · `sci-i05`
+
+---
+
+### Lemon juice has a pH of about 2. What does that tell you?
+
+*The pH scale runs from 0 to 14 and measures how acidic or basic a solution is.*
+
+- A) It's strongly acidic ✅
+- B) It's neutral
+- C) It's strongly basic
+- D) It contains no water
+
+Below 7 is acidic, 7 is neutral (pure water) and above 7 is basic. The scale is logarithmic, so pH 2 is ten times more acidic than pH 3 and 100,000 times more acidic than pure water.
+
+**Some common pH values**
+
+- Stomach acid: 1.5–3.5
+- Lemon juice: 2
+- Coffee: 5
+- Pure water: 7
+- Baking soda: 9
+- Bleach: 12–13
+
+Source: [Wikipedia: PH](https://en.wikipedia.org/wiki/PH) · `sci-026`
+
+---
+
+### Radiocarbon dating works because carbon-14 has a half-life of about how long?
+
+*Living things constantly take in carbon, including a small amount of radioactive carbon-14. When they die, the carbon-14 slowly decays.*
+
+- A) 5,730 years ✅
+- B) 57 years
+- C) 570,000 years
+- D) 4.5 billion years
+
+After about 5,730 years, half the carbon-14 is gone; after 11,460, three quarters. That makes it useful for dating organic material up to about 50,000 years old. Older rocks are dated with elements like uranium, whose half-lives run to billions of years.
+
+> **ELI5:** Imagine a bag of popcorn kernels where half pop every 5,730 years. Count how many are left unpopped, and you can tell how long ago the bag started.
+
+Source: [Wikipedia: Radiocarbon dating](https://en.wikipedia.org/wiki/Radiocarbon_dating) · `sci-027`
 
 ---
 
@@ -632,6 +1082,43 @@ Source: [Wikipedia: Pelagic zone](https://en.wikipedia.org/wiki/Pelagic_zone) ·
 Answers: neon, argon, entropy, photon, atom and gene.
 
 Source: [Wikipedia: Glossary of physics](https://en.wikipedia.org/wiki/Glossary_of_physics) · `sci-i14`
+
+---
+
+## Statistics
+
+### Which number jumps dramatically?
+
+*Ten people in a café earn $50,000 a year each. Then a billionaire walks in.*
+
+- A) The mean (average) income ✅
+- B) The median income
+- C) The most common income
+- D) The number of people earning $50,000
+
+The mean shoots up to about $91 million, but the median, the middle value, stays at $50,000. That's why economists usually report median household income: a few extreme values can make the mean misleading.
+
+Source: [Wikipedia: Median](https://en.wikipedia.org/wiki/Median) · `sci-035`
+
+---
+
+## Deep time
+
+### Put these milestones in order.
+
+*Life on Earth has a very long history, and most of it was microscopic.*
+
+↕️ **Put in order** (Earliest to Most recent)
+
+1. First life on Earth (at least 3.5 billion years ago)
+2. Oxygen builds up in the atmosphere (about 2.4 billion years ago)
+3. First complex animals (about 600 million years ago)
+4. Dinosaurs die out (66 million years ago)
+5. First Homo sapiens (about 300,000 years ago)
+
+The first life appeared at least 3.5 billion years ago. Oxygen built up in the air about 2.4 billion years ago. Complex animals appeared about 600 million years ago. The dinosaurs (except birds) died out 66 million years ago, and Homo sapiens appeared about 300,000 years ago.
+
+Source: [Wikipedia: Timeline of the evolutionary history of life](https://en.wikipedia.org/wiki/Timeline_of_the_evolutionary_history_of_life) · `sci-i16`
 
 ---
 

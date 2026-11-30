@@ -266,6 +266,282 @@
       "explanation": "The full members are Argentina, Brazil, Paraguay, Uruguay and Bolivia, which joined in 2024. Venezuela joined in 2012 but has been suspended since 2016. Chile, Colombia, Peru and others are associate states.",
       "source": {"label": "Wikipedia: Mercosur", "url": "https://en.wikipedia.org/wiki/Mercosur"},
       "learnMore": {"wiki": "Mercosur"}
+    },
+    {
+      "id": "pol-016", "subject": "politics", "topic": "United Nations", "type": "single", "added": "2026-11-30",
+      "intro": "The UN General Assembly includes every member state and meets each September in New York.",
+      "prompt": "How are votes counted in the General Assembly?",
+      "options": [
+        "One country, one vote, regardless of size",
+        "Votes weighted by population",
+        "Votes weighted by financial contributions",
+        "Only the Security Council members vote"
+      ],
+      "answer": 0,
+      "explanation": "Tuvalu's vote counts the same as China's. Most General Assembly resolutions aren't legally binding, but they carry political weight. Binding decisions on peace and security come from the Security Council.",
+      "source": {"label": "Wikipedia: United Nations General Assembly", "url": "https://en.wikipedia.org/wiki/United_Nations_General_Assembly"},
+      "learnMore": {"wiki": "United Nations General Assembly"}
+    },
+    {
+      "id": "pol-017", "subject": "politics", "topic": "United Nations", "type": "single", "added": "2026-11-30",
+      "intro": "The Security Council has 15 members, five of them permanent.",
+      "prompt": "What does it take to pass a Security Council resolution on a substantive matter?",
+      "options": [
+        "At least 9 yes votes and no veto from a permanent member",
+        "A simple majority of 8 votes",
+        "A unanimous vote of all 15 members",
+        "A two-thirds majority of the General Assembly"
+      ],
+      "answer": 0,
+      "explanation": "Nine votes are needed, and any one of the five permanent members can block a resolution with a 'no' vote. Abstaining doesn't count as a veto. Russia and the United States have cast the most vetoes since 1946.",
+      "source": {"label": "Wikipedia: United Nations Security Council veto power", "url": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_veto_power"},
+      "learnMore": {"wiki": "United Nations Security Council veto power"}
+    },
+    {
+      "id": "pol-018", "subject": "politics", "topic": "Political thought", "type": "single", "added": "2026-11-30",
+      "intro": "In The Spirit of the Laws (1748), a French aristocrat argued that liberty depends on dividing government power.",
+      "prompt": "Which thinker is best known for the separation of powers into legislative, executive and judicial branches?",
+      "options": ["Montesquieu", "Voltaire", "Rousseau", "Thomas Hobbes"],
+      "answer": 0,
+      "explanation": "Montesquieu drew partly on his reading of the British constitution. The framers of the US Constitution cited him more than almost any other modern writer. Rousseau is best known for the 'general will,' and Hobbes for arguing for a strong sovereign.",
+      "source": {"label": "Wikipedia: Separation of powers", "url": "https://en.wikipedia.org/wiki/Separation_of_powers"},
+      "learnMore": {"wiki": "Separation of powers"}
+    },
+    {
+      "id": "pol-019", "subject": "politics", "topic": "Parliamentary systems", "type": "single", "added": "2026-11-30",
+      "intro": "In parliamentary democracies like the UK, Canada and India, the government needs the support of the lower house to stay in power.",
+      "prompt": "What usually happens if a government loses a vote of no confidence?",
+      "options": [
+        "It must resign or call an election",
+        "The head of state takes over",
+        "Parliament is suspended for a year",
+        "Nothing; the vote is only symbolic"
+      ],
+      "answer": 0,
+      "explanation": "Losing a confidence vote shows the government no longer commands a majority, so it resigns, a new government forms or new elections are called. Germany and Spain use a 'constructive' version, where parliament must agree on a replacement before removing a leader.",
+      "source": {"label": "Wikipedia: Motion of no confidence", "url": "https://en.wikipedia.org/wiki/Motion_of_no_confidence"},
+      "learnMore": {"wiki": "Motion of no confidence"}
+    },
+    {
+      "id": "pol-020", "subject": "politics", "topic": "Systems of government", "type": "multi", "added": "2026-11-30",
+      "intro": "In a federal system, power is constitutionally divided between a national government and states or provinces.",
+      "prompt": "Which of these countries are federations?",
+      "options": ["Germany", "India", "France", "Japan"],
+      "answer": [0, 1],
+      "explanation": "Germany has 16 Länder and India 28 states plus union territories. France and Japan are unitary states, where regions get their powers from the national government. Other federations include the US, Canada, Brazil, Mexico, Australia and Nigeria.",
+      "source": {"label": "Wikipedia: Federation", "url": "https://en.wikipedia.org/wiki/Federation"},
+      "learnMore": {"wiki": "Federation"}
+    },
+    {
+      "id": "pol-021", "subject": "politics", "topic": "United States", "type": "single", "added": "2026-11-30",
+      "intro": "To win the US presidency, a candidate needs a majority in the Electoral College.",
+      "prompt": "How many electoral votes does it take to win?",
+      "options": ["270", "218", "51", "538"],
+      "answer": 0,
+      "explanation": "There are 538 electors, equal to the 435 House seats plus 100 senators plus 3 for Washington, D.C., so 270 is a majority. In almost every state, the winner of the popular vote takes all its electors; Maine and Nebraska split theirs by district.",
+      "source": {"label": "Wikipedia: United States Electoral College", "url": "https://en.wikipedia.org/wiki/United_States_Electoral_College"},
+      "learnMore": {"wiki": "United States Electoral College"}
+    },
+    {
+      "id": "pol-022", "subject": "politics", "topic": "United States", "type": "single", "added": "2026-11-30",
+      "intro": "In the US Senate, most bills can be blocked by a filibuster.",
+      "prompt": "How many senators must vote to end a filibuster?",
+      "options": ["60", "51", "67", "50"],
+      "answer": 0,
+      "explanation": "Ending debate, called cloture, takes 60 of 100 votes. In 2013 and 2017 the Senate changed its rules so that nominees, including Supreme Court justices, need only a simple majority. Budget reconciliation bills also can't be filibustered.",
+      "source": {"label": "Wikipedia: Filibuster in the United States Senate", "url": "https://en.wikipedia.org/wiki/Filibuster_in_the_United_States_Senate"},
+      "learnMore": {"wiki": "Filibuster in the United States Senate"}
+    },
+    {
+      "id": "pol-023", "subject": "politics", "topic": "European Union", "type": "single", "added": "2026-11-30",
+      "intro": "The euro was launched in 1999 and is now the currency of most EU countries.",
+      "prompt": "Which country adopted the euro most recently, on January 1, 2026?",
+      "options": ["Bulgaria", "Croatia", "Romania", "Poland"],
+      "answer": 0,
+      "explanation": "Bulgaria became the 21st member of the eurozone in 2026, following Croatia in 2023. Some EU members, like Denmark, have a legal opt-out, while others, like Poland and Sweden, have chosen not to meet the conditions for joining.",
+      "source": {"label": "Wikipedia: Eurozone", "url": "https://en.wikipedia.org/wiki/Eurozone"},
+      "learnMore": {"wiki": "Eurozone"}
+    },
+    {
+      "id": "pol-024", "subject": "politics", "topic": "European Union", "type": "single", "added": "2026-11-30",
+      "intro": "In a June 2016 referendum, 52% of British voters chose to leave the European Union.",
+      "prompt": "When did the UK formally leave the EU?",
+      "options": ["January 31, 2020", "June 24, 2016", "March 29, 2019", "December 31, 2021"],
+      "answer": 0,
+      "explanation": "After years of negotiation and two extensions, the UK left on January 31, 2020, followed by a transition period to the end of that year. The original March 2019 deadline was postponed after Parliament repeatedly rejected the withdrawal deal.",
+      "source": {"label": "Wikipedia: Brexit", "url": "https://en.wikipedia.org/wiki/Brexit"},
+      "learnMore": {"wiki": "Brexit"}
+    },
+    {
+      "id": "pol-025", "subject": "politics", "topic": "Regional blocs", "type": "single", "added": "2026-11-30",
+      "intro": "The Association of Southeast Asian Nations was founded in 1967 with five members.",
+      "prompt": "Which country became ASEAN's 11th member in 2025?",
+      "options": ["Timor-Leste", "Papua New Guinea", "Sri Lanka", "Bangladesh"],
+      "answer": 0,
+      "explanation": "Timor-Leste, independent from Indonesia since 2002, was admitted at the ASEAN summit in October 2025. The bloc's other members are Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand and Vietnam.",
+      "source": {"label": "Wikipedia: ASEAN", "url": "https://en.wikipedia.org/wiki/ASEAN"},
+      "learnMore": {"wiki": "ASEAN"}
+    },
+    {
+      "id": "pol-026", "subject": "politics", "topic": "International law", "type": "single", "added": "2026-11-30",
+      "intro": "The four Geneva Conventions of 1949, ratified by every country in the world, are the core of international humanitarian law.",
+      "prompt": "Whom do the Geneva Conventions mainly protect?",
+      "options": [
+        "People not taking part in fighting, such as civilians, the wounded and prisoners of war",
+        "Diplomats and embassies",
+        "Refugees fleeing persecution",
+        "Journalists covering elections"
+      ],
+      "answer": 0,
+      "explanation": "The conventions set rules for treating wounded soldiers, shipwrecked sailors, prisoners of war and civilians in occupied territory. Diplomats are protected by the Vienna Convention, and refugees by the 1951 Refugee Convention.",
+      "source": {"label": "Wikipedia: Geneva Conventions", "url": "https://en.wikipedia.org/wiki/Geneva_Conventions"},
+      "learnMore": {"wiki": "Geneva Conventions"}
+    },
+    {
+      "id": "pol-027", "subject": "politics", "topic": "International law", "type": "single", "added": "2026-11-30",
+      "intro": "After the genocides in Rwanda and Srebrenica in the 1990s, world leaders adopted a new principle at the 2005 UN World Summit.",
+      "prompt": "What does the 'Responsibility to Protect' (R2P) say?",
+      "options": [
+        "States must protect their people from mass atrocities, and if they fail, the international community has a responsibility to act",
+        "Powerful countries must defend their allies",
+        "Countries must protect their borders from migration",
+        "The UN must protect its peacekeepers"
+      ],
+      "answer": 0,
+      "explanation": "R2P covers genocide, war crimes, ethnic cleansing and crimes against humanity. It was cited for the 2011 intervention in Libya, which made many countries wary of it afterward.",
+      "source": {"label": "Wikipedia: Responsibility to protect", "url": "https://en.wikipedia.org/wiki/Responsibility_to_protect"},
+      "learnMore": {"wiki": "Responsibility to protect"}
+    },
+    {
+      "id": "pol-028", "subject": "politics", "topic": "Economics", "type": "single", "added": "2026-11-30",
+      "intro": "Some countries save resource revenues in giant state investment funds for future generations.",
+      "prompt": "Which country has the world's largest sovereign wealth fund?",
+      "options": ["Norway", "Saudi Arabia", "China", "Qatar"],
+      "answer": 0,
+      "explanation": "Norway's Government Pension Fund Global, built from oil and gas revenue, is worth well over $1.5 trillion and owns about 1.5% of all listed company shares in the world. Its spending is capped to protect future generations.",
+      "source": {"label": "Wikipedia: Government Pension Fund of Norway", "url": "https://en.wikipedia.org/wiki/Government_Pension_Fund_of_Norway"},
+      "learnMore": {"wiki": "Government Pension Fund of Norway"}
+    },
+    {
+      "id": "pol-029", "subject": "politics", "topic": "Economics", "type": "single", "added": "2026-11-30",
+      "intro": "Gross domestic product is the most widely used measure of an economy's size.",
+      "prompt": "What does GDP measure?",
+      "options": [
+        "The market value of all final goods and services produced in a country in a period",
+        "The total wealth owned by a country's citizens",
+        "A country's exports minus its imports",
+        "The government's annual budget"
+      ],
+      "answer": 0,
+      "explanation": "GDP counts output, not wealth or well-being. Critics note it misses unpaid work, inequality and environmental damage, which is why alternatives like the Human Development Index and Bhutan's Gross National Happiness exist.",
+      "source": {"label": "Wikipedia: Gross domestic product", "url": "https://en.wikipedia.org/wiki/Gross_domestic_product"},
+      "learnMore": {"wiki": "Gross domestic product"}
+    },
+    {
+      "id": "pol-030", "subject": "politics", "topic": "Economics", "type": "single", "added": "2026-11-30",
+      "intro": "Economists use a single number between 0 and 1 to compare inequality across countries.",
+      "prompt": "On the Gini coefficient, what does 0 mean?",
+      "options": [
+        "Perfect equality: everyone has the same income",
+        "Perfect inequality: one person has everything",
+        "Zero economic growth",
+        "No poverty"
+      ],
+      "answer": 0,
+      "explanation": "Nordic countries have some of the lowest Gini scores for income, around 0.25 to 0.28. South Africa has one of the highest, around 0.63. The US is about 0.39, high for a rich country.",
+      "source": {"label": "Wikipedia: Gini coefficient", "url": "https://en.wikipedia.org/wiki/Gini_coefficient"},
+      "learnMore": {"wiki": "Gini coefficient"}
+    },
+    {
+      "id": "pol-031", "subject": "politics", "topic": "Economics", "type": "single", "added": "2026-11-30",
+      "intro": "In a 1968 essay, ecologist Garrett Hardin described a pasture open to all herders.",
+      "prompt": "What is the 'tragedy of the commons'?",
+      "options": [
+        "Individuals acting in their own interest overuse a shared resource until it's ruined",
+        "Governments taxing common land",
+        "Farmers abandoning shared land",
+        "A lack of public parks in cities"
+      ],
+      "answer": 0,
+      "explanation": "Each herder gains from adding another animal, but the cost of overgrazing is shared by all, so the pasture is destroyed. The idea applies to overfishing and climate change. Economist Elinor Ostrom won the 2009 Nobel for showing that communities often manage commons well without privatization or state control.",
+      "source": {"label": "Wikipedia: Tragedy of the commons", "url": "https://en.wikipedia.org/wiki/Tragedy_of_the_commons"},
+      "learnMore": {"wiki": "Tragedy of the commons"}
+    },
+    {
+      "id": "pol-i08", "subject": "politics", "topic": "Political thought", "type": "match", "added": "2026-11-30",
+      "intro": "These thinkers shaped modern ideas about the state.",
+      "prompt": "Match each thinker to their idea.",
+      "pairs": [["Thomas Hobbes", "A strong sovereign to escape chaos"], ["John Locke", "Natural rights to life, liberty and property"], ["Montesquieu", "Separation of powers"], ["Jean-Jacques Rousseau", "The general will"], ["Karl Marx", "History as class struggle"]],
+      "leftLabel": "Thinker",
+      "rightLabel": "Idea",
+      "explanation": "Hobbes argued that without government, life would be 'nasty, brutish, and short.' Locke argued for natural rights to life, liberty and property. Montesquieu proposed separating powers. Rousseau wrote about the 'general will.' Marx saw history as class struggle.",
+      "source": {"label": "Wikipedia: Social contract", "url": "https://en.wikipedia.org/wiki/Social_contract"},
+      "learnMore": {"wiki": "Social contract"}
+    },
+    {
+      "id": "pol-i09", "subject": "politics", "topic": "Legislatures", "type": "match", "added": "2026-11-30",
+      "intro": "Many national parliaments have their own distinctive names.",
+      "prompt": "Match each country to its national legislature.",
+      "pairs": [["Israel", "Knesset"], ["Russia", "Duma"], ["Japan", "Diet"], ["Iceland", "Althing"], ["Spain", "Cortes Generales"]],
+      "leftLabel": "Country",
+      "rightLabel": "Legislature",
+      "explanation": "Israel's parliament is the Knesset, Russia's lower house the State Duma, Japan's the National Diet, Iceland's the Althing (founded in 930, one of the oldest) and Spain's the Cortes Generales.",
+      "source": {"label": "Wikipedia: List of legislatures by country", "url": "https://en.wikipedia.org/wiki/List_of_legislatures_by_country"},
+      "learnMore": {"wiki": "List of legislatures by country"}
+    },
+    {
+      "id": "pol-i10", "subject": "politics", "topic": "Systems of government", "type": "sort", "added": "2026-11-30",
+      "intro": "Democracies mostly use one of two systems to choose who runs the government.",
+      "prompt": "Sort these countries by system.",
+      "groups": ["Presidential", "Parliamentary"],
+      "items": [{"text": "United States", "group": 0}, {"text": "Brazil", "group": 0}, {"text": "Mexico", "group": 0}, {"text": "United Kingdom", "group": 1}, {"text": "Germany", "group": 1}, {"text": "India", "group": 1}, {"text": "Japan", "group": 1}],
+      "explanation": "The US, Brazil and Mexico have presidential systems, where an elected president heads the government. The UK, Germany, India and Japan have parliamentary systems, where the government comes from and answers to parliament.",
+      "source": {"label": "Wikipedia: Presidential system", "url": "https://en.wikipedia.org/wiki/Presidential_system"},
+      "learnMore": {"wiki": "Presidential system"}
+    },
+    {
+      "id": "pol-i11", "subject": "politics", "topic": "International law", "type": "order", "added": "2026-11-30",
+      "intro": "International human rights and environmental law was built up over decades.",
+      "prompt": "Put these agreements in order.",
+      "items": [{"text": "Universal Declaration of Human Rights", "detail": "1948"}, {"text": "Geneva Conventions", "detail": "1949"}, {"text": "Treaty of Rome", "detail": "1957"}, {"text": "Kyoto Protocol", "detail": "1997"}, {"text": "Paris Agreement", "detail": "2015"}],
+      "orderLabel": {"first": "Earliest", "last": "Latest"},
+      "explanation": "The Universal Declaration of Human Rights (1948), the Geneva Conventions (1949), the Treaty of Rome founding the European Economic Community (1957), the Kyoto Protocol (1997) and the Paris Agreement (2015).",
+      "source": {"label": "Wikipedia: International law", "url": "https://en.wikipedia.org/wiki/International_law"},
+      "learnMore": {"wiki": "International law"}
+    },
+    {
+      "id": "pol-i12", "subject": "politics", "topic": "United Nations", "type": "estimate", "added": "2026-11-30",
+      "intro": "The UN started with 51 founding members in 1945.",
+      "prompt": "How many member states does the UN have today?",
+      "min": 50,
+      "max": 300,
+      "step": 1,
+      "answer": 193,
+      "tolerance": 3,
+      "explanation": "There are 193 member states. The most recent to join was South Sudan in 2011. The Holy See and Palestine are non-member observer states.",
+      "source": {"label": "Wikipedia: Member states of the United Nations", "url": "https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations"},
+      "learnMore": {"wiki": "Member states of the United Nations"}
+    },
+    {
+      "id": "pol-i13", "subject": "politics", "topic": "Quotations", "type": "blank", "added": "2026-11-30",
+      "intro": "In an 1887 letter, the British historian Lord Acton wrote one of the most quoted lines about political power.",
+      "prompt": "Complete the quotation.",
+      "text": "Power tends to corrupt, and absolute power corrupts ___.",
+      "blanks": ["absolutely"],
+      "extra": ["everyone", "quickly", "completely"],
+      "explanation": "The full line is 'Power tends to corrupt, and absolute power corrupts absolutely.' Acton was writing about popes and kings, arguing they should be judged by the same moral standards as anyone else.",
+      "source": {"label": "Wikipedia: John Dalberg-Acton, 1st Baron Acton", "url": "https://en.wikipedia.org/wiki/John_Dalberg-Acton,_1st_Baron_Acton"},
+      "learnMore": {"wiki": "John Dalberg-Acton, 1st Baron Acton"}
+    },
+    {
+      "id": "pol-i14", "subject": "politics", "topic": "Regional blocs", "type": "multimap", "added": "2026-11-30",
+      "intro": "The Gulf Cooperation Council was founded in 1981 by the Arab monarchies around the Persian Gulf.",
+      "prompt": "Tap every member of the Gulf Cooperation Council.",
+      "map": {"bounds": [[42, 15], [60, 31]], "aspect": 0.9},
+      "answer": ["Saudi Arabia", "Kuwait", "Bahrain", "Qatar", "United Arab Emirates", "Oman"],
+      "explanation": "The six members are Saudi Arabia, Kuwait, Bahrain, Qatar, the United Arab Emirates and Oman. Iraq and Iran also border the Gulf but aren't members, and Yemen, which applied, isn't either. Bahrain is the small island near Qatar.",
+      "source": {"label": "Wikipedia: Gulf Cooperation Council", "url": "https://en.wikipedia.org/wiki/Gulf_Cooperation_Council"},
+      "learnMore": {"wiki": "Gulf Cooperation Council"}
     }
   ]
 }

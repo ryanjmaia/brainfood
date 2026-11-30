@@ -256,6 +256,356 @@
       "format": "year",
       "explanation": "It was signed in 1648 in Osnabrück and Münster. A handy anchor: it ended a war that started 30 years earlier, in 1618.",
       "source": {"label": "Wikipedia: Peace of Westphalia", "url": "https://en.wikipedia.org/wiki/Peace_of_Westphalia"}
+    },
+    {
+      "id": "hist-017", "subject": "history", "topic": "Medieval Europe", "type": "single", "added": "2026-11-30",
+      "intro": "Between 1347 and 1351, a pandemic swept from Central Asia across Europe and the Mediterranean, killing an estimated third to half of Europe's population.",
+      "prompt": "What caused the Black Death?",
+      "options": [
+        "The bacterium Yersinia pestis, spread largely by fleas on rats",
+        "A flu virus carried by migrating birds",
+        "Contaminated drinking water",
+        "A fungus that infected stored grain"
+      ],
+      "answer": 0,
+      "explanation": "The plague bacterium caused bubonic plague (swollen lymph nodes) and the deadlier pneumonic form, which spread person to person. The labor shortage that followed raised wages and helped weaken serfdom in Western Europe.",
+      "source": {"label": "Wikipedia: Black Death", "url": "https://en.wikipedia.org/wiki/Black_Death"},
+      "learnMore": {"wiki": "Black Death"}
+    },
+    {
+      "id": "hist-018", "subject": "history", "topic": "Age of exploration", "type": "multi", "added": "2026-11-30",
+      "intro": "After 1492, plants, animals and diseases crossed the Atlantic in both directions, an exchange that transformed diets on every continent.",
+      "prompt": "Which of these crops came to Europe from the Americas?",
+      "options": ["Potatoes", "Tomatoes", "Wheat", "Coffee"],
+      "answer": [0, 1],
+      "explanation": "Potatoes, tomatoes, maize, chocolate and chili peppers went from the Americas to Europe, Asia and Africa. Wheat, horses, cattle and sugarcane went the other way, and coffee came from Ethiopia via the Middle East. The historian Alfred Crosby named it the Columbian Exchange in 1972.",
+      "source": {"label": "Wikipedia: Columbian exchange", "url": "https://en.wikipedia.org/wiki/Columbian_exchange"},
+      "learnMore": {"wiki": "Columbian exchange"}
+    },
+    {
+      "id": "hist-019", "subject": "history", "topic": "World War I", "type": "single", "added": "2026-11-30",
+      "intro": "The Treaty of Versailles, signed in 1919, set the terms of peace between the Allies and Germany.",
+      "prompt": "What did its famous Article 231, the 'war guilt clause,' do?",
+      "options": [
+        "Made Germany accept responsibility for the war's losses and damage",
+        "Created the League of Nations",
+        "Banned Germany from having an army",
+        "Gave Alsace-Lorraine back to France"
+      ],
+      "answer": 0,
+      "explanation": "Article 231 was the legal basis for reparations, and Germans bitterly resented it as a national humiliation. The treaty did also create the League of Nations, limit Germany's army to 100,000 men and return Alsace-Lorraine to France, but those were other articles.",
+      "source": {"label": "Wikipedia: War guilt clause", "url": "https://en.wikipedia.org/wiki/War_guilt_clause"},
+      "learnMore": {"wiki": "War guilt clause"}
+    },
+    {
+      "id": "hist-020", "subject": "history", "topic": "Russia", "type": "single", "added": "2026-11-30",
+      "intro": "In 1917, Russia went through two revolutions: one in February that toppled Tsar Nicholas II, and one in October that brought a radical party to power.",
+      "prompt": "Who led the Bolsheviks when they seized power in October 1917?",
+      "options": ["Vladimir Lenin", "Joseph Stalin", "Leon Trotsky", "Alexander Kerensky"],
+      "answer": 0,
+      "explanation": "Lenin led the party and became head of the new government. Trotsky organized the takeover and later the Red Army. Kerensky led the provisional government the Bolsheviks overthrew. Stalin rose to power only after Lenin's death in 1924.",
+      "source": {"label": "Wikipedia: October Revolution", "url": "https://en.wikipedia.org/wiki/October_Revolution"},
+      "learnMore": {"wiki": "October Revolution"}
+    },
+    {
+      "id": "hist-021", "subject": "history", "topic": "Cold War", "type": "single", "added": "2026-11-30",
+      "intro": "After World War II, the United States launched a huge aid program to rebuild Western Europe's economies.",
+      "prompt": "What was it called?",
+      "options": ["The Marshall Plan", "The Truman Doctrine", "The Monroe Doctrine", "The New Deal"],
+      "answer": 0,
+      "explanation": "The Marshall Plan, named after Secretary of State George Marshall, sent about $13 billion to Western Europe from 1948 to 1952, a sign the US meant to contain Soviet influence by making democracies prosper. The Truman Doctrine (1947) promised support to countries resisting communism.",
+      "source": {"label": "Wikipedia: Marshall Plan", "url": "https://en.wikipedia.org/wiki/Marshall_Plan"},
+      "learnMore": {"wiki": "Marshall Plan"}
+    },
+    {
+      "id": "hist-022", "subject": "history", "topic": "Cold War", "type": "single", "added": "2026-11-30",
+      "intro": "For 28 years, a concrete wall split Berlin in two and became the most famous symbol of the Iron Curtain.",
+      "prompt": "In what year was the Berlin Wall built?",
+      "options": ["1949", "1953", "1961", "1968"],
+      "answer": 2,
+      "explanation": "East Germany built it overnight on August 13, 1961, mainly to stop its own citizens from fleeing west. By then about 3.5 million East Germans had left. It fell on November 9, 1989.",
+      "source": {"label": "Wikipedia: Berlin Wall", "url": "https://en.wikipedia.org/wiki/Berlin_Wall"},
+      "learnMore": {"wiki": "Berlin Wall"}
+    },
+    {
+      "id": "hist-023", "subject": "history", "topic": "Decolonization", "type": "single", "added": "2026-11-30",
+      "intro": "In 1957, this British colony in West Africa won independence under Kwame Nkrumah, a moment that inspired independence movements across the continent.",
+      "prompt": "What was the colony called before independence?",
+      "options": ["The Gold Coast", "Rhodesia", "Tanganyika", "Bechuanaland"],
+      "answer": 0,
+      "explanation": "The Gold Coast became Ghana, named after a medieval West African empire. Rhodesia became Zimbabwe, Tanganyika joined Zanzibar to form Tanzania, and Bechuanaland became Botswana. Nkrumah's success inspired independence movements across the continent.",
+      "source": {"label": "Wikipedia: Gold Coast (British colony)", "url": "https://en.wikipedia.org/wiki/Gold_Coast_(British_colony)"},
+      "learnMore": {"wiki": "Gold Coast (British colony)"}
+    },
+    {
+      "id": "hist-024", "subject": "history", "topic": "Latin America", "type": "single", "added": "2026-11-30",
+      "intro": "Simón Bolívar led independence wars against Spain across northern South America in the 1810s and 1820s.",
+      "prompt": "Which country is named after him?",
+      "options": ["Bolivia", "Colombia", "Venezuela", "Ecuador"],
+      "answer": 0,
+      "explanation": "Upper Peru renamed itself Bolivia in his honor in 1825. Bolívar, born in Caracas, hoped to unite the region as Gran Colombia, but it split in 1831 into Colombia (including Panama), Venezuela and Ecuador.",
+      "source": {"label": "Wikipedia: Simón Bolívar", "url": "https://en.wikipedia.org/wiki/Simón_Bolívar"},
+      "learnMore": {"wiki": "Simón Bolívar"}
+    },
+    {
+      "id": "hist-025", "subject": "history", "topic": "Latin America", "type": "single", "added": "2026-11-30",
+      "intro": "Unlike its Spanish-speaking neighbors, Brazil won independence without a long war, and it became an empire rather than a republic.",
+      "prompt": "Who declared Brazil's independence from Portugal in 1822?",
+      "options": [
+        "Pedro, the son of Portugal's king",
+        "Tiradentes, a rebel dentist",
+        "José de San Martín",
+        "Getúlio Vargas"
+      ],
+      "answer": 0,
+      "explanation": "Prince Pedro, left behind as regent when the royal court returned to Lisbon, declared independence and became Emperor Pedro I. Brazil stayed a monarchy until 1889. Tiradentes led a failed rebellion in 1789, and Vargas ruled in the 20th century.",
+      "source": {"label": "Wikipedia: Independence of Brazil", "url": "https://en.wikipedia.org/wiki/Independence_of_Brazil"},
+      "learnMore": {"wiki": "Independence of Brazil"}
+    },
+    {
+      "id": "hist-026", "subject": "history", "topic": "Modern Middle East", "type": "single", "added": "2026-11-30",
+      "intro": "The Ottoman Empire was formally dissolved in 1922 after its defeat in World War I.",
+      "prompt": "Who founded the Republic of Türkiye in 1923?",
+      "options": ["Mustafa Kemal Atatürk", "Suleiman the Magnificent", "Gamal Abdel Nasser", "Enver Pasha"],
+      "answer": 0,
+      "explanation": "Atatürk led the war of independence and then remade the country: he abolished the caliphate, introduced a Latin-based alphabet and moved the capital to Ankara. Suleiman ruled the Ottoman Empire at its height in the 1500s.",
+      "source": {"label": "Wikipedia: Mustafa Kemal Atatürk", "url": "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"},
+      "learnMore": {"wiki": "Mustafa Kemal Atatürk"}
+    },
+    {
+      "id": "hist-027", "subject": "history", "topic": "Modern Asia", "type": "single", "added": "2026-11-30",
+      "intro": "From 1850 to 1864, a rebellion in southern China led by a man who claimed to be the younger brother of Jesus became one of the deadliest civil wars in history, with an estimated 20 to 30 million dead.",
+      "prompt": "What was it called?",
+      "options": ["The Taiping Rebellion", "The Boxer Rebellion", "The Opium War", "The Long March"],
+      "answer": 0,
+      "explanation": "Hong Xiuquan founded the 'Taiping Heavenly Kingdom' with its capital at Nanjing before Qing forces crushed it. The Boxer Rebellion (1899–1901) was an anti-foreign uprising, and the Long March (1934–35) was the Communist retreat that made Mao's name.",
+      "source": {"label": "Wikipedia: Taiping Rebellion", "url": "https://en.wikipedia.org/wiki/Taiping_Rebellion"},
+      "learnMore": {"wiki": "Taiping Rebellion"}
+    },
+    {
+      "id": "hist-028", "subject": "history", "topic": "Early modern Europe", "type": "single", "added": "2026-11-30",
+      "intro": "In 1688, England's Catholic King James II was replaced, almost without bloodshed, by his Protestant daughter Mary and her Dutch husband, William of Orange.",
+      "prompt": "What is this event called?",
+      "options": [
+        "The Glorious Revolution",
+        "The English Civil War",
+        "The Restoration",
+        "The Reformation Parliament"
+      ],
+      "answer": 0,
+      "explanation": "The next year's Bill of Rights limited royal power and established that Parliament, not the king, held ultimate authority. The Civil War (1642–51) had ended with Charles I beheaded, and the Restoration (1660) brought his son back as Charles II.",
+      "source": {"label": "Wikipedia: Glorious Revolution", "url": "https://en.wikipedia.org/wiki/Glorious_Revolution"},
+      "learnMore": {"wiki": "Glorious Revolution"}
+    },
+    {
+      "id": "hist-029", "subject": "history", "topic": "United States", "type": "multi", "added": "2026-11-30",
+      "intro": "In 1787 and 1788, a series of 85 newspaper essays urged New Yorkers to ratify the new US Constitution, under the pen name 'Publius.'",
+      "prompt": "Who wrote the Federalist Papers?",
+      "options": ["Alexander Hamilton", "James Madison", "John Jay", "Thomas Jefferson"],
+      "answer": [0, 1, 2],
+      "explanation": "Hamilton wrote about 51, Madison about 29 and Jay 5. Jefferson was in Paris as the US minister to France at the time. Federalist No. 10 (Madison, on factions) and No. 51 (on checks and balances) are still taught in law and political science courses.",
+      "source": {"label": "Wikipedia: The Federalist Papers", "url": "https://en.wikipedia.org/wiki/The_Federalist_Papers"},
+      "learnMore": {"wiki": "The Federalist Papers"}
+    },
+    {
+      "id": "hist-030", "subject": "history", "topic": "Industrial Revolution", "type": "single", "added": "2026-11-30",
+      "intro": "The Industrial Revolution began in the mid-1700s in one country, where coal, capital and new machines came together.",
+      "prompt": "Where did it start?",
+      "options": ["Great Britain", "The Netherlands", "France", "The German states"],
+      "answer": 0,
+      "explanation": "Britain had easy coal, a large empire to trade with, banks willing to invest and a run of inventions such as the spinning jenny and James Watt's improved steam engine (1776). Textile mills in northern England were among the first true factories.",
+      "source": {"label": "Wikipedia: Industrial Revolution", "url": "https://en.wikipedia.org/wiki/Industrial_Revolution"},
+      "learnMore": {"wiki": "Industrial Revolution"}
+    },
+    {
+      "id": "hist-031", "subject": "history", "topic": "Africa", "type": "single", "added": "2026-11-30",
+      "intro": "After apartheid ended, South Africa set up a commission where victims could tell their stories and perpetrators could apply for amnesty if they confessed fully.",
+      "prompt": "Who chaired South Africa's Truth and Reconciliation Commission?",
+      "options": ["Archbishop Desmond Tutu", "Nelson Mandela", "F. W. de Klerk", "Thabo Mbeki"],
+      "answer": 0,
+      "explanation": "Tutu, the Anglican archbishop and 1984 Nobel Peace laureate, chaired it from 1996. Mandela, then president, created it. Its model of 'restorative justice' has been studied and copied in other countries emerging from conflict.",
+      "source": {"label": "Wikipedia: Truth and Reconciliation Commission (South Africa)", "url": "https://en.wikipedia.org/wiki/Truth_and_Reconciliation_Commission_(South_Africa)"},
+      "learnMore": {"wiki": "Truth and Reconciliation Commission (South Africa)"}
+    },
+    {
+      "id": "hist-032", "subject": "history", "topic": "Cold War", "type": "single", "added": "2026-11-30",
+      "intro": "In 1946, an American diplomat in Moscow, George Kennan, sent an 8,000-word cable to Washington that came to be called the 'Long Telegram.'",
+      "prompt": "Which US Cold War strategy did his ideas help shape?",
+      "options": ["Containment", "Détente", "Rollback", "Mutually assured destruction"],
+      "answer": 0,
+      "explanation": "Kennan argued that the Soviet Union could be held in check by firm, patient resistance wherever it pushed outward, until its system weakened from within. Containment guided US policy for four decades. Détente was the 1970s easing of tensions.",
+      "source": {"label": "Wikipedia: Containment", "url": "https://en.wikipedia.org/wiki/Containment"},
+      "learnMore": {"wiki": "Containment"}
+    },
+    {
+      "id": "hist-033", "subject": "history", "topic": "Modern Middle East", "type": "single", "added": "2026-11-30",
+      "intro": "In 1956, Egypt's president Gamal Abdel Nasser nationalized the Suez Canal, until then run by a British and French company.",
+      "prompt": "How did the Suez Crisis end?",
+      "options": [
+        "US and Soviet pressure forced Britain, France and Israel to withdraw",
+        "Britain and France took back control of the canal",
+        "Nasser was overthrown",
+        "The canal was placed under UN ownership"
+      ],
+      "answer": 0,
+      "explanation": "Britain, France and Israel invaded, but President Eisenhower threatened Britain with financial pressure, and the invaders pulled out. It was a humiliation that marked the end of Britain's role as a great power, and it made Nasser a hero across the Arab world.",
+      "source": {"label": "Wikipedia: Suez Crisis", "url": "https://en.wikipedia.org/wiki/Suez_Crisis"},
+      "learnMore": {"wiki": "Suez Crisis"}
+    },
+    {
+      "id": "hist-034", "subject": "history", "topic": "Modern Asia", "type": "single", "added": "2026-11-30",
+      "intro": "From 1966 to 1976, Mao Zedong mobilized young Red Guards to attack 'bourgeois' elements in Chinese society, schools and even the Communist Party itself.",
+      "prompt": "What was this period called?",
+      "options": [
+        "The Cultural Revolution",
+        "The Great Leap Forward",
+        "The Hundred Flowers Campaign",
+        "The May Fourth Movement"
+      ],
+      "answer": 0,
+      "explanation": "The Cultural Revolution closed universities, destroyed temples and artifacts, and persecuted millions; estimates of deaths range from hundreds of thousands to about two million. The Great Leap Forward (1958–62) was the earlier economic campaign that caused a catastrophic famine.",
+      "source": {"label": "Wikipedia: Cultural Revolution", "url": "https://en.wikipedia.org/wiki/Cultural_Revolution"},
+      "learnMore": {"wiki": "Cultural Revolution"}
+    },
+    {
+      "id": "hist-035", "subject": "history", "topic": "Modern Middle East", "type": "single", "added": "2026-11-30",
+      "intro": "In 1979, mass protests drove out Iran's monarch, Shah Mohammad Reza Pahlavi, and an exiled cleric returned to found an Islamic republic.",
+      "prompt": "Who led the Iranian Revolution?",
+      "options": ["Ayatollah Ruhollah Khomeini", "Ayatollah Ali Khamenei", "Mohammad Mosaddegh", "Saddam Hussein"],
+      "answer": 0,
+      "explanation": "Khomeini returned from exile in France and became Supreme Leader until his death in 1989, when Khamenei succeeded him. Mosaddegh was the prime minister overthrown in a 1953 coup backed by the US and Britain, a memory that fed the revolution.",
+      "source": {"label": "Wikipedia: Iranian revolution", "url": "https://en.wikipedia.org/wiki/Iranian_revolution"},
+      "learnMore": {"wiki": "Iranian revolution"}
+    },
+    {
+      "id": "hist-036", "subject": "history", "topic": "20th-century Europe", "type": "single", "added": "2026-11-30",
+      "intro": "From 1936 to 1939, Spain's elected Republican government fought a military uprising backed by Hitler and Mussolini. Volunteers came from around the world to fight on the Republican side.",
+      "prompt": "Who won the Spanish Civil War?",
+      "options": [
+        "General Francisco Franco's Nationalists",
+        "The Republicans",
+        "The anarchists of Catalonia",
+        "The Basque nationalists"
+      ],
+      "answer": 0,
+      "explanation": "Franco ruled Spain as a dictator until his death in 1975, after which the country became a democracy under King Juan Carlos. The German bombing of the Basque town of Guernica in 1937 inspired Picasso's famous painting.",
+      "source": {"label": "Wikipedia: Spanish Civil War", "url": "https://en.wikipedia.org/wiki/Spanish_Civil_War"},
+      "learnMore": {"wiki": "Spanish Civil War"}
+    },
+    {
+      "id": "hist-037", "subject": "history", "topic": "Ancient world", "type": "single", "added": "2026-11-30",
+      "intro": "The Roman Republic lasted almost 500 years before it gave way to rule by emperors.",
+      "prompt": "Who became Rome's first emperor in 27 BCE?",
+      "options": ["Augustus", "Julius Caesar", "Mark Antony", "Nero"],
+      "answer": 0,
+      "explanation": "Octavian, Caesar's adopted heir, defeated Mark Antony and Cleopatra in 31 BCE and took the title Augustus. Julius Caesar was named dictator for life but never emperor; he was assassinated in 44 BCE.",
+      "source": {"label": "Wikipedia: Augustus", "url": "https://en.wikipedia.org/wiki/Augustus"},
+      "learnMore": {"wiki": "Augustus"}
+    },
+    {
+      "id": "hist-038", "subject": "history", "topic": "Ancient world", "type": "single", "added": "2026-11-30",
+      "intro": "In the 4th century BCE, a Macedonian king conquered an empire stretching from Greece to Egypt and into India before he died at age 32.",
+      "prompt": "Which empire did Alexander the Great conquer?",
+      "options": [
+        "The Persian (Achaemenid) Empire",
+        "The Roman Empire",
+        "The Maurya Empire",
+        "The Carthaginian Empire"
+      ],
+      "answer": 0,
+      "explanation": "Alexander defeated Darius III and took over the vast Persian Empire. After his death in 323 BCE, his generals split it into rival kingdoms, which spread Greek language and culture across the Middle East in what's called the Hellenistic age.",
+      "source": {"label": "Wikipedia: Wars of Alexander the Great", "url": "https://en.wikipedia.org/wiki/Wars_of_Alexander_the_Great"},
+      "learnMore": {"wiki": "Wars of Alexander the Great"}
+    },
+    {
+      "id": "hist-039", "subject": "history", "topic": "Medieval Asia", "type": "single", "added": "2026-11-30",
+      "intro": "In the 1200s, a Mongol leader united the steppe tribes and launched conquests that created the largest contiguous land empire in history.",
+      "prompt": "Who founded the Mongol Empire?",
+      "options": ["Genghis Khan", "Kublai Khan", "Tamerlane", "Attila"],
+      "answer": 0,
+      "explanation": "Genghis Khan (born Temüjin) was proclaimed khan in 1206. His grandson Kublai conquered China and founded the Yuan dynasty. Tamerlane (Timur) was a later Turco-Mongol conqueror, and Attila led the Huns in the 5th century.",
+      "source": {"label": "Wikipedia: Genghis Khan", "url": "https://en.wikipedia.org/wiki/Genghis_Khan"},
+      "learnMore": {"wiki": "Genghis Khan"}
+    },
+    {
+      "id": "hist-i06", "subject": "history", "topic": "20th century", "type": "order", "added": "2026-11-30",
+      "intro": "Five upheavals that redrew the 20th-century map.",
+      "prompt": "Put these in chronological order.",
+      "items": [{"text": "Russian Revolution", "detail": "1917"}, {"text": "Treaty of Versailles", "detail": "1919"}, {"text": "Spanish Civil War begins", "detail": "1936"}, {"text": "Suez Crisis", "detail": "1956"}, {"text": "Iranian Revolution", "detail": "1979"}],
+      "orderLabel": {"first": "Earliest", "last": "Latest"},
+      "explanation": "The Russian Revolution (1917), the Treaty of Versailles (1919), the Spanish Civil War begins (1936), the Suez Crisis (1956) and the Iranian Revolution (1979).",
+      "source": {"label": "Wikipedia: 20th century", "url": "https://en.wikipedia.org/wiki/20th_century"},
+      "learnMore": {"wiki": "20th century"}
+    },
+    {
+      "id": "hist-i07", "subject": "history", "topic": "Ancient and medieval", "type": "order", "added": "2026-11-30",
+      "intro": "Five empires and their founders, across nearly 2,000 years.",
+      "prompt": "Put these in chronological order.",
+      "items": [{"text": "Alexander conquers Persia", "detail": "330s BCE"}, {"text": "Augustus becomes Rome's first emperor", "detail": "27 BCE"}, {"text": "Fall of the Western Roman Empire", "detail": "476"}, {"text": "Genghis Khan founds the Mongol Empire", "detail": "1206"}, {"text": "Ottomans take Constantinople", "detail": "1453"}],
+      "orderLabel": {"first": "Earliest", "last": "Latest"},
+      "explanation": "Alexander conquers Persia (330s BCE), Augustus becomes emperor (27 BCE), the fall of the Western Roman Empire (476), Genghis Khan founds the Mongol Empire (1206) and the Ottomans take Constantinople (1453).",
+      "source": {"label": "Wikipedia: Timeline of ancient history", "url": "https://en.wikipedia.org/wiki/Timeline_of_ancient_history"},
+      "learnMore": {"wiki": "Timeline of ancient history"}
+    },
+    {
+      "id": "hist-i08", "subject": "history", "topic": "World War II", "type": "sort", "added": "2026-11-30",
+      "intro": "World War II was fought between two main alliances.",
+      "prompt": "Sort these countries by which side they fought on for most of the war.",
+      "groups": ["Allies", "Axis"],
+      "items": [{"text": "United Kingdom", "group": 0}, {"text": "Soviet Union", "group": 0}, {"text": "United States", "group": 0}, {"text": "China", "group": 0}, {"text": "Germany", "group": 1}, {"text": "Italy", "group": 1}, {"text": "Japan", "group": 1}],
+      "explanation": "The main Allies were Britain, the Soviet Union (from 1941), the United States (from 1941) and China. The main Axis powers were Germany, Italy (until 1943) and Japan.",
+      "source": {"label": "Wikipedia: Allies of World War II", "url": "https://en.wikipedia.org/wiki/Allies_of_World_War_II"},
+      "learnMore": {"wiki": "Allies of World War II"}
+    },
+    {
+      "id": "hist-i09", "subject": "history", "topic": "Revolutions", "type": "match", "added": "2026-11-30",
+      "intro": "Revolutions are often remembered through one leader.",
+      "prompt": "Match each revolution to its leader.",
+      "pairs": [["Russian (1917)", "Vladimir Lenin"], ["Chinese (1949)", "Mao Zedong"], ["Cuban (1959)", "Fidel Castro"], ["Iranian (1979)", "Ruhollah Khomeini"], ["Haitian (1791–1804)", "Toussaint Louverture"]],
+      "leftLabel": "Revolution",
+      "rightLabel": "Leader",
+      "explanation": "Lenin led the Bolsheviks in 1917. Mao proclaimed the People's Republic of China in 1949. Fidel Castro took power in Cuba in 1959. Khomeini led Iran's revolution in 1979. Toussaint Louverture led the Haitian Revolution in the 1790s.",
+      "source": {"label": "Wikipedia: List of revolutions and rebellions", "url": "https://en.wikipedia.org/wiki/List_of_revolutions_and_rebellions"},
+      "learnMore": {"wiki": "List of revolutions and rebellions"}
+    },
+    {
+      "id": "hist-i10", "subject": "history", "topic": "Dates", "type": "estimate", "added": "2026-11-30",
+      "intro": "The Berlin Wall fell after East German officials mistakenly announced that border crossings were open, effective immediately.",
+      "prompt": "In what year did the Berlin Wall fall?",
+      "min": 1950,
+      "max": 2010,
+      "step": 1,
+      "answer": 1989,
+      "tolerance": 1,
+      "format": "year",
+      "explanation": "It fell on November 9, 1989. Germany reunified less than a year later, on October 3, 1990, and the Soviet Union dissolved in December 1991.",
+      "source": {"label": "Wikipedia: Fall of the Berlin Wall", "url": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall"},
+      "learnMore": {"wiki": "Fall of the Berlin Wall"}
+    },
+    {
+      "id": "hist-i11", "subject": "history", "topic": "Dates", "type": "estimate", "added": "2026-11-30",
+      "intro": "The Black Death reached Europe through Mediterranean trading ports, starting in Sicily.",
+      "prompt": "In what year did it arrive in Europe?",
+      "min": 1000,
+      "max": 1600,
+      "step": 1,
+      "answer": 1347,
+      "tolerance": 10,
+      "format": "year",
+      "explanation": "It arrived in 1347 on Genoese ships from the Black Sea and swept across Europe over the next four years.",
+      "source": {"label": "Wikipedia: Black Death", "url": "https://en.wikipedia.org/wiki/Black_Death"},
+      "learnMore": {"wiki": "Black Death"}
+    },
+    {
+      "id": "hist-i12", "subject": "history", "topic": "Cold War", "type": "blank", "added": "2026-11-30",
+      "intro": "In 1946, Winston Churchill gave a speech in Fulton, Missouri, describing the new division of Europe.",
+      "prompt": "Complete the phrase he made famous.",
+      "text": "An ___ Curtain has descended across the continent.",
+      "blanks": ["iron"],
+      "extra": ["steel", "velvet", "bamboo"],
+      "explanation": "Churchill said an 'iron curtain' had descended across the continent, from Stettin in the Baltic to Trieste in the Adriatic. The phrase became shorthand for the Cold War divide.",
+      "source": {"label": "Wikipedia: Iron Curtain", "url": "https://en.wikipedia.org/wiki/Iron_Curtain"},
+      "learnMore": {"wiki": "Iron Curtain"}
     }
   ]
 }

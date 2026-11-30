@@ -1,6 +1,6 @@
 # History
 
-21 questions. [Back to all subjects](README.md)
+51 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -57,6 +57,21 @@ Source: [Wikipedia: Peace of Westphalia](https://en.wikipedia.org/wiki/Peace_of_
 The Latin means 'whose realm, his religion.' Subjects had to follow their prince's choice or emigrate. It left Calvinists out entirely, one of the tensions that fed into the Thirty Years' War. Calvinism only got recognition at Westphalia in 1648.
 
 Source: [Wikipedia: Cuius regio, eius religio](https://en.wikipedia.org/wiki/Cuius_regio,_eius_religio) · `hist-003`
+
+---
+
+### What is this event called?
+
+*In 1688, England's Catholic King James II was replaced, almost without bloodshed, by his Protestant daughter Mary and her Dutch husband, William of Orange.*
+
+- A) The Glorious Revolution ✅
+- B) The English Civil War
+- C) The Restoration
+- D) The Reformation Parliament
+
+The next year's Bill of Rights limited royal power and established that Parliament, not the king, held ultimate authority. The Civil War (1642–51) had ended with Charles I beheaded, and the Restoration (1660) brought his son back as Charles II.
+
+Source: [Wikipedia: Glorious Revolution](https://en.wikipedia.org/wiki/Glorious_Revolution) · `hist-028`
 
 ---
 
@@ -162,6 +177,23 @@ Source: [Wikipedia: Treaty of Tordesillas](https://en.wikipedia.org/wiki/Treaty_
 
 ---
 
+### Which of these crops came to Europe from the Americas?
+
+*After 1492, plants, animals and diseases crossed the Atlantic in both directions, an exchange that transformed diets on every continent.*
+
+_Select all that apply._
+
+- A) Potatoes ✅
+- B) Tomatoes ✅
+- C) Wheat
+- D) Coffee
+
+Potatoes, tomatoes, maize, chocolate and chili peppers went from the Americas to Europe, Asia and Africa. Wheat, horses, cattle and sugarcane went the other way, and coffee came from Ethiopia via the Middle East. The historian Alfred Crosby named it the Columbian Exchange in 1972.
+
+Source: [Wikipedia: Columbian exchange](https://en.wikipedia.org/wiki/Columbian_exchange) · `hist-018`
+
+---
+
 ## Medieval Europe
 
 ### Which king agreed to Magna Carta?
@@ -182,6 +214,21 @@ King John sealed it under pressure and the pope annulled it within months, but i
 - **1791**: The US Bill of Rights echoes its protections
 
 Source: [Wikipedia: Magna Carta](https://en.wikipedia.org/wiki/Magna_Carta) · `hist-009`
+
+---
+
+### What caused the Black Death?
+
+*Between 1347 and 1351, a pandemic swept from Central Asia across Europe and the Mediterranean, killing an estimated third to half of Europe's population.*
+
+- A) The bacterium Yersinia pestis, spread largely by fleas on rats ✅
+- B) A flu virus carried by migrating birds
+- C) Contaminated drinking water
+- D) A fungus that infected stored grain
+
+The plague bacterium caused bubonic plague (swollen lymph nodes) and the deadlier pneumonic form, which spread person to person. The labor shortage that followed raised wages and helped weaken serfdom in Western Europe.
+
+Source: [Wikipedia: Black Death](https://en.wikipedia.org/wiki/Black_Death) · `hist-017`
 
 ---
 
@@ -273,6 +320,36 @@ Source: [Wikipedia: Treaty of Nanking](https://en.wikipedia.org/wiki/Treaty_of_N
 
 ---
 
+### What was it called?
+
+*From 1850 to 1864, a rebellion in southern China led by a man who claimed to be the younger brother of Jesus became one of the deadliest civil wars in history, with an estimated 20 to 30 million dead.*
+
+- A) The Taiping Rebellion ✅
+- B) The Boxer Rebellion
+- C) The Opium War
+- D) The Long March
+
+Hong Xiuquan founded the 'Taiping Heavenly Kingdom' with its capital at Nanjing before Qing forces crushed it. The Boxer Rebellion (1899–1901) was an anti-foreign uprising, and the Long March (1934–35) was the Communist retreat that made Mao's name.
+
+Source: [Wikipedia: Taiping Rebellion](https://en.wikipedia.org/wiki/Taiping_Rebellion) · `hist-027`
+
+---
+
+### What was this period called?
+
+*From 1966 to 1976, Mao Zedong mobilized young Red Guards to attack 'bourgeois' elements in Chinese society, schools and even the Communist Party itself.*
+
+- A) The Cultural Revolution ✅
+- B) The Great Leap Forward
+- C) The Hundred Flowers Campaign
+- D) The May Fourth Movement
+
+The Cultural Revolution closed universities, destroyed temples and artifacts, and persecuted millions; estimates of deaths range from hundreds of thousands to about two million. The Great Leap Forward (1958–62) was the earlier economic campaign that caused a catastrophic famine.
+
+Source: [Wikipedia: Cultural Revolution](https://en.wikipedia.org/wiki/Cultural_Revolution) · `hist-034`
+
+---
+
 ## 20th century
 
 ### Who drew the new border, despite never having been to India before?
@@ -315,6 +392,24 @@ Source: [Wikipedia: Bretton Woods Conference](https://en.wikipedia.org/wiki/Bret
 
 ---
 
+### Put these in chronological order.
+
+*Five upheavals that redrew the 20th-century map.*
+
+↕️ **Put in order** (Earliest to Latest)
+
+1. Russian Revolution (1917)
+2. Treaty of Versailles (1919)
+3. Spanish Civil War begins (1936)
+4. Suez Crisis (1956)
+5. Iranian Revolution (1979)
+
+The Russian Revolution (1917), the Treaty of Versailles (1919), the Spanish Civil War begins (1936), the Suez Crisis (1956) and the Iranian Revolution (1979).
+
+Source: [Wikipedia: 20th century](https://en.wikipedia.org/wiki/20th_century) · `hist-i06`
+
+---
+
 ## Cold War
 
 ### To end the crisis, what did the United States secretly agree to do?
@@ -331,6 +426,63 @@ Publicly, Khrushchev withdrew the missiles in exchange for a US promise not to i
 🗺️ *The app shows a map here: Key West is about 90 miles (145 km) from Cuba, so Soviet missiles there could have reached most of the US within minutes.*
 
 Source: [Wikipedia: Cuban Missile Crisis](https://en.wikipedia.org/wiki/Cuban_Missile_Crisis) · `hist-015`
+
+---
+
+### What was it called?
+
+*After World War II, the United States launched a huge aid program to rebuild Western Europe's economies.*
+
+- A) The Marshall Plan ✅
+- B) The Truman Doctrine
+- C) The Monroe Doctrine
+- D) The New Deal
+
+The Marshall Plan, named after Secretary of State George Marshall, sent about $13 billion to Western Europe from 1948 to 1952, a sign the US meant to contain Soviet influence by making democracies prosper. The Truman Doctrine (1947) promised support to countries resisting communism.
+
+Source: [Wikipedia: Marshall Plan](https://en.wikipedia.org/wiki/Marshall_Plan) · `hist-021`
+
+---
+
+### In what year was the Berlin Wall built?
+
+*For 28 years, a concrete wall split Berlin in two and became the most famous symbol of the Iron Curtain.*
+
+- A) 1949
+- B) 1953
+- C) 1961 ✅
+- D) 1968
+
+East Germany built it overnight on August 13, 1961, mainly to stop its own citizens from fleeing west. By then about 3.5 million East Germans had left. It fell on November 9, 1989.
+
+Source: [Wikipedia: Berlin Wall](https://en.wikipedia.org/wiki/Berlin_Wall) · `hist-022`
+
+---
+
+### Which US Cold War strategy did his ideas help shape?
+
+*In 1946, an American diplomat in Moscow, George Kennan, sent an 8,000-word cable to Washington that came to be called the 'Long Telegram.'*
+
+- A) Containment ✅
+- B) Détente
+- C) Rollback
+- D) Mutually assured destruction
+
+Kennan argued that the Soviet Union could be held in check by firm, patient resistance wherever it pushed outward, until its system weakened from within. Containment guided US policy for four decades. Détente was the 1970s easing of tensions.
+
+Source: [Wikipedia: Containment](https://en.wikipedia.org/wiki/Containment) · `hist-032`
+
+---
+
+### Complete the phrase he made famous.
+
+*In 1946, Winston Churchill gave a speech in Fulton, Missouri, describing the new division of Europe.*
+
+✍️ **Fill in the blank:** An **iron** Curtain has descended across the continent. (decoys: steel, velvet, bamboo)
+
+Churchill said an 'iron curtain' had descended across the continent, from Stettin in the Baltic to Trieste in the Adriatic. The phrase became shorthand for the Cold War divide.
+
+Source: [Wikipedia: Iron Curtain](https://en.wikipedia.org/wiki/Iron_Curtain) · `hist-i12`
 
 ---
 
@@ -417,6 +569,338 @@ Source: [Wikipedia: Magna Carta](https://en.wikipedia.org/wiki/Magna_Carta) · `
 It was signed in 1648 in Osnabrück and Münster. A handy anchor: it ended a war that started 30 years earlier, in 1618.
 
 Source: [Wikipedia: Peace of Westphalia](https://en.wikipedia.org/wiki/Peace_of_Westphalia) · `hist-i05`
+
+---
+
+### In what year did the Berlin Wall fall?
+
+*The Berlin Wall fell after East German officials mistakenly announced that border crossings were open, effective immediately.*
+
+🎚️ **Estimate:** 1989 (full credit within 1)
+
+It fell on November 9, 1989. Germany reunified less than a year later, on October 3, 1990, and the Soviet Union dissolved in December 1991.
+
+Source: [Wikipedia: Fall of the Berlin Wall](https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall) · `hist-i10`
+
+---
+
+### In what year did it arrive in Europe?
+
+*The Black Death reached Europe through Mediterranean trading ports, starting in Sicily.*
+
+🎚️ **Estimate:** 1347 (full credit within 10)
+
+It arrived in 1347 on Genoese ships from the Black Sea and swept across Europe over the next four years.
+
+Source: [Wikipedia: Black Death](https://en.wikipedia.org/wiki/Black_Death) · `hist-i11`
+
+---
+
+## World War I
+
+### What did its famous Article 231, the 'war guilt clause,' do?
+
+*The Treaty of Versailles, signed in 1919, set the terms of peace between the Allies and Germany.*
+
+- A) Made Germany accept responsibility for the war's losses and damage ✅
+- B) Created the League of Nations
+- C) Banned Germany from having an army
+- D) Gave Alsace-Lorraine back to France
+
+Article 231 was the legal basis for reparations, and Germans bitterly resented it as a national humiliation. The treaty did also create the League of Nations, limit Germany's army to 100,000 men and return Alsace-Lorraine to France, but those were other articles.
+
+Source: [Wikipedia: War guilt clause](https://en.wikipedia.org/wiki/War_guilt_clause) · `hist-019`
+
+---
+
+## Russia
+
+### Who led the Bolsheviks when they seized power in October 1917?
+
+*In 1917, Russia went through two revolutions: one in February that toppled Tsar Nicholas II, and one in October that brought a radical party to power.*
+
+- A) Vladimir Lenin ✅
+- B) Joseph Stalin
+- C) Leon Trotsky
+- D) Alexander Kerensky
+
+Lenin led the party and became head of the new government. Trotsky organized the takeover and later the Red Army. Kerensky led the provisional government the Bolsheviks overthrew. Stalin rose to power only after Lenin's death in 1924.
+
+Source: [Wikipedia: October Revolution](https://en.wikipedia.org/wiki/October_Revolution) · `hist-020`
+
+---
+
+## Decolonization
+
+### What was the colony called before independence?
+
+*In 1957, this British colony in West Africa won independence under Kwame Nkrumah, a moment that inspired independence movements across the continent.*
+
+- A) The Gold Coast ✅
+- B) Rhodesia
+- C) Tanganyika
+- D) Bechuanaland
+
+The Gold Coast became Ghana, named after a medieval West African empire. Rhodesia became Zimbabwe, Tanganyika joined Zanzibar to form Tanzania, and Bechuanaland became Botswana. Nkrumah's success inspired independence movements across the continent.
+
+Source: [Wikipedia: Gold Coast (British colony)](https://en.wikipedia.org/wiki/Gold_Coast_(British_colony)) · `hist-023`
+
+---
+
+## Latin America
+
+### Which country is named after him?
+
+*Simón Bolívar led independence wars against Spain across northern South America in the 1810s and 1820s.*
+
+- A) Bolivia ✅
+- B) Colombia
+- C) Venezuela
+- D) Ecuador
+
+Upper Peru renamed itself Bolivia in his honor in 1825. Bolívar, born in Caracas, hoped to unite the region as Gran Colombia, but it split in 1831 into Colombia (including Panama), Venezuela and Ecuador.
+
+Source: [Wikipedia: Simón Bolívar](https://en.wikipedia.org/wiki/Simón_Bolívar) · `hist-024`
+
+---
+
+### Who declared Brazil's independence from Portugal in 1822?
+
+*Unlike its Spanish-speaking neighbors, Brazil won independence without a long war, and it became an empire rather than a republic.*
+
+- A) Pedro, the son of Portugal's king ✅
+- B) Tiradentes, a rebel dentist
+- C) José de San Martín
+- D) Getúlio Vargas
+
+Prince Pedro, left behind as regent when the royal court returned to Lisbon, declared independence and became Emperor Pedro I. Brazil stayed a monarchy until 1889. Tiradentes led a failed rebellion in 1789, and Vargas ruled in the 20th century.
+
+Source: [Wikipedia: Independence of Brazil](https://en.wikipedia.org/wiki/Independence_of_Brazil) · `hist-025`
+
+---
+
+## Modern Middle East
+
+### Who founded the Republic of Türkiye in 1923?
+
+*The Ottoman Empire was formally dissolved in 1922 after its defeat in World War I.*
+
+- A) Mustafa Kemal Atatürk ✅
+- B) Suleiman the Magnificent
+- C) Gamal Abdel Nasser
+- D) Enver Pasha
+
+Atatürk led the war of independence and then remade the country: he abolished the caliphate, introduced a Latin-based alphabet and moved the capital to Ankara. Suleiman ruled the Ottoman Empire at its height in the 1500s.
+
+Source: [Wikipedia: Mustafa Kemal Atatürk](https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk) · `hist-026`
+
+---
+
+### How did the Suez Crisis end?
+
+*In 1956, Egypt's president Gamal Abdel Nasser nationalized the Suez Canal, until then run by a British and French company.*
+
+- A) US and Soviet pressure forced Britain, France and Israel to withdraw ✅
+- B) Britain and France took back control of the canal
+- C) Nasser was overthrown
+- D) The canal was placed under UN ownership
+
+Britain, France and Israel invaded, but President Eisenhower threatened Britain with financial pressure, and the invaders pulled out. It was a humiliation that marked the end of Britain's role as a great power, and it made Nasser a hero across the Arab world.
+
+Source: [Wikipedia: Suez Crisis](https://en.wikipedia.org/wiki/Suez_Crisis) · `hist-033`
+
+---
+
+### Who led the Iranian Revolution?
+
+*In 1979, mass protests drove out Iran's monarch, Shah Mohammad Reza Pahlavi, and an exiled cleric returned to found an Islamic republic.*
+
+- A) Ayatollah Ruhollah Khomeini ✅
+- B) Ayatollah Ali Khamenei
+- C) Mohammad Mosaddegh
+- D) Saddam Hussein
+
+Khomeini returned from exile in France and became Supreme Leader until his death in 1989, when Khamenei succeeded him. Mosaddegh was the prime minister overthrown in a 1953 coup backed by the US and Britain, a memory that fed the revolution.
+
+Source: [Wikipedia: Iranian revolution](https://en.wikipedia.org/wiki/Iranian_revolution) · `hist-035`
+
+---
+
+## United States
+
+### Who wrote the Federalist Papers?
+
+*In 1787 and 1788, a series of 85 newspaper essays urged New Yorkers to ratify the new US Constitution, under the pen name 'Publius.'*
+
+_Select all that apply._
+
+- A) Alexander Hamilton ✅
+- B) James Madison ✅
+- C) John Jay ✅
+- D) Thomas Jefferson
+
+Hamilton wrote about 51, Madison about 29 and Jay 5. Jefferson was in Paris as the US minister to France at the time. Federalist No. 10 (Madison, on factions) and No. 51 (on checks and balances) are still taught in law and political science courses.
+
+Source: [Wikipedia: The Federalist Papers](https://en.wikipedia.org/wiki/The_Federalist_Papers) · `hist-029`
+
+---
+
+## Industrial Revolution
+
+### Where did it start?
+
+*The Industrial Revolution began in the mid-1700s in one country, where coal, capital and new machines came together.*
+
+- A) Great Britain ✅
+- B) The Netherlands
+- C) France
+- D) The German states
+
+Britain had easy coal, a large empire to trade with, banks willing to invest and a run of inventions such as the spinning jenny and James Watt's improved steam engine (1776). Textile mills in northern England were among the first true factories.
+
+Source: [Wikipedia: Industrial Revolution](https://en.wikipedia.org/wiki/Industrial_Revolution) · `hist-030`
+
+---
+
+## Africa
+
+### Who chaired South Africa's Truth and Reconciliation Commission?
+
+*After apartheid ended, South Africa set up a commission where victims could tell their stories and perpetrators could apply for amnesty if they confessed fully.*
+
+- A) Archbishop Desmond Tutu ✅
+- B) Nelson Mandela
+- C) F. W. de Klerk
+- D) Thabo Mbeki
+
+Tutu, the Anglican archbishop and 1984 Nobel Peace laureate, chaired it from 1996. Mandela, then president, created it. Its model of 'restorative justice' has been studied and copied in other countries emerging from conflict.
+
+Source: [Wikipedia: Truth and Reconciliation Commission (South Africa)](https://en.wikipedia.org/wiki/Truth_and_Reconciliation_Commission_(South_Africa)) · `hist-031`
+
+---
+
+## 20th-century Europe
+
+### Who won the Spanish Civil War?
+
+*From 1936 to 1939, Spain's elected Republican government fought a military uprising backed by Hitler and Mussolini. Volunteers came from around the world to fight on the Republican side.*
+
+- A) General Francisco Franco's Nationalists ✅
+- B) The Republicans
+- C) The anarchists of Catalonia
+- D) The Basque nationalists
+
+Franco ruled Spain as a dictator until his death in 1975, after which the country became a democracy under King Juan Carlos. The German bombing of the Basque town of Guernica in 1937 inspired Picasso's famous painting.
+
+Source: [Wikipedia: Spanish Civil War](https://en.wikipedia.org/wiki/Spanish_Civil_War) · `hist-036`
+
+---
+
+## Ancient world
+
+### Who became Rome's first emperor in 27 BCE?
+
+*The Roman Republic lasted almost 500 years before it gave way to rule by emperors.*
+
+- A) Augustus ✅
+- B) Julius Caesar
+- C) Mark Antony
+- D) Nero
+
+Octavian, Caesar's adopted heir, defeated Mark Antony and Cleopatra in 31 BCE and took the title Augustus. Julius Caesar was named dictator for life but never emperor; he was assassinated in 44 BCE.
+
+Source: [Wikipedia: Augustus](https://en.wikipedia.org/wiki/Augustus) · `hist-037`
+
+---
+
+### Which empire did Alexander the Great conquer?
+
+*In the 4th century BCE, a Macedonian king conquered an empire stretching from Greece to Egypt and into India before he died at age 32.*
+
+- A) The Persian (Achaemenid) Empire ✅
+- B) The Roman Empire
+- C) The Maurya Empire
+- D) The Carthaginian Empire
+
+Alexander defeated Darius III and took over the vast Persian Empire. After his death in 323 BCE, his generals split it into rival kingdoms, which spread Greek language and culture across the Middle East in what's called the Hellenistic age.
+
+Source: [Wikipedia: Wars of Alexander the Great](https://en.wikipedia.org/wiki/Wars_of_Alexander_the_Great) · `hist-038`
+
+---
+
+## Medieval Asia
+
+### Who founded the Mongol Empire?
+
+*In the 1200s, a Mongol leader united the steppe tribes and launched conquests that created the largest contiguous land empire in history.*
+
+- A) Genghis Khan ✅
+- B) Kublai Khan
+- C) Tamerlane
+- D) Attila
+
+Genghis Khan (born Temüjin) was proclaimed khan in 1206. His grandson Kublai conquered China and founded the Yuan dynasty. Tamerlane (Timur) was a later Turco-Mongol conqueror, and Attila led the Huns in the 5th century.
+
+Source: [Wikipedia: Genghis Khan](https://en.wikipedia.org/wiki/Genghis_Khan) · `hist-039`
+
+---
+
+## Ancient and medieval
+
+### Put these in chronological order.
+
+*Five empires and their founders, across nearly 2,000 years.*
+
+↕️ **Put in order** (Earliest to Latest)
+
+1. Alexander conquers Persia (330s BCE)
+2. Augustus becomes Rome's first emperor (27 BCE)
+3. Fall of the Western Roman Empire (476)
+4. Genghis Khan founds the Mongol Empire (1206)
+5. Ottomans take Constantinople (1453)
+
+Alexander conquers Persia (330s BCE), Augustus becomes emperor (27 BCE), the fall of the Western Roman Empire (476), Genghis Khan founds the Mongol Empire (1206) and the Ottomans take Constantinople (1453).
+
+Source: [Wikipedia: Timeline of ancient history](https://en.wikipedia.org/wiki/Timeline_of_ancient_history) · `hist-i07`
+
+---
+
+## World War II
+
+### Sort these countries by which side they fought on for most of the war.
+
+*World War II was fought between two main alliances.*
+
+🗂️ **Sort into groups**
+
+- **Allies:** United Kingdom, Soviet Union, United States, China
+- **Axis:** Germany, Italy, Japan
+
+The main Allies were Britain, the Soviet Union (from 1941), the United States (from 1941) and China. The main Axis powers were Germany, Italy (until 1943) and Japan.
+
+Source: [Wikipedia: Allies of World War II](https://en.wikipedia.org/wiki/Allies_of_World_War_II) · `hist-i08`
+
+---
+
+## Revolutions
+
+### Match each revolution to its leader.
+
+*Revolutions are often remembered through one leader.*
+
+🔗 **Matching**
+
+| Revolution | Leader |
+|---|---|
+| Russian (1917) | Vladimir Lenin |
+| Chinese (1949) | Mao Zedong |
+| Cuban (1959) | Fidel Castro |
+| Iranian (1979) | Ruhollah Khomeini |
+| Haitian (1791–1804) | Toussaint Louverture |
+
+Lenin led the Bolsheviks in 1917. Mao proclaimed the People's Republic of China in 1949. Fidel Castro took power in Cuba in 1959. Khomeini led Iran's revolution in 1979. Toussaint Louverture led the Haitian Revolution in the 1790s.
+
+Source: [Wikipedia: List of revolutions and rebellions](https://en.wikipedia.org/wiki/List_of_revolutions_and_rebellions) · `hist-i09`
 
 ---
 

@@ -375,6 +375,294 @@
       "entries": [{"r": 3, "c": 0, "dir": "across", "answer": "KARMA", "clue": "Cause and effect behind rebirth"}, {"r": 3, "c": 0, "dir": "down", "answer": "KOAN", "clue": "Zen riddle with no logical answer"}, {"r": 6, "c": 0, "dir": "across", "answer": "NIRVANA", "clue": "Literally 'blowing out'"}, {"r": 4, "c": 5, "dir": "down", "answer": "YIN", "clue": "Yang's partner"}, {"r": 1, "c": 3, "dir": "down", "answer": "KAMI", "clue": "Shinto spirits"}, {"r": 1, "c": 1, "dir": "across", "answer": "DUKKHA", "clue": "Suffering, in the first Noble Truth"}, {"r": 0, "c": 6, "dir": "down", "answer": "TAO", "clue": "The Way, in Chinese thought"}],
       "explanation": "Answers: koan, nirvana, karma, Tao, dukkha, kami and yin.",
       "source": {"label": "Wikipedia: Eastern philosophy", "url": "https://en.wikipedia.org/wiki/Eastern_philosophy"}
+    },
+    {
+      "id": "rel-025", "subject": "religion", "topic": "Hinduism", "type": "single", "added": "2026-11-30",
+      "intro": "Hinduism has no single founder or single holy book, but one collection of hymns and rituals is considered its oldest scripture.",
+      "prompt": "What are Hinduism's oldest scriptures called?",
+      "options": ["The Vedas", "The Upanishads", "The Puranas", "The Bhagavad Gita"],
+      "answer": 0,
+      "explanation": "The four Vedas, starting with the Rigveda (composed around 1500–1200 BCE), were passed down orally in Sanskrit for centuries before being written. The Upanishads are later philosophical texts attached to them.",
+      "source": {"label": "Wikipedia: Vedas", "url": "https://en.wikipedia.org/wiki/Vedas"},
+      "learnMore": {"wiki": "Vedas"}
+    },
+    {
+      "id": "rel-026", "subject": "religion", "topic": "Hinduism", "type": "single", "added": "2026-11-30",
+      "intro": "Part of the epic Mahabharata, this 700-verse poem is set on a battlefield just before a great war between cousins.",
+      "prompt": "Who are the two speakers in the Bhagavad Gita?",
+      "options": [
+        "The warrior Arjuna and the god Krishna, acting as his charioteer",
+        "Rama and his wife Sita",
+        "Shiva and Parvati",
+        "The Buddha and his disciple Ananda"
+      ],
+      "answer": 0,
+      "explanation": "Arjuna loses heart at the thought of fighting his own relatives, and Krishna teaches him about duty (dharma), action without attachment to results, and devotion. Gandhi called it his 'spiritual dictionary.'",
+      "source": {"label": "Wikipedia: Bhagavad Gita", "url": "https://en.wikipedia.org/wiki/Bhagavad_Gita"},
+      "learnMore": {"wiki": "Bhagavad Gita"}
+    },
+    {
+      "id": "rel-027", "subject": "religion", "topic": "Jainism", "type": "single", "added": "2026-11-30",
+      "intro": "Jain monks may sweep the ground ahead of them and wear cloths over their mouths to avoid harming even tiny insects.",
+      "prompt": "What core Jain principle does this reflect?",
+      "options": [
+        "Ahimsa, non-violence toward all living things",
+        "Karma yoga, selfless action",
+        "Wu wei, effortless action",
+        "Bhakti, devotion to God"
+      ],
+      "answer": 0,
+      "explanation": "Ahimsa is central to Jainism and shapes a strictly vegetarian diet, often avoiding root vegetables too. The idea deeply influenced Gandhi, who grew up in Gujarat around Jain neighbors. Wu wei is Taoist.",
+      "source": {"label": "Wikipedia: Ahimsa", "url": "https://en.wikipedia.org/wiki/Ahimsa"},
+      "learnMore": {"wiki": "Ahimsa"}
+    },
+    {
+      "id": "rel-028", "subject": "religion", "topic": "Festivals", "type": "multi", "added": "2026-11-30",
+      "intro": "Diwali, the festival of lights, is celebrated each autumn with lamps, sweets and fireworks.",
+      "prompt": "Which communities celebrate Diwali?",
+      "options": ["Hindus", "Sikhs", "Jains", "Muslims"],
+      "answer": [0, 1, 2],
+      "explanation": "Hindus celebrate Rama's return to Ayodhya and the goddess Lakshmi. Sikhs mark Bandi Chhor Divas, the release of Guru Hargobind from prison. Jains mark the day Mahavira attained nirvana.",
+      "source": {"label": "Wikipedia: Diwali", "url": "https://en.wikipedia.org/wiki/Diwali"},
+      "learnMore": {"wiki": "Diwali"}
+    },
+    {
+      "id": "rel-029", "subject": "religion", "topic": "Judaism", "type": "single", "added": "2026-11-30",
+      "intro": "The holiest day of the Jewish year is marked by a 25-hour fast and long services in synagogue.",
+      "prompt": "What is Yom Kippur?",
+      "options": ["The Day of Atonement", "The Jewish New Year", "The festival of lights", "The festival of booths"],
+      "answer": 0,
+      "explanation": "Yom Kippur comes ten days after Rosh Hashanah, the New Year. Hanukkah is the festival of lights, and Sukkot is the harvest festival of booths.",
+      "source": {"label": "Wikipedia: Yom Kippur", "url": "https://en.wikipedia.org/wiki/Yom_Kippur"},
+      "learnMore": {"wiki": "Yom Kippur"}
+    },
+    {
+      "id": "rel-030", "subject": "religion", "topic": "Judaism", "type": "single", "added": "2026-11-30",
+      "intro": "At this spring holiday, Jewish families hold a ritual meal called a Seder and eat matzah, unleavened bread.",
+      "prompt": "What does Passover commemorate?",
+      "options": [
+        "The Exodus of the Israelites from slavery in Egypt",
+        "The giving of the Torah at Sinai",
+        "The rededication of the Temple in Jerusalem",
+        "The Jewish return from Babylon"
+      ],
+      "answer": 0,
+      "explanation": "The name comes from the story that the angel of death 'passed over' Israelite homes. Matzah recalls that the Israelites left in such a hurry their bread had no time to rise. The Temple's rededication is Hanukkah, and Sinai is Shavuot.",
+      "source": {"label": "Wikipedia: Passover", "url": "https://en.wikipedia.org/wiki/Passover"},
+      "learnMore": {"wiki": "Passover"}
+    },
+    {
+      "id": "rel-031", "subject": "religion", "topic": "Christianity", "type": "single", "added": "2026-11-30",
+      "intro": "Christmas is always on December 25 in the Western calendar, but Easter moves from year to year.",
+      "prompt": "How is the date of Easter set in Western churches?",
+      "options": [
+        "The first Sunday after the first full moon on or after the spring equinox",
+        "The first Sunday in April",
+        "Forty days after Ash Wednesday",
+        "The Sunday closest to Passover"
+      ],
+      "answer": 0,
+      "explanation": "The rule, set at the Council of Nicaea in 325, puts Easter between March 22 and April 25. Orthodox churches use the older Julian calendar, so their Easter usually falls later.",
+      "source": {"label": "Wikipedia: Date of Easter", "url": "https://en.wikipedia.org/wiki/Date_of_Easter"},
+      "learnMore": {"wiki": "Date of Easter"}
+    },
+    {
+      "id": "rel-032", "subject": "religion", "topic": "Christianity", "type": "single", "added": "2026-11-30",
+      "intro": "In the 1700s, an Anglican priest started a movement of small groups and open-air preaching that later became one of the largest Protestant denominations.",
+      "prompt": "Who founded Methodism?",
+      "options": ["John Wesley", "John Calvin", "Martin Luther", "John Knox"],
+      "answer": 0,
+      "explanation": "John Wesley and his brother Charles, who wrote thousands of hymns, led the movement. The name came from their 'methodical' approach to prayer and study at Oxford. Calvin shaped Reformed churches and Knox founded Scottish Presbyterianism.",
+      "source": {"label": "Wikipedia: Methodism", "url": "https://en.wikipedia.org/wiki/Methodism"},
+      "learnMore": {"wiki": "Methodism"}
+    },
+    {
+      "id": "rel-033", "subject": "religion", "topic": "Christianity", "type": "single", "added": "2026-11-30",
+      "intro": "In May 2025, the cardinals in the Sistine Chapel elected Robert Prevost as pope. He took the name Leo XIV.",
+      "prompt": "What made his election a first?",
+      "options": [
+        "He is the first pope from the United States",
+        "He is the first pope from Latin America",
+        "He is the first Jesuit pope",
+        "He is the first pope elected in the 21st century"
+      ],
+      "answer": 0,
+      "explanation": "Leo XIV was born in Chicago and spent many years as a missionary and bishop in Peru, where he also holds citizenship. His predecessor, Francis, from Argentina, was the first pope from Latin America and the first Jesuit pope.",
+      "source": {"label": "Wikipedia: Pope Leo XIV", "url": "https://en.wikipedia.org/wiki/Pope_Leo_XIV"},
+      "learnMore": {"wiki": "Pope Leo XIV"}
+    },
+    {
+      "id": "rel-034", "subject": "religion", "topic": "Islam", "type": "single", "added": "2026-11-30",
+      "intro": "Muslims believe the Quran was revealed to Muhammad by the angel Gabriel over about 23 years.",
+      "prompt": "How many chapters (surahs) does the Quran have?",
+      "options": ["114", "40", "99", "150"],
+      "answer": 0,
+      "explanation": "The Quran has 114 surahs, arranged roughly from longest to shortest rather than in the order they were revealed. Muslims consider only the Arabic original to be the Quran itself; translations are seen as interpretations.",
+      "source": {"label": "Wikipedia: Quran", "url": "https://en.wikipedia.org/wiki/Quran"},
+      "learnMore": {"wiki": "Quran"}
+    },
+    {
+      "id": "rel-035", "subject": "religion", "topic": "Islam", "type": "single", "added": "2026-11-30",
+      "intro": "In 622 CE, Muhammad and his followers left Mecca for the city of Medina.",
+      "prompt": "Why does that journey, the Hijra, matter for the Islamic calendar?",
+      "options": [
+        "It marks year 1 of the Islamic calendar",
+        "It's when Ramadan was established",
+        "It's when the Quran was completed",
+        "It marks the start of the Hajj"
+      ],
+      "answer": 0,
+      "explanation": "The Hijra marks the founding of the first Muslim community, so years are counted from it, labeled AH, 'in the year of the Hijra.' The year 2026 CE falls mostly in 1447–1448 AH.",
+      "source": {"label": "Wikipedia: Hijrah", "url": "https://en.wikipedia.org/wiki/Hijrah"},
+      "learnMore": {"wiki": "Hijrah"}
+    },
+    {
+      "id": "rel-036", "subject": "religion", "topic": "Islam", "type": "single", "added": "2026-11-30",
+      "intro": "This mystical tradition within Islam seeks a direct, personal experience of God through practices like chanting and meditation.",
+      "prompt": "What is it called?",
+      "options": ["Sufism", "Wahhabism", "Salafism", "Ismailism"],
+      "answer": 0,
+      "explanation": "Sufis have produced some of Islam's greatest poetry, including Rumi's. The Mevlevi order, founded by Rumi's followers, is known for the whirling ceremony of its dervishes. Wahhabism and Salafism are strict reform movements often hostile to Sufi practices.",
+      "source": {"label": "Wikipedia: Sufism", "url": "https://en.wikipedia.org/wiki/Sufism"},
+      "learnMore": {"wiki": "Sufism"}
+    },
+    {
+      "id": "rel-037", "subject": "religion", "topic": "Buddhism", "type": "single", "added": "2026-11-30",
+      "intro": "Buddhism split into several main branches as it spread across Asia.",
+      "prompt": "The Dalai Lama is the spiritual leader of which form of Buddhism?",
+      "options": ["Tibetan Buddhism", "Zen Buddhism", "Theravada Buddhism", "Pure Land Buddhism"],
+      "answer": 0,
+      "explanation": "Tibetan Buddhism belongs to the Vajrayana tradition. The 14th Dalai Lama, Tenzin Gyatso, has lived in exile in Dharamsala, India, since 1959 and won the Nobel Peace Prize in 1989. Theravada dominates in Sri Lanka and Southeast Asia, while Zen and Pure Land are Mahayana schools.",
+      "source": {"label": "Wikipedia: Tibetan Buddhism", "url": "https://en.wikipedia.org/wiki/Tibetan_Buddhism"},
+      "learnMore": {"wiki": "Tibetan Buddhism"}
+    },
+    {
+      "id": "rel-038", "subject": "religion", "topic": "Buddhism", "type": "single", "added": "2026-11-30",
+      "intro": "Mahayana Buddhism places a special ideal at the center of the spiritual path.",
+      "prompt": "What is a bodhisattva?",
+      "options": [
+        "Someone who delays their own final nirvana to help all beings reach enlightenment",
+        "A Buddhist monk who has taken a vow of silence",
+        "A sacred text read at funerals",
+        "A temple built over the Buddha's relics"
+      ],
+      "answer": 0,
+      "explanation": "Bodhisattvas are driven by compassion. The most popular, Avalokiteshvara (Guanyin in China, Kannon in Japan), is believed to hear the cries of the world. A temple built over relics is a stupa.",
+      "source": {"label": "Wikipedia: Bodhisattva", "url": "https://en.wikipedia.org/wiki/Bodhisattva"},
+      "learnMore": {"wiki": "Bodhisattva"}
+    },
+    {
+      "id": "rel-039", "subject": "religion", "topic": "Taoism", "type": "single", "added": "2026-11-30",
+      "intro": "The Tao Te Ching, traditionally attributed to Laozi, is one of the most translated books in the world.",
+      "prompt": "About how long is it?",
+      "options": [
+        "About 5,000 Chinese characters, in 81 short chapters",
+        "About 500 pages",
+        "About 50 pages of prose",
+        "Several volumes"
+      ],
+      "answer": 0,
+      "explanation": "Its 81 chapters are short, poetic and open to many readings, which partly explains why there are so many translations. It's divided into two parts, on the Tao (the Way) and on Te (virtue or power).",
+      "source": {"label": "Wikipedia: Tao Te Ching", "url": "https://en.wikipedia.org/wiki/Tao_Te_Ching"},
+      "learnMore": {"wiki": "Tao Te Ching"}
+    },
+    {
+      "id": "rel-040", "subject": "religion", "topic": "Newer religions", "type": "single", "added": "2026-11-30",
+      "intro": "This faith, founded in 19th-century Persia, teaches the unity of God, of religion and of humanity. Its world center is in Haifa, Israel.",
+      "prompt": "Which religion is it?",
+      "options": ["The Bahá'í Faith", "Zoroastrianism", "Sikhism", "Druze faith"],
+      "answer": 0,
+      "explanation": "Bahá'u'lláh founded the Bahá'í Faith in the 1860s. Bahá'ís have faced severe persecution in Iran. Zoroastrianism is far older, also from Iran, and the Druze faith emerged in 11th-century Egypt.",
+      "source": {"label": "Wikipedia: Baháʼí Faith", "url": "https://en.wikipedia.org/wiki/Baháʼí_Faith"},
+      "learnMore": {"wiki": "Baháʼí Faith"}
+    },
+    {
+      "id": "rel-041", "subject": "religion", "topic": "Newer religions", "type": "single", "added": "2026-11-30",
+      "intro": "In 1830, a young man in upstate New York published a book he said he'd translated from golden plates revealed by an angel.",
+      "prompt": "Who founded the Church of Jesus Christ of Latter-day Saints?",
+      "options": ["Joseph Smith", "Brigham Young", "Mary Baker Eddy", "Charles Taze Russell"],
+      "answer": 0,
+      "explanation": "Joseph Smith published the Book of Mormon and founded the church. After he was killed in 1844, Brigham Young led most members west to Utah. Eddy founded Christian Science, and Russell started the movement that became the Jehovah's Witnesses.",
+      "source": {"label": "Wikipedia: Joseph Smith", "url": "https://en.wikipedia.org/wiki/Joseph_Smith"},
+      "learnMore": {"wiki": "Joseph Smith"}
+    },
+    {
+      "id": "rel-i07", "subject": "religion", "topic": "Sacred texts", "type": "match", "added": "2026-11-30",
+      "intro": "Each of these religions has a central scripture.",
+      "prompt": "Match each text to its religion.",
+      "pairs": [["The Vedas", "Hinduism"], ["The Torah", "Judaism"], ["The Quran", "Islam"], ["Guru Granth Sahib", "Sikhism"], ["Tao Te Ching", "Taoism"]],
+      "leftLabel": "Text",
+      "rightLabel": "Religion",
+      "explanation": "The Vedas are Hindu, the Torah is Jewish, the Quran is Islamic, the Guru Granth Sahib is Sikh (and treated as a living Guru) and the Tao Te Ching is the foundational Taoist text.",
+      "source": {"label": "Wikipedia: Religious text", "url": "https://en.wikipedia.org/wiki/Religious_text"},
+      "learnMore": {"wiki": "Religious text"}
+    },
+    {
+      "id": "rel-i08", "subject": "religion", "topic": "Sacred places", "type": "match", "added": "2026-11-30",
+      "intro": "Pilgrims travel to these cities from around the world.",
+      "prompt": "Match each holy city to its religion.",
+      "pairs": [["Varanasi", "Hinduism"], ["Mecca", "Islam"], ["Amritsar", "Sikhism"], ["Bodh Gaya", "Buddhism"], ["Vatican City", "Catholicism"]],
+      "leftLabel": "City",
+      "rightLabel": "Religion",
+      "explanation": "Varanasi, on the Ganges, is Hinduism's holiest city. Mecca is the destination of the Hajj. Amritsar has Sikhism's Golden Temple. Bodh Gaya is where the Buddha attained enlightenment. Vatican City is the center of the Catholic Church.",
+      "source": {"label": "Wikipedia: Holy city", "url": "https://en.wikipedia.org/wiki/Holy_city"},
+      "learnMore": {"wiki": "Holy city"}
+    },
+    {
+      "id": "rel-i09", "subject": "religion", "topic": "Buddhism", "type": "sort", "added": "2026-11-30",
+      "intro": "Buddhism's three main branches dominate different parts of Asia.",
+      "prompt": "Sort these countries by their main Buddhist tradition.",
+      "groups": ["Theravada", "Mahayana", "Vajrayana"],
+      "items": [{"text": "Sri Lanka", "group": 0}, {"text": "Thailand", "group": 0}, {"text": "Myanmar", "group": 0}, {"text": "Japan", "group": 1}, {"text": "China", "group": 1}, {"text": "Vietnam", "group": 1}, {"text": "Bhutan", "group": 2}, {"text": "Mongolia", "group": 2}],
+      "explanation": "Sri Lanka, Thailand and Myanmar follow Theravada. Japan, China and Vietnam follow Mahayana schools like Zen and Pure Land. Bhutan and Mongolia follow Vajrayana, the Tibetan tradition.",
+      "source": {"label": "Wikipedia: Schools of Buddhism", "url": "https://en.wikipedia.org/wiki/Schools_of_Buddhism"},
+      "learnMore": {"wiki": "Schools of Buddhism"}
+    },
+    {
+      "id": "rel-i10", "subject": "religion", "topic": "Founders", "type": "order", "added": "2026-11-30",
+      "intro": "These five founding figures lived across more than 2,000 years.",
+      "prompt": "Put them in order of when they lived.",
+      "items": [{"text": "The Buddha", "detail": "around the 5th century BCE"}, {"text": "Jesus", "detail": "around 4 BCE – 30 CE"}, {"text": "Muhammad", "detail": "570–632"}, {"text": "Guru Nanak", "detail": "1469–1539"}, {"text": "Bahá'u'lláh", "detail": "1817–1892"}],
+      "orderLabel": {"first": "Earliest", "last": "Latest"},
+      "explanation": "The Buddha (around the 5th century BCE), Jesus (around 4 BCE to 30 CE), Muhammad (570–632), Guru Nanak (1469–1539) and Bahá'u'lláh (1817–1892).",
+      "source": {"label": "Wikipedia: Founder of a religion", "url": "https://en.wikipedia.org/wiki/Founder_of_a_religion"},
+      "learnMore": {"wiki": "Founder of a religion"}
+    },
+    {
+      "id": "rel-i11", "subject": "religion", "topic": "Christianity", "type": "estimate", "added": "2026-11-30",
+      "intro": "Christianity is the world's largest religion.",
+      "prompt": "About how many Christians are there in the world, in billions?",
+      "min": 0.2,
+      "max": 5,
+      "step": 0.1,
+      "decimals": 1,
+      "answer": 2.3,
+      "tolerance": 0.2,
+      "unit": "billion",
+      "explanation": "Pew Research estimated about 2.3 billion Christians in 2020, just under a third of humanity. The largest Christian populations are in the United States, Brazil and Mexico.",
+      "source": {"label": "Wikipedia: Christianity by country", "url": "https://en.wikipedia.org/wiki/Christianity_by_country"},
+      "learnMore": {"wiki": "Christianity by country"}
+    },
+    {
+      "id": "rel-i12", "subject": "religion", "topic": "Ethics", "type": "blank", "added": "2026-11-30",
+      "intro": "Jesus called this the second great commandment, quoting the Book of Leviticus.",
+      "prompt": "Complete the commandment.",
+      "text": "Love your ___ as yourself.",
+      "blanks": ["neighbor"],
+      "extra": ["family", "country", "friend"],
+      "explanation": "In the Gospels, Jesus pairs it with loving God with all your heart, soul and mind, and says all the law hangs on these two. Versions of this 'golden rule' appear in Judaism, Confucianism, Islam and many other traditions.",
+      "source": {"label": "Wikipedia: Great Commandment", "url": "https://en.wikipedia.org/wiki/Great_Commandment"},
+      "learnMore": {"wiki": "Great Commandment"}
+    },
+    {
+      "id": "rel-i13", "subject": "religion", "topic": "Review", "type": "crossword", "added": "2026-11-30",
+      "intro": "A mini crossword of words from the world's religions.",
+      "prompt": "Solve the religion crossword.",
+      "size": [10, 9],
+      "entries": [{"r": 1, "c": 1, "dir": "across", "answer": "DIWALI", "clue": "Festival of lights"}, {"r": 0, "c": 4, "dir": "down", "answer": "MANTRA", "clue": "Sacred phrase repeated in meditation"}, {"r": 5, "c": 0, "dir": "across", "answer": "SABBATH", "clue": "Day of rest"}, {"r": 3, "c": 0, "dir": "down", "answer": "MOSQUE", "clue": "Muslim place of worship"}, {"r": 5, "c": 5, "dir": "down", "answer": "TORAH", "clue": "First five books of the Hebrew Bible"}, {"r": 7, "c": 3, "dir": "across", "answer": "GURU", "clue": "Spiritual teacher"}, {"r": 9, "c": 5, "dir": "across", "answer": "HAJJ", "clue": "Pilgrimage to Mecca"}],
+      "explanation": "Answers: Torah, Hajj, Sabbath, mantra, guru, mosque and Diwali.",
+      "source": {"label": "Wikipedia: Religion", "url": "https://en.wikipedia.org/wiki/Religion"},
+      "learnMore": {"wiki": "Religion"}
     }
   ]
 }

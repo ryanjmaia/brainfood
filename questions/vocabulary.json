@@ -408,6 +408,405 @@
       "entries": [{"r": 4, "c": 0, "dir": "across", "answer": "SANGUINE", "clue": "Optimistic in a hard situation"}, {"r": 0, "c": 0, "dir": "down", "answer": "OBFUSCATE", "clue": "Make deliberately unclear"}, {"r": 0, "c": 2, "dir": "down", "answer": "LACONIC", "clue": "Using very few words"}, {"r": 1, "c": 7, "dir": "down", "answer": "HEGEMONY", "clue": "Dominance of one state over others"}, {"r": 8, "c": 0, "dir": "across", "answer": "ERSATZ", "clue": "An inferior substitute"}],
       "explanation": "Answers: laconic, ersatz, sanguine, hegemony and obfuscate.",
       "source": {"label": "Merriam-Webster", "url": "https://www.merriam-webster.com/"}
+    },
+    {
+      "id": "voc-017", "subject": "vocabulary", "topic": "Criticism", "type": "single", "added": "2026-11-30",
+      "intro": "This adjective came into English from Latin in the 1600s and is a favorite of theater and book critics.",
+      "prompt": "What does 'jejune' mean?",
+      "options": ["Naive and simplistic, or dull", "Youthfully energetic", "Overly decorated", "Sharply witty"],
+      "answer": 0,
+      "vocab": {
+        "word": "jejune",
+        "pronunciation": "jih-JOON",
+        "partOfSpeech": "adjective",
+        "definition": "Naive, simplistic and superficial; also, dull and lacking interest.",
+        "connotation": "Dismissive and condescending. Calling an argument jejune means it's immature or shallow.",
+        "example": "Reviewers found the novel's take on politics jejune, as if written by a clever teenager.",
+        "etymology": "Latin jejunus, 'fasting' or 'meager.' The same root names the jejunum, a section of the small intestine often found empty after death.",
+        "related": "It's often confused with French jeune, 'young,' which helped it pick up the sense of 'immature.'"
+      },
+      "source": {"label": "Merriam-Webster: jejune", "url": "https://www.merriam-webster.com/dictionary/jejune"}
+    },
+    {
+      "id": "voc-018", "subject": "vocabulary", "topic": "Criticism", "type": "single", "added": "2026-11-30",
+      "intro": "This word comes from Greek through Latin, and doctors once used it for a particular kind of medicine.",
+      "prompt": "What does 'anodyne' mean?",
+      "options": [
+        "Inoffensive and bland, unlikely to provoke anyone",
+        "Harshly critical",
+        "Mysterious and hard to define",
+        "Legally binding"
+      ],
+      "answer": 0,
+      "vocab": {
+        "word": "anodyne",
+        "pronunciation": "AN-uh-dyne",
+        "partOfSpeech": "adjective; noun",
+        "definition": "Not likely to provoke disapproval; bland. As a noun, a painkiller.",
+        "connotation": "Usually mildly negative: something anodyne is safe to the point of saying nothing.",
+        "example": "The press release was so anodyne that reporters couldn't find a single quotable line.",
+        "etymology": "Greek anōdynos, 'painless,' from an- ('without') + odynē ('pain'). It meant a painkiller before it meant 'bland.'"
+      },
+      "source": {"label": "Merriam-Webster: anodyne", "url": "https://www.merriam-webster.com/dictionary/anodyne"}
+    },
+    {
+      "id": "voc-019", "subject": "vocabulary", "topic": "Argument", "type": "single", "added": "2026-11-30",
+      "intro": "This adjective is common in academic book reviews and media criticism.",
+      "prompt": "What does 'tendentious' mean?",
+      "options": [
+        "Promoting a particular point of view, especially a controversial one",
+        "Hesitant and unsure",
+        "Caring and gentle",
+        "Long-lasting"
+      ],
+      "answer": 0,
+      "vocab": {
+        "word": "tendentious",
+        "pronunciation": "ten-DEN-shus",
+        "partOfSpeech": "adjective",
+        "definition": "Expressing or promoting a particular cause or point of view, especially a contested one.",
+        "connotation": "Negative. It suggests a slanted presentation passing itself off as neutral.",
+        "example": "The documentary's tendentious editing left out every expert who disagreed with the director.",
+        "etymology": "From 'tendency,' modeled on German tendenziös. It's built from the idea of tending, or leaning, toward one side."
+      },
+      "source": {"label": "Merriam-Webster: tendentious", "url": "https://www.merriam-webster.com/dictionary/tendentious"}
+    },
+    {
+      "id": "voc-020", "subject": "vocabulary", "topic": "Character", "type": "single", "added": "2026-11-30",
+      "intro": "This four-syllable adjective comes from Latin and shows up often in reporting on politics and courts.",
+      "prompt": "What does 'mendacious' mean?",
+      "options": ["Lying; untruthful", "Begging for money", "Easily frightened", "Very forgetful"],
+      "answer": 0,
+      "vocab": {
+        "word": "mendacious",
+        "pronunciation": "men-DAY-shus",
+        "partOfSpeech": "adjective",
+        "definition": "Not telling the truth; lying.",
+        "connotation": "Strongly negative and formal. Stronger than 'misleading': it implies habitual or deliberate lying.",
+        "example": "The inquiry found the company's safety reports not just wrong but mendacious.",
+        "etymology": "Latin mendax, 'lying.' Noun: mendacity.",
+        "related": "Don't confuse it with mendicant, which means 'begging,' from a different Latin root."
+      },
+      "source": {"label": "Merriam-Webster: mendacious", "url": "https://www.merriam-webster.com/dictionary/mendacious"}
+    },
+    {
+      "id": "voc-021", "subject": "vocabulary", "topic": "Intellect", "type": "single", "added": "2026-11-30",
+      "intro": "This adjective came into English from Latin in the 1600s and turns up most often in academic writing.",
+      "prompt": "What does 'recondite' mean?",
+      "options": [
+        "Little known and hard to understand",
+        "Recently renovated",
+        "Deeply regretted",
+        "Calmly reasonable"
+      ],
+      "answer": 0,
+      "vocab": {
+        "word": "recondite",
+        "pronunciation": "REK-un-dyte",
+        "partOfSpeech": "adjective",
+        "definition": "Little known; dealing with obscure or difficult knowledge.",
+        "connotation": "Neutral to admiring, though it can hint that something is needlessly obscure.",
+        "example": "Her lecture moved from recondite medieval tax law to modern budget politics with surprising ease.",
+        "etymology": "Latin reconditus, 'hidden away,' from recondere, 'to put away, hide.'"
+      },
+      "source": {"label": "Merriam-Webster: recondite", "url": "https://www.merriam-webster.com/dictionary/recondite"}
+    },
+    {
+      "id": "voc-022", "subject": "vocabulary", "topic": "Argument", "type": "single", "added": "2026-11-30",
+      "intro": "This adjective is common in formal writing and in judges' opinions.",
+      "prompt": "What does 'apposite' mean?",
+      "options": [
+        "Apt; especially well suited to the situation",
+        "Directly opposed",
+        "Placed side by side",
+        "Strangely unrelated"
+      ],
+      "answer": 0,
+      "vocab": {
+        "word": "apposite",
+        "pronunciation": "AP-uh-zit",
+        "partOfSpeech": "adjective",
+        "definition": "Apt in the circumstances or in relation to something; relevant.",
+        "connotation": "Positive. Calling a remark apposite praises its timing and fit.",
+        "example": "Her apposite quotation from Orwell ended the debate better than any statistic could.",
+        "etymology": "Latin appositus, 'put near,' from apponere, 'to place beside.'",
+        "related": "Not the same as 'opposite,' though the two are often confused."
+      },
+      "source": {"label": "Merriam-Webster: apposite", "url": "https://www.merriam-webster.com/dictionary/apposite"}
+    },
+    {
+      "id": "voc-023", "subject": "vocabulary", "topic": "Style", "type": "single", "added": "2026-11-30",
+      "intro": "This adjective is mostly used in academic and legal writing.",
+      "prompt": "What does 'otiose' mean?",
+      "options": [
+        "Serving no practical purpose; superfluous",
+        "Extremely hard-working",
+        "Painfully slow",
+        "Openly hostile"
+      ],
+      "answer": 0,
+      "vocab": {
+        "word": "otiose",
+        "pronunciation": "OH-shee-ohss",
+        "partOfSpeech": "adjective",
+        "definition": "Serving no practical purpose or result; unnecessary.",
+        "connotation": "Mildly dismissive and very formal. Editors use it about words or clauses that add nothing.",
+        "example": "The final paragraph is otiose; it repeats the introduction almost word for word.",
+        "etymology": "Latin otiosus, 'at leisure,' from otium, 'leisure.' Originally it meant idle or lazy."
+      },
+      "source": {"label": "Merriam-Webster: otiose", "url": "https://www.merriam-webster.com/dictionary/otiose"}
+    },
+    {
+      "id": "voc-024", "subject": "vocabulary", "topic": "Style", "type": "single", "added": "2026-11-30",
+      "intro": "This adjective came into English from Latin in the 1400s and is mostly used about writing and speeches.",
+      "prompt": "What does 'prolix' mean?",
+      "options": [
+        "Using too many words; tediously long",
+        "Very productive",
+        "Professional in manner",
+        "Fond of arguing"
+      ],
+      "answer": 0,
+      "vocab": {
+        "word": "prolix",
+        "pronunciation": "proh-LIKS",
+        "partOfSpeech": "adjective",
+        "definition": "Using or containing too many words; tediously lengthy.",
+        "connotation": "Negative, but polite-sounding. A gentle way to say 'long-winded.'",
+        "example": "The judge's prolix opinion ran to 300 pages, most of them restating earlier cases.",
+        "etymology": "Latin prolixus, 'extended.' Its opposite is concise or laconic."
+      },
+      "source": {"label": "Merriam-Webster: prolix", "url": "https://www.merriam-webster.com/dictionary/prolix"}
+    },
+    {
+      "id": "voc-025", "subject": "vocabulary", "topic": "Temperament", "type": "single", "added": "2026-11-30",
+      "intro": "This adjective comes from Latin and is often used in sports and political reporting.",
+      "prompt": "What does 'truculent' mean?",
+      "options": [
+        "Eager to argue or fight; aggressively defiant",
+        "Truthful to a fault",
+        "Slow-moving",
+        "Easily fooled"
+      ],
+      "answer": 0,
+      "vocab": {
+        "word": "truculent",
+        "pronunciation": "TRUK-yuh-lunt",
+        "partOfSpeech": "adjective",
+        "definition": "Eager or quick to argue or fight; aggressively defiant.",
+        "connotation": "Negative. It suggests surly hostility rather than principled resistance.",
+        "example": "The minister gave a truculent interview, attacking every question as biased.",
+        "etymology": "Latin truculentus, from trux, 'fierce, savage.'"
+      },
+      "source": {"label": "Merriam-Webster: truculent", "url": "https://www.merriam-webster.com/dictionary/truculent"}
+    },
+    {
+      "id": "voc-026", "subject": "vocabulary", "topic": "Temperament", "type": "single", "added": "2026-11-30",
+      "intro": "This noun is common in Stoic philosophy and in modern writing about leadership.",
+      "prompt": "What does 'equanimity' mean?",
+      "options": [
+        "Calm and composure, especially under pressure",
+        "Equal treatment for everyone",
+        "A balanced diet",
+        "A fair division of property"
+      ],
+      "answer": 0,
+      "vocab": {
+        "word": "equanimity",
+        "pronunciation": "ee-kwuh-NIM-ih-tee",
+        "partOfSpeech": "noun",
+        "definition": "Mental calmness and evenness of temper, especially in a difficult situation.",
+        "connotation": "Positive and admiring.",
+        "example": "She received the election results with remarkable equanimity, thanking her staff before discussing what went wrong.",
+        "etymology": "Latin aequanimitas, from aequus, 'even' + animus, 'mind.' It shares its root with magnanimous and pusillanimous."
+      },
+      "source": {"label": "Merriam-Webster: equanimity", "url": "https://www.merriam-webster.com/dictionary/equanimity"}
+    },
+    {
+      "id": "voc-027", "subject": "vocabulary", "topic": "Money", "type": "single", "added": "2026-11-30",
+      "intro": "This adjective is often used in economics and business reporting, and sometimes about people.",
+      "prompt": "What does 'parsimonious' mean?",
+      "options": [
+        "Extremely unwilling to spend money or resources",
+        "Very generous",
+        "Related to religious ministry",
+        "Fond of luxury"
+      ],
+      "answer": 0,
+      "vocab": {
+        "word": "parsimonious",
+        "pronunciation": "par-sih-MOH-nee-us",
+        "partOfSpeech": "adjective",
+        "definition": "Very unwilling to spend money or use resources.",
+        "connotation": "Usually negative about people (stingy), but positive in science, where a parsimonious explanation is the simplest one that works.",
+        "example": "The parsimonious budget left the library with no money for new books.",
+        "etymology": "Latin parsimonia, from parcere, 'to spare.'",
+        "related": "The 'principle of parsimony' is another name for Occam's razor."
+      },
+      "source": {"label": "Merriam-Webster: parsimonious", "url": "https://www.merriam-webster.com/dictionary/parsimonious"}
+    },
+    {
+      "id": "voc-028", "subject": "vocabulary", "topic": "Mood", "type": "single", "added": "2026-11-30",
+      "intro": "This adjective is common in literary reviews and descriptions of music.",
+      "prompt": "What does 'lugubrious' mean?",
+      "options": ["Looking or sounding sad and dismal", "Slippery and smooth", "Boastful", "Light and cheerful"],
+      "answer": 0,
+      "vocab": {
+        "word": "lugubrious",
+        "pronunciation": "luh-GOO-bree-us",
+        "partOfSpeech": "adjective",
+        "definition": "Looking or sounding sad and dismal, often exaggeratedly so.",
+        "connotation": "Often slightly mocking: it suggests gloom laid on a bit thick.",
+        "example": "The band's lugubrious ballad emptied the dance floor.",
+        "etymology": "Latin lugubris, from lugere, 'to mourn.'"
+      },
+      "source": {"label": "Merriam-Webster: lugubrious", "url": "https://www.merriam-webster.com/dictionary/lugubrious"}
+    },
+    {
+      "id": "voc-029", "subject": "vocabulary", "topic": "Effort", "type": "single", "added": "2026-11-30",
+      "intro": "This adjective comes from Latin and is common in workplace and legal writing.",
+      "prompt": "What does 'perfunctory' mean?",
+      "options": [
+        "Done with minimal effort, as a routine duty",
+        "Done perfectly",
+        "Done in secret",
+        "Done enthusiastically"
+      ],
+      "answer": 0,
+      "vocab": {
+        "word": "perfunctory",
+        "pronunciation": "per-FUNK-tuh-ree",
+        "partOfSpeech": "adjective",
+        "definition": "Carried out with minimal effort or reflection, as a matter of routine.",
+        "connotation": "Negative. It suggests going through the motions.",
+        "example": "After a perfunctory apology, the airline went back to blaming the weather.",
+        "etymology": "Late Latin perfunctorius, 'careless,' from perfungi, 'to get through with, discharge.'"
+      },
+      "source": {"label": "Merriam-Webster: perfunctory", "url": "https://www.merriam-webster.com/dictionary/perfunctory"}
+    },
+    {
+      "id": "voc-030", "subject": "vocabulary", "topic": "Intellect", "type": "single", "added": "2026-11-30",
+      "intro": "This adjective is often used after the fact, in obituaries and in histories of financial crises.",
+      "prompt": "What does 'prescient' mean?",
+      "options": [
+        "Having knowledge of events before they happen",
+        "Present at the time",
+        "Officially prescribed",
+        "Painfully self-aware"
+      ],
+      "answer": 0,
+      "vocab": {
+        "word": "prescient",
+        "pronunciation": "PRESH-unt",
+        "partOfSpeech": "adjective",
+        "definition": "Having or showing knowledge of events before they take place.",
+        "connotation": "Admiring. It credits foresight, usually confirmed later.",
+        "example": "Her 2005 paper on mortgage risk looks remarkably prescient after the 2008 crash.",
+        "etymology": "Latin praescire, 'to know beforehand,' from prae ('before') + scire ('to know'), the same root as 'science.'"
+      },
+      "source": {"label": "Merriam-Webster: prescient", "url": "https://www.merriam-webster.com/dictionary/prescient"}
+    },
+    {
+      "id": "voc-031", "subject": "vocabulary", "topic": "Character", "type": "single", "added": "2026-11-30",
+      "intro": "This adjective entered English in the 1600s and is common in political and cultural commentary.",
+      "prompt": "What does 'sanctimonious' mean?",
+      "options": [
+        "Making a show of being morally superior",
+        "Deeply and sincerely religious",
+        "Officially approved",
+        "Peaceful and calm"
+      ],
+      "answer": 0,
+      "vocab": {
+        "word": "sanctimonious",
+        "pronunciation": "sank-tih-MOH-nee-us",
+        "partOfSpeech": "adjective",
+        "definition": "Making a show of being morally superior to other people.",
+        "connotation": "Negative. It accuses someone of self-righteous hypocrisy, not real virtue.",
+        "example": "His sanctimonious lecture about honesty rang hollow once his own expense claims came out.",
+        "etymology": "Latin sanctimonia, 'sanctity.' It once meant genuinely holy; the mocking sense took over by the 1600s."
+      },
+      "source": {"label": "Merriam-Webster: sanctimonious", "url": "https://www.merriam-webster.com/dictionary/sanctimonious"}
+    },
+    {
+      "id": "voc-032", "subject": "vocabulary", "topic": "Experience", "type": "single", "added": "2026-11-30",
+      "intro": "This adjective is often used in writing about religion, music and love.",
+      "prompt": "What does 'ineffable' mean?",
+      "options": [
+        "Too great or extreme to be expressed in words",
+        "Unable to be erased",
+        "Unbearably rude",
+        "Not effective"
+      ],
+      "answer": 0,
+      "vocab": {
+        "word": "ineffable",
+        "pronunciation": "in-EF-uh-bul",
+        "partOfSpeech": "adjective",
+        "definition": "Too great or extreme to be expressed or described in words.",
+        "connotation": "Positive and elevated, usually about beauty, joy or the sacred.",
+        "example": "Standing at the summit at sunrise, she felt an ineffable sense of peace.",
+        "etymology": "Latin ineffabilis, from in- ('not') + effari ('to utter')."
+      },
+      "source": {"label": "Merriam-Webster: ineffable", "url": "https://www.merriam-webster.com/dictionary/ineffable"}
+    },
+    {
+      "id": "voc-i07", "subject": "vocabulary", "topic": "Review", "type": "match", "added": "2026-11-30",
+      "intro": "All five of these words are new to Brainfood's vocabulary bank.",
+      "prompt": "Match each word to its meaning.",
+      "pairs": [["Jejune", "Naive and simplistic"], ["Anodyne", "Bland and inoffensive"], ["Prolix", "Tediously wordy"], ["Truculent", "Eager to fight"], ["Prescient", "Showing foresight"]],
+      "leftLabel": "Word",
+      "rightLabel": "Meaning",
+      "explanation": "Jejune means naive or dull, anodyne means bland, prolix means wordy, truculent means combative and prescient means showing foresight.",
+      "source": {"label": "Merriam-Webster", "url": "https://www.merriam-webster.com/"}
+    },
+    {
+      "id": "voc-i08", "subject": "vocabulary", "topic": "Review", "type": "match", "added": "2026-11-30",
+      "intro": "These five words are easy to confuse with words that look alike.",
+      "prompt": "Match each word to its meaning.",
+      "pairs": [["Apposite", "Apt and relevant"], ["Mendacious", "Untruthful"], ["Otiose", "Serving no purpose"], ["Recondite", "Obscure"], ["Parsimonious", "Stingy"]],
+      "leftLabel": "Word",
+      "rightLabel": "Meaning",
+      "explanation": "Apposite means apt (not 'opposite'), mendacious means lying (not 'mendicant,' begging), otiose means pointless, recondite means obscure and parsimonious means stingy.",
+      "source": {"label": "Merriam-Webster", "url": "https://www.merriam-webster.com/"}
+    },
+    {
+      "id": "voc-i09", "subject": "vocabulary", "topic": "Connotation", "type": "sort", "added": "2026-11-30",
+      "intro": "These words describe how people behave or come across.",
+      "prompt": "Sort them by whether they're usually a compliment or a criticism.",
+      "groups": ["Compliment", "Criticism"],
+      "items": [{"text": "Equanimity", "group": 0}, {"text": "Prescient", "group": 0}, {"text": "Apposite", "group": 0}, {"text": "Sanctimonious", "group": 1}, {"text": "Mendacious", "group": 1}, {"text": "Truculent", "group": 1}],
+      "explanation": "Equanimity, prescient and apposite praise calm, foresight and aptness. Sanctimonious, mendacious and truculent criticize self-righteousness, lying and aggression.",
+      "source": {"label": "Merriam-Webster", "url": "https://www.merriam-webster.com/"}
+    },
+    {
+      "id": "voc-i10", "subject": "vocabulary", "topic": "In context", "type": "blank", "added": "2026-11-30",
+      "intro": "Use a word from Brainfood's vocabulary questions.",
+      "prompt": "Fill in the blank.",
+      "text": "After a ___ glance at the contract, he signed it and went back to his phone.",
+      "blanks": ["perfunctory"],
+      "extra": ["lugubrious", "ineffable", "jejune"],
+      "explanation": "Perfunctory means done with minimal effort, as a routine.",
+      "source": {"label": "Merriam-Webster: perfunctory", "url": "https://www.merriam-webster.com/dictionary/perfunctory"}
+    },
+    {
+      "id": "voc-i11", "subject": "vocabulary", "topic": "In context", "type": "blank", "added": "2026-11-30",
+      "intro": "Use words from Brainfood's vocabulary questions.",
+      "prompt": "Fill in the blanks.",
+      "text": "She answered the reporter's ___ questions with complete ___.",
+      "blanks": ["tendentious", "equanimity"],
+      "extra": ["anodyne", "otiose", "parsimony"],
+      "explanation": "Equanimity is calm under pressure; a tendentious account is slanted toward one side.",
+      "source": {"label": "Merriam-Webster", "url": "https://www.merriam-webster.com/"}
+    },
+    {
+      "id": "voc-i12", "subject": "vocabulary", "topic": "Review", "type": "crossword", "added": "2026-11-30",
+      "intro": "A mini crossword built from Brainfood's newest vocabulary words.",
+      "prompt": "Solve the vocabulary crossword.",
+      "size": [9, 9],
+      "entries": [{"r": 3, "c": 0, "dir": "across", "answer": "PRESCIENT", "clue": "Knowing events before they happen"}, {"r": 2, "c": 2, "dir": "down", "answer": "JEJUNE", "clue": "Naive and simplistic"}, {"r": 3, "c": 0, "dir": "down", "answer": "PROLIX", "clue": "Tediously wordy"}, {"r": 2, "c": 7, "dir": "down", "answer": "ANODYNE", "clue": "Bland; also, a painkiller"}, {"r": 0, "c": 4, "dir": "down", "answer": "TRUCULENT", "clue": "Eager to fight"}, {"r": 0, "c": 3, "dir": "across", "answer": "OTIOSE", "clue": "Serving no purpose"}],
+      "explanation": "Answers: prolix, otiose, jejune, anodyne, prescient and truculent.",
+      "source": {"label": "Merriam-Webster", "url": "https://www.merriam-webster.com/"}
     }
   ]
 }

@@ -386,3 +386,9 @@ span.tok { cursor: default; display: inline-block; }
 .vcards.equation .vcard { flex: 1; justify-content: center; }
 .vcards.equation .vop { align-self: center; font-size: 22px; font-weight: 700; color: var(--muted); }
 @media (max-width: 360px) { .vcards { grid-template-columns: repeat(min(var(--cols, 3), 2), minmax(0, 1fr)); } }
+
+.mapwrap .hit { fill: transparent; stroke: var(--accent); stroke-width: 1.5; stroke-dasharray: 3 3; cursor: pointer; }
+.mapwrap .hit.sel { fill: var(--accent-soft); stroke-dasharray: none; }
+.mapwrap .hit.right { fill: color-mix(in srgb, var(--good) 25%, transparent); stroke: var(--good); stroke-dasharray: none; }
+.mapwrap .hit.missed { stroke: var(--good); }
+.mapwrap .hit.wrong { fill: color-mix(in srgb, var(--bad) 25%, transparent); stroke: var(--bad); stroke-dasharray: none; }

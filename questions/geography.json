@@ -333,6 +333,315 @@
       "entries": [{"r": 4, "c": 0, "dir": "across", "answer": "OSLO", "clue": "Capital of Norway"}, {"r": 1, "c": 0, "dir": "down", "answer": "HANOI", "clue": "Capital of Vietnam"}, {"r": 4, "c": 2, "dir": "down", "answer": "LIMA", "clue": "Capital of Peru"}, {"r": 0, "c": 3, "dir": "down", "answer": "CAIRO", "clue": "Capital of Egypt"}, {"r": 7, "c": 2, "dir": "across", "answer": "ATHENS", "clue": "Capital of Greece"}, {"r": 1, "c": 3, "dir": "across", "answer": "ABUJA", "clue": "Capital of Nigeria"}, {"r": 0, "c": 7, "dir": "down", "answer": "BAKU", "clue": "Capital of Azerbaijan"}, {"r": 0, "c": 5, "dir": "down", "answer": "QUITO", "clue": "Capital of Ecuador"}],
       "explanation": "Answers: Cairo (Egypt), Lima (Peru), Oslo (Norway), Hanoi (Vietnam), Abuja (Nigeria), Quito (Ecuador), Athens (Greece) and Baku (Azerbaijan).",
       "source": {"label": "Wikipedia: List of national capitals", "url": "https://en.wikipedia.org/wiki/List_of_national_capitals"}
+    },
+    {
+      "id": "geo-017", "subject": "geography", "topic": "Deserts", "type": "single", "added": "2026-11-30",
+      "intro": "A desert is defined by how little precipitation it gets, not by how hot it is.",
+      "prompt": "What is the largest desert on Earth?",
+      "options": ["Antarctica", "The Sahara", "The Gobi", "The Arabian Desert"],
+      "answer": 0,
+      "explanation": "Antarctica gets so little snow and rain that it counts as a desert, and it covers about 14 million km². The Sahara, at about 9 million km², is the largest hot desert. The Arctic is the second-largest desert overall.",
+      "visual": {"kind": "bars", "title": "Largest deserts (million km²)", "items": [{"label": "Antarctic", "value": 14.2, "display": "14.2", "key": true}, {"label": "Arctic", "value": 13.9, "display": "13.9"}, {"label": "Sahara", "value": 9.2, "display": "9.2"}, {"label": "Arabian", "value": 2.3, "display": "2.3"}, {"label": "Gobi", "value": 1.3, "display": "1.3"}]},
+      "source": {"label": "Wikipedia: List of deserts by area", "url": "https://en.wikipedia.org/wiki/List_of_deserts_by_area"},
+      "learnMore": {"wiki": "List of deserts by area"}
+    },
+    {
+      "id": "geo-018", "subject": "geography", "topic": "Rivers", "type": "single", "added": "2026-11-30",
+      "intro": "The Nile and the Amazon compete for the title of world's longest river, depending on how you measure them.",
+      "prompt": "Which river carries by far the most water?",
+      "options": ["The Amazon", "The Nile", "The Congo", "The Mississippi"],
+      "answer": 0,
+      "explanation": "The Amazon discharges about 200,000 cubic meters of water per second, roughly a fifth of all the fresh water rivers send into the oceans and more than the next several largest rivers combined. The Congo is second.",
+      "source": {"label": "Wikipedia: Amazon River", "url": "https://en.wikipedia.org/wiki/Amazon_River"},
+      "learnMore": {"wiki": "Amazon River"}
+    },
+    {
+      "id": "geo-019", "subject": "geography", "topic": "Lakes", "type": "single", "added": "2026-11-30",
+      "intro": "This lake in Siberia is more than 25 million years old, making it the oldest lake in the world.",
+      "prompt": "What makes Lake Baikal unique?",
+      "options": [
+        "It's the deepest lake and holds about a fifth of Earth's unfrozen fresh surface water",
+        "It's the saltiest lake on Earth",
+        "It's the largest lake by area",
+        "It's the highest navigable lake in the world"
+      ],
+      "answer": 0,
+      "explanation": "Baikal is about 1,640 meters deep and holds more water than all of North America's Great Lakes combined. The Caspian Sea is the largest lake by area, and Lake Titicaca on the Peru-Bolivia border is called the highest navigable lake.",
+      "source": {"label": "Wikipedia: Lake Baikal", "url": "https://en.wikipedia.org/wiki/Lake_Baikal"},
+      "learnMore": {"wiki": "Lake Baikal"}
+    },
+    {
+      "id": "geo-020", "subject": "geography", "topic": "Capitals", "type": "single", "added": "2026-11-30",
+      "intro": "This South American country splits its capital functions between two cities: one holds the government, and the other is the constitutional capital.",
+      "prompt": "Which country has both La Paz and Sucre as capitals?",
+      "options": ["Bolivia", "Peru", "Ecuador", "Paraguay"],
+      "answer": 0,
+      "explanation": "Sucre is Bolivia's constitutional capital and home of its supreme court. La Paz is the seat of government, and at about 3,600 meters it's the highest seat of government in the world.",
+      "source": {"label": "Wikipedia: Bolivia", "url": "https://en.wikipedia.org/wiki/Bolivia"},
+      "learnMore": {"wiki": "Bolivia"}
+    },
+    {
+      "id": "geo-021", "subject": "geography", "topic": "Borders", "type": "multi", "added": "2026-11-30",
+      "intro": "Most countries have a handful of neighbors, but a few border more than a dozen.",
+      "prompt": "Which two countries share the record for the most land neighbors, with 14 each?",
+      "options": ["China", "Russia", "Brazil", "Germany"],
+      "answer": [0, 1],
+      "explanation": "China and Russia each border 14 countries. Brazil borders 10 (counting France, via French Guiana) and Germany 9. China and Russia even share two separate stretches of border, on either side of Mongolia.",
+      "source": {"label": "Wikipedia: List of countries and territories by number of land borders", "url": "https://en.wikipedia.org/wiki/List_of_countries_and_territories_by_number_of_land_borders"},
+      "learnMore": {"wiki": "List of countries and territories by number of land borders"}
+    },
+    {
+      "id": "geo-022", "subject": "geography", "topic": "The equator", "type": "multi", "added": "2026-11-30",
+      "intro": "The equator runs through 13 countries across South America, Africa and Asia.",
+      "prompt": "Which of these countries does the equator pass through?",
+      "options": ["Kenya", "Indonesia", "Nigeria", "India"],
+      "answer": [0, 1],
+      "explanation": "The equator crosses Kenya, Indonesia, Ecuador (named after it), Brazil, Colombia, Uganda, the Democratic Republic of the Congo and others. Nigeria is entirely north of it, as is India.",
+      "source": {"label": "Wikipedia: Equator", "url": "https://en.wikipedia.org/wiki/Equator"},
+      "learnMore": {"wiki": "Equator"}
+    },
+    {
+      "id": "geo-023", "subject": "geography", "topic": "Landforms", "type": "single", "added": "2026-11-30",
+      "intro": "The shores of one body of water in the Middle East are the lowest dry land on Earth.",
+      "prompt": "About how far below sea level is the Dead Sea's shore?",
+      "options": ["About 430 meters", "About 40 meters", "About 1,500 meters", "About 100 meters"],
+      "answer": 0,
+      "explanation": "The shore sits about 430 meters below sea level and is getting lower as the sea shrinks by roughly a meter a year. The water is so salty, about 34%, that people float easily and almost nothing can live in it.",
+      "source": {"label": "Wikipedia: Dead Sea", "url": "https://en.wikipedia.org/wiki/Dead_Sea"},
+      "learnMore": {"wiki": "Dead Sea"}
+    },
+    {
+      "id": "geo-024", "subject": "geography", "topic": "Earth science", "type": "single", "added": "2026-11-30",
+      "intro": "About 75% of the world's volcanoes and about 90% of its earthquakes occur along one horseshoe-shaped zone.",
+      "prompt": "The 'Ring of Fire' surrounds which ocean?",
+      "options": ["The Pacific", "The Atlantic", "The Indian", "The Arctic"],
+      "answer": 0,
+      "explanation": "The Ring of Fire traces the edges of the Pacific plate and its neighbors, from New Zealand through Indonesia, Japan, Alaska and down the Americas to Chile. Most of it is made of subduction zones, where one plate sinks under another.",
+      "source": {"label": "Wikipedia: Ring of Fire", "url": "https://en.wikipedia.org/wiki/Ring_of_Fire"},
+      "learnMore": {"wiki": "Ring of Fire"}
+    },
+    {
+      "id": "geo-025", "subject": "geography", "topic": "Africa", "type": "single", "added": "2026-11-30",
+      "intro": "When South Sudan became independent in 2011, Sudan lost its place as Africa's largest country.",
+      "prompt": "Which is now the largest country in Africa by area?",
+      "options": ["Algeria", "The Democratic Republic of the Congo", "Libya", "Nigeria"],
+      "answer": 0,
+      "explanation": "Algeria covers about 2.4 million km², most of it Sahara. The DR Congo is second. Nigeria is Africa's most populous country, but it's much smaller by area.",
+      "source": {"label": "Wikipedia: Algeria", "url": "https://en.wikipedia.org/wiki/Algeria"},
+      "learnMore": {"wiki": "Algeria"}
+    },
+    {
+      "id": "geo-026", "subject": "geography", "topic": "Microstates", "type": "single", "added": "2026-11-30",
+      "intro": "Two independent countries are completely surrounded by Italy.",
+      "prompt": "Besides Vatican City, which is the other?",
+      "options": ["San Marino", "Monaco", "Liechtenstein", "Andorra"],
+      "answer": 0,
+      "explanation": "San Marino, on a mountain in north-central Italy, claims to be the world's oldest surviving republic, traditionally founded in 301 CE. Monaco borders France, Liechtenstein sits between Switzerland and Austria, and Andorra is between France and Spain.",
+      "source": {"label": "Wikipedia: San Marino", "url": "https://en.wikipedia.org/wiki/San_Marino"},
+      "learnMore": {"wiki": "San Marino"}
+    },
+    {
+      "id": "geo-027", "subject": "geography", "topic": "North America", "type": "single", "added": "2026-11-30",
+      "intro": "The world's largest island is home to about 57,000 people and is mostly covered by an ice sheet up to 3 km thick.",
+      "prompt": "Greenland is an autonomous territory of which country?",
+      "options": ["Denmark", "Norway", "Canada", "Iceland"],
+      "answer": 0,
+      "explanation": "Greenland is part of the Kingdom of Denmark, with home rule over most matters. Geographically it's part of North America, and most of its people are Inuit. Its future became a topic of international debate after US President Trump said he wanted to acquire it.",
+      "source": {"label": "Wikipedia: Greenland", "url": "https://en.wikipedia.org/wiki/Greenland"},
+      "learnMore": {"wiki": "Greenland"}
+    },
+    {
+      "id": "geo-028", "subject": "geography", "topic": "Canals", "type": "single", "added": "2026-11-30",
+      "intro": "The Panama Canal opened in 1914 and was controlled by the United States for most of the 20th century.",
+      "prompt": "When did Panama take full control of the canal?",
+      "options": ["1999", "1964", "1979", "2014"],
+      "answer": 0,
+      "explanation": "Under the 1977 Torrijos-Carter Treaties, the US handed over the canal at the end of 1999. Ships are raised about 26 meters by locks to cross Gatun Lake and then lowered again, so the canal depends on rainfall to keep working.",
+      "source": {"label": "Wikipedia: Panama Canal", "url": "https://en.wikipedia.org/wiki/Panama_Canal"},
+      "learnMore": {"wiki": "Panama Canal"}
+    },
+    {
+      "id": "geo-029", "subject": "geography", "topic": "Africa", "type": "single", "added": "2026-11-30",
+      "intro": "Africa's tallest mountain is a dormant volcano that rises almost 5,900 meters on its own, not as part of a range.",
+      "prompt": "In which country is Mount Kilimanjaro?",
+      "options": ["Tanzania", "Kenya", "Ethiopia", "Uganda"],
+      "answer": 0,
+      "explanation": "Kilimanjaro is in northeastern Tanzania, near the Kenyan border, which is why it's often photographed from Kenya's Amboseli park. Its glaciers have shrunk by more than 80% since 1912.",
+      "source": {"label": "Wikipedia: Mount Kilimanjaro", "url": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro"},
+      "learnMore": {"wiki": "Mount Kilimanjaro"}
+    },
+    {
+      "id": "geo-030", "subject": "geography", "topic": "Asia", "type": "single", "added": "2026-11-30",
+      "intro": "The Himalayan kingdom of Bhutan measures its success with a distinctive indicator.",
+      "prompt": "What is Bhutan famous for measuring instead of relying only on GDP?",
+      "options": ["Gross National Happiness", "The Human Freedom Index", "Carbon neutrality", "Literacy"],
+      "answer": 0,
+      "explanation": "The fourth king, Jigme Singye Wangchuck, coined the idea in the 1970s. Bhutan is also one of the few carbon-negative countries, absorbing more CO₂ than it emits, thanks mostly to its forests.",
+      "source": {"label": "Wikipedia: Gross National Happiness", "url": "https://en.wikipedia.org/wiki/Gross_National_Happiness"},
+      "learnMore": {"wiki": "Gross National Happiness"}
+    },
+    {
+      "id": "geo-031", "subject": "geography", "topic": "Oceans", "type": "single", "added": "2026-11-30",
+      "intro": "The Pacific is the largest and deepest of Earth's oceans.",
+      "prompt": "Which is the second-largest ocean?",
+      "options": ["The Atlantic", "The Indian", "The Southern", "The Arctic"],
+      "answer": 0,
+      "explanation": "The Atlantic covers about 20% of Earth's surface, followed by the Indian Ocean. The Southern Ocean, around Antarctica, was recognized by National Geographic as the fifth ocean in 2021.",
+      "source": {"label": "Wikipedia: Ocean", "url": "https://en.wikipedia.org/wiki/Ocean"},
+      "learnMore": {"wiki": "Ocean"}
+    },
+    {
+      "id": "geo-032", "subject": "geography", "topic": "Europe", "type": "single", "added": "2026-11-30",
+      "intro": "Several European countries have long traditions of staying out of military alliances and wars.",
+      "prompt": "Which country has stayed neutral in wars since 1815?",
+      "options": ["Switzerland", "Sweden", "Ireland", "Austria"],
+      "answer": 0,
+      "explanation": "Switzerland's neutrality was recognized internationally at the Congress of Vienna in 1815. Sweden was long neutral too, but it joined NATO in 2024. Austria's neutrality dates to 1955, and Ireland's to World War II.",
+      "source": {"label": "Wikipedia: Swiss neutrality", "url": "https://en.wikipedia.org/wiki/Swiss_neutrality"},
+      "learnMore": {"wiki": "Swiss neutrality"}
+    },
+    {
+      "id": "geo-033", "subject": "geography", "topic": "Asia", "type": "map", "added": "2026-11-30",
+      "intro": "This vast country has one of the lowest population densities in the world, and about half its people live in the capital, Ulaanbaatar.",
+      "prompt": "Tap Mongolia.",
+      "map": {"bounds": [[78, 32], [128, 56]], "target": {"kind": "country", "name": "Mongolia"}},
+      "explanation": "Mongolia is sandwiched between Russia and China, about three times the size of France but with only about 3.5 million people. It was the heart of Genghis Khan's empire in the 1200s.",
+      "source": {"label": "Wikipedia: Mongolia", "url": "https://en.wikipedia.org/wiki/Mongolia"},
+      "learnMore": {"wiki": "Mongolia"}
+    },
+    {
+      "id": "geo-034", "subject": "geography", "topic": "Africa", "type": "map", "added": "2026-11-30",
+      "intro": "This long, narrow country follows the western shore of one of Africa's Great Rift Valley lakes.",
+      "prompt": "Tap Malawi.",
+      "map": {"bounds": [[24, -21], [42, -4]], "target": {"kind": "country", "name": "Malawi"}, "aspect": 1.0},
+      "explanation": "Lake Malawi, which takes up about a fifth of the country, has more species of fish than any other lake on Earth, most of them colorful cichlids found nowhere else. Malawi borders Tanzania, Mozambique and Zambia.",
+      "source": {"label": "Wikipedia: Malawi", "url": "https://en.wikipedia.org/wiki/Malawi"},
+      "learnMore": {"wiki": "Malawi"}
+    },
+    {
+      "id": "geo-035", "subject": "geography", "topic": "South America", "type": "map", "added": "2026-11-30",
+      "intro": "This small country between two giants is famous for beef, football and an early, generous welfare state.",
+      "prompt": "Tap Uruguay.",
+      "map": {"bounds": [[-68, -42], [-44, -24]], "target": {"kind": "country", "name": "Uruguay"}},
+      "explanation": "Uruguay sits between Brazil and Argentina on the Río de la Plata. It won the first World Cup in 1930, and in 2013 became the first country to fully legalize recreational cannabis.",
+      "source": {"label": "Wikipedia: Uruguay", "url": "https://en.wikipedia.org/wiki/Uruguay"},
+      "learnMore": {"wiki": "Uruguay"}
+    },
+    {
+      "id": "geo-036", "subject": "geography", "topic": "Africa", "type": "map", "added": "2026-11-30",
+      "intro": "The Arab Spring began in this country in December 2010, after a street vendor set himself on fire in protest.",
+      "prompt": "Tap Tunisia.",
+      "map": {"bounds": [[-6, 24], [22, 40]], "target": {"kind": "country", "name": "Tunisia"}},
+      "explanation": "Tunisia is the northernmost country in Africa, between Algeria and Libya. The ruins of ancient Carthage, Rome's great rival, are on the outskirts of its capital, Tunis.",
+      "source": {"label": "Wikipedia: Tunisia", "url": "https://en.wikipedia.org/wiki/Tunisia"},
+      "learnMore": {"wiki": "Tunisia"}
+    },
+    {
+      "id": "geo-037", "subject": "geography", "topic": "Chokepoints", "type": "map", "added": "2026-11-30",
+      "intro": "This 82-km canal cuts across a narrow isthmus, saving ships a voyage of thousands of kilometers around South America.",
+      "prompt": "Tap the Panama Canal.",
+      "map": {"bounds": [[-86, 5], [-74, 13]], "target": {"kind": "point", "lat": 9.1, "lon": -79.7, "radiusKm": 70, "label": "Panama Canal"}},
+      "explanation": "The canal runs roughly north-south between Colón on the Caribbean and Panama City on the Pacific. Because of the isthmus's S-shape, its Pacific end is actually east of its Atlantic end.",
+      "source": {"label": "Wikipedia: Panama Canal", "url": "https://en.wikipedia.org/wiki/Panama_Canal"},
+      "learnMore": {"wiki": "Panama Canal"}
+    },
+    {
+      "id": "geo-038", "subject": "geography", "topic": "Chokepoints", "type": "map", "added": "2026-11-30",
+      "intro": "Only about 14 km of water separates Europe from Africa at this strait.",
+      "prompt": "Tap the Strait of Gibraltar.",
+      "map": {"bounds": [[-14, 31], [4, 41]], "target": {"kind": "point", "lat": 35.95, "lon": -5.6, "radiusKm": 60, "label": "Strait of Gibraltar"}},
+      "explanation": "The strait connects the Atlantic to the Mediterranean between Spain and Morocco. The Rock of Gibraltar, a British territory since 1713, guards its northern side. The ancient Greeks called its two headlands the Pillars of Hercules.",
+      "source": {"label": "Wikipedia: Strait of Gibraltar", "url": "https://en.wikipedia.org/wiki/Strait_of_Gibraltar"},
+      "learnMore": {"wiki": "Strait of Gibraltar"}
+    },
+    {
+      "id": "geo-i18", "subject": "geography", "topic": "Nordic countries", "type": "labelmap", "added": "2026-11-30",
+      "intro": "The Nordic countries share close cultural ties, though only three of them are 'Scandinavian' in the strict sense.",
+      "prompt": "Label the Nordic countries.",
+      "map": {"bounds": [[-25, 54], [33, 71.5]], "aspect": 0.95},
+      "targets": [{"name": "Norway"}, {"name": "Sweden"}, {"name": "Finland"}, {"name": "Denmark"}, {"name": "Iceland"}],
+      "explanation": "Denmark, Norway and Sweden are Scandinavia proper. Finland and Iceland are Nordic but not Scandinavian; Finnish isn't even related to the Scandinavian languages. All five rank near the top of global happiness surveys.",
+      "source": {"label": "Wikipedia: Nordic countries", "url": "https://en.wikipedia.org/wiki/Nordic_countries"},
+      "learnMore": {"wiki": "Nordic countries"}
+    },
+    {
+      "id": "geo-i19", "subject": "geography", "topic": "West Africa", "type": "labelmap", "added": "2026-11-30",
+      "intro": "West Africa's coast curves along the Gulf of Guinea, the part of the Atlantic once known for the gold, ivory and slave trades.",
+      "prompt": "Label these West African countries.",
+      "map": {"bounds": [[-18, 3], [15, 17]], "aspect": 0.6},
+      "targets": [{"name": "Senegal"}, {"name": "Guinea"}, {"name": "Côte d'Ivoire"}, {"name": "Ghana"}, {"name": "Nigeria"}],
+      "explanation": "Senegal is the westernmost point of mainland Africa. Côte d'Ivoire is the world's largest cocoa producer, and Ghana second. Nigeria has more people than any other African country.",
+      "source": {"label": "Wikipedia: West Africa", "url": "https://en.wikipedia.org/wiki/West_Africa"},
+      "learnMore": {"wiki": "West Africa"}
+    },
+    {
+      "id": "geo-i20", "subject": "geography", "topic": "Europe", "type": "multimap", "added": "2026-11-30",
+      "intro": "Germany has more neighbors than any other country in Europe except Russia.",
+      "prompt": "Tap every country that borders Germany.",
+      "map": {"bounds": [[1, 44.5], [22, 57]]},
+      "answer": ["Denmark", "Poland", "Czechia", "Austria", "Switzerland", "France", "Luxembourg", "Belgium", "Netherlands"],
+      "explanation": "Germany borders nine countries: Denmark, Poland, Czechia, Austria, Switzerland, France, Luxembourg, Belgium and the Netherlands.",
+      "source": {"label": "Wikipedia: Germany", "url": "https://en.wikipedia.org/wiki/Germany"},
+      "learnMore": {"wiki": "Germany"}
+    },
+    {
+      "id": "geo-i21", "subject": "geography", "topic": "South America", "type": "multimap", "added": "2026-11-30",
+      "intro": "The Andes are the world's longest continental mountain range, running about 7,000 km down South America's western edge.",
+      "prompt": "Tap every country the Andes run through.",
+      "map": {"bounds": [[-84, -56], [-50, 13]], "aspect": 1.3},
+      "answer": ["Venezuela", "Colombia", "Ecuador", "Peru", "Bolivia", "Chile", "Argentina"],
+      "explanation": "The Andes pass through seven countries: Venezuela, Colombia, Ecuador, Peru, Bolivia, Chile and Argentina. Aconcagua, in Argentina, is the highest peak outside Asia at 6,961 meters.",
+      "source": {"label": "Wikipedia: Andes", "url": "https://en.wikipedia.org/wiki/Andes"},
+      "learnMore": {"wiki": "Andes"}
+    },
+    {
+      "id": "geo-i22", "subject": "geography", "topic": "Countries", "type": "estimate", "added": "2026-11-30",
+      "intro": "Russia spans 11 time zones and nearly half the Northern Hemisphere's longitude.",
+      "prompt": "About how big is Russia, in millions of square kilometers?",
+      "min": 1,
+      "max": 40,
+      "step": 0.1,
+      "decimals": 1,
+      "answer": 17.1,
+      "tolerance": 1,
+      "unit": "million km²",
+      "explanation": "Russia covers about 17.1 million km², roughly 11% of Earth's land and almost twice the size of the next-largest country, Canada (about 10 million km²).",
+      "source": {"label": "Wikipedia: Russia", "url": "https://en.wikipedia.org/wiki/Russia"},
+      "learnMore": {"wiki": "Russia"}
+    },
+    {
+      "id": "geo-i23", "subject": "geography", "topic": "Oceans", "type": "estimate", "added": "2026-11-30",
+      "intro": "The deepest known point in the ocean is the Challenger Deep, at the bottom of the Mariana Trench in the western Pacific.",
+      "prompt": "About how deep is it, in meters?",
+      "min": 2000,
+      "max": 20000,
+      "step": 50,
+      "answer": 10935,
+      "tolerance": 400,
+      "unit": "m",
+      "explanation": "About 10,935 meters, deeper than Mount Everest is tall. Only a handful of people have been to the bottom, starting with Jacques Piccard and Don Walsh in 1960.",
+      "source": {"label": "Wikipedia: Challenger Deep", "url": "https://en.wikipedia.org/wiki/Challenger_Deep"},
+      "learnMore": {"wiki": "Challenger Deep"}
+    },
+    {
+      "id": "geo-i24", "subject": "geography", "topic": "Languages", "type": "sort", "added": "2026-11-30",
+      "intro": "Colonial history left European languages spread across Africa, the Americas and beyond.",
+      "prompt": "Sort these countries by their main official European language.",
+      "groups": ["Portuguese", "Spanish", "French"],
+      "items": [{"text": "Mozambique", "group": 0}, {"text": "Angola", "group": 0}, {"text": "Cape Verde", "group": 0}, {"text": "Equatorial Guinea", "group": 1}, {"text": "Uruguay", "group": 1}, {"text": "Cuba", "group": 1}, {"text": "Haiti", "group": 2}, {"text": "Senegal", "group": 2}, {"text": "Gabon", "group": 2}],
+      "explanation": "Mozambique, Angola and Cape Verde were Portuguese colonies. Equatorial Guinea, Uruguay and Cuba were Spanish. Haiti, Senegal and Gabon were French.",
+      "source": {"label": "Wikipedia: Official language", "url": "https://en.wikipedia.org/wiki/Official_language"},
+      "learnMore": {"wiki": "Official language"}
+    },
+    {
+      "id": "geo-i25", "subject": "geography", "topic": "Rivers", "type": "crossword", "added": "2026-11-30",
+      "intro": "A mini crossword of the world's great rivers.",
+      "prompt": "Solve the rivers crossword.",
+      "size": [8, 7],
+      "entries": [{"r": 1, "c": 0, "dir": "across", "answer": "MEKONG", "clue": "Southeast Asia's longest river"}, {"r": 0, "c": 0, "dir": "down", "answer": "AMAZON", "clue": "Carries the most water of any river"}, {"r": 0, "c": 4, "dir": "down", "answer": "INDUS", "clue": "River that gave India its name"}, {"r": 5, "c": 0, "dir": "across", "answer": "NILE", "clue": "Flows north through Egypt"}, {"r": 3, "c": 2, "dir": "down", "answer": "VOLGA", "clue": "Europe's longest river"}, {"r": 7, "c": 1, "dir": "across", "answer": "DANUBE", "clue": "Passes through Vienna, Budapest and Belgrade"}, {"r": 3, "c": 6, "dir": "down", "answer": "RHINE", "clue": "Flows past Basel, Cologne and Rotterdam"}],
+      "explanation": "Answers: Nile, Amazon, Danube, Mekong, Volga, Indus and Rhine.",
+      "source": {"label": "Wikipedia: List of rivers by length", "url": "https://en.wikipedia.org/wiki/List_of_rivers_by_length"},
+      "learnMore": {"wiki": "List of rivers by length"}
     }
   ]
 }

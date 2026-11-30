@@ -444,6 +444,367 @@
       "explanation": "In Latin it's 'alea iacta est.' It means a decision has been made and can't be undone.",
       "source": {"label": "Wikipedia: Alea iacta est", "url": "https://en.wikipedia.org/wiki/Alea_iacta_est"},
       "learnMore": {"wiki": "Alea iacta est"}
+    },
+    {
+      "id": "idi-019", "subject": "idioms", "topic": "From myth", "type": "single", "added": "2026-11-30",
+      "intro": "This idiom comes from Greek mythology, from the story of a hero at Troy.",
+      "prompt": "What is someone's 'Achilles' heel'?",
+      "options": ["A small but fatal weakness", "A hidden talent", "A habit of running away", "A lucky charm"],
+      "answer": 0,
+      "vocab": {
+        "word": "Achilles' heel",
+        "definition": "A weakness in spite of overall strength, which can lead to downfall.",
+        "connotation": "Neutral. Common in sports, business and politics.",
+        "example": "The team's defense is excellent, but penalty kicks remain its Achilles' heel.",
+        "etymology": "His mother, Thetis, dipped the baby Achilles in the River Styx to make him invulnerable, holding him by the heel, which stayed vulnerable. He was killed by an arrow to that heel.",
+        "related": "The tendon at the back of your ankle is named the Achilles tendon for the same story."
+      },
+      "source": {"label": "Wiktionary: Achilles' heel", "url": "https://en.wiktionary.org/wiki/Achilles%27_heel"},
+      "learnMore": {"wiki": "Achilles' heel"}
+    },
+    {
+      "id": "idi-020", "subject": "idioms", "topic": "From myth", "type": "single", "added": "2026-11-30",
+      "intro": "This idiom comes from an ancient Greek myth recorded by the poet Hesiod around 700 BCE.",
+      "prompt": "What does it mean to 'open Pandora's box'?",
+      "options": [
+        "To start something that causes many unforeseen problems",
+        "To reveal a pleasant surprise",
+        "To solve a long-standing mystery",
+        "To betray a secret"
+      ],
+      "answer": 0,
+      "vocab": {
+        "word": "open Pandora's box",
+        "definition": "To do something that causes many unforeseen troubles.",
+        "connotation": "Warning or regretful. Used for actions that can't easily be undone.",
+        "example": "Critics warned that changing the rules for one company would open Pandora's box.",
+        "etymology": "Zeus gave Pandora, the first woman, a container she was told never to open. When she did, all the evils of the world escaped; only hope remained inside. In the oldest version it was a jar, not a box."
+      },
+      "source": {"label": "Wiktionary: open Pandora's box", "url": "https://en.wiktionary.org/wiki/open_Pandora%27s_box"},
+      "learnMore": {"wiki": "Pandora's box"}
+    },
+    {
+      "id": "idi-021", "subject": "idioms", "topic": "From myth", "type": "single", "added": "2026-11-30",
+      "intro": "This idiom comes from the end of the Trojan War, as told in Virgil's Aeneid.",
+      "prompt": "What is a 'Trojan horse'?",
+      "options": [
+        "Something that looks harmless but hides a threat",
+        "A gift that's too generous to refuse",
+        "A long, exhausting struggle",
+        "A leader who changes sides"
+      ],
+      "answer": 0,
+      "vocab": {
+        "word": "Trojan horse",
+        "definition": "Someone or something that appears harmless but is designed to undermine from within.",
+        "connotation": "Negative. Also the name of a kind of malware that disguises itself as useful software.",
+        "example": "Critics called the bill's small tax break a Trojan horse for deep spending cuts.",
+        "etymology": "The Greeks built a giant wooden horse, hid soldiers inside and pretended to sail away. The Trojans pulled it into the city, and that night the soldiers opened the gates."
+      },
+      "source": {"label": "Wiktionary: Trojan horse", "url": "https://en.wiktionary.org/wiki/Trojan_horse"},
+      "learnMore": {"wiki": "Trojan Horse"}
+    },
+    {
+      "id": "idi-022", "subject": "idioms", "topic": "From history", "type": "single", "added": "2026-11-30",
+      "intro": "This idiom refers to a battle fought in present-day Belgium in 1815.",
+      "prompt": "What does it mean to 'meet your Waterloo'?",
+      "options": [
+        "To suffer a final, decisive defeat",
+        "To win against the odds",
+        "To arrive just in time",
+        "To change sides"
+      ],
+      "answer": 0,
+      "vocab": {
+        "word": "meet one's Waterloo",
+        "definition": "To experience a decisive, final defeat.",
+        "connotation": "Dramatic and often a little ironic.",
+        "example": "The champion had won 40 straight matches before meeting his Waterloo in the final.",
+        "etymology": "Napoleon's defeat at Waterloo by the Duke of Wellington and the Prussian army ended his rule for good. He was exiled to the remote island of Saint Helena, where he died in 1821."
+      },
+      "source": {"label": "Wiktionary: meet one's Waterloo", "url": "https://en.wiktionary.org/wiki/meet_one%27s_Waterloo"},
+      "learnMore": {"wiki": "Battle of Waterloo"}
+    },
+    {
+      "id": "idi-023", "subject": "idioms", "topic": "From history", "type": "single", "added": "2026-11-30",
+      "intro": "This idiom dates back to the 1600s, when 'pale' meant a fence or a fenced-off area.",
+      "prompt": "What does 'beyond the pale' mean?",
+      "options": [
+        "Outside the bounds of acceptable behavior",
+        "Very sickly",
+        "Too far away to reach",
+        "Exceptionally brilliant"
+      ],
+      "answer": 0,
+      "vocab": {
+        "word": "beyond the pale",
+        "definition": "Outside the bounds of acceptable behavior; unacceptable.",
+        "connotation": "Strongly disapproving, and a bit formal.",
+        "example": "Disagreeing with the senator is fair game, but threatening her family is beyond the pale.",
+        "etymology": "'Pale' comes from Latin palus, 'stake,' as in a fence of stakes. The Pale in Ireland was the area around Dublin under direct English control in the late Middle Ages."
+      },
+      "source": {"label": "Wiktionary: beyond the pale", "url": "https://en.wiktionary.org/wiki/beyond_the_pale"},
+      "learnMore": {"wiki": "The Pale"}
+    },
+    {
+      "id": "idi-024", "subject": "idioms", "topic": "From history", "type": "single", "added": "2026-11-30",
+      "intro": "This idiom comes from a story about the kings of Siam, now Thailand.",
+      "prompt": "What is a 'white elephant'?",
+      "options": [
+        "A possession that costs more to keep than it's worth",
+        "A rare and lucky find",
+        "An obvious problem everyone ignores",
+        "A harmless lie"
+      ],
+      "answer": 0,
+      "vocab": {
+        "word": "white elephant",
+        "definition": "A possession or project that is expensive to maintain and hard to get rid of.",
+        "connotation": "Critical. Often used for big public projects like stadiums built for one event.",
+        "example": "The Olympic stadium became a white elephant, costing millions a year with almost nothing to host.",
+        "etymology": "White elephants were sacred and couldn't be put to work. According to legend, a king would give one to a courtier he disliked, who would be ruined by the cost of its upkeep.",
+        "related": "Don't confuse it with 'the elephant in the room,' an obvious problem that no one wants to talk about."
+      },
+      "source": {"label": "Wiktionary: white elephant", "url": "https://en.wiktionary.org/wiki/white_elephant"},
+      "learnMore": {"wiki": "White elephant"}
+    },
+    {
+      "id": "idi-025", "subject": "idioms", "topic": "From history", "type": "single", "added": "2026-11-30",
+      "intro": "This idiom is named after a favorite of the Russian Empress Catherine the Great.",
+      "prompt": "What is a 'Potemkin village'?",
+      "options": [
+        "An impressive facade built to hide a bad situation",
+        "A town built for workers by their employer",
+        "A remote, isolated place",
+        "A village that moves with the seasons"
+      ],
+      "answer": 0,
+      "vocab": {
+        "word": "Potemkin village",
+        "definition": "Something built or arranged only to make a situation look better than it is.",
+        "connotation": "Critical. Common in political and business commentary.",
+        "example": "Critics called the showcase hospital a Potemkin village while rural clinics went without supplies.",
+        "etymology": "The story goes that Grigory Potemkin set up fake villages along the Dnieper River to impress Catherine on her 1787 tour of Crimea. Historians think the tale is greatly exaggerated."
+      },
+      "source": {"label": "Wiktionary: Potemkin village", "url": "https://en.wiktionary.org/wiki/Potemkin_village"},
+      "learnMore": {"wiki": "Potemkin village"}
+    },
+    {
+      "id": "idi-026", "subject": "idioms", "topic": "From literature", "type": "single", "added": "2026-11-30",
+      "intro": "This idiom refers to a German legend made famous by Christopher Marlowe and later by Goethe.",
+      "prompt": "What is a 'Faustian bargain'?",
+      "options": [
+        "A deal that trades long-term values for short-term gain",
+        "A bargain that benefits both sides equally",
+        "A deal made in secret",
+        "An offer too good to be true"
+      ],
+      "answer": 0,
+      "vocab": {
+        "word": "Faustian bargain",
+        "definition": "A deal in which someone gives up something of lasting moral value for power, knowledge or wealth.",
+        "connotation": "Ominous. It implies the price will eventually come due.",
+        "example": "Taking money from the casino lobby was a Faustian bargain the mayor came to regret.",
+        "etymology": "In the legend, the scholar Faust sells his soul to the devil, through the demon Mephistopheles, in exchange for knowledge and pleasure."
+      },
+      "source": {"label": "Wiktionary: Faustian bargain", "url": "https://en.wiktionary.org/wiki/Faustian_bargain"},
+      "learnMore": {"wiki": "Deal with the Devil"}
+    },
+    {
+      "id": "idi-027", "subject": "idioms", "topic": "From history", "type": "single", "added": "2026-11-30",
+      "intro": "This idiom comes from an English playwright in the early 1700s who invented a new stage effect.",
+      "prompt": "What does it mean to 'steal someone's thunder'?",
+      "options": [
+        "To take attention or credit away from them",
+        "To scare them into silence",
+        "To copy their style",
+        "To ruin their plans with bad weather"
+      ],
+      "answer": 0,
+      "vocab": {
+        "word": "steal someone's thunder",
+        "definition": "To win praise or attention that someone else expected, especially by doing their idea first.",
+        "connotation": "Mildly negative. Common in office and political settings.",
+        "example": "The minister stole her rival's thunder by announcing the plan a day before his speech.",
+        "etymology": "John Dennis invented a new way to make thunder sounds for his play in 1709. The play flopped, but another theater used his thunder effect soon after, and he reportedly complained, 'They will not let my play run, but they steal my thunder.'"
+      },
+      "source": {"label": "Wiktionary: steal someone's thunder", "url": "https://en.wiktionary.org/wiki/steal_someone%27s_thunder"}
+    },
+    {
+      "id": "idi-028", "subject": "idioms", "topic": "From history", "type": "single", "added": "2026-11-30",
+      "intro": "This idiom has been used for centuries to criticize government and bureaucracy.",
+      "prompt": "What is 'red tape'?",
+      "options": [
+        "Excessive bureaucracy and paperwork",
+        "Rules that protect workers",
+        "A warning sign",
+        "Censorship of the press"
+      ],
+      "answer": 0,
+      "vocab": {
+        "word": "red tape",
+        "definition": "Excessive bureaucracy or adherence to rules and formalities.",
+        "connotation": "Negative. Common in business and policy debates.",
+        "example": "Small businesses say it takes months of red tape just to get a permit for a sidewalk table.",
+        "etymology": "Government documents in England and elsewhere were literally bound with red ribbon from as early as the 1500s. Charles Dickens and Thomas Carlyle helped popularize the phrase in the 1800s."
+      },
+      "source": {"label": "Wiktionary: red tape", "url": "https://en.wiktionary.org/wiki/red_tape"},
+      "learnMore": {"wiki": "Red tape"}
+    },
+    {
+      "id": "idi-029", "subject": "idioms", "topic": "From the Bible", "type": "single", "added": "2026-11-30",
+      "intro": "This idiom comes from the Book of Daniel, set at a royal feast in Babylon.",
+      "prompt": "What does 'the writing on the wall' mean?",
+      "options": [
+        "A clear sign that something bad is coming",
+        "Graffiti or vandalism",
+        "An official public announcement",
+        "A forgotten piece of history"
+      ],
+      "answer": 0,
+      "vocab": {
+        "word": "the writing on the wall",
+        "definition": "A clear sign that something unpleasant or disastrous is about to happen.",
+        "connotation": "Ominous. Often used about failing companies or careers.",
+        "example": "When the CEO stopped coming to meetings, employees saw the writing on the wall.",
+        "etymology": "At King Belshazzar's feast, a disembodied hand wrote 'Mene, mene, tekel, upharsin' on the wall. Daniel interpreted it to mean the kingdom would fall, and that night Belshazzar was killed."
+      },
+      "source": {"label": "Wiktionary: the writing on the wall", "url": "https://en.wiktionary.org/wiki/the_writing_on_the_wall"},
+      "learnMore": {"wiki": "Belshazzar's feast"}
+    },
+    {
+      "id": "idi-030", "subject": "idioms", "topic": "From the Bible", "type": "single", "added": "2026-11-30",
+      "intro": "This idiom comes from the Book of Job, about a man who loses almost everything.",
+      "prompt": "What does 'by the skin of your teeth' mean?",
+      "options": [
+        "Only just; by a very narrow margin",
+        "With great difficulty and pain",
+        "Through dishonest means",
+        "With a forced smile"
+      ],
+      "answer": 0,
+      "vocab": {
+        "word": "by the skin of one's teeth",
+        "definition": "By a very narrow margin; barely.",
+        "connotation": "Neutral to relieved.",
+        "example": "She caught the last train by the skin of her teeth.",
+        "etymology": "In Job 19:20, Job says he has escaped 'with the skin of my teeth.' Since teeth have no skin, it suggests a margin so thin it barely exists."
+      },
+      "source": {"label": "Wiktionary: by the skin of one's teeth", "url": "https://en.wiktionary.org/wiki/by_the_skin_of_one%27s_teeth"},
+      "learnMore": {"wiki": "Book of Job"}
+    },
+    {
+      "id": "idi-031", "subject": "idioms", "topic": "Numbers", "type": "single", "added": "2026-11-30",
+      "intro": "This idiom dates to medieval England, when bakers faced strict laws about the weight of bread.",
+      "prompt": "How many is a 'baker's dozen'?",
+      "options": ["Thirteen", "Twelve", "Eleven", "Fourteen"],
+      "answer": 0,
+      "vocab": {
+        "word": "baker's dozen",
+        "definition": "Thirteen.",
+        "connotation": "Friendly and a bit old-fashioned.",
+        "example": "The shop threw in an extra bagel, so we ended up with a baker's dozen.",
+        "etymology": "A 1266 law, the Assize of Bread and Ale, set heavy penalties for selling underweight bread. Bakers added a thirteenth loaf to be safe."
+      },
+      "source": {"label": "Wiktionary: baker's dozen", "url": "https://en.wiktionary.org/wiki/baker%27s_dozen"},
+      "learnMore": {"wiki": "Dozen"}
+    },
+    {
+      "id": "idi-032", "subject": "idioms", "topic": "From myth", "type": "single", "added": "2026-11-30",
+      "intro": "This idiom refers to a Trojan princess in Greek mythology.",
+      "prompt": "What is a 'Cassandra'?",
+      "options": [
+        "Someone whose accurate warnings are ignored",
+        "Someone who spreads false rumors",
+        "A person who brings bad luck",
+        "A charismatic leader"
+      ],
+      "answer": 0,
+      "vocab": {
+        "word": "a Cassandra",
+        "definition": "A person whose accurate predictions of disaster are not believed.",
+        "connotation": "Sympathetic, with a hint of tragedy.",
+        "example": "The economist was the Cassandra of the housing bubble, warning for years before it burst.",
+        "etymology": "Apollo gave Cassandra the gift of prophecy, then cursed her so that no one would believe her. She foresaw the fall of Troy, including the danger of the wooden horse, and was ignored."
+      },
+      "source": {"label": "Wiktionary: a Cassandra", "url": "https://en.wiktionary.org/wiki/a_Cassandra"},
+      "learnMore": {"wiki": "Cassandra"}
+    },
+    {
+      "id": "idi-033", "subject": "idioms", "topic": "From literature", "type": "single", "added": "2026-11-30",
+      "intro": "This idiom comes from a 17th-century Spanish novel about a would-be knight.",
+      "prompt": "What does it mean to 'tilt at windmills'?",
+      "options": [
+        "To fight imaginary enemies or hopeless battles",
+        "To work very hard with no pay",
+        "To change your mind often",
+        "To be easily distracted"
+      ],
+      "answer": 0,
+      "vocab": {
+        "word": "tilt at windmills",
+        "definition": "To attack imaginary enemies or wrongs, or to fight a battle that can't be won.",
+        "connotation": "Gently mocking, often with some sympathy for the idealist.",
+        "example": "Some say the senator is tilting at windmills with her plan to abolish the filibuster.",
+        "etymology": "In Don Quixote, the hero mistakes windmills for giants and charges them on horseback. 'Tilt' means to charge with a lance, as in a jousting tournament.",
+        "related": "Related: quixotic, meaning unrealistically idealistic."
+      },
+      "source": {"label": "Wiktionary: tilt at windmills", "url": "https://en.wiktionary.org/wiki/tilt_at_windmills"},
+      "learnMore": {"wiki": "Don Quixote"}
+    },
+    {
+      "id": "idi-i06", "subject": "idioms", "topic": "Origins", "type": "sort", "added": "2026-11-30",
+      "intro": "Many common English idioms come from just a few old sources.",
+      "prompt": "Sort these idioms by where they come from.",
+      "groups": ["The Bible", "Greek myth", "Shakespeare"],
+      "items": [{"text": "The writing on the wall", "group": 0}, {"text": "By the skin of your teeth", "group": 0}, {"text": "A fly in the ointment", "group": 0}, {"text": "An Achilles' heel", "group": 1}, {"text": "Pandora's box", "group": 1}, {"text": "A Trojan horse", "group": 1}, {"text": "A wild-goose chase", "group": 2}, {"text": "Wear your heart on your sleeve", "group": 2}, {"text": "A sorry sight", "group": 2}],
+      "explanation": "The writing on the wall, by the skin of your teeth and a fly in the ointment come from the Bible. An Achilles' heel, Pandora's box and a Trojan horse come from Greek myth. A wild-goose chase (Romeo and Juliet), wearing your heart on your sleeve (Othello) and 'a sorry sight' (Macbeth) come from Shakespeare.",
+      "source": {"label": "Wikipedia: English-language idioms", "url": "https://en.wikipedia.org/wiki/English-language_idioms"},
+      "learnMore": {"wiki": "English-language idioms"}
+    },
+    {
+      "id": "idi-i07", "subject": "idioms", "topic": "Origins", "type": "match", "added": "2026-11-30",
+      "intro": "Each of these idioms comes from a specific story or event.",
+      "prompt": "Match each idiom to where it comes from.",
+      "pairs": [["An Achilles' heel", "Greek myth"], ["The writing on the wall", "The Book of Daniel"], ["Tilt at windmills", "Don Quixote"], ["Meet your Waterloo", "Napoleon's last battle"], ["A Potemkin village", "Catherine the Great's Crimea tour"]],
+      "leftLabel": "Idiom",
+      "rightLabel": "Source",
+      "explanation": "An Achilles' heel comes from Greek myth, the writing on the wall from the Book of Daniel, tilting at windmills from Don Quixote, meeting your Waterloo from Napoleon's 1815 defeat and a Potemkin village from Catherine the Great's tour of Crimea.",
+      "source": {"label": "Wikipedia: English-language idioms", "url": "https://en.wikipedia.org/wiki/English-language_idioms"},
+      "learnMore": {"wiki": "English-language idioms"}
+    },
+    {
+      "id": "idi-i08", "subject": "idioms", "topic": "Review", "type": "match", "added": "2026-11-30",
+      "intro": "All five of these idioms are new to Brainfood.",
+      "prompt": "Match each idiom to its meaning.",
+      "pairs": [["A white elephant", "A costly, useless possession"], ["Beyond the pale", "Unacceptable"], ["A Faustian bargain", "Selling out your values"], ["Red tape", "Bureaucratic hassle"], ["A Cassandra", "An ignored prophet of doom"]],
+      "leftLabel": "Idiom",
+      "rightLabel": "Meaning",
+      "explanation": "A white elephant is a costly burden, beyond the pale means unacceptable, a Faustian bargain trades your values for gain, red tape is bureaucracy and a Cassandra is an ignored prophet of doom.",
+      "source": {"label": "Wikipedia: English-language idioms", "url": "https://en.wikipedia.org/wiki/English-language_idioms"},
+      "learnMore": {"wiki": "English-language idioms"}
+    },
+    {
+      "id": "idi-i09", "subject": "idioms", "topic": "Common", "type": "blank", "added": "2026-11-30",
+      "intro": "This idiom describes taking an action that unleashes trouble you can't take back.",
+      "prompt": "Complete the idiom.",
+      "text": "Changing the rule now would open ___'s box.",
+      "blanks": ["Pandora"],
+      "extra": ["Hobson", "Damocles", "Achilles"],
+      "explanation": "Pandora opened a jar (later called a box) that released all the world's evils, leaving only hope inside.",
+      "source": {"label": "Wikipedia: Pandora's box", "url": "https://en.wikipedia.org/wiki/Pandora%27s_box"},
+      "learnMore": {"wiki": "Pandora's box"}
+    },
+    {
+      "id": "idi-i10", "subject": "idioms", "topic": "Common", "type": "blank", "added": "2026-11-30",
+      "intro": "This idiom means getting through something by the narrowest margin.",
+      "prompt": "Complete the idiom.",
+      "text": "She passed the exam by the skin of her ___.",
+      "blanks": ["teeth"],
+      "extra": ["nose", "hands", "heart"],
+      "explanation": "It comes from the Book of Job, where Job says he has escaped 'with the skin of my teeth.'",
+      "source": {"label": "Wikipedia: Book of Job", "url": "https://en.wikipedia.org/wiki/Book_of_Job"},
+      "learnMore": {"wiki": "Book of Job"}
     }
   ]
 }

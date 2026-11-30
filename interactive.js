@@ -362,11 +362,22 @@
         for (const nm of show) { const c = labelAt(q, nm, path, proj, feats, nameOf); if (c && c[0] > 20 && c[0] < W - 20 && c[1] > 8 && c[1] < H - 8) svg += svgText(c[0], c[1], nm, 'key'); }
       }
       if (q.map.lines && ctx.reveal) for (const ln of q.map.lines) svg += `<path class="vline river" d="${path({ type: 'LineString', coordinates: ln.coords })}"/>`;
+      // tiny countries (like Bahrain) get a bigger round tap target so they can be hit with a finger
+      for (const f of feats) {
+        const bb = path.bounds(f), w = bb[1][0] - bb[0][0], h = bb[1][1] - bb[0][1];
+        if (w > 22 || h > 22) continue;
+        const nm = nameOf(f), c = path.centroid(f);
+        if (!isFinite(c[0])) continue;
+        let cls = 'hit';
+        if (ctx.reveal) { if (ans.has(nm) && picked.has(nm)) cls += ' right'; else if (ans.has(nm)) cls += ' missed'; else if (picked.has(nm)) cls += ' wrong'; }
+        else if (picked.has(nm)) cls += ' sel';
+        svg += `<circle class="${cls}" data-name="${esc(nm)}" cx="${c[0]}" cy="${c[1]}" r="16"/>`;
+      }
       const box = ctx.area.querySelector('.ia-map'); if (!box) return;
       box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Map">${svg}</svg>`;
       if (ctx.reveal) return;
       box.querySelector('svg').addEventListener('click', ev => {
-        const p = ev.target.closest('path[data-name]'); if (!p) return;
+        const p = ev.target.closest('[data-name]'); if (!p) return;
         const nm = p.getAttribute('data-name');
         st.picked = st.picked.includes(nm) ? st.picked.filter(x => x !== nm) : st.picked.concat(nm);
         changed(q, st, ctx);

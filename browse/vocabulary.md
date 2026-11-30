@@ -1,6 +1,6 @@
 # Vocabulary
 
-22 questions. [Back to all subjects](README.md)
+44 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -66,6 +66,42 @@ Source: [Merriam-Webster: sanguine](https://www.merriam-webster.com/dictionary/s
 **Etymology:** French in- ('not') + soucier ('to worry'), ultimately from Latin sollicitare, 'to disturb.'
 
 Source: [Merriam-Webster: insouciant](https://www.merriam-webster.com/dictionary/insouciant) · `voc-008`
+
+---
+
+### What does 'truculent' mean?
+
+*This adjective comes from Latin and is often used in sports and political reporting.*
+
+- A) Eager to argue or fight; aggressively defiant ✅
+- B) Truthful to a fault
+- C) Slow-moving
+- D) Easily fooled
+
+**Definition:** Eager or quick to argue or fight; aggressively defiant.  
+**Connotation:** Negative. It suggests surly hostility rather than principled resistance.  
+**In a sentence:** *"The minister gave a truculent interview, attacking every question as biased."*  
+**Etymology:** Latin truculentus, from trux, 'fierce, savage.'
+
+Source: [Merriam-Webster: truculent](https://www.merriam-webster.com/dictionary/truculent) · `voc-025`
+
+---
+
+### What does 'equanimity' mean?
+
+*This noun is common in Stoic philosophy and in modern writing about leadership.*
+
+- A) Calm and composure, especially under pressure ✅
+- B) Equal treatment for everyone
+- C) A balanced diet
+- D) A fair division of property
+
+**Definition:** Mental calmness and evenness of temper, especially in a difficult situation.  
+**Connotation:** Positive and admiring.  
+**In a sentence:** *"She received the election results with remarkable equanimity, thanking her staff before discussing what went wrong."*  
+**Etymology:** Latin aequanimitas, from aequus, 'even' + animus, 'mind.' It shares its root with magnanimous and pusillanimous.
+
+Source: [Merriam-Webster: equanimity](https://www.merriam-webster.com/dictionary/equanimity) · `voc-026`
 
 ---
 
@@ -163,6 +199,42 @@ Source: [Merriam-Webster: recalcitrant](https://www.merriam-webster.com/dictiona
 - **Pusillanimous**: pusillus (very small) + animus (soul)
 
 Source: [Merriam-Webster: magnanimous](https://www.merriam-webster.com/dictionary/magnanimous) · `voc-016`
+
+---
+
+### What does 'mendacious' mean?
+
+*This four-syllable adjective comes from Latin and shows up often in reporting on politics and courts.*
+
+- A) Lying; untruthful ✅
+- B) Begging for money
+- C) Easily frightened
+- D) Very forgetful
+
+**Definition:** Not telling the truth; lying.  
+**Connotation:** Strongly negative and formal. Stronger than 'misleading': it implies habitual or deliberate lying.  
+**In a sentence:** *"The inquiry found the company's safety reports not just wrong but mendacious."*  
+**Etymology:** Latin mendax, 'lying.' Noun: mendacity.
+
+Source: [Merriam-Webster: mendacious](https://www.merriam-webster.com/dictionary/mendacious) · `voc-020`
+
+---
+
+### What does 'sanctimonious' mean?
+
+*This adjective entered English in the 1600s and is common in political and cultural commentary.*
+
+- A) Making a show of being morally superior ✅
+- B) Deeply and sincerely religious
+- C) Officially approved
+- D) Peaceful and calm
+
+**Definition:** Making a show of being morally superior to other people.  
+**Connotation:** Negative. It accuses someone of self-righteous hypocrisy, not real virtue.  
+**In a sentence:** *"His sanctimonious lecture about honesty rang hollow once his own expense claims came out."*  
+**Etymology:** Latin sanctimonia, 'sanctity.' It once meant genuinely holy; the mocking sense took over by the 1600s.
+
+Source: [Merriam-Webster: sanctimonious](https://www.merriam-webster.com/dictionary/sanctimonious) · `voc-031`
 
 ---
 
@@ -264,6 +336,42 @@ Source: [Merriam-Webster: perspicacious](https://www.merriam-webster.com/diction
 
 ---
 
+### What does 'recondite' mean?
+
+*This adjective came into English from Latin in the 1600s and turns up most often in academic writing.*
+
+- A) Little known and hard to understand ✅
+- B) Recently renovated
+- C) Deeply regretted
+- D) Calmly reasonable
+
+**Definition:** Little known; dealing with obscure or difficult knowledge.  
+**Connotation:** Neutral to admiring, though it can hint that something is needlessly obscure.  
+**In a sentence:** *"Her lecture moved from recondite medieval tax law to modern budget politics with surprising ease."*  
+**Etymology:** Latin reconditus, 'hidden away,' from recondere, 'to put away, hide.'
+
+Source: [Merriam-Webster: recondite](https://www.merriam-webster.com/dictionary/recondite) · `voc-021`
+
+---
+
+### What does 'prescient' mean?
+
+*This adjective is often used after the fact, in obituaries and in histories of financial crises.*
+
+- A) Having knowledge of events before they happen ✅
+- B) Present at the time
+- C) Officially prescribed
+- D) Painfully self-aware
+
+**Definition:** Having or showing knowledge of events before they take place.  
+**Connotation:** Admiring. It credits foresight, usually confirmed later.  
+**In a sentence:** *"Her 2005 paper on mortgage risk looks remarkably prescient after the 2008 crash."*  
+**Etymology:** Latin praescire, 'to know beforehand,' from prae ('before') + scire ('to know'), the same root as 'science.'
+
+Source: [Merriam-Webster: prescient](https://www.merriam-webster.com/dictionary/prescient) · `voc-030`
+
+---
+
 ## Words from history
 
 ### What is a 'Pyrrhic victory'?
@@ -361,6 +469,61 @@ Source: [Merriam-Webster](https://www.merriam-webster.com/) · `voc-i06`
 
 ---
 
+### Match each word to its meaning.
+
+*All five of these words are new to Brainfood's vocabulary bank.*
+
+🔗 **Matching**
+
+| Word | Meaning |
+|---|---|
+| Jejune | Naive and simplistic |
+| Anodyne | Bland and inoffensive |
+| Prolix | Tediously wordy |
+| Truculent | Eager to fight |
+| Prescient | Showing foresight |
+
+Jejune means naive or dull, anodyne means bland, prolix means wordy, truculent means combative and prescient means showing foresight.
+
+Source: [Merriam-Webster](https://www.merriam-webster.com/) · `voc-i07`
+
+---
+
+### Match each word to its meaning.
+
+*These five words are easy to confuse with words that look alike.*
+
+🔗 **Matching**
+
+| Word | Meaning |
+|---|---|
+| Apposite | Apt and relevant |
+| Mendacious | Untruthful |
+| Otiose | Serving no purpose |
+| Recondite | Obscure |
+| Parsimonious | Stingy |
+
+Apposite means apt (not 'opposite'), mendacious means lying (not 'mendicant,' begging), otiose means pointless, recondite means obscure and parsimonious means stingy.
+
+Source: [Merriam-Webster](https://www.merriam-webster.com/) · `voc-i08`
+
+---
+
+### Solve the vocabulary crossword.
+
+*A mini crossword built from Brainfood's newest vocabulary words.*
+
+🔤 **Mini crossword**
+
+**Across:** Knowing events before they happen = PRESCIENT; Serving no purpose = OTIOSE  
+**Down:** Naive and simplistic = JEJUNE; Tediously wordy = PROLIX; Bland; also, a painkiller = ANODYNE; Eager to fight = TRUCULENT
+
+Answers: prolix, otiose, jejune, anodyne, prescient and truculent.
+
+Source: [Merriam-Webster](https://www.merriam-webster.com/) · `voc-i12`
+
+---
+
 ## Connotation
 
 ### Sort these words by whether they're usually a compliment or a criticism.
@@ -375,6 +538,21 @@ Source: [Merriam-Webster](https://www.merriam-webster.com/) · `voc-i06`
 Magnanimous, perspicacious and sanguine describe generosity, insight and optimism. Perfidious, obsequious and pusillanimous describe betrayal, fawning and cowardice.
 
 Source: [Merriam-Webster](https://www.merriam-webster.com/) · `voc-i02`
+
+---
+
+### Sort them by whether they're usually a compliment or a criticism.
+
+*These words describe how people behave or come across.*
+
+🗂️ **Sort into groups**
+
+- **Compliment:** Equanimity, Prescient, Apposite
+- **Criticism:** Sanctimonious, Mendacious, Truculent
+
+Equanimity, prescient and apposite praise calm, foresight and aptness. Sanctimonious, mendacious and truculent criticize self-righteousness, lying and aggression.
+
+Source: [Merriam-Webster](https://www.merriam-webster.com/) · `voc-i09`
 
 ---
 
@@ -413,6 +591,224 @@ Source: [Merriam-Webster: laconic](https://www.merriam-webster.com/dictionary/la
 A Sisyphean task is endless; a Pyrrhic victory costs too much to be worth it.
 
 Source: [Merriam-Webster](https://www.merriam-webster.com/) · `voc-i05`
+
+---
+
+### Fill in the blank.
+
+*Use a word from Brainfood's vocabulary questions.*
+
+✍️ **Fill in the blank:** After a **perfunctory** glance at the contract, he signed it and went back to his phone. (decoys: lugubrious, ineffable, jejune)
+
+Perfunctory means done with minimal effort, as a routine.
+
+Source: [Merriam-Webster: perfunctory](https://www.merriam-webster.com/dictionary/perfunctory) · `voc-i10`
+
+---
+
+### Fill in the blanks.
+
+*Use words from Brainfood's vocabulary questions.*
+
+✍️ **Fill in the blank:** She answered the reporter's **tendentious** questions with complete **equanimity**. (decoys: anodyne, otiose, parsimony)
+
+Equanimity is calm under pressure; a tendentious account is slanted toward one side.
+
+Source: [Merriam-Webster](https://www.merriam-webster.com/) · `voc-i11`
+
+---
+
+## Criticism
+
+### What does 'jejune' mean?
+
+*This adjective came into English from Latin in the 1600s and is a favorite of theater and book critics.*
+
+- A) Naive and simplistic, or dull ✅
+- B) Youthfully energetic
+- C) Overly decorated
+- D) Sharply witty
+
+**Definition:** Naive, simplistic and superficial; also, dull and lacking interest.  
+**Connotation:** Dismissive and condescending. Calling an argument jejune means it's immature or shallow.  
+**In a sentence:** *"Reviewers found the novel's take on politics jejune, as if written by a clever teenager."*  
+**Etymology:** Latin jejunus, 'fasting' or 'meager.' The same root names the jejunum, a section of the small intestine often found empty after death.
+
+Source: [Merriam-Webster: jejune](https://www.merriam-webster.com/dictionary/jejune) · `voc-017`
+
+---
+
+### What does 'anodyne' mean?
+
+*This word comes from Greek through Latin, and doctors once used it for a particular kind of medicine.*
+
+- A) Inoffensive and bland, unlikely to provoke anyone ✅
+- B) Harshly critical
+- C) Mysterious and hard to define
+- D) Legally binding
+
+**Definition:** Not likely to provoke disapproval; bland. As a noun, a painkiller.  
+**Connotation:** Usually mildly negative: something anodyne is safe to the point of saying nothing.  
+**In a sentence:** *"The press release was so anodyne that reporters couldn't find a single quotable line."*  
+**Etymology:** Greek anōdynos, 'painless,' from an- ('without') + odynē ('pain'). It meant a painkiller before it meant 'bland.'
+
+Source: [Merriam-Webster: anodyne](https://www.merriam-webster.com/dictionary/anodyne) · `voc-018`
+
+---
+
+## Argument
+
+### What does 'tendentious' mean?
+
+*This adjective is common in academic book reviews and media criticism.*
+
+- A) Promoting a particular point of view, especially a controversial one ✅
+- B) Hesitant and unsure
+- C) Caring and gentle
+- D) Long-lasting
+
+**Definition:** Expressing or promoting a particular cause or point of view, especially a contested one.  
+**Connotation:** Negative. It suggests a slanted presentation passing itself off as neutral.  
+**In a sentence:** *"The documentary's tendentious editing left out every expert who disagreed with the director."*  
+**Etymology:** From 'tendency,' modeled on German tendenziös. It's built from the idea of tending, or leaning, toward one side.
+
+Source: [Merriam-Webster: tendentious](https://www.merriam-webster.com/dictionary/tendentious) · `voc-019`
+
+---
+
+### What does 'apposite' mean?
+
+*This adjective is common in formal writing and in judges' opinions.*
+
+- A) Apt; especially well suited to the situation ✅
+- B) Directly opposed
+- C) Placed side by side
+- D) Strangely unrelated
+
+**Definition:** Apt in the circumstances or in relation to something; relevant.  
+**Connotation:** Positive. Calling a remark apposite praises its timing and fit.  
+**In a sentence:** *"Her apposite quotation from Orwell ended the debate better than any statistic could."*  
+**Etymology:** Latin appositus, 'put near,' from apponere, 'to place beside.'
+
+Source: [Merriam-Webster: apposite](https://www.merriam-webster.com/dictionary/apposite) · `voc-022`
+
+---
+
+## Style
+
+### What does 'otiose' mean?
+
+*This adjective is mostly used in academic and legal writing.*
+
+- A) Serving no practical purpose; superfluous ✅
+- B) Extremely hard-working
+- C) Painfully slow
+- D) Openly hostile
+
+**Definition:** Serving no practical purpose or result; unnecessary.  
+**Connotation:** Mildly dismissive and very formal. Editors use it about words or clauses that add nothing.  
+**In a sentence:** *"The final paragraph is otiose; it repeats the introduction almost word for word."*  
+**Etymology:** Latin otiosus, 'at leisure,' from otium, 'leisure.' Originally it meant idle or lazy.
+
+Source: [Merriam-Webster: otiose](https://www.merriam-webster.com/dictionary/otiose) · `voc-023`
+
+---
+
+### What does 'prolix' mean?
+
+*This adjective came into English from Latin in the 1400s and is mostly used about writing and speeches.*
+
+- A) Using too many words; tediously long ✅
+- B) Very productive
+- C) Professional in manner
+- D) Fond of arguing
+
+**Definition:** Using or containing too many words; tediously lengthy.  
+**Connotation:** Negative, but polite-sounding. A gentle way to say 'long-winded.'  
+**In a sentence:** *"The judge's prolix opinion ran to 300 pages, most of them restating earlier cases."*  
+**Etymology:** Latin prolixus, 'extended.' Its opposite is concise or laconic.
+
+Source: [Merriam-Webster: prolix](https://www.merriam-webster.com/dictionary/prolix) · `voc-024`
+
+---
+
+## Money
+
+### What does 'parsimonious' mean?
+
+*This adjective is often used in economics and business reporting, and sometimes about people.*
+
+- A) Extremely unwilling to spend money or resources ✅
+- B) Very generous
+- C) Related to religious ministry
+- D) Fond of luxury
+
+**Definition:** Very unwilling to spend money or use resources.  
+**Connotation:** Usually negative about people (stingy), but positive in science, where a parsimonious explanation is the simplest one that works.  
+**In a sentence:** *"The parsimonious budget left the library with no money for new books."*  
+**Etymology:** Latin parsimonia, from parcere, 'to spare.'
+
+Source: [Merriam-Webster: parsimonious](https://www.merriam-webster.com/dictionary/parsimonious) · `voc-027`
+
+---
+
+## Mood
+
+### What does 'lugubrious' mean?
+
+*This adjective is common in literary reviews and descriptions of music.*
+
+- A) Looking or sounding sad and dismal ✅
+- B) Slippery and smooth
+- C) Boastful
+- D) Light and cheerful
+
+**Definition:** Looking or sounding sad and dismal, often exaggeratedly so.  
+**Connotation:** Often slightly mocking: it suggests gloom laid on a bit thick.  
+**In a sentence:** *"The band's lugubrious ballad emptied the dance floor."*  
+**Etymology:** Latin lugubris, from lugere, 'to mourn.'
+
+Source: [Merriam-Webster: lugubrious](https://www.merriam-webster.com/dictionary/lugubrious) · `voc-028`
+
+---
+
+## Effort
+
+### What does 'perfunctory' mean?
+
+*This adjective comes from Latin and is common in workplace and legal writing.*
+
+- A) Done with minimal effort, as a routine duty ✅
+- B) Done perfectly
+- C) Done in secret
+- D) Done enthusiastically
+
+**Definition:** Carried out with minimal effort or reflection, as a matter of routine.  
+**Connotation:** Negative. It suggests going through the motions.  
+**In a sentence:** *"After a perfunctory apology, the airline went back to blaming the weather."*  
+**Etymology:** Late Latin perfunctorius, 'careless,' from perfungi, 'to get through with, discharge.'
+
+Source: [Merriam-Webster: perfunctory](https://www.merriam-webster.com/dictionary/perfunctory) · `voc-029`
+
+---
+
+## Experience
+
+### What does 'ineffable' mean?
+
+*This adjective is often used in writing about religion, music and love.*
+
+- A) Too great or extreme to be expressed in words ✅
+- B) Unable to be erased
+- C) Unbearably rude
+- D) Not effective
+
+**Definition:** Too great or extreme to be expressed or described in words.  
+**Connotation:** Positive and elevated, usually about beauty, joy or the sacred.  
+**In a sentence:** *"Standing at the summit at sunrise, she felt an ineffable sense of peace."*  
+**Etymology:** Latin ineffabilis, from in- ('not') + effari ('to utter').
+
+Source: [Merriam-Webster: ineffable](https://www.merriam-webster.com/dictionary/ineffable) · `voc-032`
 
 ---
 

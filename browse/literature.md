@@ -1,6 +1,6 @@
 # Literature
 
-17 questions. [Back to all subjects](README.md)
+41 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -36,6 +36,21 @@ Source: [Wikipedia: Jorge Luis Borges](https://en.wikipedia.org/wiki/Jorge_Luis_
 
 ---
 
+### Who was it?
+
+*In 1945, a Chilean poet and teacher became the first Latin American to win the Nobel Prize in Literature.*
+
+- A) Gabriela Mistral ✅
+- B) Pablo Neruda
+- C) Isabel Allende
+- D) Octavio Paz
+
+Gabriela Mistral was a poet, educator and diplomat. Her fellow Chilean Pablo Neruda won in 1971, and Mexico's Octavio Paz in 1990. Isabel Allende is a best-selling novelist who hasn't won the prize.
+
+Source: [Wikipedia: Gabriela Mistral](https://en.wikipedia.org/wiki/Gabriela_Mistral) · `lit-030`
+
+---
+
 ## African literature
 
 ### Who wrote Things Fall Apart?
@@ -53,6 +68,21 @@ Source: [Wikipedia: Things Fall Apart](https://en.wikipedia.org/wiki/Things_Fall
 
 ---
 
+### Who was it?
+
+*In 1986, a Nigerian playwright became the first African to win the Nobel Prize in Literature.*
+
+- A) Wole Soyinka ✅
+- B) Chinua Achebe
+- C) Ngũgĩ wa Thiong'o
+- D) Naguib Mahfouz
+
+Soyinka, a playwright, poet and activist who was imprisoned during Nigeria's civil war, won in 1986. Egypt's Naguib Mahfouz followed in 1988. Achebe never won the prize.
+
+Source: [Wikipedia: Wole Soyinka](https://en.wikipedia.org/wiki/Wole_Soyinka) · `lit-027`
+
+---
+
 ## Russian literature
 
 ### What is the name of the novel's protagonist?
@@ -67,6 +97,51 @@ Source: [Wikipedia: Things Fall Apart](https://en.wikipedia.org/wiki/Things_Fall
 Most of the novel isn't about the murder but about Raskolnikov's guilt and slow unraveling afterward. The other names are also famous Russian characters: Myshkin (Dostoevsky's The Idiot), Alyosha (The Brothers Karamazov), Pierre (Tolstoy's War and Peace) and Oblomov (Goncharov).
 
 Source: [Wikipedia: Crime and Punishment](https://en.wikipedia.org/wiki/Crime_and_Punishment) · `lit-003`
+
+---
+
+### Which historical event is at the center of the novel?
+
+*Leo Tolstoy's War and Peace (1869) follows five aristocratic families over about a decade and runs to more than 1,200 pages.*
+
+- A) Napoleon's invasion of Russia in 1812 ✅
+- B) The Russian Revolution of 1917
+- C) The Crimean War
+- D) The Decembrist revolt of 1825
+
+The novel builds up to Napoleon's 1812 invasion, the Battle of Borodino and the burning of Moscow. Tolstoy himself had served in the Crimean War, which he wrote about in his earlier Sevastopol Sketches.
+
+Source: [Wikipedia: War and Peace](https://en.wikipedia.org/wiki/War_and_Peace) · `lit-016`
+
+---
+
+### Which novel opens with this line?
+
+*One of the most famous first lines in literature reads, in Constance Garnett's 1901 translation: 'Happy families are all alike; every unhappy family is unhappy in its own way.'*
+
+- A) Anna Karenina ✅
+- B) War and Peace
+- C) The Brothers Karamazov
+- D) Fathers and Sons
+
+Tolstoy's Anna Karenina (1878) follows a married woman's affair with Count Vronsky alongside the landowner Levin's search for meaning. The line has given its name to the 'Anna Karenina principle': success requires many things going right, while failure can come from any one of them.
+
+Source: [Wikipedia: Anna Karenina](https://en.wikipedia.org/wiki/Anna_Karenina) · `lit-017`
+
+---
+
+### What does 'Chekhov's gun' mean?
+
+*A writing principle named after a Russian playwright says that every element in a story should matter.*
+
+- A) If a gun appears early in a story, it should be fired later ✅
+- B) A twist ending that undoes the story
+- C) A character who narrates their own death
+- D) A short story with no plot
+
+Anton Chekhov wrote in letters that if you show a rifle hanging on the wall in the first act, it must go off by the end; otherwise, leave it out. Writers use the idea to cut details that set up nothing.
+
+Source: [Wikipedia: Chekhov's gun](https://en.wikipedia.org/wiki/Chekhov%27s_gun) · `lit-018`
 
 ---
 
@@ -159,6 +234,36 @@ Source: [Wikipedia: Odyssey](https://en.wikipedia.org/wiki/Odyssey) · `lit-008`
 
 ---
 
+### What is its opening subject, named in the first line?
+
+*Homer's Iliad covers only a few weeks in the tenth and final year of the Trojan War.*
+
+- A) The rage of Achilles ✅
+- B) The beauty of Helen
+- C) The journey of Odysseus
+- D) The fall of Troy
+
+The poem opens by asking the goddess to sing of the rage of Achilles, who withdraws from battle after a quarrel with Agamemnon. It ends with the funeral of the Trojan hero Hector, before the wooden horse and the fall of Troy.
+
+Source: [Wikipedia: Iliad](https://en.wikipedia.org/wiki/Iliad) · `lit-019`
+
+---
+
+### Who wrote Oedipus Rex?
+
+*In a Greek tragedy from around 429 BCE, a king investigating a plague in his city discovers he is the cause of it.*
+
+- A) Sophocles ✅
+- B) Euripides
+- C) Aeschylus
+- D) Aristophanes
+
+Sophocles' play follows Oedipus as he learns he has unknowingly killed his father and married his mother. Aristotle held it up as the model tragedy. Aeschylus and Euripides were the other great tragedians, and Aristophanes wrote comedies.
+
+Source: [Wikipedia: Oedipus Rex](https://en.wikipedia.org/wiki/Oedipus_Rex) · `lit-021`
+
+---
+
 ## American literature
 
 ### Which novel was it?
@@ -193,6 +298,33 @@ Source: [Wikipedia: King Lear](https://en.wikipedia.org/wiki/King_Lear) · `lit-
 
 ---
 
+### Which play is it?
+
+*In Shakespeare's last solo play, a magician-duke stranded on an island raises a storm to bring his enemies to him.*
+
+- A) The Tempest ✅
+- B) A Midsummer Night's Dream
+- C) The Winter's Tale
+- D) Twelfth Night
+
+Prospero, with the spirit Ariel and the enslaved Caliban, rules the island in The Tempest (about 1611). Many readers see Prospero's farewell to his magic as Shakespeare's farewell to the stage.
+
+Source: [Wikipedia: The Tempest](https://en.wikipedia.org/wiki/The_Tempest) · `lit-032`
+
+---
+
+### Complete the line.
+
+*Hamlet's most famous soliloquy opens Act 3, Scene 1.*
+
+✍️ **Fill in the blank:** To be, or not to be: that is the **question**. (decoys: answer, problem, choice)
+
+Hamlet weighs whether it's nobler to endure life's troubles or to end them, and decides that fear of what comes after death makes cowards of us all.
+
+Source: [Wikipedia: To be, or not to be](https://en.wikipedia.org/wiki/To_be,_or_not_to_be) · `lit-i08`
+
+---
+
 ## French literature
 
 ### Which 1942 novel is Meursault the narrator of?
@@ -207,6 +339,36 @@ Source: [Wikipedia: King Lear](https://en.wikipedia.org/wiki/King_Lear) · `lit-
 Albert Camus's The Stranger (L'Étranger) is a key work of absurdism, the idea that life has no built-in meaning. Meursault is condemned as much for his indifference as for the killing. The Plague and The Fall are also by Camus, Nausea is Sartre's and The Trial is Kafka's.
 
 Source: [Wikipedia: The Stranger (Camus novel)](https://en.wikipedia.org/wiki/The_Stranger_(Camus_novel)) · `lit-011`
+
+---
+
+### What is the name of the hero of Les Misérables?
+
+*A convict who spent 19 years in prison for stealing bread becomes a factory owner and mayor, pursued for decades by a relentless police inspector.*
+
+- A) Jean Valjean ✅
+- B) Javert
+- C) Marius
+- D) Quasimodo
+
+Victor Hugo's novel (1862) follows Valjean, hunted by Inspector Javert, through to the Paris uprising of 1832. Marius is the young revolutionary who marries Cosette, and Quasimodo is the hunchback in Hugo's Notre-Dame de Paris.
+
+Source: [Wikipedia: Les Misérables](https://en.wikipedia.org/wiki/Les_Misérables) · `lit-023`
+
+---
+
+### Who wrote In Search of Lost Time?
+
+*In a famous scene from a seven-volume French novel, the taste of a small cake dipped in tea floods the narrator with childhood memories.*
+
+- A) Marcel Proust ✅
+- B) Gustave Flaubert
+- C) Albert Camus
+- D) Émile Zola
+
+Proust published the novel between 1913 and 1927. The madeleine scene is why 'Proustian' now describes involuntary memories triggered by a smell or taste. It's one of the longest novels ever written, at well over a million words.
+
+Source: [Wikipedia: In Search of Lost Time](https://en.wikipedia.org/wiki/In_Search_of_Lost_Time) · `lit-024`
 
 ---
 
@@ -291,6 +453,26 @@ Source: [Wikipedia: World literature](https://en.wikipedia.org/wiki/World_litera
 
 ---
 
+### Match each writer to their country.
+
+*Each of these writers is closely tied to their home country.*
+
+🔗 **Matching**
+
+| Writer | Country |
+|---|---|
+| Leo Tolstoy | Russia |
+| Marcel Proust | France |
+| James Joyce | Ireland |
+| Wole Soyinka | Nigeria |
+| Rabindranath Tagore | India |
+
+Tolstoy was Russian, Proust French, Joyce Irish, Soyinka Nigerian and Tagore Indian (from Bengal).
+
+Source: [Wikipedia: World literature](https://en.wikipedia.org/wiki/World_literature) · `lit-i03`
+
+---
+
 ## Literary history
 
 ### Put them in order of when they were written.
@@ -308,6 +490,210 @@ Source: [Wikipedia: World literature](https://en.wikipedia.org/wiki/World_litera
 The Tale of Genji (around 1010), the Divine Comedy (finished around 1320), Don Quixote (1605 and 1615), Pride and Prejudice (1813) and Things Fall Apart (1958).
 
 Source: [Wikipedia: Timeline of literature](https://en.wikipedia.org/wiki/Timeline_of_literature) · `lit-i02`
+
+---
+
+### Put them in order of when they were written.
+
+*These works span nearly 3,000 years.*
+
+↕️ **Put in order** (Earliest to Latest)
+
+1. The Iliad (8th century BCE)
+2. The Aeneid (19 BCE)
+3. Hamlet (around 1600)
+4. Frankenstein (1818)
+5. Ulysses (1922)
+
+The Iliad (around the 8th century BCE), the Aeneid (19 BCE), Hamlet (around 1600), Frankenstein (1818) and Ulysses (1922).
+
+Source: [Wikipedia: Timeline of literature](https://en.wikipedia.org/wiki/Timeline_of_literature) · `lit-i05`
+
+---
+
+## Ancient Rome
+
+### Who is the hero of the Aeneid?
+
+*Virgil wrote his epic poem for the emperor Augustus in the 20s BCE, partly to give Rome a heroic origin story.*
+
+- A) A Trojan prince who escapes the fall of Troy and travels to Italy ✅
+- B) A Greek king returning from war
+- C) The twin founders of Rome
+- D) A Roman general fighting Carthage
+
+Aeneas carries his father out of burning Troy and, after years of wandering, including a doomed love affair with Queen Dido of Carthage, founds the line that leads to Rome. Romulus and Remus come generations later.
+
+Source: [Wikipedia: Aeneid](https://en.wikipedia.org/wiki/Aeneid) · `lit-020`
+
+---
+
+## German literature
+
+### Who wrote Faust?
+
+*In a two-part German drama, a scholar frustrated by the limits of knowledge makes a pact with the devil's agent, Mephistopheles.*
+
+- A) Johann Wolfgang von Goethe ✅
+- B) Friedrich Schiller
+- C) Thomas Mann
+- D) Heinrich Heine
+
+Goethe worked on Faust for about 60 years; Part Two was published in 1832, just after his death. Thomas Mann wrote his own Faust novel, Doctor Faustus, in 1947.
+
+Source: [Wikipedia: Goethe's Faust](https://en.wikipedia.org/wiki/Goethe%27s_Faust) · `lit-022`
+
+---
+
+## Irish literature
+
+### When and where is Ulysses set?
+
+*James Joyce's Ulysses (1922) retells the Odyssey through ordinary people in a single city.*
+
+- A) One day, June 16, 1904, in Dublin ✅
+- B) One year in Paris
+- C) A month at sea
+- D) One night in London
+
+The novel follows Leopold Bloom, Stephen Dedalus and Molly Bloom through one Dublin day. Fans celebrate June 16 as 'Bloomsday' with readings and walks around the city.
+
+Source: [Wikipedia: Ulysses (novel)](https://en.wikipedia.org/wiki/Ulysses_(novel)) · `lit-025`
+
+---
+
+## English literature
+
+### What did Woolf argue a woman needs in order to write fiction?
+
+*In a 1929 essay based on lectures she gave at Cambridge, Virginia Woolf imagined Shakespeare having an equally gifted sister.*
+
+- A) Money and a room of her own ✅
+- B) A university degree
+- C) A famous patron
+- D) A male pen name
+
+In A Room of One's Own, Woolf argued that women's absence from literary history came from lack of money, privacy and education, not lack of talent. Shakespeare's imagined sister, Judith, never gets the chance to write.
+
+Source: [Wikipedia: A Room of One's Own](https://en.wikipedia.org/wiki/A_Room_of_One%27s_Own) · `lit-026`
+
+---
+
+### What is the full title of her novel?
+
+*Mary Shelley began writing Frankenstein in 1816 during a ghost-story contest with Lord Byron and Percy Shelley at a villa near Lake Geneva. She was 18.*
+
+- A) Frankenstein; or, The Modern Prometheus ✅
+- B) Frankenstein; or, The Monster's Revenge
+- C) Frankenstein; or, The Vampyre
+- D) Frankenstein; or, The Doctor's Secret
+
+Prometheus stole fire from the gods to give to humans and was punished for it, a parallel to Victor Frankenstein's overreaching creation of life. Frankenstein is the scientist, not the creature, which has no name.
+
+Source: [Wikipedia: Frankenstein](https://en.wikipedia.org/wiki/Frankenstein) · `lit-031`
+
+---
+
+## Poetry
+
+### Who is he?
+
+*A 13th-century Persian poet and Sufi mystic is today one of the best-selling poets in the United States, in translation.*
+
+- A) Rumi ✅
+- B) Hafez
+- C) Omar Khayyam
+- D) Ferdowsi
+
+Jalal al-Din Rumi wrote the Masnavi, a vast spiritual poem, and thousands of lyric poems. His followers founded the Mevlevi order, known for its whirling dervishes. Ferdowsi wrote Iran's national epic, the Shahnameh.
+
+Source: [Wikipedia: Rumi](https://en.wikipedia.org/wiki/Rumi) · `lit-028`
+
+---
+
+### Who was it?
+
+*In 1913, a Bengali poet became the first person from outside Europe to win the Nobel Prize in Literature.*
+
+- A) Rabindranath Tagore ✅
+- B) Mahatma Gandhi
+- C) R. K. Narayan
+- D) Muhammad Iqbal
+
+Tagore won for Gitanjali, a collection of devotional poems. He also wrote the national anthems of India and Bangladesh and founded a university at Santiniketan.
+
+Source: [Wikipedia: Rabindranath Tagore](https://en.wikipedia.org/wiki/Rabindranath_Tagore) · `lit-029`
+
+---
+
+## Characters
+
+### Match each character to their novel.
+
+*These characters are among the most famous in the novel.*
+
+🔗 **Matching**
+
+| Character | Novel |
+|---|---|
+| Jean Valjean | Les Misérables |
+| Elizabeth Bennet | Pride and Prejudice |
+| Captain Ahab | Moby-Dick |
+| Leopold Bloom | Ulysses |
+| Count Vronsky | Anna Karenina |
+
+Jean Valjean is from Les Misérables, Elizabeth Bennet from Pride and Prejudice, Captain Ahab from Moby-Dick, Leopold Bloom from Ulysses and Count Vronsky, Anna's lover, from Anna Karenina.
+
+Source: [Wikipedia: List of literary characters](https://en.wikipedia.org/wiki/List_of_literary_characters) · `lit-i04`
+
+---
+
+## Languages
+
+### Sort these novels by the language they were originally written in.
+
+*Many classics are read in translation.*
+
+🗂️ **Sort into groups**
+
+- **Russian:** War and Peace, Crime and Punishment
+- **French:** Les Misérables, The Stranger
+- **Spanish:** Don Quixote, One Hundred Years of Solitude
+
+War and Peace and Crime and Punishment were written in Russian, Les Misérables and The Stranger in French, and Don Quixote and One Hundred Years of Solitude in Spanish.
+
+Source: [Wikipedia: World literature](https://en.wikipedia.org/wiki/World_literature) · `lit-i06`
+
+---
+
+## First lines
+
+### Complete the first line of Moby-Dick.
+
+*This is one of the most famous opening lines in American literature, from Herman Melville's 1851 novel about a whaling voyage.*
+
+✍️ **Fill in the blank:** Call me **Ishmael**. (decoys: Ahab, Queequeg, Starbuck)
+
+The narrator, Ishmael, signs on to the whaling ship Pequod, commanded by Captain Ahab, who is obsessed with hunting the white whale that took his leg.
+
+Source: [Wikipedia: Moby-Dick](https://en.wikipedia.org/wiki/Moby-Dick) · `lit-i07`
+
+---
+
+## Review
+
+### Solve the literature crossword.
+
+*A mini crossword of famous characters and writers.*
+
+🔤 **Mini crossword**
+
+**Across:** Poet of the Iliad = HOMER; Scholar who bargains with Mephistopheles = FAUST; King who divides his kingdom = LEAR; Fitzgerald's mysterious millionaire = GATSBY  
+**Down:** Captain obsessed with a white whale = AHAB; King who solved the Sphinx's riddle = OEDIPUS; Prince of Denmark = HAMLET
+
+Answers: Hamlet, Ahab, Gatsby, Lear, Faust, Oedipus and Homer.
+
+Source: [Wikipedia: World literature](https://en.wikipedia.org/wiki/World_literature) · `lit-i09`
 
 ---
 

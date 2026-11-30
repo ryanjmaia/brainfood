@@ -1,6 +1,6 @@
 # Global politics
 
-22 questions. [Back to all subjects](README.md)
+45 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -54,6 +54,33 @@ Source: [Wikipedia: Mercosur](https://en.wikipedia.org/wiki/Mercosur) · `pol-i0
 
 ---
 
+### Which country became ASEAN's 11th member in 2025?
+
+*The Association of Southeast Asian Nations was founded in 1967 with five members.*
+
+- A) Timor-Leste ✅
+- B) Papua New Guinea
+- C) Sri Lanka
+- D) Bangladesh
+
+Timor-Leste, independent from Indonesia since 2002, was admitted at the ASEAN summit in October 2025. The bloc's other members are Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand and Vietnam.
+
+Source: [Wikipedia: ASEAN](https://en.wikipedia.org/wiki/ASEAN) · `pol-025`
+
+---
+
+### Tap every member of the Gulf Cooperation Council.
+
+*The Gulf Cooperation Council was founded in 1981 by the Arab monarchies around the Persian Gulf.*
+
+🗺️ **Tap every country:** Saudi Arabia, Kuwait, Bahrain, Qatar, United Arab Emirates, Oman
+
+The six members are Saudi Arabia, Kuwait, Bahrain, Qatar, the United Arab Emirates and Oman. Iraq and Iran also border the Gulf but aren't members, and Yemen, which applied, isn't either. Bahrain is the small island near Qatar.
+
+Source: [Wikipedia: Gulf Cooperation Council](https://en.wikipedia.org/wiki/Gulf_Cooperation_Council) · `pol-i14`
+
+---
+
 ## Security alliances
 
 ### What does Article 5 of the North Atlantic Treaty establish?
@@ -95,6 +122,48 @@ The P5 are the United States, the United Kingdom, France, China and Russia, the 
 - 🇷🇺 **Russia**
 
 Source: [Wikipedia: Permanent members of the UN Security Council](https://en.wikipedia.org/wiki/Permanent_members_of_the_United_Nations_Security_Council) · `pol-003`
+
+---
+
+### How are votes counted in the General Assembly?
+
+*The UN General Assembly includes every member state and meets each September in New York.*
+
+- A) One country, one vote, regardless of size ✅
+- B) Votes weighted by population
+- C) Votes weighted by financial contributions
+- D) Only the Security Council members vote
+
+Tuvalu's vote counts the same as China's. Most General Assembly resolutions aren't legally binding, but they carry political weight. Binding decisions on peace and security come from the Security Council.
+
+Source: [Wikipedia: United Nations General Assembly](https://en.wikipedia.org/wiki/United_Nations_General_Assembly) · `pol-016`
+
+---
+
+### What does it take to pass a Security Council resolution on a substantive matter?
+
+*The Security Council has 15 members, five of them permanent.*
+
+- A) At least 9 yes votes and no veto from a permanent member ✅
+- B) A simple majority of 8 votes
+- C) A unanimous vote of all 15 members
+- D) A two-thirds majority of the General Assembly
+
+Nine votes are needed, and any one of the five permanent members can block a resolution with a 'no' vote. Abstaining doesn't count as a veto. Russia and the United States have cast the most vetoes since 1946.
+
+Source: [Wikipedia: United Nations Security Council veto power](https://en.wikipedia.org/wiki/United_Nations_Security_Council_veto_power) · `pol-017`
+
+---
+
+### How many member states does the UN have today?
+
+*The UN started with 51 founding members in 1945.*
+
+🎚️ **Estimate:** 193 (full credit within 3)
+
+There are 193 member states. The most recent to join was South Sudan in 2011. The Holy See and Palestine are non-member observer states.
+
+Source: [Wikipedia: Member states of the United Nations](https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations) · `pol-i12`
 
 ---
 
@@ -155,6 +224,36 @@ Source: [Wikipedia: Schengen Area](https://en.wikipedia.org/wiki/Schengen_Area) 
 France, Germany and Spain are in both. Norway, Switzerland and Iceland are in Schengen without being EU members. Ireland and Cyprus are EU members outside Schengen: Ireland because of its travel area with the UK, and Cyprus because of the island's division.
 
 Source: [Wikipedia: Schengen Area](https://en.wikipedia.org/wiki/Schengen_Area) · `pol-i04`
+
+---
+
+### Which country adopted the euro most recently, on January 1, 2026?
+
+*The euro was launched in 1999 and is now the currency of most EU countries.*
+
+- A) Bulgaria ✅
+- B) Croatia
+- C) Romania
+- D) Poland
+
+Bulgaria became the 21st member of the eurozone in 2026, following Croatia in 2023. Some EU members, like Denmark, have a legal opt-out, while others, like Poland and Sweden, have chosen not to meet the conditions for joining.
+
+Source: [Wikipedia: Eurozone](https://en.wikipedia.org/wiki/Eurozone) · `pol-023`
+
+---
+
+### When did the UK formally leave the EU?
+
+*In a June 2016 referendum, 52% of British voters chose to leave the European Union.*
+
+- A) January 31, 2020 ✅
+- B) June 24, 2016
+- C) March 29, 2019
+- D) December 31, 2021
+
+After years of negotiation and two extensions, the UK left on January 31, 2020, followed by a transition period to the end of that year. The original March 2019 deadline was postponed after Parliament repeatedly rejected the withdrawal deal.
+
+Source: [Wikipedia: Brexit](https://en.wikipedia.org/wiki/Brexit) · `pol-024`
 
 ---
 
@@ -219,6 +318,54 @@ The ICC, created by the Rome Statute in 2002, prosecutes people. The ICJ, the UN
 - ⚖ **International Court of Justice**: Settles disputes between countries; the UN's main court
 
 Source: [Wikipedia: International Criminal Court](https://en.wikipedia.org/wiki/International_Criminal_Court) · `pol-008`
+
+---
+
+### Whom do the Geneva Conventions mainly protect?
+
+*The four Geneva Conventions of 1949, ratified by every country in the world, are the core of international humanitarian law.*
+
+- A) People not taking part in fighting, such as civilians, the wounded and prisoners of war ✅
+- B) Diplomats and embassies
+- C) Refugees fleeing persecution
+- D) Journalists covering elections
+
+The conventions set rules for treating wounded soldiers, shipwrecked sailors, prisoners of war and civilians in occupied territory. Diplomats are protected by the Vienna Convention, and refugees by the 1951 Refugee Convention.
+
+Source: [Wikipedia: Geneva Conventions](https://en.wikipedia.org/wiki/Geneva_Conventions) · `pol-026`
+
+---
+
+### What does the 'Responsibility to Protect' (R2P) say?
+
+*After the genocides in Rwanda and Srebrenica in the 1990s, world leaders adopted a new principle at the 2005 UN World Summit.*
+
+- A) States must protect their people from mass atrocities, and if they fail, the international community has a responsibility to act ✅
+- B) Powerful countries must defend their allies
+- C) Countries must protect their borders from migration
+- D) The UN must protect its peacekeepers
+
+R2P covers genocide, war crimes, ethnic cleansing and crimes against humanity. It was cited for the 2011 intervention in Libya, which made many countries wary of it afterward.
+
+Source: [Wikipedia: Responsibility to protect](https://en.wikipedia.org/wiki/Responsibility_to_protect) · `pol-027`
+
+---
+
+### Put these agreements in order.
+
+*International human rights and environmental law was built up over decades.*
+
+↕️ **Put in order** (Earliest to Latest)
+
+1. Universal Declaration of Human Rights (1948)
+2. Geneva Conventions (1949)
+3. Treaty of Rome (1957)
+4. Kyoto Protocol (1997)
+5. Paris Agreement (2015)
+
+The Universal Declaration of Human Rights (1948), the Geneva Conventions (1949), the Treaty of Rome founding the European Economic Community (1957), the Kyoto Protocol (1997) and the Paris Agreement (2015).
+
+Source: [Wikipedia: International law](https://en.wikipedia.org/wiki/International_law) · `pol-i11`
 
 ---
 
@@ -420,6 +567,224 @@ Source: [Wikipedia: Act of Congress](https://en.wikipedia.org/wiki/Act_of_Congre
 Iraq and Syria share the Euphrates River. Jordan has only a tiny coastline, at Aqaba on the Red Sea. Iran, the largest of the five by population, is Persian-speaking, while the other four are Arabic-speaking.
 
 Source: [Wikipedia: Middle East](https://en.wikipedia.org/wiki/Middle_East) · `pol-i06`
+
+---
+
+## Political thought
+
+### Which thinker is best known for the separation of powers into legislative, executive and judicial branches?
+
+*In The Spirit of the Laws (1748), a French aristocrat argued that liberty depends on dividing government power.*
+
+- A) Montesquieu ✅
+- B) Voltaire
+- C) Rousseau
+- D) Thomas Hobbes
+
+Montesquieu drew partly on his reading of the British constitution. The framers of the US Constitution cited him more than almost any other modern writer. Rousseau is best known for the 'general will,' and Hobbes for arguing for a strong sovereign.
+
+Source: [Wikipedia: Separation of powers](https://en.wikipedia.org/wiki/Separation_of_powers) · `pol-018`
+
+---
+
+### Match each thinker to their idea.
+
+*These thinkers shaped modern ideas about the state.*
+
+🔗 **Matching**
+
+| Thinker | Idea |
+|---|---|
+| Thomas Hobbes | A strong sovereign to escape chaos |
+| John Locke | Natural rights to life, liberty and property |
+| Montesquieu | Separation of powers |
+| Jean-Jacques Rousseau | The general will |
+| Karl Marx | History as class struggle |
+
+Hobbes argued that without government, life would be 'nasty, brutish, and short.' Locke argued for natural rights to life, liberty and property. Montesquieu proposed separating powers. Rousseau wrote about the 'general will.' Marx saw history as class struggle.
+
+Source: [Wikipedia: Social contract](https://en.wikipedia.org/wiki/Social_contract) · `pol-i08`
+
+---
+
+## Parliamentary systems
+
+### What usually happens if a government loses a vote of no confidence?
+
+*In parliamentary democracies like the UK, Canada and India, the government needs the support of the lower house to stay in power.*
+
+- A) It must resign or call an election ✅
+- B) The head of state takes over
+- C) Parliament is suspended for a year
+- D) Nothing; the vote is only symbolic
+
+Losing a confidence vote shows the government no longer commands a majority, so it resigns, a new government forms or new elections are called. Germany and Spain use a 'constructive' version, where parliament must agree on a replacement before removing a leader.
+
+Source: [Wikipedia: Motion of no confidence](https://en.wikipedia.org/wiki/Motion_of_no_confidence) · `pol-019`
+
+---
+
+## Systems of government
+
+### Which of these countries are federations?
+
+*In a federal system, power is constitutionally divided between a national government and states or provinces.*
+
+_Select all that apply._
+
+- A) Germany ✅
+- B) India ✅
+- C) France
+- D) Japan
+
+Germany has 16 Länder and India 28 states plus union territories. France and Japan are unitary states, where regions get their powers from the national government. Other federations include the US, Canada, Brazil, Mexico, Australia and Nigeria.
+
+Source: [Wikipedia: Federation](https://en.wikipedia.org/wiki/Federation) · `pol-020`
+
+---
+
+### Sort these countries by system.
+
+*Democracies mostly use one of two systems to choose who runs the government.*
+
+🗂️ **Sort into groups**
+
+- **Presidential:** United States, Brazil, Mexico
+- **Parliamentary:** United Kingdom, Germany, India, Japan
+
+The US, Brazil and Mexico have presidential systems, where an elected president heads the government. The UK, Germany, India and Japan have parliamentary systems, where the government comes from and answers to parliament.
+
+Source: [Wikipedia: Presidential system](https://en.wikipedia.org/wiki/Presidential_system) · `pol-i10`
+
+---
+
+## United States
+
+### How many electoral votes does it take to win?
+
+*To win the US presidency, a candidate needs a majority in the Electoral College.*
+
+- A) 270 ✅
+- B) 218
+- C) 51
+- D) 538
+
+There are 538 electors, equal to the 435 House seats plus 100 senators plus 3 for Washington, D.C., so 270 is a majority. In almost every state, the winner of the popular vote takes all its electors; Maine and Nebraska split theirs by district.
+
+Source: [Wikipedia: United States Electoral College](https://en.wikipedia.org/wiki/United_States_Electoral_College) · `pol-021`
+
+---
+
+### How many senators must vote to end a filibuster?
+
+*In the US Senate, most bills can be blocked by a filibuster.*
+
+- A) 60 ✅
+- B) 51
+- C) 67
+- D) 50
+
+Ending debate, called cloture, takes 60 of 100 votes. In 2013 and 2017 the Senate changed its rules so that nominees, including Supreme Court justices, need only a simple majority. Budget reconciliation bills also can't be filibustered.
+
+Source: [Wikipedia: Filibuster in the United States Senate](https://en.wikipedia.org/wiki/Filibuster_in_the_United_States_Senate) · `pol-022`
+
+---
+
+## Economics
+
+### Which country has the world's largest sovereign wealth fund?
+
+*Some countries save resource revenues in giant state investment funds for future generations.*
+
+- A) Norway ✅
+- B) Saudi Arabia
+- C) China
+- D) Qatar
+
+Norway's Government Pension Fund Global, built from oil and gas revenue, is worth well over $1.5 trillion and owns about 1.5% of all listed company shares in the world. Its spending is capped to protect future generations.
+
+Source: [Wikipedia: Government Pension Fund of Norway](https://en.wikipedia.org/wiki/Government_Pension_Fund_of_Norway) · `pol-028`
+
+---
+
+### What does GDP measure?
+
+*Gross domestic product is the most widely used measure of an economy's size.*
+
+- A) The market value of all final goods and services produced in a country in a period ✅
+- B) The total wealth owned by a country's citizens
+- C) A country's exports minus its imports
+- D) The government's annual budget
+
+GDP counts output, not wealth or well-being. Critics note it misses unpaid work, inequality and environmental damage, which is why alternatives like the Human Development Index and Bhutan's Gross National Happiness exist.
+
+Source: [Wikipedia: Gross domestic product](https://en.wikipedia.org/wiki/Gross_domestic_product) · `pol-029`
+
+---
+
+### On the Gini coefficient, what does 0 mean?
+
+*Economists use a single number between 0 and 1 to compare inequality across countries.*
+
+- A) Perfect equality: everyone has the same income ✅
+- B) Perfect inequality: one person has everything
+- C) Zero economic growth
+- D) No poverty
+
+Nordic countries have some of the lowest Gini scores for income, around 0.25 to 0.28. South Africa has one of the highest, around 0.63. The US is about 0.39, high for a rich country.
+
+Source: [Wikipedia: Gini coefficient](https://en.wikipedia.org/wiki/Gini_coefficient) · `pol-030`
+
+---
+
+### What is the 'tragedy of the commons'?
+
+*In a 1968 essay, ecologist Garrett Hardin described a pasture open to all herders.*
+
+- A) Individuals acting in their own interest overuse a shared resource until it's ruined ✅
+- B) Governments taxing common land
+- C) Farmers abandoning shared land
+- D) A lack of public parks in cities
+
+Each herder gains from adding another animal, but the cost of overgrazing is shared by all, so the pasture is destroyed. The idea applies to overfishing and climate change. Economist Elinor Ostrom won the 2009 Nobel for showing that communities often manage commons well without privatization or state control.
+
+Source: [Wikipedia: Tragedy of the commons](https://en.wikipedia.org/wiki/Tragedy_of_the_commons) · `pol-031`
+
+---
+
+## Legislatures
+
+### Match each country to its national legislature.
+
+*Many national parliaments have their own distinctive names.*
+
+🔗 **Matching**
+
+| Country | Legislature |
+|---|---|
+| Israel | Knesset |
+| Russia | Duma |
+| Japan | Diet |
+| Iceland | Althing |
+| Spain | Cortes Generales |
+
+Israel's parliament is the Knesset, Russia's lower house the State Duma, Japan's the National Diet, Iceland's the Althing (founded in 930, one of the oldest) and Spain's the Cortes Generales.
+
+Source: [Wikipedia: List of legislatures by country](https://en.wikipedia.org/wiki/List_of_legislatures_by_country) · `pol-i09`
+
+---
+
+## Quotations
+
+### Complete the quotation.
+
+*In an 1887 letter, the British historian Lord Acton wrote one of the most quoted lines about political power.*
+
+✍️ **Fill in the blank:** Power tends to corrupt, and absolute power corrupts **absolutely**. (decoys: everyone, quickly, completely)
+
+The full line is 'Power tends to corrupt, and absolute power corrupts absolutely.' Acton was writing about popes and kings, arguing they should be judged by the same moral standards as anyone else.
+
+Source: [Wikipedia: John Dalberg-Acton, 1st Baron Acton](https://en.wikipedia.org/wiki/John_Dalberg-Acton,_1st_Baron_Acton) · `pol-i13`
 
 ---
 
