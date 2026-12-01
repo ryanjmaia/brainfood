@@ -4,7 +4,7 @@
    Every type works by tapping; chips can also be dragged. */
 (() => {
   'use strict';
-  const TYPES = new Set(['match', 'order', 'sort', 'labelmap', 'multimap', 'estimate', 'blank', 'crossword', 'diagram']);
+  const TYPES = new Set(['match', 'order', 'sort', 'labelmap', 'multimap', 'estimate', 'blank', 'crossword', 'diagram', 'timeline']);
   const PASS = 0.8; // score needed to count as "correct" for spaced repetition
 
   const range = n => [...Array(n).keys()];
@@ -42,6 +42,7 @@
       case 'blank': return { bank: shuffle(range(q.blanks.length + (q.extra || []).length)), fill: Array(q.blanks.length).fill(null) };
       case 'crossword': { const e = q.entries[0]; return { letters: {}, cell: e.r + ',' + e.c, dir: e.dir }; }
       case 'diagram': return { pool: shuffle(range(q.diagram.regions.length)), place: {}, sel: null };
+      case 'timeline': return { pool: shuffledNotSorted(q.items.length), place: {}, sel: null };
     }
     return {};
   }
@@ -56,6 +57,7 @@
       case 'blank': return { bank: range(q.blanks.length + (q.extra || []).length), fill: range(q.blanks.length) };
       case 'crossword': { const g = cwGrid(q); return { letters: Object.fromEntries(Object.entries(g.cells).map(([k, v]) => [k, v.letter])), cell: null, dir: 'across' }; }
       case 'diagram': return { pool: [], place: Object.fromEntries(range(q.diagram.regions.length).map(i => [i, i])) };
+      case 'timeline': return { pool: [], place: Object.fromEntries(range(q.items.length).map(i => [i, i])) };
     }
     return {};
   }
@@ -88,6 +90,7 @@
         text = `${right} of ${total} letters right`; break;
       }
       case 'diagram': total = q.diagram.regions.length; right = range(total).filter(i => st.place[i] === i).length; text = `${right} of ${total} labeled correctly`; break;
+      case 'timeline': total = q.items.length; right = range(total).filter(i => st.place[i] === i).length; text = `${right} of ${total} on the right year`; break;
     }
     return { score: total ? right / total : 0, text };
   }
@@ -125,7 +128,7 @@
   /* ---------- render ---------- */
   // ctx: { area, reveal, onChange(st), onSubmit(result), loadWorld, toast }
   function render(q, st, ctx) {
-    const R = { match: rMatch, order: rOrder, sort: rSort, labelmap: rLabelMap, multimap: rMultiMap, estimate: rEstimate, blank: rBlank, crossword: rCrossword, diagram: rDiagram }[q.type];
+    const R = { match: rMatch, order: rOrder, sort: rSort, labelmap: rLabelMap, multimap: rMultiMap, estimate: rEstimate, blank: rBlank, crossword: rCrossword, diagram: rDiagram, timeline: rTimeline }[q.type];
     return R(q, st, ctx);
   }
   const hint = t => `<p class="hint ia-hint">${esc(t)}</p>`;
@@ -423,6 +426,45 @@
       `<div class="diagram ${D.shape} ${esc(D.theme || "")}"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Diagram">${svg}</svg></div>` +
       (ctx.reveal ? `<ul class="ia-details">${regs.map(r => `<li><b>${esc(r.label)}</b>${r.detail ? `: ${esc(r.detail)}` : ''}</li>`).join('')}</ul>` : checkBtn(pool.length === 0));
     if (ctx.reveal) return;
+    bindPlace(q, st, ctx, {
+      place: (i, z) => { z = +z; Object.keys(st.place).forEach(k => { if (st.place[k] === z) delete st.place[k]; }); st.place[i] = z; },
+      unplace: z => { const i = placedOn[+z]; if (i === undefined) return false; delete st.place[i]; return true; }
+    });
+    bindCommon(q, st, ctx, () => range(n).every(i => st.place[i] !== undefined));
+  }
+
+  /* ---------- place events on a timeline ---------- */
+  const yearText = y => y < 0 ? `${-y} BCE` : String(y);
+  function gapText(a, b) {
+    const d = Math.round(b - a);
+    if (d <= 0) return '';
+    if (d === 1) return '1 year later';
+    if (d >= 1000) { const c = Math.round(d / 100) / 10; return `about ${c} thousand years later`; }
+    return `${d} years later`;
+  }
+  function rTimeline(q, st, ctx) {
+    const its = q.items, n = its.length;
+    const placedOn = {}; Object.entries(st.place).forEach(([i, z]) => { placedOn[z] = +i; });
+    const when = k => its[k].when || yearText(its[k].year);
+    const rows = range(n).map(k => {
+      const gap = k ? `<li class="tl-gap"><span>${esc(gapText(its[k - 1].year, its[k].year))}</span></li>` : '';
+      const i = placedOn[k];
+      let body;
+      if (ctx.reveal) {
+        const ok = i === k;
+        body = `<div class="tl-card ${ok ? 'ok' : 'bad'}"><b>${esc(its[k].text)}</b>${ok ? ' <i class="tick">✓</i>' : ''}${its[k].about ? `<small class="about">${esc(its[k].about)}</small>` : ''}${ok ? '' : `<small class="you">You put: ${i === undefined ? 'nothing' : esc(its[i].text)}</small>`}</div>`;
+      } else {
+        body = i === undefined
+          ? `<button class="tl-card slot" data-drop="${k}"><span class="muted">${st.sel !== null && st.sel !== undefined ? 'Tap to place here' : '?'}</span></button>`
+          : `<button class="tl-card slot filled" data-drop="${k}">${esc(its[i].text)}</button>`;
+      }
+      return `${gap}<li class="tl-row"><span class="tl-year">${esc(when(k))}</span><span class="tl-dot"></span>${body}</li>`;
+    }).join('');
+    if (ctx.reveal) { ctx.area.innerHTML = `<ol class="tl-q">${rows}</ol>`; return; }
+    const pool = st.pool.filter(i => st.place[i] === undefined);
+    ctx.area.innerHTML = hint('Tap an event, then tap its year. You can also drag. Tap a placed event to take it back.') +
+      `<div class="pool">${pool.map(i => `<button class="tok ${st.sel === i ? 'sel' : ''}" data-chip="${i}">${esc(its[i].text)}</button>`).join('') || '<span class="muted small">All placed.</span>'}</div>
+      <ol class="tl-q">${rows}</ol>${checkBtn(pool.length === 0)}`;
     bindPlace(q, st, ctx, {
       place: (i, z) => { z = +z; Object.keys(st.place).forEach(k => { if (st.place[k] === z) delete st.place[k]; }); st.place[i] = z; },
       unplace: z => { const i = placedOn[+z]; if (i === undefined) return false; delete st.place[i]; return true; }

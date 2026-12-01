@@ -1,6 +1,6 @@
 # Religion
 
-54 questions. [Back to all subjects](README.md)
+55 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -775,6 +775,24 @@ Source: [Wikipedia: Founder of a religion](https://en.wikipedia.org/wiki/Founder
 The Council of Nicaea (325), the Great Schism (1054), Guru Nanak beginning to teach and founding Sikhism (around 1500), Luther's Ninety-five Theses (1517) and the Second Vatican Council (1962–65).
 
 Source: [Wikipedia: Timeline of Christianity](https://en.wikipedia.org/wiki/Timeline_of_Christianity) · `rel-i02`
+
+---
+
+### Place each event on the timeline.
+
+*Five moments that shaped Christianity, and one that founded a new religion. This time, give each one its date.*
+
+📅 **Place on the timeline**
+
+- **325:** Council of Nicaea: Bishops met under Constantine and wrote the Nicene Creed
+- **1054:** The Great Schism: Rome and Constantinople split into Catholic and Orthodox churches
+- **around 1500:** Guru Nanak begins teaching: Guru Nanak founded Sikhism in Punjab
+- **1517:** Luther's Ninety-five Theses: Martin Luther's attack on indulgences launched the Protestant Reformation
+- **1962–65:** Second Vatican Council: The Catholic Church modernized, allowing Mass in local languages
+
+Earliest: Council of Nicaea (325). Latest: Second Vatican Council (1962–65). The longest gap, 729 years, falls between Council of Nicaea and The Great Schism. The shortest, 17 years, falls between Guru Nanak begins teaching and Luther's Ninety-five Theses.
+
+Source: [Wikipedia: Timeline of Christianity](https://en.wikipedia.org/wiki/Timeline_of_Christianity) · `rel-i14`
 
 ---
 

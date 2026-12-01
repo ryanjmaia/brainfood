@@ -1,6 +1,6 @@
 # History
 
-51 questions. [Back to all subjects](README.md)
+105 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -75,6 +75,42 @@ Source: [Wikipedia: Glorious Revolution](https://en.wikipedia.org/wiki/Glorious_
 
 ---
 
+### Put these events in chronological order.
+
+*Five events from the age of religious wars and royal power struggles.*
+
+↕️ **Put in order** (Earliest to Latest)
+
+1. **Henry VIII breaks with Rome** (1534): The Act of Supremacy made the king head of the Church of England
+2. **Defeat of the Spanish Armada** (1588): England and the weather wrecked Philip II's invasion fleet
+3. **Edict of Nantes** (1598): Henry IV granted French Protestants (Huguenots) religious rights, ending France's wars of religion
+4. **Thirty Years' War begins** (1618): Protestant nobles threw imperial officials out a window in Prague, setting off the war
+5. **Glorious Revolution** (1688): Parliament replaced James II with William and Mary, leading to the Bill of Rights
+
+In order: Henry VIII breaks with Rome (1534), Defeat of the Spanish Armada (1588), Edict of Nantes (1598), Thirty Years' War begins (1618) and Glorious Revolution (1688).
+
+Source: [Wikipedia: Early modern Europe](https://en.wikipedia.org/wiki/Early_modern_Europe) · `hist-i17`
+
+---
+
+### Place each event on the timeline.
+
+*Five events from the age of religious wars and royal power struggles. This time, give each one its date.*
+
+📅 **Place on the timeline**
+
+- **1534:** Henry VIII breaks with Rome: The Act of Supremacy made the king head of the Church of England
+- **1588:** Defeat of the Spanish Armada: England and the weather wrecked Philip II's invasion fleet
+- **1598:** Edict of Nantes: Henry IV granted French Protestants (Huguenots) religious rights, ending France's wars of religion
+- **1618:** Thirty Years' War begins: Protestant nobles threw imperial officials out a window in Prague, setting off the war
+- **1688:** Glorious Revolution: Parliament replaced James II with William and Mary, leading to the Bill of Rights
+
+Earliest: Henry VIII breaks with Rome (1534). Latest: Glorious Revolution (1688). The longest gap, 70 years, falls between Thirty Years' War begins and Glorious Revolution. The shortest, 10 years, falls between Defeat of the Spanish Armada and Edict of Nantes.
+
+Source: [Wikipedia: Early modern Europe](https://en.wikipedia.org/wiki/Early_modern_Europe) · `hist-i53`
+
+---
+
 ## Atlantic revolutions
 
 ### Which leader of the Haitian Revolution wrote the colony's 1801 constitution, though he died before independence?
@@ -122,6 +158,42 @@ Source: [Wikipedia: National Assembly (French Revolution)](https://en.wikipedia.
 
 ---
 
+### Put these events in chronological order.
+
+*Five events from the age of revolutions on both sides of the Atlantic.*
+
+↕️ **Put in order** (Earliest to Latest)
+
+1. **US Declaration of Independence** (1776): Thirteen British colonies declared themselves independent states
+2. **Storming of the Bastille** (1789): A Paris crowd seized the royal fortress-prison, the opening act of the French Revolution
+3. **Haitian independence** (1804): The only successful large-scale slave revolt created the first Black republic
+4. **Battle of Waterloo** (1815): British and Prussian armies defeated Napoleon for the last time
+5. **Mexican independence** (1821): After more than a decade of war, Mexico won independence from Spain
+
+In order: US Declaration of Independence (1776), Storming of the Bastille (1789), Haitian independence (1804), Battle of Waterloo (1815) and Mexican independence (1821).
+
+Source: [Wikipedia: Atlantic Revolutions](https://en.wikipedia.org/wiki/Atlantic_Revolutions) · `hist-i19`
+
+---
+
+### Place each event on the timeline.
+
+*Five events from the age of revolutions on both sides of the Atlantic. This time, give each one its date.*
+
+📅 **Place on the timeline**
+
+- **1776:** US Declaration of Independence: Thirteen British colonies declared themselves independent states
+- **1789:** Storming of the Bastille: A Paris crowd seized the royal fortress-prison, the opening act of the French Revolution
+- **1804:** Haitian independence: The only successful large-scale slave revolt created the first Black republic
+- **1815:** Battle of Waterloo: British and Prussian armies defeated Napoleon for the last time
+- **1821:** Mexican independence: After more than a decade of war, Mexico won independence from Spain
+
+Earliest: US Declaration of Independence (1776). Latest: Mexican independence (1821). The longest gap, 15 years, falls between Storming of the Bastille and Haitian independence. The shortest, 6 years, falls between Battle of Waterloo and Mexican independence.
+
+Source: [Wikipedia: Atlantic Revolutions](https://en.wikipedia.org/wiki/Atlantic_Revolutions) · `hist-i55`
+
+---
+
 ## 19th-century Europe
 
 ### What was the Congress of Vienna's main goal?
@@ -136,6 +208,42 @@ Source: [Wikipedia: National Assembly (French Revolution)](https://en.wikipedia.
 The Congress restored many old monarchies and arranged borders so that no single power could dominate the continent. The resulting 'Concert of Europe' helped prevent a general European war for almost a century. Dividing Africa was the Berlin Conference, 70 years later.
 
 Source: [Wikipedia: Congress of Vienna](https://en.wikipedia.org/wiki/Congress_of_Vienna) · `hist-006`
+
+---
+
+### Put these events in chronological order.
+
+*Five upheavals packed into a single generation in the mid-19th century.*
+
+↕️ **Put in order** (Earliest to Latest)
+
+1. **Revolutions of 1848** (1848): Uprisings swept France, the German states, the Habsburg lands and Italy in a single year
+2. **Indian Rebellion** (1857): Sepoys rose against the East India Company; afterward the British Crown ruled India directly
+3. **Kingdom of Italy proclaimed** (1861): Victor Emmanuel II became king of a mostly united Italy
+4. **Emancipation Proclamation** (1863): Lincoln declared enslaved people in Confederate-held territory free
+5. **German Empire proclaimed** (1871): Wilhelm I was crowned emperor at Versailles after Prussia defeated France
+
+In order: Revolutions of 1848 (1848), Indian Rebellion (1857), Kingdom of Italy proclaimed (1861), Emancipation Proclamation (1863) and German Empire proclaimed (1871).
+
+Source: [Wikipedia: Revolutions of 1848](https://en.wikipedia.org/wiki/Revolutions_of_1848) · `hist-i20`
+
+---
+
+### Place each event on the timeline.
+
+*Five upheavals packed into a single generation in the mid-19th century. This time, give each one its date.*
+
+📅 **Place on the timeline**
+
+- **1848:** Revolutions of 1848: Uprisings swept France, the German states, the Habsburg lands and Italy in a single year
+- **1857:** Indian Rebellion: Sepoys rose against the East India Company; afterward the British Crown ruled India directly
+- **1861:** Kingdom of Italy proclaimed: Victor Emmanuel II became king of a mostly united Italy
+- **1863:** Emancipation Proclamation: Lincoln declared enslaved people in Confederate-held territory free
+- **1871:** German Empire proclaimed: Wilhelm I was crowned emperor at Versailles after Prussia defeated France
+
+Earliest: Revolutions of 1848 (1848). Latest: German Empire proclaimed (1871). The longest gap, 9 years, falls between Revolutions of 1848 and Indian Rebellion. The shortest, 2 years, falls between Kingdom of Italy proclaimed and Emancipation Proclamation.
+
+Source: [Wikipedia: Revolutions of 1848](https://en.wikipedia.org/wiki/Revolutions_of_1848) · `hist-i56`
 
 ---
 
@@ -191,6 +299,42 @@ _Select all that apply._
 Potatoes, tomatoes, maize, chocolate and chili peppers went from the Americas to Europe, Asia and Africa. Wheat, horses, cattle and sugarcane went the other way, and coffee came from Ethiopia via the Middle East. The historian Alfred Crosby named it the Columbian Exchange in 1972.
 
 Source: [Wikipedia: Columbian exchange](https://en.wikipedia.org/wiki/Columbian_exchange) · `hist-018`
+
+---
+
+### Put these events in chronological order.
+
+*Five steps in Europe's arrival in the Americas.*
+
+↕️ **Put in order** (Earliest to Latest)
+
+1. **Columbus reaches the Caribbean** (1492): Sailing for Spain, Columbus landed in the Bahamas and then Hispaniola
+2. **Fall of Tenochtitlan** (1521): Cortés and his Indigenous allies captured the Aztec capital, where Mexico City stands today
+3. **Pizarro captures Atahualpa** (1532): The ambush at Cajamarca began the Spanish conquest of the Inca Empire
+4. **Jamestown founded** (1607): The first permanent English settlement in North America, in Virginia
+5. **Mayflower lands at Plymouth** (1620): The Pilgrims founded Plymouth Colony in what is now Massachusetts
+
+In order: Columbus reaches the Caribbean (1492), Fall of Tenochtitlan (1521), Pizarro captures Atahualpa (1532), Jamestown founded (1607) and Mayflower lands at Plymouth (1620).
+
+Source: [Wikipedia: European colonization of the Americas](https://en.wikipedia.org/wiki/European_colonization_of_the_Americas) · `hist-i21`
+
+---
+
+### Place each event on the timeline.
+
+*Five steps in Europe's arrival in the Americas. This time, give each one its date.*
+
+📅 **Place on the timeline**
+
+- **1492:** Columbus reaches the Caribbean: Sailing for Spain, Columbus landed in the Bahamas and then Hispaniola
+- **1521:** Fall of Tenochtitlan: Cortés and his Indigenous allies captured the Aztec capital, where Mexico City stands today
+- **1532:** Pizarro captures Atahualpa: The ambush at Cajamarca began the Spanish conquest of the Inca Empire
+- **1607:** Jamestown founded: The first permanent English settlement in North America, in Virginia
+- **1620:** Mayflower lands at Plymouth: The Pilgrims founded Plymouth Colony in what is now Massachusetts
+
+Earliest: Columbus reaches the Caribbean (1492). Latest: Mayflower lands at Plymouth (1620). The longest gap, 75 years, falls between Pizarro captures Atahualpa and Jamestown founded. The shortest, 11 years, falls between Fall of Tenochtitlan and Pizarro captures Atahualpa.
+
+Source: [Wikipedia: European colonization of the Americas](https://en.wikipedia.org/wiki/European_colonization_of_the_Americas) · `hist-i57`
 
 ---
 
@@ -410,6 +554,24 @@ Source: [Wikipedia: 20th century](https://en.wikipedia.org/wiki/20th_century) ·
 
 ---
 
+### Place each event on the timeline.
+
+*Five upheavals that redrew the 20th-century map. This time, give each one its date.*
+
+📅 **Place on the timeline**
+
+- **1917:** Russian Revolution: Lenin's Bolsheviks seized power and created the world's first communist state
+- **1919:** Treaty of Versailles: The peace settlement that blamed Germany for World War I and demanded reparations
+- **1936:** Spanish Civil War begins: Franco's Nationalists rose against the Spanish Republic; Franco ruled until 1975
+- **1956:** Suez Crisis: Britain, France and Israel invaded Egypt after Nasser nationalized the canal, then withdrew under US pressure
+- **1979:** Iranian Revolution: Mass protests toppled the Shah, and Khomeini founded an Islamic republic
+
+Earliest: Russian Revolution (1917). Latest: Iranian Revolution (1979). The longest gap, 23 years, falls between Suez Crisis and Iranian Revolution. The shortest, 2 years, falls between Russian Revolution and Treaty of Versailles.
+
+Source: [Wikipedia: 20th century](https://en.wikipedia.org/wiki/20th_century) · `hist-i65`
+
+---
+
 ## Cold War
 
 ### To end the crisis, what did the United States secretly agree to do?
@@ -486,6 +648,42 @@ Source: [Wikipedia: Iron Curtain](https://en.wikipedia.org/wiki/Iron_Curtain) ·
 
 ---
 
+### Put these events in chronological order.
+
+*Five Cold War crises that came before the Berlin Wall fell.*
+
+↕️ **Put in order** (Earliest to Latest)
+
+1. **Berlin Blockade begins** (1948): The Soviets cut land routes to West Berlin; the West answered with an airlift
+2. **Korean War begins** (1950): North Korea invaded the South; the war ended in an armistice in 1953
+3. **Sputnik launched** (1957): The Soviet Union put the first artificial satellite in orbit, starting the space race
+4. **Prague Spring crushed** (1968): Warsaw Pact tanks ended Czechoslovakia's attempt at 'socialism with a human face'
+5. **Soviet invasion of Afghanistan** (1979): A ten-year war that drained the USSR and armed the mujahideen
+
+In order: Berlin Blockade begins (1948), Korean War begins (1950), Sputnik launched (1957), Prague Spring crushed (1968) and Soviet invasion of Afghanistan (1979).
+
+Source: [Wikipedia: Cold War](https://en.wikipedia.org/wiki/Cold_War) · `hist-i23`
+
+---
+
+### Place each event on the timeline.
+
+*Five Cold War crises that came before the Berlin Wall fell. This time, give each one its date.*
+
+📅 **Place on the timeline**
+
+- **1948:** Berlin Blockade begins: The Soviets cut land routes to West Berlin; the West answered with an airlift
+- **1950:** Korean War begins: North Korea invaded the South; the war ended in an armistice in 1953
+- **1957:** Sputnik launched: The Soviet Union put the first artificial satellite in orbit, starting the space race
+- **1968:** Prague Spring crushed: Warsaw Pact tanks ended Czechoslovakia's attempt at 'socialism with a human face'
+- **1979:** Soviet invasion of Afghanistan: A ten-year war that drained the USSR and armed the mujahideen
+
+Earliest: Berlin Blockade begins (1948). Latest: Soviet invasion of Afghanistan (1979). The longest gap, 11 years, falls between Prague Spring crushed and Soviet invasion of Afghanistan. The shortest, 2 years, falls between Berlin Blockade begins and Korean War begins.
+
+Source: [Wikipedia: Cold War](https://en.wikipedia.org/wiki/Cold_War) · `hist-i59`
+
+---
+
 ## Treaties
 
 ### Match each treaty to the war it ended.
@@ -546,6 +744,42 @@ Source: [Wikipedia: Timeline of modern history](https://en.wikipedia.org/wiki/Ti
 
 ---
 
+### Place each event on the timeline.
+
+*Five turning points from medieval and early modern Europe. This time, give each one its date.*
+
+📅 **Place on the timeline**
+
+- **1215:** Magna Carta: English barons forced King John to accept limits on royal power
+- **1453:** Fall of Constantinople: The Ottoman Turks captured the Byzantine capital, ending the Eastern Roman Empire
+- **1494:** Treaty of Tordesillas: Spain and Portugal divided newly encountered lands along a line through the Atlantic
+- **1648:** Peace of Westphalia: Ended the Thirty Years' War and set the pattern of sovereign states
+- **1814–15:** Congress of Vienna: Europe's powers redrew the map and restored a balance of power after Napoleon
+
+Earliest: Magna Carta (1215). Latest: Congress of Vienna (1814–15). The longest gap, 238 years, falls between Magna Carta and Fall of Constantinople. The shortest, 41 years, falls between Fall of Constantinople and Treaty of Tordesillas.
+
+Source: [Wikipedia: Timeline of European history](https://en.wikipedia.org/wiki/Timeline_of_European_history) · `hist-i63`
+
+---
+
+### Place each event on the timeline.
+
+*Five events that reshaped the modern world. This time, give each one its date.*
+
+📅 **Place on the timeline**
+
+- **1868:** Meiji Restoration: Japan restored imperial rule and modernized rapidly on Western lines
+- **1884–85:** Berlin Conference: European powers set the rules for carving up Africa
+- **1947:** Partition of India: British India split into India and Pakistan amid mass migration and violence
+- **1962:** Cuban Missile Crisis: The US and USSR came close to nuclear war over Soviet missiles in Cuba
+- **1989:** Fall of the Berlin Wall: Crowds tore down the barrier dividing East and West Berlin, a symbol of the Cold War's end
+
+Earliest: Meiji Restoration (1868). Latest: Fall of the Berlin Wall (1989). The longest gap, 63 years, falls between Berlin Conference and Partition of India. The shortest, 15 years, falls between Partition of India and Cuban Missile Crisis.
+
+Source: [Wikipedia: Timeline of modern history](https://en.wikipedia.org/wiki/Timeline_of_modern_history) · `hist-i64`
+
+---
+
 ## Dates
 
 ### In what year was Magna Carta sealed?
@@ -593,6 +827,270 @@ Source: [Wikipedia: Fall of the Berlin Wall](https://en.wikipedia.org/wiki/Fall_
 It arrived in 1347 on Genoese ships from the Black Sea and swept across Europe over the next four years.
 
 Source: [Wikipedia: Black Death](https://en.wikipedia.org/wiki/Black_Death) · `hist-i11`
+
+---
+
+### Roughly when was the Great Pyramid finished?
+
+*The pyramids at Giza were built for pharaohs of Egypt's Fourth Dynasty, and the Great Pyramid, for Khufu, is the largest.*
+
+🎚️ **Estimate:** -2560 (full credit within 150)
+
+Around 2560 BCE. Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.
+
+Source: [Wikipedia: Great Pyramid of Giza](https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza) · `hist-i27`
+
+---
+
+### Roughly when did Hammurabi issue his code?
+
+*Hammurabi, king of Babylon, had nearly 300 laws carved on a basalt stele that now stands in the Louvre.*
+
+🎚️ **Estimate:** -1754 (full credit within 120)
+
+Around 1754 BCE. It is one of the oldest written law codes, known for 'an eye for an eye' and for punishments that varied by social class.
+
+Source: [Wikipedia: Code of Hammurabi](https://en.wikipedia.org/wiki/Code_of_Hammurabi) · `hist-i28`
+
+---
+
+### In what year did Qin Shi Huang unify China?
+
+*The first emperor of a unified China standardized writing, weights and coins, and was buried with an army of terracotta soldiers.*
+
+🎚️ **Estimate:** -221 (full credit within 30)
+
+221 BCE. The Qin dynasty lasted only 15 years, but the name 'China' probably comes from it, and the state it built outlived it by two millennia.
+
+Source: [Wikipedia: Qin dynasty](https://en.wikipedia.org/wiki/Qin_dynasty) · `hist-i29`
+
+---
+
+### In what year was Julius Caesar assassinated?
+
+*Julius Caesar was stabbed to death in the Theatre of Pompey by a group of senators that included Brutus.*
+
+🎚️ **Estimate:** -44 (full credit within 10)
+
+44 BCE, on the Ides of March (March 15). His heir Octavian won the civil wars that followed and became Augustus, Rome's first emperor, in 27 BCE.
+
+Source: [Wikipedia: Assassination of Julius Caesar](https://en.wikipedia.org/wiki/Assassination_of_Julius_Caesar) · `hist-i30`
+
+---
+
+### In what year did the Western Roman Empire fall?
+
+*Odoacer, a Germanic general, deposed the teenage emperor Romulus Augustulus and did not bother to name a successor.*
+
+🎚️ **Estimate:** 476 (full credit within 25)
+
+476 CE is the conventional date. The Eastern Roman (Byzantine) Empire carried on for almost another thousand years, until 1453.
+
+Source: [Wikipedia: Fall of the Western Roman Empire](https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire) · `hist-i31`
+
+---
+
+### In what year was the Hijra?
+
+*Muhammad and his followers left Mecca for Medina, an event so important that it became year one of the Islamic calendar.*
+
+🎚️ **Estimate:** 622 (full credit within 20)
+
+622 CE. Islamic years are counted 'AH' (after the Hijra), and because the Islamic calendar is lunar, its years run about 11 days shorter than ours.
+
+Source: [Wikipedia: Hijrah](https://en.wikipedia.org/wiki/Hijrah) · `hist-i32`
+
+---
+
+### In what year was Charlemagne crowned emperor?
+
+*On Christmas Day in Rome, Pope Leo III placed a crown on the head of the king of the Franks.*
+
+🎚️ **Estimate:** 800 (full credit within 25)
+
+800 CE. The coronation revived the idea of a Roman emperor in the West and is seen as the seed of the Holy Roman Empire.
+
+Source: [Wikipedia: Charlemagne](https://en.wikipedia.org/wiki/Charlemagne) · `hist-i33`
+
+---
+
+### In what year was the Battle of Hastings?
+
+*William, Duke of Normandy, defeated King Harold II near the town of Hastings, and Harold died in the battle.*
+
+🎚️ **Estimate:** 1066 (full credit within 15)
+
+1066. The Norman Conquest replaced England's Anglo-Saxon elite with French-speaking Normans, which is why English has so many French words.
+
+Source: [Wikipedia: Battle of Hastings](https://en.wikipedia.org/wiki/Battle_of_Hastings) · `hist-i34`
+
+---
+
+### In what year did the Mongols sack Baghdad?
+
+*The Mongol prince Hulagu besieged and sacked the Abbasid capital, ending its centuries as a center of Islamic learning.*
+
+🎚️ **Estimate:** 1258 (full credit within 20)
+
+1258. The House of Wisdom's libraries were destroyed, and the last Abbasid caliph was killed. Many historians treat it as the end of the Islamic Golden Age.
+
+Source: [Wikipedia: Siege of Baghdad (1258)](https://en.wikipedia.org/wiki/Siege_of_Baghdad_(1258)) · `hist-i35`
+
+---
+
+### Roughly when did Gutenberg begin printing with movable type?
+
+*Johannes Gutenberg, a goldsmith in Mainz, combined movable metal type, oil-based ink and a modified wine press.*
+
+🎚️ **Estimate:** 1450 (full credit within 15)
+
+Around 1450, with the Gutenberg Bible finished by about 1455. Within 50 years, presses across Europe had printed millions of books.
+
+Source: [Wikipedia: Printing press](https://en.wikipedia.org/wiki/Printing_press) · `hist-i36`
+
+---
+
+### In what year did Constantinople fall to the Ottomans?
+
+*Ottoman Sultan Mehmed II used giant cannons to break through the walls of the Byzantine capital.*
+
+🎚️ **Estimate:** 1453 (full credit within 15)
+
+1453. It ended the Byzantine Empire, the last remnant of the Roman Empire, and the city became the Ottoman capital, Istanbul.
+
+Source: [Wikipedia: Fall of Constantinople](https://en.wikipedia.org/wiki/Fall_of_Constantinople) · `hist-i37`
+
+---
+
+### In what year did Luther post his Ninety-five Theses?
+
+*A monk in Wittenberg posted a list of objections to the sale of indulgences, setting off the Protestant Reformation.*
+
+🎚️ **Estimate:** 1517 (full credit within 15)
+
+1517. Thanks to the printing press, the theses spread across Germany within weeks.
+
+Source: [Wikipedia: Ninety-five Theses](https://en.wikipedia.org/wiki/Ninety-five_Theses) · `hist-i38`
+
+---
+
+### In what year did Tenochtitlan fall?
+
+*Hernán Cortés and tens of thousands of Indigenous allies besieged the Aztec capital, already weakened by smallpox.*
+
+🎚️ **Estimate:** 1521 (full credit within 12)
+
+1521. Mexico City was built on its ruins, and the Templo Mayor's remains were rediscovered beneath the city center in 1978.
+
+Source: [Wikipedia: Fall of Tenochtitlan](https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan) · `hist-i39`
+
+---
+
+### In what year was the Bastille stormed?
+
+*A Paris crowd stormed a royal fortress-prison looking for gunpowder, and its fall became a national holiday.*
+
+🎚️ **Estimate:** 1789 (full credit within 6)
+
+July 14, 1789. France still celebrates it every year as Bastille Day (la fête nationale).
+
+Source: [Wikipedia: Storming of the Bastille](https://en.wikipedia.org/wiki/Storming_of_the_Bastille) · `hist-i40`
+
+---
+
+### In what year did Haiti become independent?
+
+*After more than a decade of revolution led first by Toussaint Louverture, the French colony of Saint-Domingue declared itself an independent country.*
+
+🎚️ **Estimate:** 1804 (full credit within 8)
+
+1804. Haiti was the second independent country in the Americas, after the United States, and the first founded by formerly enslaved people.
+
+Source: [Wikipedia: Haitian Revolution](https://en.wikipedia.org/wiki/Haitian_Revolution) · `hist-i41`
+
+---
+
+### In what year was the Battle of Waterloo?
+
+*Napoleon escaped exile on Elba, retook power for a hundred days, and then met Wellington and Blücher in what is now Belgium.*
+
+🎚️ **Estimate:** 1815 (full credit within 5)
+
+1815. Napoleon was exiled to the remote island of Saint Helena in the South Atlantic, where he died in 1821.
+
+Source: [Wikipedia: Battle of Waterloo](https://en.wikipedia.org/wiki/Battle_of_Waterloo) · `hist-i42`
+
+---
+
+### In what year did the Meiji Restoration begin?
+
+*Young samurai overthrew the Tokugawa shogunate and put the emperor back at the center of Japanese government.*
+
+🎚️ **Estimate:** 1868 (full credit within 8)
+
+1868. Within a generation Japan had railways, a constitution and a modern army, and it defeated Russia in 1905.
+
+Source: [Wikipedia: Meiji Restoration](https://en.wikipedia.org/wiki/Meiji_Restoration) · `hist-i43`
+
+---
+
+### In what year did the Berlin Conference open?
+
+*European powers met in Berlin to set rules for claiming African territory, without a single African present.*
+
+🎚️ **Estimate:** 1884 (full credit within 8)
+
+It opened in November 1884 and ended in February 1885. Within 30 years, all of Africa except Ethiopia and Liberia was under European rule.
+
+Source: [Wikipedia: Berlin Conference](https://en.wikipedia.org/wiki/Berlin_Conference) · `hist-i44`
+
+---
+
+### In what year did Brazil abolish slavery?
+
+*Princess Isabel signed the 'Golden Law' that ended slavery in Brazil, the last country in the Americas to abolish it.*
+
+🎚️ **Estimate:** 1888 (full credit within 8)
+
+1888 (the Lei Áurea). The monarchy fell the next year, partly because plantation owners withdrew their support.
+
+Source: [Wikipedia: Lei Áurea](https://en.wikipedia.org/wiki/Lei_Áurea) · `hist-i45`
+
+---
+
+### In what year did India become independent?
+
+*At midnight, Jawaharlal Nehru told India's Constituent Assembly that the country would 'awake to life and freedom.'*
+
+🎚️ **Estimate:** 1947 (full credit within 3)
+
+August 15, 1947. Pakistan became independent a day earlier, and partition displaced around 15 million people.
+
+Source: [Wikipedia: Indian independence movement](https://en.wikipedia.org/wiki/Indian_independence_movement) · `hist-i46`
+
+---
+
+### In what year was Sputnik launched?
+
+*A Soviet satellite the size of a beach ball beeped its way around Earth, alarming Americans and starting the space race.*
+
+🎚️ **Estimate:** 1957 (full credit within 3)
+
+October 4, 1957. NASA was created the next year, and Americans landed on the Moon twelve years later, in 1969.
+
+Source: [Wikipedia: Sputnik 1](https://en.wikipedia.org/wiki/Sputnik_1) · `hist-i47`
+
+---
+
+### In what year did the Soviet Union dissolve?
+
+*On Christmas Day, Mikhail Gorbachev resigned and the Soviet flag over the Kremlin was lowered for the last time.*
+
+🎚️ **Estimate:** 1991 (full credit within 2)
+
+1991. Fifteen republics became independent states, from Estonia to Kazakhstan.
+
+Source: [Wikipedia: Dissolution of the Soviet Union](https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union) · `hist-i48`
 
 ---
 
@@ -644,6 +1142,42 @@ Source: [Wikipedia: October Revolution](https://en.wikipedia.org/wiki/October_Re
 The Gold Coast became Ghana, named after a medieval West African empire. Rhodesia became Zimbabwe, Tanganyika joined Zanzibar to form Tanzania, and Bechuanaland became Botswana. Nkrumah's success inspired independence movements across the continent.
 
 Source: [Wikipedia: Gold Coast (British colony)](https://en.wikipedia.org/wiki/Gold_Coast_(British_colony)) · `hist-023`
+
+---
+
+### Put these events in chronological order.
+
+*Five milestones as empires broke up and new states rose after World War II.*
+
+↕️ **Put in order** (Earliest to Latest)
+
+1. **People's Republic of China proclaimed** (1949): Mao Zedong's Communists won the civil war; the Nationalists retreated to Taiwan
+2. **Ghana's independence** (1957): Under Kwame Nkrumah, the first sub-Saharan African colony to win independence
+3. **Algerian independence** (1962): After eight years of war, Algeria broke free of France
+4. **Fall of Saigon** (1975): North Vietnamese forces took the southern capital, ending the Vietnam War
+5. **Mandela elected president** (1994): South Africa's first fully democratic election ended apartheid rule
+
+In order: People's Republic of China proclaimed (1949), Ghana's independence (1957), Algerian independence (1962), Fall of Saigon (1975) and Mandela elected president (1994).
+
+Source: [Wikipedia: Decolonization](https://en.wikipedia.org/wiki/Decolonization) · `hist-i24`
+
+---
+
+### Place each event on the timeline.
+
+*Five milestones as empires broke up and new states rose after World War II. This time, give each one its date.*
+
+📅 **Place on the timeline**
+
+- **1949:** People's Republic of China proclaimed: Mao Zedong's Communists won the civil war; the Nationalists retreated to Taiwan
+- **1957:** Ghana's independence: Under Kwame Nkrumah, the first sub-Saharan African colony to win independence
+- **1962:** Algerian independence: After eight years of war, Algeria broke free of France
+- **1975:** Fall of Saigon: North Vietnamese forces took the southern capital, ending the Vietnam War
+- **1994:** Mandela elected president: South Africa's first fully democratic election ended apartheid rule
+
+Earliest: People's Republic of China proclaimed (1949). Latest: Mandela elected president (1994). The longest gap, 19 years, falls between Fall of Saigon and Mandela elected president. The shortest, 5 years, falls between Ghana's independence and Algerian independence.
+
+Source: [Wikipedia: Decolonization](https://en.wikipedia.org/wiki/Decolonization) · `hist-i60`
 
 ---
 
@@ -723,6 +1257,42 @@ Source: [Wikipedia: Suez Crisis](https://en.wikipedia.org/wiki/Suez_Crisis) · `
 Khomeini returned from exile in France and became Supreme Leader until his death in 1989, when Khamenei succeeded him. Mosaddegh was the prime minister overthrown in a 1953 coup backed by the US and Britain, a memory that fed the revolution.
 
 Source: [Wikipedia: Iranian revolution](https://en.wikipedia.org/wiki/Iranian_revolution) · `hist-035`
+
+---
+
+### Put these events in chronological order.
+
+*Five events that drew and redrew the map of the modern Middle East.*
+
+↕️ **Put in order** (Earliest to Latest)
+
+1. **Sykes–Picot Agreement** (1916): Britain and France secretly agreed how to divide the Ottoman Arab lands
+2. **Republic of Turkey founded** (1923): Mustafa Kemal Atatürk built a secular republic from the Ottoman core
+3. **State of Israel founded** (1948): Israel declared independence, followed by war with its Arab neighbors
+4. **Six-Day War** (1967): Israel took the West Bank, Gaza, Sinai, East Jerusalem and the Golan Heights
+5. **Gulf War** (1991): A US-led coalition drove Iraqi forces out of Kuwait
+
+In order: Sykes–Picot Agreement (1916), Republic of Turkey founded (1923), State of Israel founded (1948), Six-Day War (1967) and Gulf War (1991).
+
+Source: [Wikipedia: History of the Middle East](https://en.wikipedia.org/wiki/History_of_the_Middle_East) · `hist-i25`
+
+---
+
+### Place each event on the timeline.
+
+*Five events that drew and redrew the map of the modern Middle East. This time, give each one its date.*
+
+📅 **Place on the timeline**
+
+- **1916:** Sykes–Picot Agreement: Britain and France secretly agreed how to divide the Ottoman Arab lands
+- **1923:** Republic of Turkey founded: Mustafa Kemal Atatürk built a secular republic from the Ottoman core
+- **1948:** State of Israel founded: Israel declared independence, followed by war with its Arab neighbors
+- **1967:** Six-Day War: Israel took the West Bank, Gaza, Sinai, East Jerusalem and the Golan Heights
+- **1991:** Gulf War: A US-led coalition drove Iraqi forces out of Kuwait
+
+Earliest: Sykes–Picot Agreement (1916). Latest: Gulf War (1991). The longest gap, 25 years, falls between Republic of Turkey founded and State of Israel founded. The shortest, 7 years, falls between Sykes–Picot Agreement and Republic of Turkey founded.
+
+Source: [Wikipedia: History of the Middle East](https://en.wikipedia.org/wiki/History_of_the_Middle_East) · `hist-i61`
 
 ---
 
@@ -828,6 +1398,42 @@ Source: [Wikipedia: Wars of Alexander the Great](https://en.wikipedia.org/wiki/W
 
 ---
 
+### Put these events in chronological order.
+
+*Five turning points in the classical Mediterranean, from Greece's wars with Persia to the end of the Roman Republic.*
+
+↕️ **Put in order** (Earliest to Latest)
+
+1. **Battle of Marathon** (490 BCE): Athenian hoplites beat a Persian invasion force on the plain of Marathon
+2. **Trial and death of Socrates** (399 BCE): Athens condemned the philosopher for impiety and corrupting the young; he drank hemlock
+3. **Death of Alexander the Great** (323 BCE): Alexander died in Babylon at 32, and his generals split his empire
+4. **Rome destroys Carthage** (146 BCE): The Third Punic War ended with Carthage razed, leaving Rome master of the western Mediterranean
+5. **Assassination of Julius Caesar** (44 BCE): Senators stabbed Caesar on the Ides of March, setting off the wars that ended the Republic
+
+In order: Battle of Marathon (490 BCE), Trial and death of Socrates (399 BCE), Death of Alexander the Great (323 BCE), Rome destroys Carthage (146 BCE) and Assassination of Julius Caesar (44 BCE).
+
+Source: [Wikipedia: Classical antiquity](https://en.wikipedia.org/wiki/Classical_antiquity) · `hist-i13`
+
+---
+
+### Place each event on the timeline.
+
+*Five turning points in the classical Mediterranean, from Greece's wars with Persia to the end of the Roman Republic. This time, give each one its date.*
+
+📅 **Place on the timeline**
+
+- **490 BCE:** Battle of Marathon: Athenian hoplites beat a Persian invasion force on the plain of Marathon
+- **399 BCE:** Trial and death of Socrates: Athens condemned the philosopher for impiety and corrupting the young; he drank hemlock
+- **323 BCE:** Death of Alexander the Great: Alexander died in Babylon at 32, and his generals split his empire
+- **146 BCE:** Rome destroys Carthage: The Third Punic War ended with Carthage razed, leaving Rome master of the western Mediterranean
+- **44 BCE:** Assassination of Julius Caesar: Senators stabbed Caesar on the Ides of March, setting off the wars that ended the Republic
+
+Earliest: Battle of Marathon (490 BCE). Latest: Assassination of Julius Caesar (44 BCE). The longest gap, 177 years, falls between Death of Alexander the Great and Rome destroys Carthage. The shortest, 76 years, falls between Trial and death of Socrates and Death of Alexander the Great.
+
+Source: [Wikipedia: Classical antiquity](https://en.wikipedia.org/wiki/Classical_antiquity) · `hist-i49`
+
+---
+
 ## Medieval Asia
 
 ### Who founded the Mongol Empire?
@@ -842,6 +1448,42 @@ Source: [Wikipedia: Wars of Alexander the Great](https://en.wikipedia.org/wiki/W
 Genghis Khan (born Temüjin) was proclaimed khan in 1206. His grandson Kublai conquered China and founded the Yuan dynasty. Tamerlane (Timur) was a later Turco-Mongol conqueror, and Attila led the Huns in the 5th century.
 
 Source: [Wikipedia: Genghis Khan](https://en.wikipedia.org/wiki/Genghis_Khan) · `hist-039`
+
+---
+
+### Put these events in chronological order.
+
+*Five dynasties and rulers that shaped India and China over 1,600 years.*
+
+↕️ **Put in order** (Earliest to Latest)
+
+1. **Ashoka becomes Mauryan emperor** (around 268 BCE): After the bloody conquest of Kalinga he embraced Buddhism and spread it across Asia
+2. **Qin unifies China** (221 BCE): Qin Shi Huang conquered the rival states and became China's first emperor
+3. **Tang dynasty founded** (618): The Tang ushered in a golden age of poetry, trade on the Silk Road and the capital Chang'an
+4. **Kublai Khan founds the Yuan dynasty** (1271): Genghis Khan's grandson declared a Chinese-style dynasty and ruled from what is now Beijing
+5. **Ming dynasty founded** (1368): The rebel leader Zhu Yuanzhang drove out the Mongols; the Ming later built the Forbidden City
+
+In order: Ashoka becomes Mauryan emperor (around 268 BCE), Qin unifies China (221 BCE), Tang dynasty founded (618), Kublai Khan founds the Yuan dynasty (1271) and Ming dynasty founded (1368).
+
+Source: [Wikipedia: History of China](https://en.wikipedia.org/wiki/History_of_China) · `hist-i16`
+
+---
+
+### Place each event on the timeline.
+
+*Five dynasties and rulers that shaped India and China over 1,600 years. This time, give each one its date.*
+
+📅 **Place on the timeline**
+
+- **around 268 BCE:** Ashoka becomes Mauryan emperor: After the bloody conquest of Kalinga he embraced Buddhism and spread it across Asia
+- **221 BCE:** Qin unifies China: Qin Shi Huang conquered the rival states and became China's first emperor
+- **618:** Tang dynasty founded: The Tang ushered in a golden age of poetry, trade on the Silk Road and the capital Chang'an
+- **1271:** Kublai Khan founds the Yuan dynasty: Genghis Khan's grandson declared a Chinese-style dynasty and ruled from what is now Beijing
+- **1368:** Ming dynasty founded: The rebel leader Zhu Yuanzhang drove out the Mongols; the Ming later built the Forbidden City
+
+Earliest: Ashoka becomes Mauryan emperor (around 268 BCE). Latest: Ming dynasty founded (1368). The longest gap, 839 years, falls between Qin unifies China and Tang dynasty founded. The shortest, 47 years, falls between Ashoka becomes Mauryan emperor and Qin unifies China.
+
+Source: [Wikipedia: History of China](https://en.wikipedia.org/wiki/History_of_China) · `hist-i52`
 
 ---
 
@@ -865,6 +1507,60 @@ Source: [Wikipedia: Timeline of ancient history](https://en.wikipedia.org/wiki/T
 
 ---
 
+### Put these events in chronological order.
+
+*Five moments between the late Roman Empire and Charlemagne, when Christianity and Islam reshaped the Mediterranean world.*
+
+↕️ **Put in order** (Earliest to Latest)
+
+1. **Edict of Milan** (313): Constantine and Licinius granted Christians legal toleration across the Roman Empire
+2. **Visigoths sack Rome** (410): Alaric's army looted Rome, the first time in 800 years a foreign enemy had taken the city
+3. **The Hijra** (622): Muhammad and his followers moved from Mecca to Medina; the Islamic calendar counts from this year
+4. **Battle of Tours** (732): Charles Martel's Franks stopped an Umayyad army advancing north from Spain
+5. **Charlemagne crowned emperor** (800): Pope Leo III crowned the Frankish king in Rome on Christmas Day, reviving the title of emperor in the West
+
+In order: Edict of Milan (313), Visigoths sack Rome (410), The Hijra (622), Battle of Tours (732) and Charlemagne crowned emperor (800).
+
+Source: [Wikipedia: Late antiquity](https://en.wikipedia.org/wiki/Late_antiquity) · `hist-i14`
+
+---
+
+### Place each event on the timeline.
+
+*Five moments between the late Roman Empire and Charlemagne, when Christianity and Islam reshaped the Mediterranean world. This time, give each one its date.*
+
+📅 **Place on the timeline**
+
+- **313:** Edict of Milan: Constantine and Licinius granted Christians legal toleration across the Roman Empire
+- **410:** Visigoths sack Rome: Alaric's army looted Rome, the first time in 800 years a foreign enemy had taken the city
+- **622:** The Hijra: Muhammad and his followers moved from Mecca to Medina; the Islamic calendar counts from this year
+- **732:** Battle of Tours: Charles Martel's Franks stopped an Umayyad army advancing north from Spain
+- **800:** Charlemagne crowned emperor: Pope Leo III crowned the Frankish king in Rome on Christmas Day, reviving the title of emperor in the West
+
+Earliest: Edict of Milan (313). Latest: Charlemagne crowned emperor (800). The longest gap, 212 years, falls between Visigoths sack Rome and The Hijra. The shortest, 68 years, falls between Battle of Tours and Charlemagne crowned emperor.
+
+Source: [Wikipedia: Late antiquity](https://en.wikipedia.org/wiki/Late_antiquity) · `hist-i50`
+
+---
+
+### Place each event on the timeline.
+
+*Five empires and their founders, across nearly 2,000 years. This time, give each one its date.*
+
+📅 **Place on the timeline**
+
+- **334–330 BCE:** Alexander conquers Persia: The Macedonian king defeated Darius III and took over the vast Persian Empire
+- **27 BCE:** Augustus becomes Rome's first emperor: Octavian took the title Augustus, ending the Roman Republic
+- **476:** Fall of the Western Roman Empire: The Germanic leader Odoacer deposed the last western emperor, Romulus Augustulus
+- **1206:** Genghis Khan founds the Mongol Empire: Temüjin was proclaimed Genghis Khan and united the Mongol tribes
+- **1453:** Ottomans take Constantinople: Mehmed II's cannons broke Constantinople's walls, ending the Byzantine Empire
+
+Earliest: Alexander conquers Persia (334–330 BCE). Latest: Ottomans take Constantinople (1453). The longest gap, 730 years, falls between Fall of the Western Roman Empire and Genghis Khan founds the Mongol Empire. The shortest, 247 years, falls between Genghis Khan founds the Mongol Empire and Ottomans take Constantinople.
+
+Source: [Wikipedia: Timeline of ancient history](https://en.wikipedia.org/wiki/Timeline_of_ancient_history) · `hist-i66`
+
+---
+
 ## World War II
 
 ### Sort these countries by which side they fought on for most of the war.
@@ -879,6 +1575,42 @@ Source: [Wikipedia: Timeline of ancient history](https://en.wikipedia.org/wiki/T
 The main Allies were Britain, the Soviet Union (from 1941), the United States (from 1941) and China. The main Axis powers were Germany, Italy (until 1943) and Japan.
 
 Source: [Wikipedia: Allies of World War II](https://en.wikipedia.org/wiki/Allies_of_World_War_II) · `hist-i08`
+
+---
+
+### Put these events in chronological order.
+
+*Five turning points of the Second World War.*
+
+↕️ **Put in order** (Earliest to Latest)
+
+1. **Germany invades Poland** (1939): Britain and France declared war on Germany two days later
+2. **Attack on Pearl Harbor** (1941): Japan's surprise attack brought the United States into the war
+3. **German surrender at Stalingrad** (1943): The destruction of the German Sixth Army turned the tide on the Eastern Front
+4. **D-Day** (1944): Allied troops landed in Normandy, opening a western front in France
+5. **Atomic bombings of Hiroshima and Nagasaki** (1945): Japan surrendered days later, ending the war
+
+In order: Germany invades Poland (1939), Attack on Pearl Harbor (1941), German surrender at Stalingrad (1943), D-Day (1944) and Atomic bombings of Hiroshima and Nagasaki (1945).
+
+Source: [Wikipedia: World War II](https://en.wikipedia.org/wiki/World_War_II) · `hist-i22`
+
+---
+
+### Place each event on the timeline.
+
+*Five turning points of the Second World War. This time, give each one its date.*
+
+📅 **Place on the timeline**
+
+- **1939:** Germany invades Poland: Britain and France declared war on Germany two days later
+- **1941:** Attack on Pearl Harbor: Japan's surprise attack brought the United States into the war
+- **1943:** German surrender at Stalingrad: The destruction of the German Sixth Army turned the tide on the Eastern Front
+- **1944:** D-Day: Allied troops landed in Normandy, opening a western front in France
+- **1945:** Atomic bombings of Hiroshima and Nagasaki: Japan surrendered days later, ending the war
+
+Earliest: Germany invades Poland (1939). Latest: Atomic bombings of Hiroshima and Nagasaki (1945). The longest gap, 2 years, falls between Attack on Pearl Harbor and German surrender at Stalingrad. The shortest, 1 years, falls between German surrender at Stalingrad and D-Day.
+
+Source: [Wikipedia: World War II](https://en.wikipedia.org/wiki/World_War_II) · `hist-i58`
 
 ---
 
@@ -901,6 +1633,120 @@ Source: [Wikipedia: Allies of World War II](https://en.wikipedia.org/wiki/Allies
 Lenin led the Bolsheviks in 1917. Mao proclaimed the People's Republic of China in 1949. Fidel Castro took power in Cuba in 1959. Khomeini led Iran's revolution in 1979. Toussaint Louverture led the Haitian Revolution in the 1790s.
 
 Source: [Wikipedia: List of revolutions and rebellions](https://en.wikipedia.org/wiki/List_of_revolutions_and_rebellions) · `hist-i09`
+
+---
+
+## Medieval world
+
+### Put these events in chronological order.
+
+*Five events from the High and late Middle Ages, from England to Baghdad.*
+
+↕️ **Put in order** (Earliest to Latest)
+
+1. **Battle of Hastings** (1066): William of Normandy defeated King Harold, beginning the Norman Conquest of England
+2. **Crusaders capture Jerusalem** (1099): The First Crusade took the city and founded the Kingdom of Jerusalem
+3. **Mongols sack Baghdad** (1258): Hulagu Khan's army destroyed the Abbasid capital and killed the last caliph
+4. **Black Death reaches Europe** (1347): Plague arrived by ship in Sicily and killed perhaps a third to half of Europe's people within five years
+5. **Gutenberg Bible printed** (around 1455): The first major book printed in Europe with movable metal type
+
+In order: Battle of Hastings (1066), Crusaders capture Jerusalem (1099), Mongols sack Baghdad (1258), Black Death reaches Europe (1347) and Gutenberg Bible printed (around 1455).
+
+Source: [Wikipedia: Middle Ages](https://en.wikipedia.org/wiki/Middle_Ages) · `hist-i15`
+
+---
+
+### Place each event on the timeline.
+
+*Five events from the High and late Middle Ages, from England to Baghdad. This time, give each one its date.*
+
+📅 **Place on the timeline**
+
+- **1066:** Battle of Hastings: William of Normandy defeated King Harold, beginning the Norman Conquest of England
+- **1099:** Crusaders capture Jerusalem: The First Crusade took the city and founded the Kingdom of Jerusalem
+- **1258:** Mongols sack Baghdad: Hulagu Khan's army destroyed the Abbasid capital and killed the last caliph
+- **1347:** Black Death reaches Europe: Plague arrived by ship in Sicily and killed perhaps a third to half of Europe's people within five years
+- **around 1455:** Gutenberg Bible printed: The first major book printed in Europe with movable metal type
+
+Earliest: Battle of Hastings (1066). Latest: Gutenberg Bible printed (around 1455). The longest gap, 159 years, falls between Crusaders capture Jerusalem and Mongols sack Baghdad. The shortest, 33 years, falls between Battle of Hastings and Crusaders capture Jerusalem.
+
+Source: [Wikipedia: Middle Ages](https://en.wikipedia.org/wiki/Middle_Ages) · `hist-i51`
+
+---
+
+## Science
+
+### Put these events in chronological order.
+
+*Five landmarks in the rise of modern science and technology.*
+
+↕️ **Put in order** (Earliest to Latest)
+
+1. **Copernicus puts the Sun at the center** (1543): On the Revolutions of the Heavenly Spheres argued that Earth orbits the Sun
+2. **Galileo's trial** (1633): The Roman Inquisition forced Galileo to recant heliocentrism and kept him under house arrest
+3. **Newton's Principia** (1687): Newton laid out his laws of motion and universal gravitation
+4. **Watt patents his steam engine** (1769): James Watt's separate condenser made steam engines far more efficient, powering the Industrial Revolution
+5. **Darwin's On the Origin of Species** (1859): Darwin argued that species evolve by natural selection
+
+In order: Copernicus puts the Sun at the center (1543), Galileo's trial (1633), Newton's Principia (1687), Watt patents his steam engine (1769) and Darwin's On the Origin of Species (1859).
+
+Source: [Wikipedia: Scientific Revolution](https://en.wikipedia.org/wiki/Scientific_Revolution) · `hist-i18`
+
+---
+
+### Place each event on the timeline.
+
+*Five landmarks in the rise of modern science and technology. This time, give each one its date.*
+
+📅 **Place on the timeline**
+
+- **1543:** Copernicus puts the Sun at the center: On the Revolutions of the Heavenly Spheres argued that Earth orbits the Sun
+- **1633:** Galileo's trial: The Roman Inquisition forced Galileo to recant heliocentrism and kept him under house arrest
+- **1687:** Newton's Principia: Newton laid out his laws of motion and universal gravitation
+- **1769:** Watt patents his steam engine: James Watt's separate condenser made steam engines far more efficient, powering the Industrial Revolution
+- **1859:** Darwin's On the Origin of Species: Darwin argued that species evolve by natural selection
+
+Earliest: Copernicus puts the Sun at the center (1543). Latest: Darwin's On the Origin of Species (1859). The longest gap, 90 years, falls between Watt patents his steam engine and Darwin's On the Origin of Species. The shortest, 54 years, falls between Galileo's trial and Newton's Principia.
+
+Source: [Wikipedia: Scientific Revolution](https://en.wikipedia.org/wiki/Scientific_Revolution) · `hist-i54`
+
+---
+
+## Recent history
+
+### Put these events in chronological order.
+
+*Five events since the end of the Cold War that still shape the news.*
+
+↕️ **Put in order** (Earliest to Latest)
+
+1. **Soviet Union dissolves** (1991): Fifteen republics became independent countries, Russia the largest
+2. **Rwandan genocide** (1994): Hutu extremists killed roughly 800,000 people, mostly Tutsi, in about 100 days
+3. **September 11 attacks** (2001): Al-Qaeda hijackers killed nearly 3,000 people, leading to the war in Afghanistan
+4. **Global financial crisis** (2008): Lehman Brothers collapsed and the worst downturn since the Great Depression followed
+5. **Arab Spring** (2011): Protests toppled rulers in Tunisia, Egypt, Libya and Yemen, and set off Syria's civil war
+
+In order: Soviet Union dissolves (1991), Rwandan genocide (1994), September 11 attacks (2001), Global financial crisis (2008) and Arab Spring (2011).
+
+Source: [Wikipedia: Post–Cold War era](https://en.wikipedia.org/wiki/Post–Cold_War_era) · `hist-i26`
+
+---
+
+### Place each event on the timeline.
+
+*Five events since the end of the Cold War that still shape the news. This time, give each one its date.*
+
+📅 **Place on the timeline**
+
+- **1991:** Soviet Union dissolves: Fifteen republics became independent countries, Russia the largest
+- **1994:** Rwandan genocide: Hutu extremists killed roughly 800,000 people, mostly Tutsi, in about 100 days
+- **2001:** September 11 attacks: Al-Qaeda hijackers killed nearly 3,000 people, leading to the war in Afghanistan
+- **2008:** Global financial crisis: Lehman Brothers collapsed and the worst downturn since the Great Depression followed
+- **2011:** Arab Spring: Protests toppled rulers in Tunisia, Egypt, Libya and Yemen, and set off Syria's civil war
+
+Earliest: Soviet Union dissolves (1991). Latest: Arab Spring (2011). The longest gap, 7 years, falls between September 11 attacks and Global financial crisis. The shortest, 3 years, falls between Soviet Union dissolves and Rwandan genocide.
+
+Source: [Wikipedia: Post–Cold War era](https://en.wikipedia.org/wiki/Post–Cold_War_era) · `hist-i62`
 
 ---
 

@@ -1,6 +1,6 @@
 # Global politics
 
-45 questions. [Back to all subjects](README.md)
+47 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -369,6 +369,24 @@ Source: [Wikipedia: International law](https://en.wikipedia.org/wiki/Internation
 
 ---
 
+### Place each event on the timeline.
+
+*International human rights and environmental law was built up over decades. This time, give each one its date.*
+
+📅 **Place on the timeline**
+
+- **1948:** Universal Declaration of Human Rights: The UN's founding statement of the rights every person should have
+- **1949:** Geneva Conventions: Four treaties protecting civilians, the wounded and prisoners of war
+- **1957:** Treaty of Rome: Created the European Economic Community, the forerunner of the EU
+- **1997:** Kyoto Protocol: The first treaty setting binding emissions cuts, for rich countries only
+- **2015:** Paris Agreement: The climate deal in which every country sets its own targets
+
+Earliest: Universal Declaration of Human Rights (1948). Latest: Paris Agreement (2015). The longest gap, 40 years, falls between Treaty of Rome and Kyoto Protocol. The shortest, 1 years, falls between Universal Declaration of Human Rights and Geneva Conventions.
+
+Source: [Wikipedia: International law](https://en.wikipedia.org/wiki/International_law) · `pol-i16`
+
+---
+
 ## Climate policy
 
 ### Under the agreement, what are 'NDCs'?
@@ -533,6 +551,24 @@ Source: [Wikipedia: List of international organization headquarters](https://en.
 The League of Nations (1920), the United Nations (1945), NATO (1949), OPEC (1960) and the European Union, created by the Maastricht Treaty (1993).
 
 Source: [Wikipedia: International organization](https://en.wikipedia.org/wiki/International_organization) · `pol-i02`
+
+---
+
+### Place each event on the timeline.
+
+*Today's international order was built in layers over the 20th century. This time, give each one its date.*
+
+📅 **Place on the timeline**
+
+- **1920:** League of Nations: Created after World War I to prevent another war; it failed to stop World War II
+- **1945:** United Nations: Founded after World War II to keep peace; now has 193 members
+- **1949:** NATO: The Western military alliance built on Article 5 collective defense
+- **1960:** OPEC: The oil producers' cartel, founded in Baghdad
+- **1993:** European Union: Created by the Maastricht Treaty, building on the European communities
+
+Earliest: League of Nations (1920). Latest: European Union (1993). The longest gap, 33 years, falls between OPEC and European Union. The shortest, 4 years, falls between United Nations and NATO.
+
+Source: [Wikipedia: International organization](https://en.wikipedia.org/wiki/International_organization) · `pol-i15`
 
 ---
 

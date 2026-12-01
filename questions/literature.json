@@ -436,6 +436,25 @@
       "explanation": "Answers: Hamlet, Ahab, Gatsby, Lear, Faust, Oedipus and Homer.",
       "source": {"label": "Wikipedia: World literature", "url": "https://en.wikipedia.org/wiki/World_literature"},
       "learnMore": {"wiki": "World literature"}
+    },
+    {
+      "id": "lit-i10", "subject": "literature", "topic": "Literary history", "type": "timeline", "added": "2026-12-01",
+      "intro": "These five books span almost a thousand years. This time, give each one its date.",
+      "prompt": "Place each event on the timeline.",
+      "items": [{"text": "The Tale of Genji", "year": 1010, "when": "around 1010", "about": "Murasaki Shikibu's tale of an emperor's son, often called the first novel"}, {"text": "The Divine Comedy", "year": 1320, "when": "around 1320", "about": "Dante's journey through Hell, Purgatory and Paradise"}, {"text": "Don Quixote", "year": 1605, "when": "1605–15", "about": "Cervantes's would-be knight, often called the first modern novel"}, {"text": "Pride and Prejudice", "year": 1813, "about": "Jane Austen's comedy of manners about Elizabeth Bennet and Mr. Darcy"}, {"text": "Things Fall Apart", "year": 1958, "about": "Chinua Achebe's story of an Igbo leader facing colonial rule"}],
+      "requires": ["lit-i02"],
+      "explanation": "Earliest: The Tale of Genji (around 1010). Latest: Things Fall Apart (1958). The longest gap, 310 years, falls between The Tale of Genji and The Divine Comedy. The shortest, 145 years, falls between Pride and Prejudice and Things Fall Apart.",
+      "source": {"label": "Wikipedia: Timeline of literature", "url": "https://en.wikipedia.org/wiki/Timeline_of_literature"}
+    },
+    {
+      "id": "lit-i11", "subject": "literature", "topic": "Literary history", "type": "timeline", "added": "2026-12-01",
+      "intro": "These works span nearly 3,000 years. This time, give each one its date.",
+      "prompt": "Place each event on the timeline.",
+      "items": [{"text": "The Iliad", "year": -750, "when": "8th century BCE", "about": "Homer's epic of the rage of Achilles in the Trojan War"}, {"text": "The Aeneid", "year": -19, "about": "Virgil's epic of Aeneas, a Trojan who founds the line of Rome"}, {"text": "Hamlet", "year": 1600, "when": "around 1600", "about": "Shakespeare's tragedy of a Danish prince avenging his father"}, {"text": "Frankenstein", "year": 1818, "about": "Mary Shelley's novel about a scientist who creates life"}, {"text": "Ulysses", "year": 1922, "about": "James Joyce's retelling of the Odyssey over one day in Dublin"}],
+      "requires": ["lit-i05"],
+      "explanation": "Earliest: The Iliad (8th century BCE). Latest: Ulysses (1922). The longest gap, about 1,600 years, falls between The Aeneid and Hamlet. The shortest, 104 years, falls between Frankenstein and Ulysses.",
+      "source": {"label": "Wikipedia: Timeline of literature", "url": "https://en.wikipedia.org/wiki/Timeline_of_literature"},
+      "learnMore": {"wiki": "Timeline of literature"}
     }
   ]
 }

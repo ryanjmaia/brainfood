@@ -545,6 +545,25 @@
       "explanation": "The six members are Saudi Arabia, Kuwait, Bahrain, Qatar, the United Arab Emirates and Oman. Iraq and Iran also border the Gulf but aren't members, and Yemen, which applied, isn't either. Bahrain is the small island near Qatar.",
       "source": {"label": "Wikipedia: Gulf Cooperation Council", "url": "https://en.wikipedia.org/wiki/Gulf_Cooperation_Council"},
       "learnMore": {"wiki": "Gulf Cooperation Council"}
+    },
+    {
+      "id": "pol-i15", "subject": "politics", "topic": "International organizations", "type": "timeline", "added": "2026-12-01",
+      "intro": "Today's international order was built in layers over the 20th century. This time, give each one its date.",
+      "prompt": "Place each event on the timeline.",
+      "items": [{"text": "League of Nations", "year": 1920, "about": "Created after World War I to prevent another war; it failed to stop World War II"}, {"text": "United Nations", "year": 1945, "about": "Founded after World War II to keep peace; now has 193 members"}, {"text": "NATO", "year": 1949, "about": "The Western military alliance built on Article 5 collective defense"}, {"text": "OPEC", "year": 1960, "about": "The oil producers' cartel, founded in Baghdad"}, {"text": "European Union", "year": 1993, "about": "Created by the Maastricht Treaty, building on the European communities"}],
+      "requires": ["pol-i02"],
+      "explanation": "Earliest: League of Nations (1920). Latest: European Union (1993). The longest gap, 33 years, falls between OPEC and European Union. The shortest, 4 years, falls between United Nations and NATO.",
+      "source": {"label": "Wikipedia: International organization", "url": "https://en.wikipedia.org/wiki/International_organization"}
+    },
+    {
+      "id": "pol-i16", "subject": "politics", "topic": "International law", "type": "timeline", "added": "2026-12-01",
+      "intro": "International human rights and environmental law was built up over decades. This time, give each one its date.",
+      "prompt": "Place each event on the timeline.",
+      "items": [{"text": "Universal Declaration of Human Rights", "year": 1948, "about": "The UN's founding statement of the rights every person should have"}, {"text": "Geneva Conventions", "year": 1949, "about": "Four treaties protecting civilians, the wounded and prisoners of war"}, {"text": "Treaty of Rome", "year": 1957, "about": "Created the European Economic Community, the forerunner of the EU"}, {"text": "Kyoto Protocol", "year": 1997, "about": "The first treaty setting binding emissions cuts, for rich countries only"}, {"text": "Paris Agreement", "year": 2015, "about": "The climate deal in which every country sets its own targets"}],
+      "requires": ["pol-i11"],
+      "explanation": "Earliest: Universal Declaration of Human Rights (1948). Latest: Paris Agreement (2015). The longest gap, 40 years, falls between Treaty of Rome and Kyoto Protocol. The shortest, 1 years, falls between Universal Declaration of Human Rights and Geneva Conventions.",
+      "source": {"label": "Wikipedia: International law", "url": "https://en.wikipedia.org/wiki/International_law"},
+      "learnMore": {"wiki": "International law"}
     }
   ]
 }

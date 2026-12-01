@@ -1,6 +1,6 @@
 # Literature
 
-41 questions. [Back to all subjects](README.md)
+43 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -508,6 +508,42 @@ Source: [Wikipedia: Timeline of literature](https://en.wikipedia.org/wiki/Timeli
 The Iliad (around the 8th century BCE), the Aeneid (19 BCE), Hamlet (around 1600), Frankenstein (1818) and Ulysses (1922).
 
 Source: [Wikipedia: Timeline of literature](https://en.wikipedia.org/wiki/Timeline_of_literature) · `lit-i05`
+
+---
+
+### Place each event on the timeline.
+
+*These five books span almost a thousand years. This time, give each one its date.*
+
+📅 **Place on the timeline**
+
+- **around 1010:** The Tale of Genji: Murasaki Shikibu's tale of an emperor's son, often called the first novel
+- **around 1320:** The Divine Comedy: Dante's journey through Hell, Purgatory and Paradise
+- **1605–15:** Don Quixote: Cervantes's would-be knight, often called the first modern novel
+- **1813:** Pride and Prejudice: Jane Austen's comedy of manners about Elizabeth Bennet and Mr. Darcy
+- **1958:** Things Fall Apart: Chinua Achebe's story of an Igbo leader facing colonial rule
+
+Earliest: The Tale of Genji (around 1010). Latest: Things Fall Apart (1958). The longest gap, 310 years, falls between The Tale of Genji and The Divine Comedy. The shortest, 145 years, falls between Pride and Prejudice and Things Fall Apart.
+
+Source: [Wikipedia: Timeline of literature](https://en.wikipedia.org/wiki/Timeline_of_literature) · `lit-i10`
+
+---
+
+### Place each event on the timeline.
+
+*These works span nearly 3,000 years. This time, give each one its date.*
+
+📅 **Place on the timeline**
+
+- **8th century BCE:** The Iliad: Homer's epic of the rage of Achilles in the Trojan War
+- **19 BCE:** The Aeneid: Virgil's epic of Aeneas, a Trojan who founds the line of Rome
+- **around 1600:** Hamlet: Shakespeare's tragedy of a Danish prince avenging his father
+- **1818:** Frankenstein: Mary Shelley's novel about a scientist who creates life
+- **1922:** Ulysses: James Joyce's retelling of the Odyssey over one day in Dublin
+
+Earliest: The Iliad (8th century BCE). Latest: Ulysses (1922). The longest gap, about 1,600 years, falls between The Aeneid and Hamlet. The shortest, 104 years, falls between Frankenstein and Ulysses.
+
+Source: [Wikipedia: Timeline of literature](https://en.wikipedia.org/wiki/Timeline_of_literature) · `lit-i11`
 
 ---
 

@@ -31,6 +31,7 @@ for (const file of idx.files) {
       else if (q.type === 'multimap') md += `🗺️ **Tap every country:** ${q.answer.join(', ')}\n\n`;
       else if (q.type === 'estimate') md += `🎚️ **Estimate:** ${q.answer}${q.unit ? ' ' + q.unit : ''} (full credit within ${q.scale === 'log' ? 'about ' + Math.round((Math.pow(10, q.tolerance) - 1) * 100) + '%' : q.tolerance})\n\n`;
       else if (q.type === 'blank') { let k = 0; md += `✍️ **Fill in the blank:** ${q.text.replace(/___/g, () => '**' + q.blanks[k++] + '**')} (decoys: ${(q.extra || []).join(', ')})\n\n`; }
+      else if (q.type === 'timeline') md += `📅 **Place on the timeline**\n\n` + q.items.map(it => `- **${it.when || (it.year < 0 ? -it.year + ' BCE' : it.year)}:** ${it.text}${it.about ? `: ${it.about}` : ''}`).join('\n') + '\n\n';
       else if (q.type === 'diagram') md += `🧩 **Label the diagram** (${q.diagram.shape === 'rings' ? 'outside in' : 'top to bottom'})\n\n` + q.diagram.regions.map((r, i) => `${i + 1}. **${r.label}**${r.detail ? ': ' + r.detail : ''}`).join('\n') + '\n\n';
       else if (q.type === 'crossword') md += `🔤 **Mini crossword**\n\n` + ['across', 'down'].map(d => `**${d === 'across' ? 'Across' : 'Down'}:** ` + q.entries.filter(e => e.dir === d).map(e => `${e.clue} = ${e.answer}`).join('; ')).join('  \n') + '\n\n';
       else if (q.type === 'map') {

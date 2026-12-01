@@ -3,7 +3,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '2.5.0';
+  const VERSION = '2.6.0';
   const STORE_KEY = 'brainfood:v1';
   const LM_PREFIX = 'brainfood:lm:';
   const REPO_URL = 'https://github.com/ryanjmaia/brainfood';
@@ -101,7 +101,8 @@
     computeRequirements();
   }
   /* Review questions for vocabulary and idioms (matching, sorting, fill in the blank, crosswords)
-     only appear once you've answered the question that teaches each word they use. */
+     only appear once you've answered the question that teaches each word they use.
+     Any question can also list `requires`, e.g. a timeline that reviews an earlier ordering question. */
   let REQ = {};
   function computeRequirements() {
     REQ = {};
@@ -111,8 +112,9 @@
     const teach = BANK.filter(q => q.vocab && !IA_TYPES.includes(q.type));
     const byWord = {}; teach.forEach(q => { byWord[norm(q.vocab.word)] = q.id; });
     for (const q of BANK) {
-      if (!IA_TYPES.includes(q.type) || !['vocabulary', 'idioms'].includes(q.subject)) continue;
       const ids = new Set();
+      (q.requires || []).forEach(id => { if (BY_ID[id]) ids.add(id); });
+      if (!IA_TYPES.includes(q.type) || !['vocabulary', 'idioms'].includes(q.subject)) { if (ids.size) REQ[q.id] = [...ids]; continue; }
       [...(q.pairs || []).map(p => p[0]), ...(q.items || []).map(i => i.text), ...(q.entries || []).map(e => e.answer)]
         .forEach(w => { const id = byWord[norm(w)]; if (id) ids.add(id); });
       // fill-in-the-blank answers are single words inside a longer idiom ("petard", "Pandora")
@@ -121,7 +123,6 @@
         const hit = teach.find(t => norm(t.vocab.word) === nb || new RegExp('\\b' + nb.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + "('s)?\\b").test(norm(t.vocab.word)));
         if (hit) ids.add(hit.id);
       }
-      (q.requires || []).forEach(id => { if (BY_ID[id]) ids.add(id); });
       if (ids.size) REQ[q.id] = [...ids];
     }
   }

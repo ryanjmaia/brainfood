@@ -77,6 +77,9 @@ for (const file of idx.files) {
       const n = (q.text || '').split('___').length - 1;
       if (!n || n !== (q.blanks || []).length) err('blank: number of ___ must match blanks');
       if (!(q.extra || []).length) warn.push(`${where}: blank has no distractor words`);
+    } else if (q.type === 'timeline') {
+      if (!Array.isArray(q.items) || q.items.length < 3 || q.items.some(it => !it.text || typeof it.year !== 'number')) err('timeline needs 3+ items with text and a numeric year');
+      else if (q.items.some((it, i) => i && it.year <= q.items[i - 1].year)) err('timeline items must be in strictly increasing year order');
     } else if (q.type === 'diagram') {
       if (!['stack', 'rings'].includes(q.diagram?.shape) || !(q.diagram?.regions?.length >= 3)) err('diagram needs shape stack/rings and 3+ regions');
     } else if (q.type === 'crossword') {
@@ -93,7 +96,7 @@ for (const file of idx.files) {
       }
     } else err(`unknown type ${q.type}`);
 
-    const INTERACTIVE = ['match', 'order', 'sort', 'labelmap', 'multimap', 'estimate', 'blank', 'crossword', 'diagram'];
+    const INTERACTIVE = ['match', 'order', 'sort', 'labelmap', 'multimap', 'estimate', 'blank', 'crossword', 'diagram', 'timeline'];
     if ((q.subject === 'vocabulary' || q.subject === 'idioms') && !INTERACTIVE.includes(q.type)) {
       const v = q.vocab || {};
       for (const k of ['word', 'definition', 'connotation', 'example']) if (!v[k]) err(`vocab.${k} missing`);

@@ -666,6 +666,15 @@
       "explanation": "Answers: Torah, Hajj, Sabbath, mantra, guru, mosque and Diwali.",
       "source": {"label": "Wikipedia: Religion", "url": "https://en.wikipedia.org/wiki/Religion"},
       "learnMore": {"wiki": "Religion"}
+    },
+    {
+      "id": "rel-i14", "subject": "religion", "topic": "History", "type": "timeline", "added": "2026-12-01",
+      "intro": "Five moments that shaped Christianity, and one that founded a new religion. This time, give each one its date.",
+      "prompt": "Place each event on the timeline.",
+      "items": [{"text": "Council of Nicaea", "year": 325, "about": "Bishops met under Constantine and wrote the Nicene Creed"}, {"text": "The Great Schism", "year": 1054, "about": "Rome and Constantinople split into Catholic and Orthodox churches"}, {"text": "Guru Nanak begins teaching", "year": 1500, "when": "around 1500", "about": "Guru Nanak founded Sikhism in Punjab"}, {"text": "Luther's Ninety-five Theses", "year": 1517, "about": "Martin Luther's attack on indulgences launched the Protestant Reformation"}, {"text": "Second Vatican Council", "year": 1962, "when": "1962–65", "about": "The Catholic Church modernized, allowing Mass in local languages"}],
+      "requires": ["rel-i02"],
+      "explanation": "Earliest: Council of Nicaea (325). Latest: Second Vatican Council (1962–65). The longest gap, 729 years, falls between Council of Nicaea and The Great Schism. The shortest, 17 years, falls between Guru Nanak begins teaching and Luther's Ninety-five Theses.",
+      "source": {"label": "Wikipedia: Timeline of Christianity", "url": "https://en.wikipedia.org/wiki/Timeline_of_Christianity"}
     }
   ]
 }
