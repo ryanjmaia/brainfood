@@ -129,7 +129,47 @@
   // ctx: { area, reveal, onChange(st), onSubmit(result), loadWorld, toast }
   function render(q, st, ctx) {
     const R = { match: rMatch, order: rOrder, sort: rSort, labelmap: rLabelMap, multimap: rMultiMap, estimate: rEstimate, blank: rBlank, crossword: rCrossword, diagram: rDiagram, timeline: rTimeline }[q.type];
-    return R(q, st, ctx);
+    const out = R(q, st, ctx);
+    if (ctx.reveal && ctx.animate) Promise.resolve(out).then(() => animateReveal(q, st, ctx.area));
+    return out;
+  }
+
+  /* ---------- reveal animations ---------- */
+  const calm = () => window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Slide each item from where you put it to where it belongs.
+  function slideHome(els, fromIndex) {
+    const tops = els.map(e => e.offsetTop);
+    els.forEach((el, k) => {
+      const p = fromIndex(k);
+      if (p === undefined || p === k || p < 0) { el.animate([{ transform: 'scale(.96)', opacity: .4 }, { transform: 'scale(1.03)', opacity: 1, offset: .6 }, { transform: 'none' }], { duration: 420, delay: 120 + k * 90, easing: 'ease-out', fill: 'backwards' }); return; }
+      const dy = tops[p] - tops[k];
+      el.animate([{ transform: `translateY(${dy}px)`, filter: 'grayscale(1)', zIndex: 2 }, { transform: 'none', filter: 'none', zIndex: 2 }], { duration: 750, delay: 350 + k * 120, easing: 'cubic-bezier(.2,.8,.2,1)', fill: 'backwards' });
+    });
+  }
+  function stagger(els, step = 110, start = 80) {
+    els.forEach((el, k) => el.animate([{ transform: 'translateY(6px) scale(.97)', opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 340, delay: start + k * step, easing: 'ease-out', fill: 'backwards' }));
+  }
+  function animateReveal(q, st, area) {
+    if (calm() || !area.animate) return;
+    const $$ = sel => [...area.querySelectorAll(sel)];
+    if (q.type === 'order') {
+      const rows = $$('.olist > li');
+      slideHome(rows, k => st.seq.indexOf(k));
+    } else if (q.type === 'timeline') {
+      const cards = $$('.tl-row .tl-card');
+      slideHome(cards, k => st.place[k]);
+    } else if (q.type === 'match') {
+      stagger($$('.mrow'), 140);
+    } else if (q.type === 'sort') {
+      stagger($$('.bin .tok'), 70);
+    } else if (q.type === 'blank') {
+      stagger($$('.slotw'), 220, 120);
+    } else if (q.type === 'estimate') {
+      const ans = area.querySelector('.est-mark.ans'), you = area.querySelector('.est-mark.you');
+      if (ans && you) ans.animate([{ left: you.style.left, opacity: .3 }, { left: ans.style.left, opacity: 1 }], { duration: 900, delay: 200, easing: 'cubic-bezier(.2,.8,.2,1)', fill: 'backwards' });
+    } else if (q.type === 'diagram' || q.type === 'crossword') {
+      stagger($$('.ia-details li, .cw-cell, td'), 25);
+    }
   }
   const hint = t => `<p class="hint ia-hint">${esc(t)}</p>`;
   const checkBtn = (enabled, label = 'Check answer') => `<div class="ia-actions"><button class="btn primary" data-act="check" ${enabled ? '' : 'disabled'}>${label}</button><button class="btn ghost" data-act="reset">Start over</button></div>`;

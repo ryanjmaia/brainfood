@@ -3,7 +3,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '2.7.0';
+  const VERSION = '2.8.0';
   const STORE_KEY = 'brainfood:v1';
   const LM_PREFIX = 'brainfood:lm:';
   const REPO_URL = 'https://github.com/ryanjmaia/brainfood';
@@ -485,8 +485,54 @@
     if (s.kind === 'daily' && S.daily && !S.daily.done.includes(cur.q.id)) S.daily.done.push(cur.q.id);
     s.cur = { id: cur.q.id, perm: cur.perm, picked: [...cur.picked], mapPick: cur.mapPick, answered: true, correct, ia: cur.ia, result: cur.result, inst: cur.inst };
     save();
+    cur.fresh = true;
     if (isIA(cur.q)) renderInteractive(cur.q); else if (cur.q.type === 'map') renderMapQuestion(cur.q); else renderOptions(cur.q);
     renderAfter();
+    revealFX(correct);
+    cur.fresh = false;
+  }
+
+  /* ---------- answer animations ---------- */
+  const calmFX = () => window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function sparks(anchor) {
+    const box = document.createElement('div'); box.className = 'sparks';
+    const r = anchor.getBoundingClientRect();
+    box.style.left = (r.left + Math.min(70, r.width / 2)) + 'px'; box.style.top = (r.top + r.height / 2 + window.scrollY) + 'px';
+    for (let i = 0; i < 16; i++) {
+      const a = (i / 16) * Math.PI * 2 + Math.random() * .4, d = 28 + Math.random() * 34;
+      const sp = document.createElement('i');
+      sp.style.setProperty('--dx', Math.cos(a) * d + 'px'); sp.style.setProperty('--dy', Math.sin(a) * d + 'px');
+      sp.style.animationDelay = Math.random() * 80 + 'ms';
+      if (i % 3 === 0) sp.className = 'gold';
+      box.appendChild(sp);
+    }
+    document.body.appendChild(box); setTimeout(() => box.remove(), 1100);
+  }
+  function revealFX(correct) {
+    const area = $app.querySelector('#answer-area'), after = $app.querySelector('#after');
+    const verdict = after && after.querySelector('.verdict');
+    try { navigator.vibrate && navigator.vibrate(correct ? 15 : [35, 50, 35]); } catch (e) {}
+    if (calmFX() || !area || !area.animate) return;
+    let wait = 0;
+    const opts = [...area.querySelectorAll('.opt')];
+    if (opts.length) {
+      const multi = cur.q.type === 'multi';
+      let k = 0;
+      opts.forEach(el => {
+        const state = el.classList.contains('wrong') ? 'wrong' : el.classList.contains('right') || el.classList.contains('missed') ? 'right' : null;
+        if (!state) return;
+        const delay = multi ? 150 + k++ * 260 : 0;
+        wait = Math.max(wait, delay + 300);
+        if (state === 'wrong') el.animate([{ transform: 'translateX(0)', filter: multi ? 'grayscale(1)' : 'none' }, { transform: 'translateX(-7px)', filter: 'none', offset: .2 }, { transform: 'translateX(6px)', offset: .4 }, { transform: 'translateX(-4px)', offset: .6 }, { transform: 'translateX(2px)', offset: .8 }, { transform: 'none' }], { duration: 420, delay, easing: 'ease-out', fill: 'backwards' });
+        else el.animate([{ transform: 'scale(.96)', filter: multi ? 'grayscale(1)' : 'none' }, { transform: 'scale(1.035)', filter: 'none', offset: .55 }, { transform: 'none' }], { duration: 380, delay, easing: 'ease-out', fill: 'backwards' });
+      });
+    } else if (cur.q.type === 'order' || cur.q.type === 'timeline') wait = 700;
+    if (verdict) {
+      if (correct) setTimeout(() => sparks(verdict), wait);
+      else verdict.animate([{ transform: 'none' }, { transform: 'translateX(-6px)', offset: .25 }, { transform: 'translateX(5px)', offset: .5 }, { transform: 'translateX(-3px)', offset: .75 }, { transform: 'none' }], { duration: 400, delay: wait, easing: 'ease-out' });
+      if (correct) verdict.animate([{ transform: 'scale(.9)', opacity: 0 }, { transform: 'scale(1.06)', opacity: 1, offset: .6 }, { transform: 'none' }], { duration: 420, delay: wait, easing: 'ease-out', fill: 'backwards' });
+    }
+    [...after.children].slice(1).forEach((el, i) => el.animate([{ transform: 'translateY(10px)', opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 360, delay: wait + 120 + i * 60, easing: 'ease-out', fill: 'backwards' }));
   }
 
   /* ---------- interactive questions (see interactive.js) ---------- */
@@ -496,6 +542,7 @@
     Interactive.render(q, opts.state || cur.ia, {
       area,
       reveal: opts.reveal ?? cur.answered,
+      animate: !opts.readOnly && !!cur.fresh,
       loadWorld, toast,
       onChange: st => { if (opts.readOnly) return; cur.ia = st; if (S.session?.cur?.id === q.id) { S.session.cur.ia = st; save(); } },
       onSubmit: res => submit(res.score >= Interactive.PASS, res)

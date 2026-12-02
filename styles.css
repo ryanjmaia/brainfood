@@ -422,3 +422,10 @@ div.tl-card.bad { border-color: var(--bad); background: var(--bad-soft); }
 
 .opt-notes { margin: 10px 0 0; padding-left: 18px; font-size: 15px; line-height: 1.4; }
 .opt-notes li { margin: 4px 0; }
+
+/* celebration sparks */
+.sparks { position: absolute; width: 0; height: 0; pointer-events: none; z-index: 50; }
+.sparks i { position: absolute; left: -3px; top: -3px; width: 6px; height: 6px; border-radius: 50%; background: var(--good); opacity: 0; animation: spark .75s ease-out forwards; }
+.sparks i.gold { background: #e8b64c; width: 5px; height: 5px; }
+@keyframes spark { 0% { transform: translate(0, 0) scale(1); opacity: 1; } 70% { opacity: 1; } 100% { transform: translate(var(--dx), var(--dy)) scale(.3); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .sparks { display: none; } }
