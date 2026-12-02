@@ -3,7 +3,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '2.9.0';
+  const VERSION = '2.9.1';
   const STORE_KEY = 'brainfood:v1';
   const LM_PREFIX = 'brainfood:lm:';
   const REPO_URL = 'https://github.com/ryanjmaia/brainfood';
@@ -47,12 +47,8 @@
   let S = load();
   function hydrate(s) {
     const h = Object.assign(DEFAULT_STATE(), s, { settings: Object.assign(DEFAULT_STATE().settings, s.settings || {}), saved: Array.isArray(s.saved) ? s.saved : [] });
-    if (!h.points) {
-      // First time with points: credit what you've already answered (10 per correct, 2 per miss) plus 50 to start.
-      let past = 0;
-      Object.values(h.cards || {}).forEach(c => (c.history || []).forEach(x => { past += x[1] ? 10 : 2; }));
-      h.points = { bal: 50 + past, earned: 50 + past, spent: 0, run: 0, best: 0, dayBonus: null };
-    }
+    // Everyone starts at 0. (v2 resets the starting balance an earlier version handed out.)
+    if (!h.points || h.points.v !== 2) h.points = { v: 2, bal: 0, earned: 0, spent: 0, run: 0, best: 0, dayBonus: null };
     return h;
   }
   function load() {
@@ -412,17 +408,17 @@
      Every answer earns points: 10 for a right answer (interactive ones scale with your score), 2 for trying.
      Three or more right in a row adds a streak bonus (+3, +6 ... up to +15 a question).
      The first time each day counts toward your day streak (today's set done, or 10 answers),
-     you get 20 points plus 10 for every extra day in the streak (up to 100).
-     Points buy a hint (10) or a 50:50 (20). Answers you got help on earn half and don't extend
+     you get 10 points plus 5 for every extra day in the streak, up to 30.
+     You start at 0. Points buy a hint (10) or a 50:50 (20). Answers you got help on earn half and don't extend
      your run, but they don't break it either. */
   const COST = { hint: 10, fifty: 20 };
-  const P = () => S.points || (S.points = { bal: 50, earned: 50, spent: 0, run: 0, best: 0, dayBonus: null });
+  const P = () => S.points || (S.points = { v: 2, bal: 0, earned: 0, spent: 0, run: 0, best: 0, dayBonus: null });
   function spend(n) { if (P().bal < n) return false; P().bal -= n; P().spent += n; return true; }
   function dayStreakBonus() {
     const t = today();
     if (P().dayBonus === t || !dayCounts(t)) return 0;
     const st = streak(); P().dayBonus = t;
-    return 20 + 10 * Math.min(Math.max(st - 1, 0), 8);
+    return Math.min(30, 10 + 5 * Math.max(st - 1, 0));
   }
   function award(correct, result, helped) {
     const p = P();
@@ -472,7 +468,9 @@
       case 'sort': return pick(q.items, 2).map(it => ({ text: `${it.text} goes in ${q.groups[it.group]}.` }));
       case 'blank': return q.blanks.slice(0, 3).map((b, i) => ({ text: q.blanks.length > 1 ? `Blank ${i + 1} starts with “${b[0]}”.` : `The missing word starts with “${b[0]}” and has ${b.length} letters.` }));
       case 'crossword': return pick(q.entries, 2).map(e => ({ text: `${e.clue}: ${e.answer}` }));
-      case 'multimap': { const k = q.answer.length; return [{ text: `There are ${k} countries to tap.` }, { text: `${pick(q.answer, 1)[0]} is one of them.` }]; }
+      case 'multimap': { const k = q.answer.length; return [{ text: `There are ${k} countries to tap.` }, { fill: 1 }, { fill: 1 }]; }
+      case 'labelmap': return [{ fill: 1 }, { fill: 1 }];
+      case 'map': return q.map.target.kind === 'country' ? [{ near: 1 }, { near: 1 }] : [{ near: 1 }];
       case 'diagram': { const r = q.diagram.regions; return [{ text: `${r[0].label} is the ${q.diagram.shape === 'rings' ? 'outermost' : 'top'} ${q.diagram.shape === 'rings' ? 'layer' : 'layer'}.` }]; }
       case 'estimate': {
         const span = q.max - q.min, a = q.answer;
@@ -494,6 +492,50 @@
     const btn = (id, label, cost, ok) => ok ? `<button class="helpbtn" id="${id}" ${P().bal < cost ? 'disabled' : ''}>${label} <small>★${cost}</small></button>` : '';
     return `${texts}<div class="helps">${btn('use-hint', h.n ? 'Another hint' : '💡 Hint', COST.hint, canHint)}${btn('use-fifty', '½ 50:50', COST.fifty, canFifty)}<span class="bal">★ ${P().bal}</span></div>`;
   }
+  // Map hints: fill in one part of a multi-part map, or show a neighboring country on a one-tap map.
+  function fillOne(q) {
+    const st = cur.ia; st.lock = st.lock || [];
+    if (q.type === 'multimap') {
+      const nm = shuffle(q.answer.filter(n => !st.picked.includes(n)))[0] || shuffle(q.answer.filter(n => !st.lock.includes(n)))[0];
+      if (!nm) return null;
+      if (!st.picked.includes(nm)) st.picked = st.picked.concat(nm);
+      st.lock.push(nm); return nm;
+    }
+    if (q.type === 'labelmap') {
+      const todo = shuffle(q.targets.map((t, i) => i).filter(i => st.place[i] !== q.targets[i].name));
+      if (!todo.length) return null;
+      const i = todo[0], nm = q.targets[i].name;
+      Object.keys(st.place).forEach(k => { if (st.place[k] === nm) delete st.place[k]; });
+      st.place[i] = nm; st.sel = null; st.lock.push(nm);
+      return q.targets[i].label || nm;
+    }
+    return null;
+  }
+  function nearHint(q) {
+    const t = q.map.target, shown = cur.help.shown || (cur.help.shown = []);
+    const W = 600, H = Math.round(600 * (q.map.aspect || 0.78));
+    const [[w, so], [e, n]] = q.map.bounds;
+    const proj = d3.geoMercator().fitExtent([[0, 0], [W, H]], { type: 'Feature', geometry: { type: 'MultiPoint', coordinates: [[w, so], [e, n], [w, n], [e, so]] } });
+    const path = d3.geoPath(proj);
+    const inView = f => { const c = path.centroid(f); return c[0] > 15 && c[0] < W - 15 && c[1] > 15 && c[1] < H - 15; };
+    if (t.kind !== 'country') {
+      const pt = [t.lon, t.lat];
+      const home = WORLD.find(f => d3.geoContains(f, pt));
+      if (home && !shown.includes(home.properties.name)) { shown.push(home.properties.name); return `It's in ${home.properties.name}, shaded on the map.`; }
+      // At sea or on a border: show the closest country by its nearest coastline point.
+      const dist = f => { let m = Infinity; const walk = c => { if (typeof c[0] === 'number') m = Math.min(m, d3.geoDistance(c, pt)); else c.forEach(walk); }; walk(f.geometry.coordinates); return m; };
+      const near = WORLD.filter(inView).filter(f => !shown.includes(f.properties.name)).map(f => [dist(f), f]).sort((a, b) => a[0] - b[0])[0];
+      if (!near) return 'No more hints for this one.';
+      shown.push(near[1].properties.name);
+      return `It's right next to ${near[1].properties.name}, shaded on the map.`;
+    }
+    const i = WORLD.findIndex(f => f.properties.name === t.name);
+    const nb = (WORLD_NB[i] || []).map(j => WORLD[j]).filter(f => !shown.includes(f.properties.name) && f.properties.name !== t.name);
+    const pickF = nb.filter(inView).sort((a, b) => path.area(b) - path.area(a))[0] || nb[0];
+    if (!pickF) return 'No more hints for this one.';
+    shown.push(pickF.properties.name);
+    return `It borders ${pickF.properties.name}, shaded on the map.`;
+  }
   function renderHelps(q) {
     const el = $app.querySelector('#helps'); if (!el) return;
     if (cur.answered || !cur.help) { el.innerHTML = ''; return; }
@@ -504,9 +546,12 @@
       cur.help.removed.push(...left.slice(0, n));
     };
     el.querySelector('#use-hint')?.addEventListener('click', () => {
+      if (cur.hints[cur.help.n]?.near && !WORLD) return toast('The map is still loading. Try again in a moment.');
       if (!spend(COST.hint)) return toast('Not enough points yet.');
       const hint = cur.hints[cur.help.n++];
       if (hint.remove) { removeWrong(1); cur.help.texts.push('One wrong answer removed.'); renderOptions(q); }
+      else if (hint.fill) { const nm = fillOne(q); cur.help.texts.push(nm ? `Filled in for you: ${nm}.` : 'Everything you need is already in place.'); if (S.session?.cur) S.session.cur.ia = cur.ia; renderInteractive(q); }
+      else if (hint.near) { const t = nearHint(q); cur.help.texts.push(t); renderMapQuestion(q); }
       else cur.help.texts.push(hint.text);
       persist(); renderHelps(q);
     });
@@ -781,11 +826,12 @@
   function shortPrompt(q) { return q.type === 'map' ? q.prompt : q.prompt; }
 
   /* ---------- map questions ---------- */
-  let WORLD = null;
+  let WORLD = null, WORLD_NB = [];
   async function loadWorld() {
     if (WORLD) return WORLD;
     const t = await (await fetch('data/countries-50m.json')).json();
     WORLD = topojson.feature(t, t.objects.countries).features;
+    WORLD_NB = topojson.neighbors(t.objects.countries.geometries);
     return WORLD;
   }
   async function renderMapQuestion(q, opts = {}) {
@@ -811,9 +857,15 @@
       if (reveal && t.kind === 'country' && name === t.name) cls += ' right';
       else if (reveal && pick?.country === name) cls += ' wrong';
       else if (!reveal && pick?.country === name) cls += ' sel';
+      if (!reveal && cur?.help?.shown?.includes(name)) cls += ' hintc';
       return `<path class="${cls}" data-name="${esc(name)}" d="${path(f)}"/>`;
     }).join('');
     let overlay = '';
+    if (!reveal) for (const f of feats) {
+      if (!cur?.help?.shown?.includes(f.properties.name)) continue;
+      const c = path.centroid(f);
+      if (c[0] > 10 && c[0] < W - 10 && c[1] > 10 && c[1] < H - 10) overlay += `<text class="lbl hintlbl" x="${c[0]}" y="${c[1]}">${esc(f.properties.name)}</text>`;
+    }
     if (t.kind === 'point' && reveal) {
       const c = proj([t.lon, t.lat]);
       const edge = proj([t.lon, t.lat + t.radiusKm / 111]);

@@ -379,8 +379,8 @@
       box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Map to label">${svg}</svg>`;
       if (ctx.reveal) return;
       bindPlace(q, st, ctx, {
-        place: (i, nm) => { Object.keys(st.place).forEach(k => { if (st.place[k] === nm) delete st.place[k]; }); st.place[i] = nm; },
-        unplace: nm => { const i = placedOn[nm]; if (i === undefined) return false; delete st.place[i]; return true; }
+        place: (i, nm) => { if ((st.lock || []).includes(nm)) return ctx.toast('That one was filled in by a hint.'); Object.keys(st.place).forEach(k => { if (st.place[k] === nm) delete st.place[k]; }); st.place[i] = nm; },
+        unplace: nm => { if ((st.lock || []).includes(nm)) return false; const i = placedOn[nm]; if (i === undefined) return false; delete st.place[i]; return true; }
       });
       box.querySelectorAll('path.land:not(.target)').forEach(p => p.addEventListener('click', () => { if (st.sel !== null && st.sel !== undefined) ctx.toast('Drop it on one of the marked countries.'); }));
     });
@@ -422,6 +422,7 @@
       box.querySelector('svg').addEventListener('click', ev => {
         const p = ev.target.closest('[data-name]'); if (!p) return;
         const nm = p.getAttribute('data-name');
+        if ((st.lock || []).includes(nm)) return ctx.toast('That one was filled in by a hint.');
         st.picked = st.picked.includes(nm) ? st.picked.filter(x => x !== nm) : st.picked.concat(nm);
         changed(q, st, ctx);
       });

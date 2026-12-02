@@ -448,3 +448,6 @@ div.tl-card.bad { border-color: var(--bad); background: var(--bad-soft); }
 .ptsline .bal { margin-left: auto; color: var(--warn); font-weight: 600; }
 .verdict:empty + .ptsline { margin-top: 18px; }
 .ptsum { color: var(--warn); font-weight: 600; margin-top: 6px; }
+
+.mapwrap path.hintc { fill: #e3b04b; fill-opacity: .85; stroke: #a8771b; }
+.mapwrap text.hintlbl { fill: var(--ink); font-weight: 700; }
