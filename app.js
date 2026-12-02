@@ -3,7 +3,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '2.6.0';
+  const VERSION = '2.7.0';
   const STORE_KEY = 'brainfood:v1';
   const LM_PREFIX = 'brainfood:lm:';
   const REPO_URL = 'https://github.com/ryanjmaia/brainfood';
@@ -311,7 +311,7 @@
   function savedAsText() {
     return S.saved.map(e => {
       const q = BY_ID[e.id]; if (!q) return '';
-      const ans = q.type === 'single' ? q.options[q.answer] : q.type === 'multi' ? q.answer.map(i => q.options[i]).join(', ') : '';
+      const ans = q.type === 'single' ? q.options[q.answer] : q.type === 'multi' ? (q.pool ? q.pool.correct : q.answer.map(i => q.options[i])).join(', ') : '';
       return `• ${q.prompt}${ans ? `\n  Answer: ${ans}` : ''}\n  ${SUBJECTS[q.subject]}${q.topic ? ', ' + q.topic : ''}${q.source?.url ? `\n  Source: ${q.source.url}` : ''}${(() => { if (!q.learnMore?.wiki) return ''; const u = 'https://en.wikipedia.org/wiki/' + encodeURIComponent(q.learnMore.wiki.replace(/ /g, '_')); return decodeURI(u) === decodeURI(q.source?.url || '') ? '' : `\n  Read more: ${u}`; })()}${e.note ? `\n  My notes: ${e.note}` : ''}`;
     }).filter(Boolean).join('\n\n');
   }
@@ -399,6 +399,17 @@
   function bindBack(to = 'home') { on('#back', () => go(to)); }
 
   /* ---------- quiz ---------- */
+  /* Select-all questions with a `pool` draw a fresh set of four options each time they're asked,
+     with anywhere from one to four correct answers (as many as the pool allows). */
+  function drawSet(q) {
+    const P = q.pool; if (!P) return null;
+    const C = P.correct.length, W = P.wrong.length;
+    const lo = Math.max(1, 4 - W), hi = Math.min(4, C);
+    const k = lo + Math.floor(Math.random() * (hi - lo + 1));
+    const opts = shuffle(P.correct).slice(0, k).concat(shuffle(P.wrong).slice(0, 4 - k));
+    return { options: opts, answer: opts.map((_, i) => i).slice(0, k) };
+  }
+  const withInst = (q, inst) => inst ? { ...q, options: inst.options, answer: inst.answer } : q;
   let cur = null; // { q, perm, picked:Set, mapPick, answered, correct }
   function renderQuiz() {
     const s = S.session;
@@ -407,14 +418,20 @@
     while (s.i < s.queue.length && !BY_ID[s.queue[s.i]]) s.i++;
     if (s.i >= s.queue.length) return finishSession();
     const q = BY_ID[s.queue[s.i]];
-    if (!cur || cur.q.id !== q.id) {
+    if (!cur || cur.q.id !== q.id || !s.cur || s.cur.id !== q.id) {
       const saved = s.cur && s.cur.id === q.id ? s.cur : null;
+      const inst = (saved && saved.inst) || drawSet(q);
+      const qq = withInst(q, inst);
       cur = saved
-        ? { q, perm: saved.perm, picked: new Set(saved.picked || []), mapPick: saved.mapPick || null, answered: !!saved.answered, correct: !!saved.correct, ia: saved.ia, result: saved.result }
-        : { q, perm: shuffle([0, 1, 2, 3, 4].slice(0, (q.options || []).length)), picked: new Set(), mapPick: null, answered: false, correct: false };
+        ? { q: qq, inst, perm: saved.perm, picked: new Set(saved.picked || []), mapPick: saved.mapPick || null, answered: !!saved.answered, correct: !!saved.correct, ia: saved.ia, result: saved.result }
+        : { q: qq, inst, perm: shuffle([0, 1, 2, 3, 4].slice(0, (qq.options || []).length)), picked: new Set(), mapPick: null, answered: false, correct: false };
       if (isIA(q) && !cur.ia) cur.ia = Interactive.initState(q);
-      if (!saved) { s.cur = { id: q.id, perm: cur.perm, ia: cur.ia }; save(); }
+      if (!saved || (inst && !saved.inst)) { s.cur = { ...(saved || {}), id: q.id, perm: cur.perm, ia: cur.ia, inst }; save(); }
     }
+    return renderQuizView(cur.q);
+  }
+  function renderQuizView(q) {
+    const s = S.session;
     const n = s.queue.length;
     const label = s.kind === 'daily' ? "Today's set" : s.label;
     $app.innerHTML = `
@@ -423,7 +440,7 @@
       <div class="chip">${esc(SUBJECTS[q.subject] || q.subject)}${q.topic ? ` <span class="topic">· ${esc(q.topic)}</span>` : ''}</div>
       ${q.intro ? `<p class="intro">${esc(q.intro)}</p>` : ''}
       <p class="prompt">${esc(q.prompt)}</p>
-      ${q.type === 'multi' ? '<p class="hint">Select all that apply</p>' : ''}
+      ${q.type === 'multi' ? `<p class="hint">Select all that apply${q.pool ? '. It could be just one, or more' : ''}</p>` : ''}
       <div id="answer-area" class="${isIA(q) ? 'ia ia-' + q.type : ''}"></div>
       <div id="after"></div>`;
     bindBack();
@@ -466,7 +483,7 @@
     grade(cur.q.id, correct, s.kind === 'daily' ? 'daily' : s.kind);
     s.results.push({ id: cur.q.id, correct, score: result ? Math.round(result.score * 100) / 100 : undefined });
     if (s.kind === 'daily' && S.daily && !S.daily.done.includes(cur.q.id)) S.daily.done.push(cur.q.id);
-    s.cur = { id: cur.q.id, perm: cur.perm, picked: [...cur.picked], mapPick: cur.mapPick, answered: true, correct, ia: cur.ia, result: cur.result };
+    s.cur = { id: cur.q.id, perm: cur.perm, picked: [...cur.picked], mapPick: cur.mapPick, answered: true, correct, ia: cur.ia, result: cur.result, inst: cur.inst };
     save();
     if (isIA(cur.q)) renderInteractive(cur.q); else if (cur.q.type === 'map') renderMapQuestion(cur.q); else renderOptions(cur.q);
     renderAfter();
@@ -497,6 +514,8 @@
       </dl>`;
     } else {
       body = `<p>${esc(q.explanation)}</p>`;
+      const notes = q.pool?.notes ? (q.options || []).filter(o => q.pool.notes[o]) : [];
+      if (notes.length) body += `<ul class="opt-notes">${notes.map(o => `<li><b>${esc(o)}</b>: ${esc(q.pool.notes[o])}</li>`).join('')}</ul>`;
     }
     [].concat(q.visual || []).forEach((_, i) => { body += `<figure class="visual" data-visual="${esc(q.id)}-${i}"></figure>`; });
     if (q.eli5) body += `<details class="eli5"><summary>ELI5</summary><p>${esc(q.eli5)}</p></details>`;
@@ -830,7 +849,7 @@
       ${q.intro ? `<p class="intro">${esc(q.intro)}</p>` : ''}
       <p class="prompt">${esc(q.prompt)}</p>
       <div id="answer-area"></div>
-      ${explanationHTML(q)}
+      ${explanationHTML(q.pool ? { ...q, options: q.pool.correct.concat(q.pool.wrong) } : q)}
       <div class="actions">
         ${q.source?.url ? `<a class="btn" href="${esc(q.source.url)}" target="_blank" rel="noopener">Source ↗</a>` : '<span></span>'}
         ${(q.learnMore || q.vocab) ? `<button class="btn" id="lm">Learn more</button>` : '<span></span>'}
@@ -846,6 +865,7 @@
     else if (q.type === 'map') renderMapQuestion(q, { area, reveal: true, pick: null });
     else {
       const right = new Set(q.type === 'multi' ? q.answer : [q.answer]);
+      if (q.pool) area.innerHTML = `<p class="hint">This one draws a different mix each time. All the possible options:</p><div class="opts">${q.pool.correct.map(o => `<div class="opt right"><span class="key">✓</span><span>${esc(o)}</span></div>`).join('')}${q.pool.wrong.map(o => `<div class="opt"><span class="key">✗</span><span>${esc(o)}</span></div>`).join('')}</div>`; else
       area.innerHTML = `<div class="opts">${q.options.map((o, i) => `<div class="opt ${right.has(i) ? 'right' : ''}"><span class="key">${LETTERS[i]}</span><span>${esc(o)}</span></div>`).join('')}</div>`;
     }
   }

@@ -291,10 +291,22 @@ Source: [Wikipedia: Treaty of Tordesillas](https://en.wikipedia.org/wiki/Treaty_
 
 _Select all that apply._
 
-- A) Potatoes ✅
-- B) Tomatoes ✅
-- C) Wheat
-- D) Coffee
+_The app shows four of these at a time, with one to four correct:_
+
+- Potatoes ✅
+- Tomatoes ✅
+- Maize ✅
+- Cacao (chocolate) ✅
+- Chili peppers ✅
+- Tobacco ✅
+- Peanuts ✅
+- Vanilla ✅
+- Wheat
+- Coffee
+- Sugarcane (From New Guinea and South Asia. Columbus brought it to the Caribbean, where plantations ran on enslaved labor.)
+- Rice (Domesticated in Asia and, separately, West Africa.)
+- Bananas (From Southeast Asia and New Guinea.)
+- Oranges (From China and Southeast Asia, via the Mediterranean.)
 
 Potatoes, tomatoes, maize, chocolate and chili peppers went from the Americas to Europe, Asia and Africa. Wheat, horses, cattle and sugarcane went the other way, and coffee came from Ethiopia via the Middle East. The historian Alfred Crosby named it the Columbian Exchange in 1972.
 
@@ -519,10 +531,15 @@ Source: [Wikipedia: Radcliffe Line](https://en.wikipedia.org/wiki/Radcliffe_Line
 
 _Select all that apply._
 
-- A) The International Monetary Fund ✅
-- B) The United Nations
-- C) The World Bank (IBRD) ✅
-- D) The World Trade Organization
+_The app shows four of these at a time, with one to four correct:_
+
+- The International Monetary Fund ✅
+- The World Bank (IBRD) ✅
+- The United Nations
+- The World Trade Organization
+- NATO (A military alliance, founded in 1949.)
+- The GATT trade agreement (A trade institution was planned at Bretton Woods, but GATT was signed separately in Geneva in 1947.)
+- The Bank for International Settlements (Older: founded in 1930 to handle German war reparations.)
 
 The conference created the IMF and the International Bank for Reconstruction and Development, the core of today's World Bank, and pegged currencies to the US dollar, which was tied to gold. The UN came from the San Francisco conference in 1945, and the WTO only arrived in 1995.
 
@@ -1298,16 +1315,22 @@ Source: [Wikipedia: History of the Middle East](https://en.wikipedia.org/wiki/Hi
 
 ## United States
 
-### Who wrote the Federalist Papers?
+### Which of these men wrote the Federalist Papers?
 
 *In 1787 and 1788, a series of 85 newspaper essays urged New Yorkers to ratify the new US Constitution, under the pen name 'Publius.'*
 
 _Select all that apply._
 
-- A) Alexander Hamilton ✅
-- B) James Madison ✅
-- C) John Jay ✅
-- D) Thomas Jefferson
+_The app shows four of these at a time, with one to four correct:_
+
+- Alexander Hamilton ✅
+- James Madison ✅
+- John Jay ✅
+- Thomas Jefferson
+- Benjamin Franklin (He backed the Constitution at the convention but didn't write for 'Publius.')
+- John Adams (He was in London as US minister to Britain.)
+- Patrick Henry (He opposed the Constitution as an Anti-Federalist ('I smell a rat').)
+- George Washington (He presided over the Constitutional Convention but stayed above the newspaper fight.)
 
 Hamilton wrote about 51, Madison about 29 and Jay 5. Jefferson was in Paris as the US minister to France at the time. Federalist No. 10 (Madison, on factions) and No. 51 (on checks and balances) are still taught in law and political science courses.
 

@@ -12,10 +12,17 @@
 
 _Select all that apply._
 
-- A) Shahada ✅
-- B) Zakat ✅
-- C) Jihad
-- D) Hajj ✅
+_The app shows four of these at a time, with one to four correct:_
+
+- Shahada ✅
+- Salat ✅
+- Zakat ✅
+- Sawm ✅
+- Hajj ✅
+- Jihad
+- Tawhid
+- Ummah (The worldwide community of Muslims.)
+- Halal (What is permitted, as in food. Its opposite is haram.)
 
 The five are the declaration of faith (shahada), daily prayer (salat), almsgiving (zakat), fasting during Ramadan (sawm) and the pilgrimage to Mecca (hajj). Jihad and tawhid (the oneness of God) are central concepts, but they aren't pillars.
 
@@ -324,16 +331,21 @@ Source: [Wikipedia: Nirvana](https://en.wikipedia.org/wiki/Nirvana) · `rel-007`
 
 ---
 
-### Which of these are the three marks of existence?
+### Which of these are among the three marks of existence?
 
 *Buddhism teaches that all conditioned things share three basic characteristics, often called the three marks of existence.*
 
 _Select all that apply._
 
-- A) Impermanence (anicca) ✅
-- B) Karma
-- C) Suffering or unsatisfactoriness (dukkha) ✅
-- D) Non-self (anatta) ✅
+_The app shows four of these at a time, with one to four correct:_
+
+- Impermanence (anicca) ✅
+- Suffering or unsatisfactoriness (dukkha) ✅
+- Non-self (anatta) ✅
+- Karma
+- Nirvana
+- Rebirth (samsara) (The cycle of birth and death that nirvana ends.)
+- Compassion (karuna) (One of the four 'divine abodes,' a virtue to cultivate, not a mark of existence.)
 
 Everything changes (anicca). Because everything changes, clinging to anything brings dissatisfaction (dukkha). And there is no permanent, unchanging self at our core (anatta). Seeing these three clearly is meant to loosen craving. Karma is the law of cause and effect behind rebirth, and nirvana is the goal.
 
@@ -517,16 +529,22 @@ Source: [Wikipedia: Tao Te Ching](https://en.wikipedia.org/wiki/Tao_Te_Ching) ·
 
 ## Hinduism
 
-### Which gods make up the Trimurti?
+### Which of these gods are part of the Trimurti?
 
 *Hindu tradition sometimes groups three major gods together as the Trimurti, representing the creation, preservation and destruction of the universe.*
 
 _Select all that apply._
 
-- A) Brahma ✅
-- B) Ganesha
-- C) Vishnu ✅
-- D) Krishna
+_The app shows four of these at a time, with one to four correct:_
+
+- Brahma ✅
+- Vishnu ✅
+- Shiva ✅
+- Ganesha
+- Krishna
+- Lakshmi (Goddess of wealth and Vishnu's consort.)
+- Rama (Like Krishna, an avatar of Vishnu; hero of the Ramayana.)
+- Hanuman (The monkey god, Rama's devoted ally.)
 
 Brahma creates, Vishnu preserves and Shiva destroys so the world can be renewed. Krishna is worshipped as an avatar (earthly form) of Vishnu, and Ganesha, the elephant-headed remover of obstacles, is Shiva's son. In practice, few Hindus worship Brahma, while Vishnu and Shiva each have huge followings.
 
@@ -838,10 +856,15 @@ Source: [Wikipedia: Ahimsa](https://en.wikipedia.org/wiki/Ahimsa) · `rel-027`
 
 _Select all that apply._
 
-- A) Hindus ✅
-- B) Sikhs ✅
-- C) Jains ✅
-- D) Muslims
+_The app shows four of these at a time, with one to four correct:_
+
+- Hindus ✅
+- Sikhs ✅
+- Jains ✅
+- Muslims
+- Christians
+- Zoroastrians (Parsis) (Their great festival is Nowruz, the Persian new year in spring.)
+- Jews (Their festival of lights is Hanukkah, in winter.)
 
 Hindus celebrate Rama's return to Ayodhya and the goddess Lakshmi. Sikhs mark Bandi Chhor Divas, the release of Guru Hargobind from prison. Jains mark the day Mahavira attained nirvana.
 

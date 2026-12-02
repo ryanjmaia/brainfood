@@ -103,6 +103,7 @@
       "prompt": "Which of these does photosynthesis produce?",
       "options": ["Oxygen", "Glucose", "Carbon dioxide", "Nitrogen"],
       "answer": [0, 1],
+      "pool": {"correct": ["Oxygen", "Glucose"], "wrong": ["Carbon dioxide", "Nitrogen", "Methane", "Ammonia"], "notes": {"Carbon dioxide": "Photosynthesis takes it in. Respiration gives it out.", "Methane": "Made by microbes in wetlands, cow stomachs and landfills.", "Ammonia": "Made by nitrogen-fixing bacteria, and industrially by the Haber–Bosch process."}},
       "explanation": "Photosynthesis takes in carbon dioxide and water and releases oxygen and sugar (glucose). Nearly all the oxygen in the atmosphere came from it. Cyanobacteria started that process more than 2.4 billion years ago, in what's called the Great Oxidation Event.",
       "source": {"label": "Wikipedia: Photosynthesis", "url": "https://en.wikipedia.org/wiki/Photosynthesis"},
       "learnMore": {"wiki": "Photosynthesis", "visuals": [{"kind": "flow", "steps": [{"title": "In: sunlight, carbon dioxide and water", "text": "CO₂ enters through tiny pores in leaves; water comes up from the roots."}, {"title": "Chloroplasts", "text": "Chlorophyll captures light energy and uses it to split water and build sugar."}, {"title": "Out: glucose and oxygen", "text": "Glucose feeds the plant; oxygen is released into the air."}], "caption": "6 CO₂ + 6 H₂O + light → C₆H₁₂O₆ + 6 O₂"}]}
@@ -191,7 +192,8 @@
       "prompt": "Which of these are noble gases?",
       "options": ["Helium", "Nitrogen", "Neon", "Hydrogen"],
       "answer": [0, 2],
-      "explanation": "Helium, neon and argon are all noble gases, along with krypton, xenon and radon. Argon makes up almost 1% of the air we breathe. Nitrogen and hydrogen are reactive, and both normally pair up into two-atom molecules.",
+      "pool": {"correct": ["Helium", "Neon", "Argon", "Krypton", "Xenon", "Radon"], "wrong": ["Nitrogen", "Hydrogen", "Oxygen", "Chlorine", "Fluorine"], "notes": {"Chlorine": "A halogen, one column to the left, and highly reactive.", "Fluorine": "A halogen and the most reactive element of all.", "Oxygen": "Very reactive; it's what makes things burn and rust."}},
+      "explanation": "The noble gases are helium, neon, argon, krypton, xenon and radon. Argon makes up almost 1% of the air we breathe. Nitrogen and hydrogen are reactive, and both normally pair up into two-atom molecules.",
       "visual": {"kind": "cards", "items": [{"title": "Helium", "symbol": "He", "text": "Balloons; cools MRI magnets", "small": "2"}, {"title": "Neon", "symbol": "Ne", "text": "Red-orange glowing signs", "small": "10"}, {"title": "Argon", "symbol": "Ar", "text": "Almost 1% of the air", "small": "18"}, {"title": "Krypton", "symbol": "Kr", "text": "Some lighting and lasers", "small": "36"}, {"title": "Xenon", "symbol": "Xe", "text": "Car headlights and spacecraft ion engines", "small": "54"}, {"title": "Radon", "symbol": "Rn", "text": "Radioactive gas that seeps from rocks", "small": "86"}], "style": "element", "title": "The noble gases", "caption": "The small number is each element's atomic number."},
       "source": {"label": "Wikipedia: Noble gas", "url": "https://en.wikipedia.org/wiki/Noble_gas"},
       "learnMore": {"wiki": "Noble gas"}

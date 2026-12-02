@@ -414,10 +414,20 @@ Source: [Wikipedia: The Tale of Genji](https://en.wikipedia.org/wiki/The_Tale_of
 
 _Select all that apply._
 
-- A) Pride and Prejudice ✅
-- B) Jane Eyre
-- C) Middlemarch
-- D) Persuasion ✅
+_The app shows four of these at a time, with one to four correct:_
+
+- Pride and Prejudice ✅
+- Persuasion ✅
+- Emma ✅
+- Sense and Sensibility ✅
+- Mansfield Park ✅
+- Northanger Abbey ✅
+- Jane Eyre
+- Middlemarch
+- Wuthering Heights (Emily Brontë, 1847.)
+- Vanity Fair (William Makepeace Thackeray, 1848.)
+- Little Women (Louisa May Alcott, 1868–69.)
+- North and South (Elizabeth Gaskell, 1855.)
 
 Austen's six novels are Sense and Sensibility, Pride and Prejudice, Mansfield Park, Emma, Northanger Abbey and Persuasion. Jane Eyre is Charlotte Brontë's (1847), and Middlemarch is by George Eliot (1871–72), the pen name of Mary Ann Evans.
 

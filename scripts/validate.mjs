@@ -42,6 +42,14 @@ for (const file of idx.files) {
       if (q.type === 'multi') {
         if (!Array.isArray(q.answer) || q.answer.length < 2 || q.answer.length > 3) err('multi answer must list 2 or 3 correct indexes');
         else if (q.answer.some(a => !(Number.isInteger(a) && a >= 0 && a < 4))) err('multi answer index out of range');
+        if (q.pool) {
+          const { correct = [], wrong = [], notes = {} } = q.pool;
+          if (!correct.length || correct.length + wrong.length < 4 || wrong.length < 1) err('pool needs at least 1 correct, 1 wrong and 4 options in all');
+          if (new Set(correct.concat(wrong)).size !== correct.length + wrong.length) err('pool options must be unique');
+          q.answer.forEach(i => { if (!correct.includes(q.options[i])) err(`pool: default answer "${q.options[i]}" not in pool.correct`); });
+          q.options.forEach((o, i) => { if (!q.answer.includes(i) && !wrong.includes(o)) err(`pool: default option "${o}" not in pool.wrong`); });
+          for (const k of Object.keys(notes)) if (!correct.includes(k) && !wrong.includes(k)) err(`pool note for unknown option "${k}"`);
+        }
       }
     } else if (q.type === 'map') {
       const m = q.map;

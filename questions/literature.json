@@ -137,6 +137,7 @@
       "prompt": "Which of these did Jane Austen write?",
       "options": ["Pride and Prejudice", "Jane Eyre", "Middlemarch", "Persuasion"],
       "answer": [0, 3],
+      "pool": {"correct": ["Pride and Prejudice", "Persuasion", "Emma", "Sense and Sensibility", "Mansfield Park", "Northanger Abbey"], "wrong": ["Jane Eyre", "Middlemarch", "Wuthering Heights", "Vanity Fair", "Little Women", "North and South"], "notes": {"Wuthering Heights": "Emily Brontë, 1847.", "Vanity Fair": "William Makepeace Thackeray, 1848.", "Little Women": "Louisa May Alcott, 1868–69.", "North and South": "Elizabeth Gaskell, 1855."}},
       "explanation": "Austen's six novels are Sense and Sensibility, Pride and Prejudice, Mansfield Park, Emma, Northanger Abbey and Persuasion. Jane Eyre is Charlotte Brontë's (1847), and Middlemarch is by George Eliot (1871–72), the pen name of Mary Ann Evans.",
       "visual": {"kind": "timeline", "events": [{"year": "1811", "label": "Sense and Sensibility"}, {"year": "1813", "label": "Pride and Prejudice", "key": true}, {"year": "1814", "label": "Mansfield Park"}, {"year": "1815", "label": "Emma"}, {"year": "1817", "label": "Northanger Abbey and Persuasion, published after her death", "key": true}], "caption": "Jane Austen's six novels"},
       "source": {"label": "Wikipedia: Jane Austen", "url": "https://en.wikipedia.org/wiki/Jane_Austen"},

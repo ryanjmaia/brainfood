@@ -419,3 +419,6 @@ div.tl-card.bad { border-color: var(--bad); background: var(--bad-soft); }
 .tl-card small.you { display: block; color: var(--bad); font-size: 13px; margin-top: 3px; }
 .tl-gap { display: grid; grid-template-columns: 98px 1fr; padding: 3px 0; }
 .tl-gap span { grid-column: 2; font-size: 12px; color: var(--muted); font-style: italic; padding-left: 4px; }
+
+.opt-notes { margin: 10px 0 0; padding-left: 18px; font-size: 15px; line-height: 1.4; }
+.opt-notes li { margin: 4px 0; }

@@ -48,12 +48,22 @@ Source: [Drop Site News, Nov 19, 2026](https://www.dropsitenews.com/p/iran-war-o
 
 _Select all that apply._
 
-- A) Texas ✅
-- B) Ohio ✅
-- C) Georgia
-- D) Arizona
+_The app shows four of these at a time, with one to four correct:_
 
-According to NPR's tally of AP race calls, the seven flips were North Carolina, South Carolina, Ohio, Texas, Kansas, Iowa and Maine. Georgia was a Democratic hold, with Jon Ossoff winning reelection, and Arizona had no Senate race this year.
+- North Carolina ✅
+- South Carolina ✅
+- Ohio ✅
+- Texas ✅
+- Kansas ✅
+- Iowa ✅
+- Maine ✅
+- Georgia (Already Democratic. Jon Ossoff won reelection, so it was a hold, not a flip.)
+- Arizona (No Senate race in 2026. Its seats are up in 2028 and 2030.)
+- Pennsylvania (No Senate race in 2026. Its seats are up in 2028 and 2030.)
+- Nevada (No Senate race in 2026. Its seats are up in 2028 and 2030.)
+- Wisconsin (No Senate race in 2026. Its seats are up in 2028 and 2030.)
+
+According to NPR's tally of AP race calls, the seven flips were North Carolina, South Carolina, Ohio, Texas, Kansas, Iowa and Maine.
 
 Source: [NPR: Democrats win full control of Congress](https://www.kut.org/politics/2026-11-04/democrats-win-full-control-of-congress-ushering-in-a-new-era-of-divided-government) · expires 2027-06-30 · `cur-2611-03`
 

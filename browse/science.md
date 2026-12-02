@@ -49,10 +49,14 @@ Source: [Wikipedia: Natural selection](https://en.wikipedia.org/wiki/Natural_sel
 
 _Select all that apply._
 
-- A) Oxygen ✅
-- B) Glucose ✅
-- C) Carbon dioxide
-- D) Nitrogen
+_The app shows four of these at a time, with one to four correct:_
+
+- Oxygen ✅
+- Glucose ✅
+- Carbon dioxide (Photosynthesis takes it in. Respiration gives it out.)
+- Nitrogen
+- Methane (Made by microbes in wetlands, cow stomachs and landfills.)
+- Ammonia (Made by nitrogen-fixing bacteria, and industrially by the Haber–Bosch process.)
 
 Photosynthesis takes in carbon dioxide and water and releases oxygen and sugar (glucose). Nearly all the oxygen in the atmosphere came from it. Cyanobacteria started that process more than 2.4 billion years ago, in what's called the Great Oxidation Event.
 
@@ -804,12 +808,21 @@ Source: [Wikipedia: Age of the universe](https://en.wikipedia.org/wiki/Age_of_th
 
 _Select all that apply._
 
-- A) Helium ✅
-- B) Nitrogen
-- C) Neon ✅
-- D) Hydrogen
+_The app shows four of these at a time, with one to four correct:_
 
-Helium, neon and argon are all noble gases, along with krypton, xenon and radon. Argon makes up almost 1% of the air we breathe. Nitrogen and hydrogen are reactive, and both normally pair up into two-atom molecules.
+- Helium ✅
+- Neon ✅
+- Argon ✅
+- Krypton ✅
+- Xenon ✅
+- Radon ✅
+- Nitrogen
+- Hydrogen
+- Oxygen (Very reactive; it's what makes things burn and rust.)
+- Chlorine (A halogen, one column to the left, and highly reactive.)
+- Fluorine (A halogen and the most reactive element of all.)
+
+The noble gases are helium, neon, argon, krypton, xenon and radon. Argon makes up almost 1% of the air we breathe. Nitrogen and hydrogen are reactive, and both normally pair up into two-atom molecules.
 
 **The noble gases**
 

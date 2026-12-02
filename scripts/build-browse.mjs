@@ -40,7 +40,8 @@ for (const file of idx.files) {
       } else {
         const right = new Set(q.type === 'multi' ? q.answer : [q.answer]);
         if (q.type === 'multi') md += `_Select all that apply._\n\n`;
-        md += q.options.map((o, i) => `- ${L[i]}) ${o}${right.has(i) ? ' ✅' : ''}`).join('\n') + '\n\n';
+        if (q.pool) md += `_The app shows four of these at a time, with one to four correct:_\n\n` + q.pool.correct.map(o => `- ${o} ✅`).concat(q.pool.wrong.map(o => `- ${o}${q.pool.notes?.[o] ? ` (${q.pool.notes[o]})` : ''}`)).join('\n') + '\n\n';
+        else md += q.options.map((o, i) => `- ${L[i]}) ${o}${right.has(i) ? ' ✅' : ''}`).join('\n') + '\n\n';
       }
       if (q.vocab) {
         const v = q.vocab, idiom = subject === 'idioms';

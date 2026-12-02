@@ -12,12 +12,19 @@
 
 _Select all that apply._
 
-- A) Argentina ✅
-- B) Chile
-- C) Paraguay ✅
-- D) Bolivia
+_The app shows four of these at a time, with one to four correct:_
 
-The other two founders were Brazil and Uruguay. Bolivia became a full member only in 2024. Chile is an associate state because it prefers its own bilateral trade deals, which full membership's common external tariff would rule out.
+- Argentina ✅
+- Brazil ✅
+- Paraguay ✅
+- Uruguay ✅
+- Chile
+- Bolivia
+- Venezuela (Joined in 2012 and has been suspended since 2016.)
+- Peru (An associate state, not a full member.)
+- Colombia (An associate state, not a full member.)
+
+The four founders were Argentina, Brazil, Paraguay and Uruguay. Bolivia became a full member only in 2024. Chile is an associate state because it prefers its own bilateral trade deals, which full membership's common external tariff would rule out.
 
 🗺️ *The app shows a map here.*
 
@@ -106,10 +113,18 @@ Source: [NATO: Collective defence and Article 5](https://www.nato.int/cps/en/nat
 
 _Select all that apply._
 
-- A) France ✅
-- B) Germany
-- C) China ✅
-- D) United Kingdom ✅
+_The app shows four of these at a time, with one to four correct:_
+
+- France ✅
+- China ✅
+- United Kingdom ✅
+- United States ✅
+- Russia ✅
+- Germany
+- Japan
+- India
+- Brazil
+- Canada (Elected to non-permanent seats six times, most recently for 1999–2000.)
 
 The P5 are the United States, the United Kingdom, France, China and Russia, the main victors of World War II. Germany, India, Japan and Brazil (the 'G4') have long campaigned for permanent seats, but any reform needs the P5's approval.
 
@@ -198,10 +213,17 @@ Source: [Wikipedia: European Commission](https://en.wikipedia.org/wiki/European_
 
 _Select all that apply._
 
-- A) Norway ✅
-- B) Ireland
-- C) Switzerland ✅
-- D) United Kingdom
+_The app shows four of these at a time, with one to four correct:_
+
+- Norway ✅
+- Iceland ✅
+- Switzerland ✅
+- Liechtenstein ✅
+- Ireland
+- United Kingdom
+- Turkey (An EU candidate country, outside Schengen.)
+- Serbia (An EU candidate country, outside Schengen.)
+- Ukraine (An EU candidate country, outside Schengen.)
 
 Norway, Iceland, Switzerland and Liechtenstein are in Schengen without being EU members. Ireland is in the EU but outside Schengen, because it keeps a Common Travel Area with the UK, which left the EU in 2020 and was never in Schengen.
 
@@ -276,18 +298,25 @@ Source: [Wikipedia: Appellate Body](https://en.wikipedia.org/wiki/Appellate_Body
 
 ## Emerging powers
 
-### Which countries were the original BRIC members at the first summit in 2009?
+### Which of these countries were original BRIC members at the first summit in 2009?
 
 *In 2001, a Goldman Sachs economist, Jim O'Neill, coined an acronym for four fast-growing economies. Eight years later, their leaders started holding their own summits.*
 
 _Select all that apply._
 
-- A) Brazil ✅
-- B) Russia ✅
-- C) India ✅
-- D) South Africa
+_The app shows four of these at a time, with one to four correct:_
 
-The fourth original member was China. South Africa joined in 2010, adding the 'S.' The group has since expanded further, with countries including Egypt, Ethiopia, Iran, the UAE and Indonesia joining, and it now presents itself as a voice for the Global South.
+- Brazil ✅
+- Russia ✅
+- India ✅
+- China ✅
+- South Africa (Joined in 2010, adding the 'S.')
+- Indonesia (Joined in 2025.)
+- Mexico (Never a member.)
+- Egypt (Joined in 2024.)
+- Turkey (Has shown interest but isn't a full member.)
+
+The original four were Brazil, Russia, India and China. The group has since expanded, and it now presents itself as a voice for the Global South.
 
 **B·R·I·C·S**
 
@@ -412,10 +441,21 @@ Source: [Wikipedia: Nationally determined contribution](https://en.wikipedia.org
 
 _Select all that apply._
 
-- A) Japan ✅
-- B) China
-- C) Canada ✅
-- D) Russia
+_The app shows four of these at a time, with one to four correct:_
+
+- Japan ✅
+- Canada ✅
+- Germany ✅
+- Italy ✅
+- France ✅
+- United Kingdom ✅
+- United States ✅
+- China
+- Russia
+- India (In the G20, and often invited to G7 summits as a guest.)
+- Brazil (In the G20, not the G7.)
+- Australia (In the G20, and often invited to G7 summits as a guest.)
+- South Korea (In the G20, and often invited to G7 summits as a guest.)
 
 The G7 is the US, Japan, Germany, the UK, France, Italy and Canada, with the EU also taking part. Russia joined in 1997 to make it the G8 but was suspended in 2014 after annexing Crimea. China has never been a member. The broader G20 includes both.
 
@@ -668,12 +708,24 @@ Source: [Wikipedia: Motion of no confidence](https://en.wikipedia.org/wiki/Motio
 
 _Select all that apply._
 
-- A) Germany ✅
-- B) India ✅
-- C) France
-- D) Japan
+_The app shows four of these at a time, with one to four correct:_
 
-Germany has 16 Länder and India 28 states plus union territories. France and Japan are unitary states, where regions get their powers from the national government. Other federations include the US, Canada, Brazil, Mexico, Australia and Nigeria.
+- Germany ✅
+- India ✅
+- United States ✅
+- Canada ✅
+- Brazil ✅
+- Mexico ✅
+- Australia ✅
+- Nigeria ✅
+- France
+- Japan
+- China (Unitary. Its provinces answer to Beijing.)
+- United Kingdom (Unitary. Scotland, Wales and Northern Ireland have devolved powers that Parliament could, in law, take back.)
+- Sweden (Unitary.)
+- Italy (Unitary, though its 20 regions have real powers.)
+
+Germany has 16 Länder, India 28 states plus union territories, and the US 50 states. Canada, Brazil, Mexico, Australia and Nigeria are also federations. In unitary states like France and Japan, regions get their powers from the national government.
 
 Source: [Wikipedia: Federation](https://en.wikipedia.org/wiki/Federation) · `pol-020`
 

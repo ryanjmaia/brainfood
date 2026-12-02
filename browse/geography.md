@@ -12,10 +12,19 @@
 
 _Select all that apply._
 
-- A) China ✅
-- B) Laos ✅
-- C) Malaysia
-- D) Bangladesh
+_The app shows four of these at a time, with one to four correct:_
+
+- China ✅
+- Myanmar ✅
+- Laos ✅
+- Thailand ✅
+- Cambodia ✅
+- Vietnam ✅
+- Malaysia
+- Bangladesh (Its great rivers are the Ganges and the Brahmaputra.)
+- India (The Mekong's source is on the Tibetan Plateau, in China, not India.)
+- Nepal
+- Indonesia
 
 The Mekong rises on the Tibetan Plateau and passes through or along China, Myanmar, Laos, Thailand, Cambodia and Vietnam before reaching the South China Sea. Chinese dams upstream are a major source of tension with the countries downstream.
 
@@ -381,10 +390,16 @@ Source: [Wikipedia: Time in France](https://en.wikipedia.org/wiki/Time_in_France
 
 _Select all that apply._
 
-- A) Liechtenstein ✅
-- B) Switzerland
-- C) Uzbekistan ✅
-- D) Mongolia
+_The app shows four of these at a time, with one to four correct:_
+
+- Liechtenstein ✅
+- Uzbekistan ✅
+- Switzerland (Landlocked, but it borders France, Germany and Italy, which all have coasts.)
+- Mongolia
+- Austria (Landlocked, but it borders Germany, Italy and Slovenia, which have coasts.)
+- Bolivia (Landlocked since it lost its coast to Chile in the War of the Pacific (1879–1884), but Chile and Peru are next door.)
+- Kazakhstan (The world's largest landlocked country, but it borders Russia and China.)
+- Paraguay (Landlocked, but it borders Brazil and Argentina.)
 
 Liechtenstein (between Switzerland and Austria) and Uzbekistan (surrounded by Kazakhstan, Kyrgyzstan, Tajikistan, Afghanistan and Turkmenistan) are the only two in the world. Mongolia is landlocked but borders China, which has a coast.
 
@@ -696,12 +711,26 @@ Source: [Wikipedia: List of countries and territories by number of land borders]
 
 _Select all that apply._
 
-- A) Kenya ✅
-- B) Indonesia ✅
-- C) Nigeria
-- D) India
+_The app shows four of these at a time, with one to four correct:_
 
-The equator crosses Kenya, Indonesia, Ecuador (named after it), Brazil, Colombia, Uganda, the Democratic Republic of the Congo and others. Nigeria is entirely north of it, as is India.
+- Kenya ✅
+- Indonesia ✅
+- Ecuador ✅
+- Brazil ✅
+- Colombia ✅
+- Uganda ✅
+- Gabon ✅
+- Somalia ✅
+- Nigeria
+- India
+- Peru (Entirely south of the equator, just below Ecuador.)
+- Venezuela (Entirely north of it.)
+- Ethiopia (Entirely north of it.)
+- Tanzania (Entirely south of it, though Lake Victoria, on its northern border, straddles the line.)
+- Malaysia (Close, but all of it lies north of the equator.)
+- Sri Lanka (About 6 to 10 degrees north.)
+
+The equator crosses Ecuador (named after it), Colombia, Brazil, Gabon, the Republic of the Congo, the Democratic Republic of the Congo, Uganda, Kenya, Somalia, Indonesia, and the island nations of São Tomé and Príncipe, the Maldives and Kiribati. Nigeria and India are entirely north of it.
 
 Source: [Wikipedia: Equator](https://en.wikipedia.org/wiki/Equator) · `geo-022`
 

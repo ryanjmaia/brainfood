@@ -198,6 +198,7 @@
         "The World Trade Organization"
       ],
       "answer": [0, 2],
+      "pool": {"correct": ["The International Monetary Fund", "The World Bank (IBRD)"], "wrong": ["The United Nations", "The World Trade Organization", "NATO", "The GATT trade agreement", "The Bank for International Settlements"], "notes": {"NATO": "A military alliance, founded in 1949.", "The GATT trade agreement": "A trade institution was planned at Bretton Woods, but GATT was signed separately in Geneva in 1947.", "The Bank for International Settlements": "Older: founded in 1930 to handle German war reparations."}},
       "explanation": "The conference created the IMF and the International Bank for Reconstruction and Development, the core of today's World Bank, and pegged currencies to the US dollar, which was tied to gold. The UN came from the San Francisco conference in 1945, and the WTO only arrived in 1995.",
       "visual": {"kind": "cards", "items": [{"title": "IMF", "symbol": "$", "text": "Lends to countries in a currency or debt crisis"}, {"title": "World Bank", "symbol": "🏗", "text": "Funds development; began by financing postwar rebuilding"}, {"title": "Dollar pegged to gold", "symbol": "Au", "text": "$35 an ounce, with other currencies pegged to the dollar"}], "title": "What Bretton Woods set up", "caption": "The US ended the dollar's link to gold in 1971."},
       "source": {"label": "Wikipedia: Bretton Woods Conference", "url": "https://en.wikipedia.org/wiki/Bretton_Woods_Conference"},
@@ -279,6 +280,7 @@
       "prompt": "Which of these crops came to Europe from the Americas?",
       "options": ["Potatoes", "Tomatoes", "Wheat", "Coffee"],
       "answer": [0, 1],
+      "pool": {"correct": ["Potatoes", "Tomatoes", "Maize", "Cacao (chocolate)", "Chili peppers", "Tobacco", "Peanuts", "Vanilla"], "wrong": ["Wheat", "Coffee", "Sugarcane", "Rice", "Bananas", "Oranges"], "notes": {"Sugarcane": "From New Guinea and South Asia. Columbus brought it to the Caribbean, where plantations ran on enslaved labor.", "Rice": "Domesticated in Asia and, separately, West Africa.", "Bananas": "From Southeast Asia and New Guinea.", "Oranges": "From China and Southeast Asia, via the Mediterranean.", "Peanuts": "First grown in South America, then spread to Africa and Asia."}},
       "explanation": "Potatoes, tomatoes, maize, chocolate and chili peppers went from the Americas to Europe, Asia and Africa. Wheat, horses, cattle and sugarcane went the other way, and coffee came from Ethiopia via the Middle East. The historian Alfred Crosby named it the Columbian Exchange in 1972.",
       "source": {"label": "Wikipedia: Columbian exchange", "url": "https://en.wikipedia.org/wiki/Columbian_exchange"},
       "learnMore": {"wiki": "Columbian exchange"}
@@ -401,9 +403,10 @@
     {
       "id": "hist-029", "subject": "history", "topic": "United States", "type": "multi", "added": "2026-11-30",
       "intro": "In 1787 and 1788, a series of 85 newspaper essays urged New Yorkers to ratify the new US Constitution, under the pen name 'Publius.'",
-      "prompt": "Who wrote the Federalist Papers?",
+      "prompt": "Which of these men wrote the Federalist Papers?",
       "options": ["Alexander Hamilton", "James Madison", "John Jay", "Thomas Jefferson"],
       "answer": [0, 1, 2],
+      "pool": {"correct": ["Alexander Hamilton", "James Madison", "John Jay"], "wrong": ["Thomas Jefferson", "Benjamin Franklin", "John Adams", "Patrick Henry", "George Washington"], "notes": {"Benjamin Franklin": "He backed the Constitution at the convention but didn't write for 'Publius.'", "John Adams": "He was in London as US minister to Britain.", "Patrick Henry": "He opposed the Constitution as an Anti-Federalist ('I smell a rat').", "George Washington": "He presided over the Constitutional Convention but stayed above the newspaper fight."}},
       "explanation": "Hamilton wrote about 51, Madison about 29 and Jay 5. Jefferson was in Paris as the US minister to France at the time. Federalist No. 10 (Madison, on factions) and No. 51 (on checks and balances) are still taught in law and political science courses.",
       "source": {"label": "Wikipedia: The Federalist Papers", "url": "https://en.wikipedia.org/wiki/The_Federalist_Papers"},
       "learnMore": {"wiki": "The Federalist Papers"}
