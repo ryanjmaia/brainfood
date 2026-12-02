@@ -68,10 +68,10 @@
       "intro": "Brazil held its presidential runoff on October 25, 2026, between President Luiz Inácio Lula da Silva and Senator Flávio Bolsonaro, the son of former president Jair Bolsonaro.",
       "prompt": "What made Lula's victory historic?",
       "options": [
-        "He was the first candidate since 1989 to win the runoff after losing the first round",
-        "He became the first president to win a fifth term",
-        "He won every single state",
-        "It was the first election held using paper ballots"
+        "He was the first since 1989 to win the runoff after losing the first round",
+        "He became the first Brazilian president ever elected to a fifth term",
+        "He carried every state, the first sweep since the return to democracy",
+        "He was the first candidate elected under a new ranked-choice ballot"
       ],
       "answer": 0,
       "explanation": "Lula won about 51% to Bolsonaro's 48%, a fourth term. No candidate had come from behind in the first round to win the runoff since Brazil restored direct elections in 1989. Bolsonaro refused to accept the result and said he would seek to annul it.",

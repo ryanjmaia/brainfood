@@ -673,10 +673,10 @@ Source: [Wikipedia: World population](https://en.wikipedia.org/wiki/World_popula
 
 *This lake in Siberia is more than 25 million years old, making it the oldest lake in the world.*
 
-- A) It's the deepest lake and holds about a fifth of Earth's unfrozen fresh surface water ✅
-- B) It's the saltiest lake on Earth
-- C) It's the largest lake by area
-- D) It's the highest navigable lake in the world
+- A) It's the deepest lake and holds about a fifth of Earth's unfrozen surface fresh water ✅
+- B) It's the saltiest lake on Earth and is fed by more rivers than any other
+- C) It's the largest lake by area and is the source of three major rivers
+- D) It's the highest navigable lake and the oldest freshwater lake in Europe
 
 Baikal is about 1,640 meters deep and holds more water than all of North America's Great Lakes combined. The Caspian Sea is the largest lake by area, and Lake Titicaca on the Peru-Bolivia border is called the highest navigable lake.
 

@@ -24,10 +24,10 @@
       "intro": "This adjective came into English through French in the 1300s. It also has an older, literal meaning that describes a color.",
       "prompt": "What does 'sanguine' mean?",
       "options": [
-        "Bloodthirsty",
-        "Gloomy and pessimistic",
+        "Bloodthirsty and eager for violence",
+        "Gloomy and pessimistic about the future",
         "Optimistic, especially in a hard situation",
-        "Cautious and hesitant"
+        "Cautious and hesitant in the face of risk"
       ],
       "answer": 2,
       "vocab": {
@@ -49,9 +49,9 @@
       "prompt": "What does 'pusillanimous' mean?",
       "options": [
         "Showing a lack of courage",
-        "Small-minded and petty about money",
-        "Easily angered",
-        "Excessively proud"
+        "Petty about small sums of money",
+        "Easily angered by small things",
+        "Excessively proud of oneself"
       ],
       "answer": 0,
       "vocab": {
@@ -131,9 +131,9 @@
       "prompt": "What does 'obsequious' mean?",
       "options": [
         "Excessively eager to please or obey",
-        "Quietly rebellious",
-        "Obsessed with details",
-        "Openly hostile"
+        "Quietly rebellious toward authority",
+        "Obsessed with the smallest details",
+        "Openly hostile and quick to argue"
       ],
       "answer": 0,
       "vocab": {
@@ -177,9 +177,9 @@
       "prompt": "What does 'ersatz' mean?",
       "options": [
         "Made as an inferior substitute for something else",
-        "Old-fashioned",
-        "Mass-produced",
-        "Illegal or smuggled"
+        "Old-fashioned and no longer in common use",
+        "Mass-produced cheaply in large factories",
+        "Brought in illegally, without paying tax"
       ],
       "answer": 0,
       "vocab": {
@@ -198,7 +198,12 @@
       "id": "voc-010", "subject": "vocabulary", "topic": "Character", "type": "single", "added": "2026-11-27",
       "intro": "This adjective entered English in the 1800s and shows up often in reporting on negotiations, courts and diplomacy.",
       "prompt": "What does 'recalcitrant' mean?",
-      "options": ["Stubbornly uncooperative toward authority", "Easily persuaded", "Forgetful", "Shy and withdrawn"],
+      "options": [
+        "Stubbornly uncooperative toward authority",
+        "Easily persuaded by anyone in charge",
+        "Forgetful about rules and obligations",
+        "Shy and withdrawn around authority"
+      ],
       "answer": 0,
       "vocab": {
         "word": "recalcitrant",
@@ -241,9 +246,9 @@
       "prompt": "What is a 'Pyrrhic victory'?",
       "options": [
         "A win that costs so much it's almost a defeat",
-        "A victory won by trickery",
-        "A win against overwhelming odds",
-        "A win that's later overturned"
+        "A victory won by trickery instead of strength",
+        "A win against overwhelming, impossible odds",
+        "A win that's later overturned on appeal"
       ],
       "answer": 0,
       "vocab": {
@@ -287,9 +292,9 @@
       "prompt": "What does 'hegemony' mean?",
       "options": [
         "Dominance of one group or state over others",
-        "Rule by a small group",
-        "A balance of power among equals",
-        "Government by religious leaders"
+        "Rule by a small group of wealthy families",
+        "A balance of power among equal states",
+        "Government by religious leaders or clergy"
       ],
       "answer": 0,
       "vocab": {
@@ -310,9 +315,9 @@
       "prompt": "What does 'obfuscate' mean?",
       "options": [
         "To make something unclear or hard to understand",
-        "To delay something on purpose",
-        "To criticize harshly",
-        "To exaggerate"
+        "To delay something on purpose to avoid it",
+        "To criticize someone harshly and in public",
+        "To exaggerate something to make it sound bigger"
       ],
       "answer": 0,
       "vocab": {
@@ -333,9 +338,9 @@
       "prompt": "What does 'magnanimous' mean?",
       "options": [
         "Generous and forgiving, especially toward a rival",
-        "Extremely large",
-        "Boastful about one's success",
-        "Wealthy and influential"
+        "Extremely large in size, scale or ambition",
+        "Boastful and smug about one's own success",
+        "Wealthy, powerful and very well connected"
       ],
       "answer": 0,
       "vocab": {
@@ -413,7 +418,12 @@
       "id": "voc-017", "subject": "vocabulary", "topic": "Criticism", "type": "single", "added": "2026-11-30",
       "intro": "This adjective came into English from Latin in the 1600s and is a favorite of theater and book critics.",
       "prompt": "What does 'jejune' mean?",
-      "options": ["Naive and simplistic, or dull", "Youthfully energetic", "Overly decorated", "Sharply witty"],
+      "options": [
+        "Naive and simplistic, or dull",
+        "Youthfully energetic and lively",
+        "Overly decorated, fussy, or ornate",
+        "Sharply witty and quick to joke"
+      ],
       "answer": 0,
       "vocab": {
         "word": "jejune",
@@ -433,9 +443,9 @@
       "prompt": "What does 'anodyne' mean?",
       "options": [
         "Inoffensive and bland, unlikely to provoke anyone",
-        "Harshly critical",
-        "Mysterious and hard to define",
-        "Legally binding"
+        "Harshly critical and meant to wound someone",
+        "Mysterious, elusive and very hard to define",
+        "Legally binding on everyone who has signed it"
       ],
       "answer": 0,
       "vocab": {
@@ -455,9 +465,9 @@
       "prompt": "What does 'tendentious' mean?",
       "options": [
         "Promoting a particular point of view, especially a controversial one",
-        "Hesitant and unsure",
-        "Caring and gentle",
-        "Long-lasting"
+        "Hesitant, tentative, and unsure of its own position",
+        "Caring and gentle, especially toward people who are hurting",
+        "Long-lasting and slow to change once it's established"
       ],
       "answer": 0,
       "vocab": {
@@ -495,9 +505,9 @@
       "prompt": "What does 'recondite' mean?",
       "options": [
         "Little known and hard to understand",
-        "Recently renovated",
-        "Deeply regretted",
-        "Calmly reasonable"
+        "Recently restored or renovated",
+        "Deeply regretted after the fact",
+        "Calm, sensible and reasonable"
       ],
       "answer": 0,
       "vocab": {
@@ -517,9 +527,9 @@
       "prompt": "What does 'apposite' mean?",
       "options": [
         "Apt; especially well suited to the situation",
-        "Directly opposed",
-        "Placed side by side",
-        "Strangely unrelated"
+        "Directly opposed; on the opposite side",
+        "Placed side by side; next to each other",
+        "Strangely unrelated to the matter at hand"
       ],
       "answer": 0,
       "vocab": {
@@ -540,9 +550,9 @@
       "prompt": "What does 'otiose' mean?",
       "options": [
         "Serving no practical purpose; superfluous",
-        "Extremely hard-working",
-        "Painfully slow",
-        "Openly hostile"
+        "Extremely hard-working; never resting",
+        "Painfully slow; dragging on too long",
+        "Openly hostile; looking for a fight"
       ],
       "answer": 0,
       "vocab": {
@@ -562,9 +572,9 @@
       "prompt": "What does 'prolix' mean?",
       "options": [
         "Using too many words; tediously long",
-        "Very productive",
-        "Professional in manner",
-        "Fond of arguing"
+        "Very productive; producing a lot of work",
+        "Professional; polished and businesslike",
+        "Fond of arguing; always contradicting"
       ],
       "answer": 0,
       "vocab": {
@@ -584,9 +594,9 @@
       "prompt": "What does 'truculent' mean?",
       "options": [
         "Eager to argue or fight; aggressively defiant",
-        "Truthful to a fault",
-        "Slow-moving",
-        "Easily fooled"
+        "Truthful to a fault, even when it hurts",
+        "Slow-moving and reluctant to act at all",
+        "Easily fooled; quick to believe anything"
       ],
       "answer": 0,
       "vocab": {
@@ -606,9 +616,9 @@
       "prompt": "What does 'equanimity' mean?",
       "options": [
         "Calm and composure, especially under pressure",
-        "Equal treatment for everyone",
-        "A balanced diet",
-        "A fair division of property"
+        "Equal treatment for everyone under the law",
+        "A careful balance between work and rest",
+        "A fair and even division of shared property"
       ],
       "answer": 0,
       "vocab": {
@@ -628,9 +638,9 @@
       "prompt": "What does 'parsimonious' mean?",
       "options": [
         "Extremely unwilling to spend money or resources",
-        "Very generous",
-        "Related to religious ministry",
-        "Fond of luxury"
+        "Very generous with money and possessions",
+        "Related to the work of a church ministry",
+        "Fond of luxury and expensive possessions"
       ],
       "answer": 0,
       "vocab": {
@@ -649,7 +659,12 @@
       "id": "voc-028", "subject": "vocabulary", "topic": "Mood", "type": "single", "added": "2026-11-30",
       "intro": "This adjective is common in literary reviews and descriptions of music.",
       "prompt": "What does 'lugubrious' mean?",
-      "options": ["Looking or sounding sad and dismal", "Slippery and smooth", "Boastful", "Light and cheerful"],
+      "options": [
+        "Looking or sounding sad and dismal",
+        "Slippery, smooth and well oiled",
+        "Boastful and loudly self-satisfied",
+        "Light, cheerful and full of energy"
+      ],
       "answer": 0,
       "vocab": {
         "word": "lugubrious",
@@ -668,9 +683,9 @@
       "prompt": "What does 'perfunctory' mean?",
       "options": [
         "Done with minimal effort, as a routine duty",
-        "Done perfectly",
-        "Done in secret",
-        "Done enthusiastically"
+        "Done perfectly, with no room for error",
+        "Done quietly and in complete secret",
+        "Done with enthusiasm and real interest"
       ],
       "answer": 0,
       "vocab": {
@@ -690,9 +705,9 @@
       "prompt": "What does 'prescient' mean?",
       "options": [
         "Having knowledge of events before they happen",
-        "Present at the time",
-        "Officially prescribed",
-        "Painfully self-aware"
+        "Present at the time and place an event happens",
+        "Officially prescribed or ordered by authority",
+        "Painfully self-aware and easily embarrassed"
       ],
       "answer": 0,
       "vocab": {
@@ -734,9 +749,9 @@
       "prompt": "What does 'ineffable' mean?",
       "options": [
         "Too great or extreme to be expressed in words",
-        "Unable to be erased",
-        "Unbearably rude",
-        "Not effective"
+        "Impossible to erase or remove completely",
+        "Unbearably rude, crude, or offensive",
+        "Not effective; failing to produce results"
       ],
       "answer": 0,
       "vocab": {

@@ -10,10 +10,10 @@
 
 *By 1618, the Holy Roman Empire was a patchwork of hundreds of states, some Catholic and some Protestant, ruled over by a Catholic Habsburg emperor.*
 
-- A) It began as a Protestant-Catholic conflict inside the Holy Roman Empire and grew into a Europe-wide struggle against Habsburg power ✅
-- B) Who would inherit the Spanish throne after the last Spanish Habsburg king died
-- C) Holding back the Ottoman Empire's advance into Central Europe
-- D) Control of the new trade routes to the Americas
+- A) A Protestant-Catholic conflict in the Holy Roman Empire that grew into a Europe-wide fight over Habsburg power ✅
+- B) Who would inherit the Spanish throne and its empire after the last Spanish Habsburg king died without an heir
+- C) Holding back the Ottoman Empire's advance into Central Europe after it reached the gates of Vienna
+- D) Control of the new Atlantic trade routes to the Americas and the silver flowing back to Europe
 
 Religion lit the fuse, but power politics kept it burning. The clearest proof is that Catholic France, led by Cardinal Richelieu, funded and later joined the Protestant side, because weakening the Habsburgs mattered more to France than religion did. The Spanish-throne option describes a different conflict, the War of the Spanish Succession (1701–1714).
 
@@ -134,12 +134,12 @@ Source: [Wikipedia: Toussaint Louverture](https://en.wikipedia.org/wiki/Toussain
 
 *In May 1789, Louis XVI called the Estates-General for the first time since 1614, hoping to fix France's bankrupt finances. The Third Estate represented the commoners, roughly 98% of the population.*
 
-- A) The Directory
+- A) The Estates-General
 - B) The National Assembly ✅
 - C) The Committee of Public Safety
-- D) The Consulate
+- D) The National Convention
 
-Days later, locked out of their meeting hall, the deputies swore the Tennis Court Oath not to disband until France had a constitution. The other options came later: the Committee of Public Safety ran the Terror (1793–94), the Directory governed from 1795, and the Consulate began with Napoleon's coup in 1799.
+Days later, locked out of their meeting hall, the deputies swore the Tennis Court Oath not to disband until France had a constitution. The Estates-General was the body they broke away from. The National Convention replaced the Assembly's successor in 1792, and its Committee of Public Safety ran the Terror (1793–94).
 
 - **May 1789**: Estates-General meets at Versailles
 - **Jun 1789**: Third Estate declares itself the National Assembly; Tennis Court Oath
@@ -201,9 +201,9 @@ Source: [Wikipedia: Atlantic Revolutions](https://en.wikipedia.org/wiki/Atlantic
 *After more than two decades of revolutionary and Napoleonic wars, Europe's great powers met in Vienna in 1814 and 1815, with Austria's foreign minister Klemens von Metternich as host.*
 
 - A) Redraw the map of Europe and restore a balance of power after Napoleon ✅
-- B) Divide Africa into European spheres of influence
-- C) Unify the German states into a single empire
-- D) Abolish slavery throughout European colonies
+- B) Divide Africa among the European powers and settle rival colonial claims
+- C) Unify the German states into a single empire under Prussian leadership
+- D) Abolish slavery throughout European colonies and the Atlantic slave trade
 
 The Congress restored many old monarchies and arranged borders so that no single power could dominate the continent. The resulting 'Concert of Europe' helped prevent a general European war for almost a century. Dividing Africa was the Berlin Conference, 70 years later.
 
@@ -378,9 +378,9 @@ Source: [Wikipedia: Magna Carta](https://en.wikipedia.org/wiki/Magna_Carta) · `
 *Between 1347 and 1351, a pandemic swept from Central Asia across Europe and the Mediterranean, killing an estimated third to half of Europe's population.*
 
 - A) The bacterium Yersinia pestis, spread largely by fleas on rats ✅
-- B) A flu virus carried by migrating birds
-- C) Contaminated drinking water
-- D) A fungus that infected stored grain
+- B) A flu virus carried across Asia by migrating birds
+- C) Cholera bacteria spread through contaminated drinking water
+- D) A fungus that grew on stored rye and infected bread
 
 The plague bacterium caused bubonic plague (swollen lymph nodes) and the deadlier pneumonic form, which spread person to person. The labor shortage that followed raised wages and helped weaken serfdom in Western Europe.
 
@@ -442,9 +442,9 @@ Source: [Wikipedia: Fall of Granada](https://en.wikipedia.org/wiki/Fall_of_Grana
 *In 1853, US Commodore Matthew Perry sailed warships into Tokyo Bay and forced Japan, which had kept most foreigners out for over two centuries, to open to trade.*
 
 - A) Brought back direct imperial rule and launched rapid Western-style modernization ✅
-- B) Restored the Tokugawa shogunate to full power
-- C) Closed Japan to foreign trade again
-- D) Began Japan's annexation of Korea
+- B) Restored the Tokugawa shogunate to full power and expelled Western traders
+- C) Closed Japan to foreign trade again after a decade of forced opening
+- D) Ended the emperor's role and created a parliamentary republic modeled on France
 
 The shogunate fell and power passed to the young Emperor Meiji's government, which abolished the samurai class and built railways, factories, a modern army and a constitution. Within 40 years Japan defeated Russia in war. Korea was annexed later, in 1910.
 
@@ -596,9 +596,9 @@ Source: [Wikipedia: 20th century](https://en.wikipedia.org/wiki/20th_century) ·
 *In October 1962, US spy planes found Soviet nuclear missile sites under construction in Cuba, about 90 miles from Florida. For 13 days, the world came closer to nuclear war than at any other time.*
 
 - A) Remove its Jupiter nuclear missiles from Turkey ✅
-- B) Lift its trade embargo on Cuba
-- C) Recognize East Germany
-- D) Pull its troops out of West Berlin
+- B) Lift its trade embargo on Cuba within a year
+- C) Withdraw its naval forces from the Caribbean
+- D) Close its naval base at Guantánamo Bay
 
 Publicly, Khrushchev withdrew the missiles in exchange for a US promise not to invade Cuba. The Turkey deal was kept secret for years. Afterward, the two sides set up the Moscow-Washington hotline so leaders could talk directly in a crisis.
 
@@ -1118,9 +1118,9 @@ Source: [Wikipedia: Dissolution of the Soviet Union](https://en.wikipedia.org/wi
 *The Treaty of Versailles, signed in 1919, set the terms of peace between the Allies and Germany.*
 
 - A) Made Germany accept responsibility for the war's losses and damage ✅
-- B) Created the League of Nations
-- C) Banned Germany from having an army
-- D) Gave Alsace-Lorraine back to France
+- B) Created the League of Nations to settle future disputes peacefully
+- C) Limited Germany's army to 100,000 men and banned its air force
+- D) Returned the provinces of Alsace and Lorraine to French control
 
 Article 231 was the legal basis for reparations, and Germans bitterly resented it as a national humiliation. The treaty did also create the League of Nations, limit Germany's army to 100,000 men and return Alsace-Lorraine to France, but those were other articles.
 
@@ -1252,9 +1252,9 @@ Source: [Wikipedia: Mustafa Kemal Atatürk](https://en.wikipedia.org/wiki/Mustaf
 *In 1956, Egypt's president Gamal Abdel Nasser nationalized the Suez Canal, until then run by a British and French company.*
 
 - A) US and Soviet pressure forced Britain, France and Israel to withdraw ✅
-- B) Britain and France took back control of the canal
-- C) Nasser was overthrown
-- D) The canal was placed under UN ownership
+- B) Britain and France took back the canal and held it until the 1970s
+- C) A military coup overthrew Nasser and the new government gave in
+- D) The canal was handed to a UN commission that ran it for a decade
 
 Britain, France and Israel invaded, but President Eisenhower threatened Britain with financial pressure, and the invaders pulled out. It was a humiliation that marked the end of Britain's role as a great power, and it made Nasser a hero across the Arab world.
 
@@ -1362,9 +1362,9 @@ Source: [Wikipedia: Industrial Revolution](https://en.wikipedia.org/wiki/Industr
 *After apartheid ended, South Africa set up a commission where victims could tell their stories and perpetrators could apply for amnesty if they confessed fully.*
 
 - A) Archbishop Desmond Tutu ✅
-- B) Nelson Mandela
-- C) F. W. de Klerk
-- D) Thabo Mbeki
+- B) President Nelson Mandela
+- C) Former president F. W. de Klerk
+- D) Deputy President Thabo Mbeki
 
 Tutu, the Anglican archbishop and 1984 Nobel Peace laureate, chaired it from 1996. Mandela, then president, created it. Its model of 'restorative justice' has been studied and copied in other countries emerging from conflict.
 
@@ -1379,9 +1379,9 @@ Source: [Wikipedia: Truth and Reconciliation Commission (South Africa)](https://
 *From 1936 to 1939, Spain's elected Republican government fought a military uprising backed by Hitler and Mussolini. Volunteers came from around the world to fight on the Republican side.*
 
 - A) General Francisco Franco's Nationalists ✅
-- B) The Republicans
-- C) The anarchists of Catalonia
-- D) The Basque nationalists
+- B) The Republican government's Popular Front
+- C) The anarchist militias of Catalonia
+- D) A coalition of Basque and Catalan nationalists
 
 Franco ruled Spain as a dictator until his death in 1975, after which the country became a democracy under King Juan Carlos. The German bombing of the Basque town of Guernica in 1937 inspired Picasso's famous painting.
 
@@ -1412,8 +1412,8 @@ Source: [Wikipedia: Augustus](https://en.wikipedia.org/wiki/Augustus) · `hist-0
 
 - A) The Persian (Achaemenid) Empire ✅
 - B) The Roman Empire
-- C) The Maurya Empire
-- D) The Carthaginian Empire
+- C) The Maurya Empire of India
+- D) The Babylonian (Chaldean) Empire
 
 Alexander defeated Darius III and took over the vast Persian Empire. After his death in 323 BCE, his generals split it into rival kingdoms, which spread Greek language and culture across the Middle East in what's called the Hellenistic age.
 

@@ -6,10 +6,10 @@
       "intro": "By 1618, the Holy Roman Empire was a patchwork of hundreds of states, some Catholic and some Protestant, ruled over by a Catholic Habsburg emperor.",
       "prompt": "What was the Thirty Years' War (1618–1648) mainly about?",
       "options": [
-        "It began as a Protestant-Catholic conflict inside the Holy Roman Empire and grew into a Europe-wide struggle against Habsburg power",
-        "Who would inherit the Spanish throne after the last Spanish Habsburg king died",
-        "Holding back the Ottoman Empire's advance into Central Europe",
-        "Control of the new trade routes to the Americas"
+        "A Protestant-Catholic conflict in the Holy Roman Empire that grew into a Europe-wide fight over Habsburg power",
+        "Who would inherit the Spanish throne and its empire after the last Spanish Habsburg king died without an heir",
+        "Holding back the Ottoman Empire's advance into Central Europe after it reached the gates of Vienna",
+        "Control of the new Atlantic trade routes to the Americas and the silver flowing back to Europe"
       ],
       "answer": 0,
       "explanation": "Religion lit the fuse, but power politics kept it burning. The clearest proof is that Catholic France, led by Cardinal Richelieu, funded and later joined the Protestant side, because weakening the Habsburgs mattered more to France than religion did. The Spanish-throne option describes a different conflict, the War of the Spanish Succession (1701–1714).",
@@ -56,9 +56,14 @@
       "id": "hist-005", "subject": "history", "topic": "Atlantic revolutions", "type": "single", "added": "2026-11-27",
       "intro": "In May 1789, Louis XVI called the Estates-General for the first time since 1614, hoping to fix France's bankrupt finances. The Third Estate represented the commoners, roughly 98% of the population.",
       "prompt": "In June 1789, the Third Estate broke away and declared itself what?",
-      "options": ["The Directory", "The National Assembly", "The Committee of Public Safety", "The Consulate"],
+      "options": [
+        "The Estates-General",
+        "The National Assembly",
+        "The Committee of Public Safety",
+        "The National Convention"
+      ],
       "answer": 1,
-      "explanation": "Days later, locked out of their meeting hall, the deputies swore the Tennis Court Oath not to disband until France had a constitution. The other options came later: the Committee of Public Safety ran the Terror (1793–94), the Directory governed from 1795, and the Consulate began with Napoleon's coup in 1799.",
+      "explanation": "Days later, locked out of their meeting hall, the deputies swore the Tennis Court Oath not to disband until France had a constitution. The Estates-General was the body they broke away from. The National Convention replaced the Assembly's successor in 1792, and its Committee of Public Safety ran the Terror (1793–94).",
       "visual": {"kind": "timeline", "events": [{"year": "May 1789", "label": "Estates-General meets at Versailles"}, {"year": "Jun 1789", "label": "Third Estate declares itself the National Assembly; Tennis Court Oath", "key": true}, {"year": "Jul 1789", "label": "Storming of the Bastille"}, {"year": "1793", "label": "Louis XVI executed; the Terror begins"}, {"year": "1795", "label": "The Directory takes power"}, {"year": "1799", "label": "Napoleon's coup creates the Consulate"}]},
       "source": {"label": "Wikipedia: National Assembly (French Revolution)", "url": "https://en.wikipedia.org/wiki/National_Assembly_(French_Revolution)"},
       "learnMore": {"wiki": "Tennis Court Oath", "visuals": [{"kind": "cards", "items": [{"title": "First Estate", "symbol": "✝", "text": "The clergy"}, {"title": "Second Estate", "symbol": "⚜", "text": "The nobility"}, {"title": "Third Estate", "symbol": "✊", "text": "Everyone else, about 98% of the population", "key": true}], "title": "The three estates of France in 1789", "caption": "Each estate had one vote, so the clergy and nobility could outvote the Third Estate."}]}
@@ -69,9 +74,9 @@
       "prompt": "What was the Congress of Vienna's main goal?",
       "options": [
         "Redraw the map of Europe and restore a balance of power after Napoleon",
-        "Divide Africa into European spheres of influence",
-        "Unify the German states into a single empire",
-        "Abolish slavery throughout European colonies"
+        "Divide Africa among the European powers and settle rival colonial claims",
+        "Unify the German states into a single empire under Prussian leadership",
+        "Abolish slavery throughout European colonies and the Atlantic slave trade"
       ],
       "answer": 0,
       "explanation": "The Congress restored many old monarchies and arranged borders so that no single power could dominate the continent. The resulting 'Concert of Europe' helped prevent a general European war for almost a century. Dividing Africa was the Berlin Conference, 70 years later.",
@@ -141,9 +146,9 @@
       "prompt": "What did the Meiji Restoration of 1868 do?",
       "options": [
         "Brought back direct imperial rule and launched rapid Western-style modernization",
-        "Restored the Tokugawa shogunate to full power",
-        "Closed Japan to foreign trade again",
-        "Began Japan's annexation of Korea"
+        "Restored the Tokugawa shogunate to full power and expelled Western traders",
+        "Closed Japan to foreign trade again after a decade of forced opening",
+        "Ended the emperor's role and created a parliamentary republic modeled on France"
       ],
       "answer": 0,
       "explanation": "The shogunate fell and power passed to the young Emperor Meiji's government, which abolished the samurai class and built railways, factories, a modern army and a constitution. Within 40 years Japan defeated Russia in war. Korea was annexed later, in 1910.",
@@ -178,9 +183,9 @@
       "prompt": "To end the crisis, what did the United States secretly agree to do?",
       "options": [
         "Remove its Jupiter nuclear missiles from Turkey",
-        "Lift its trade embargo on Cuba",
-        "Recognize East Germany",
-        "Pull its troops out of West Berlin"
+        "Lift its trade embargo on Cuba within a year",
+        "Withdraw its naval forces from the Caribbean",
+        "Close its naval base at Guantánamo Bay"
       ],
       "answer": 0,
       "explanation": "Publicly, Khrushchev withdrew the missiles in exchange for a US promise not to invade Cuba. The Turkey deal was kept secret for years. Afterward, the two sides set up the Moscow-Washington hotline so leaders could talk directly in a crisis.",
@@ -265,9 +270,9 @@
       "prompt": "What caused the Black Death?",
       "options": [
         "The bacterium Yersinia pestis, spread largely by fleas on rats",
-        "A flu virus carried by migrating birds",
-        "Contaminated drinking water",
-        "A fungus that infected stored grain"
+        "A flu virus carried across Asia by migrating birds",
+        "Cholera bacteria spread through contaminated drinking water",
+        "A fungus that grew on stored rye and infected bread"
       ],
       "answer": 0,
       "explanation": "The plague bacterium caused bubonic plague (swollen lymph nodes) and the deadlier pneumonic form, which spread person to person. The labor shortage that followed raised wages and helped weaken serfdom in Western Europe.",
@@ -291,9 +296,9 @@
       "prompt": "What did its famous Article 231, the 'war guilt clause,' do?",
       "options": [
         "Made Germany accept responsibility for the war's losses and damage",
-        "Created the League of Nations",
-        "Banned Germany from having an army",
-        "Gave Alsace-Lorraine back to France"
+        "Created the League of Nations to settle future disputes peacefully",
+        "Limited Germany's army to 100,000 men and banned its air force",
+        "Returned the provinces of Alsace and Lorraine to French control"
       ],
       "answer": 0,
       "explanation": "Article 231 was the legal basis for reparations, and Germans bitterly resented it as a national humiliation. The treaty did also create the League of Nations, limit Germany's army to 100,000 men and return Alsace-Lorraine to France, but those were other articles.",
@@ -425,7 +430,12 @@
       "id": "hist-031", "subject": "history", "topic": "Africa", "type": "single", "added": "2026-11-30",
       "intro": "After apartheid ended, South Africa set up a commission where victims could tell their stories and perpetrators could apply for amnesty if they confessed fully.",
       "prompt": "Who chaired South Africa's Truth and Reconciliation Commission?",
-      "options": ["Archbishop Desmond Tutu", "Nelson Mandela", "F. W. de Klerk", "Thabo Mbeki"],
+      "options": [
+        "Archbishop Desmond Tutu",
+        "President Nelson Mandela",
+        "Former president F. W. de Klerk",
+        "Deputy President Thabo Mbeki"
+      ],
       "answer": 0,
       "explanation": "Tutu, the Anglican archbishop and 1984 Nobel Peace laureate, chaired it from 1996. Mandela, then president, created it. Its model of 'restorative justice' has been studied and copied in other countries emerging from conflict.",
       "source": {"label": "Wikipedia: Truth and Reconciliation Commission (South Africa)", "url": "https://en.wikipedia.org/wiki/Truth_and_Reconciliation_Commission_(South_Africa)"},
@@ -447,9 +457,9 @@
       "prompt": "How did the Suez Crisis end?",
       "options": [
         "US and Soviet pressure forced Britain, France and Israel to withdraw",
-        "Britain and France took back control of the canal",
-        "Nasser was overthrown",
-        "The canal was placed under UN ownership"
+        "Britain and France took back the canal and held it until the 1970s",
+        "A military coup overthrew Nasser and the new government gave in",
+        "The canal was handed to a UN commission that ran it for a decade"
       ],
       "answer": 0,
       "explanation": "Britain, France and Israel invaded, but President Eisenhower threatened Britain with financial pressure, and the invaders pulled out. It was a humiliation that marked the end of Britain's role as a great power, and it made Nasser a hero across the Arab world.",
@@ -487,9 +497,9 @@
       "prompt": "Who won the Spanish Civil War?",
       "options": [
         "General Francisco Franco's Nationalists",
-        "The Republicans",
-        "The anarchists of Catalonia",
-        "The Basque nationalists"
+        "The Republican government's Popular Front",
+        "The anarchist militias of Catalonia",
+        "A coalition of Basque and Catalan nationalists"
       ],
       "answer": 0,
       "explanation": "Franco ruled Spain as a dictator until his death in 1975, after which the country became a democracy under King Juan Carlos. The German bombing of the Basque town of Guernica in 1937 inspired Picasso's famous painting.",
@@ -513,8 +523,8 @@
       "options": [
         "The Persian (Achaemenid) Empire",
         "The Roman Empire",
-        "The Maurya Empire",
-        "The Carthaginian Empire"
+        "The Maurya Empire of India",
+        "The Babylonian (Chaldean) Empire"
       ],
       "answer": 0,
       "explanation": "Alexander defeated Darius III and took over the vast Persian Empire. After his death in 323 BCE, his generals split it into rival kingdoms, which spread Greek language and culture across the Middle East in what's called the Hellenistic age.",

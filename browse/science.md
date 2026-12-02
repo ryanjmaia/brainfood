@@ -207,9 +207,9 @@ Source: [Wikipedia: Uncertainty principle](https://en.wikipedia.org/wiki/Uncerta
 *Albert Einstein published four groundbreaking papers in 1905, his 'miracle year.' One introduced what became the most famous equation in physics, E = mc².*
 
 - A) Mass and energy are equivalent, and a tiny amount of mass holds an enormous amount of energy ✅
-- B) Energy increases as an object speeds up toward the speed of light
-- C) The energy of light depends on its color
-- D) Energy and matter can't be converted into each other
+- B) Energy keeps increasing as an object speeds up, with no limit as it approaches light speed
+- C) The energy of light depends on its color, so blue light carries more energy than red light
+- D) Energy and matter are separate things that can never be converted into each other
 
 E is energy, m is mass and c is the speed of light. Because c² is so huge, converting even a gram of mass releases about as much energy as the Hiroshima bomb. The same principle powers the Sun and nuclear reactors.
 
@@ -351,10 +351,10 @@ Source: [Wikipedia: Speed of sound](https://en.wikipedia.org/wiki/Speed_of_sound
 
 *The COVID-19 vaccines from Pfizer-BioNTech and Moderna were the first mRNA vaccines approved for widespread use. Katalin Karikó and Drew Weissman won the 2023 Nobel Prize in Medicine for the research behind them.*
 
-- A) A weakened version of the live virus
-- B) Ready-made antibodies against the virus
+- A) A weakened or inactivated form of the virus itself
+- B) Ready-made antibodies that attack the virus right away
 - C) Instructions your cells use to make one harmless viral protein ✅
-- D) A change to your DNA that makes you immune
+- D) A permanent change to your DNA that makes you immune
 
 The mRNA tells your cells to build a copy of one viral protein, such as the coronavirus spike protein, which your immune system then learns to recognize. The mRNA never enters the cell nucleus where DNA is kept, and it breaks down within days.
 
@@ -374,10 +374,10 @@ Source: [Wikipedia: mRNA vaccine](https://en.wikipedia.org/wiki/MRNA_vaccine) ·
 
 *Alexander Fleming discovered penicillin in 1928 when mold contaminated one of his bacteria cultures. Antibiotics have since saved hundreds of millions of lives.*
 
-- A) Those illnesses are caused by viruses, and antibiotics target structures that only bacteria have ✅
-- B) The flu virus has become resistant to every antibiotic
-- C) Antibiotics only work on infections in the blood
-- D) They do help, but doctors avoid prescribing them to save money
+- A) They're caused by viruses, and antibiotics target structures only bacteria have ✅
+- B) The flu and cold viruses have become resistant to every antibiotic we have
+- C) Antibiotics only work on infections in the blood, not the nose and lungs
+- D) They do help, but doctors avoid prescribing them to keep costs down
 
 Antibiotics attack things like bacterial cell walls and bacterial ribosomes. Viruses have neither, since they use your own cells to copy themselves. Taking antibiotics when they aren't needed helps bacteria evolve resistance.
 
@@ -420,9 +420,9 @@ Source: [Wikipedia: Edward Jenner](https://en.wikipedia.org/wiki/Edward_Jenner) 
 *In the 1980s and '90s, 'mad cow disease' spread through British cattle, and some people who ate infected beef developed a fatal brain disease.*
 
 - A) A prion, a misfolded protein ✅
-- B) A virus
-- C) A bacterium
-- D) A parasite
+- B) A slow virus that hides in nerves
+- C) A soil bacterium found in feed
+- D) A parasitic worm in the brain
 
 Prions are misfolded proteins that make normal proteins misfold too, slowly destroying brain tissue. They contain no DNA or RNA, which is why cooking and normal sterilization don't stop them. Stanley Prusiner won the 1997 Nobel Prize for discovering them.
 
@@ -435,9 +435,9 @@ Source: [Wikipedia: Prion](https://en.wikipedia.org/wiki/Prion) · `sci-033`
 *In drug trials, some patients get the real medicine and others get a sugar pill, and neither group knows which is which.*
 
 - A) Real improvement from a treatment with no active ingredient, because people expect it to work ✅
-- B) A side effect caused by a fake pill
-- C) The point at which a drug stops working
-- D) When a disease goes away on its own
+- B) A harmful side effect that a fake pill causes because the patient worries about it
+- C) The point at which a drug stops working because the body has gotten used to it
+- D) When a disease clears up on its own, whether or not any treatment was given
 
 Placebos can measurably reduce pain, nausea and fatigue. That's why good trials are double-blind and compare a drug against a placebo, not against nothing. The opposite, getting worse because you expect harm, is the 'nocebo' effect.
 
@@ -645,9 +645,9 @@ Source: [Wikipedia: Event horizon](https://en.wikipedia.org/wiki/Event_horizon) 
 *In 1965, two radio astronomers at Bell Labs, Arno Penzias and Robert Wilson, kept picking up a faint hiss from every direction in the sky. At first they blamed pigeon droppings in their antenna.*
 
 - A) The cosmic microwave background, light left over from about 380,000 years after the Big Bang ✅
-- B) Radio signals from the Milky Way's central black hole
-- C) Interference from the Sun's magnetic field
-- D) Radiation from the first stars
+- B) Radio signals from the supermassive black hole at the center of the Milky Way
+- C) Interference caused by the Sun's magnetic field and solar wind hitting the antenna
+- D) Radiation from the very first stars, which formed a few hundred million years later
 
 The cosmic microwave background is the oldest light we can see, released when the early universe cooled enough for atoms to form and light could finally travel freely. It was strong evidence for the Big Bang, and Penzias and Wilson won the 1978 Nobel Prize in Physics.
 

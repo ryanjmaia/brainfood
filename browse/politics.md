@@ -95,9 +95,9 @@ Source: [Wikipedia: Gulf Cooperation Council](https://en.wikipedia.org/wiki/Gulf
 *NATO was founded in 1949 with 12 members to deter Soviet expansion in Europe. Finland and Sweden joined in 2023 and 2024 after Russia's full-scale invasion of Ukraine.*
 
 - A) Collective defense: an armed attack on one member is an attack on all ✅
-- B) The criteria for joining the alliance
-- C) The procedure for leaving the alliance
-- D) A target of spending 2% of GDP on defense
+- B) The criteria and procedure that new countries must follow to join the alliance
+- C) The procedure a member must follow, with a year's notice, to leave the alliance
+- D) A target for every member to spend at least 2% of its GDP on defense each year
 
 Article 5 is the core of the alliance, though each member decides for itself what action to take. It has been invoked only once, after the September 11, 2001 attacks on the United States. The 2% target is a political guideline agreed at summits, not part of the treaty.
 
@@ -286,9 +286,9 @@ Source: [Wikipedia: Brexit](https://en.wikipedia.org/wiki/Brexit) · `pol-024`
 *The World Trade Organization's dispute settlement system was once called the 'crown jewel' of the global trading order, with an Appellate Body that issued final rulings on trade disputes.*
 
 - A) The United States blocked the appointment of new judges, leaving it without enough members ✅
-- B) China withdrew from the WTO
-- C) Its funding ran out
-- D) Member states voted to abolish it
+- B) China withdrew from the WTO after a string of rulings went against it
+- C) Its budget ran out after member states refused to pay their dues
+- D) Member states voted to abolish it and send appeals to the ICJ instead
 
 Appointments need consensus among WTO members, and successive US administrations argued the body had overstepped its mandate. Once members' terms ran out, it couldn't hear appeals. Many countries, including the EU and China, set up a temporary workaround called the MPIA.
 
@@ -355,9 +355,9 @@ Source: [Wikipedia: International Criminal Court](https://en.wikipedia.org/wiki/
 *The four Geneva Conventions of 1949, ratified by every country in the world, are the core of international humanitarian law.*
 
 - A) People not taking part in fighting, such as civilians, the wounded and prisoners of war ✅
-- B) Diplomats and embassies
-- C) Refugees fleeing persecution
-- D) Journalists covering elections
+- B) Diplomats, embassies and consular staff working in countries at war
+- C) Refugees fleeing persecution, along with asylum seekers at borders
+- D) Journalists and election observers working in conflict zones
 
 The conventions set rules for treating wounded soldiers, shipwrecked sailors, prisoners of war and civilians in occupied territory. Diplomats are protected by the Vienna Convention, and refugees by the 1951 Refugee Convention.
 
@@ -369,10 +369,10 @@ Source: [Wikipedia: Geneva Conventions](https://en.wikipedia.org/wiki/Geneva_Con
 
 *After the genocides in Rwanda and Srebrenica in the 1990s, world leaders adopted a new principle at the 2005 UN World Summit.*
 
-- A) States must protect their people from mass atrocities, and if they fail, the international community has a responsibility to act ✅
-- B) Powerful countries must defend their allies
-- C) Countries must protect their borders from migration
-- D) The UN must protect its peacekeepers
+- A) States must protect their people from mass atrocities, and if they fail, others have a responsibility to act ✅
+- B) Powerful states have a duty to defend their allies militarily whenever any of them comes under attack
+- C) Every country is responsible for protecting its borders and controlling migration across them
+- D) The UN must protect its peacekeepers and can use force against anyone who attacks them
 
 R2P covers genocide, war crimes, ethnic cleansing and crimes against humanity. It was cited for the 2011 intervention in Libya, which made many countries wary of it afterward.
 
@@ -544,9 +544,9 @@ Source: [Wikipedia: First-past-the-post voting](https://en.wikipedia.org/wiki/Fi
 *Former UN Secretary-General Kofi Annan called one 1987 treaty 'perhaps the single most successful international agreement to date.' It's the only UN treaty ratified by every country in the world.*
 
 - A) Chemicals that destroy the ozone layer, such as CFCs ✅
-- B) Carbon dioxide emissions
-- C) Mercury pollution
-- D) Commercial whaling
+- B) Carbon dioxide from power plants and cars
+- C) Mercury released by coal burning and mining
+- D) Acid rain caused by sulfur dioxide emissions
 
 It phased out chlorofluorocarbons (CFCs) and other ozone-depleting chemicals once used in aerosols and refrigerators. The ozone hole over Antarctica is expected to recover to 1980 levels by around 2066. Its 2016 Kigali Amendment also phases down HFCs, which are powerful greenhouse gases.
 
@@ -800,9 +800,9 @@ Source: [Wikipedia: Government Pension Fund of Norway](https://en.wikipedia.org/
 *Gross domestic product is the most widely used measure of an economy's size.*
 
 - A) The market value of all final goods and services produced in a country in a period ✅
-- B) The total wealth owned by a country's citizens
-- C) A country's exports minus its imports
-- D) The government's annual budget
+- B) The total wealth owned by a country's citizens and businesses at a given time
+- C) The value of a country's exports minus the value of its imports in a year
+- D) The total amount a country's government spends in a single budget year
 
 GDP counts output, not wealth or well-being. Critics note it misses unpaid work, inequality and environmental damage, which is why alternatives like the Human Development Index and Bhutan's Gross National Happiness exist.
 
@@ -830,9 +830,9 @@ Source: [Wikipedia: Gini coefficient](https://en.wikipedia.org/wiki/Gini_coeffic
 *In a 1968 essay, ecologist Garrett Hardin described a pasture open to all herders.*
 
 - A) Individuals acting in their own interest overuse a shared resource until it's ruined ✅
-- B) Governments taxing common land
-- C) Farmers abandoning shared land
-- D) A lack of public parks in cities
+- B) Governments taxing land that used to be shared by a community until no one can afford it
+- C) Farmers abandoning shared grazing land and moving to the cities for higher wages
+- D) A shortage of public parks and open space as cities grow denser and more crowded
 
 Each herder gains from adding another animal, but the cost of overgrazing is shared by all, so the pasture is destroyed. The idea applies to overfishing and climate change. Economist Elinor Ostrom won the 2009 Nobel for showing that communities often manage commons well without privatization or state control.
 

@@ -85,9 +85,9 @@
       "id": "lit-009", "subject": "literature", "topic": "American literature", "type": "single", "added": "2026-11-27",
       "intro": "In 1856, Margaret Garner, an enslaved woman who had escaped from Kentucky to Ohio, killed her young daughter rather than let her be returned to slavery. More than a century later, her story inspired a novel that won the Pulitzer Prize.",
       "prompt": "Which novel was it?",
-      "options": ["Song of Solomon", "Beloved", "The Color Purple", "Their Eyes Were Watching God"],
+      "options": ["Jazz", "Beloved", "Sula", "The Color Purple"],
       "answer": 1,
-      "explanation": "Toni Morrison's Beloved (1987) follows Sethe, a formerly enslaved woman haunted by the daughter she killed. Morrison became the first Black woman to win the Nobel Prize in Literature in 1993. Song of Solomon is also hers; the other novels are by Alice Walker, Zora Neale Hurston and Ralph Ellison.",
+      "explanation": "Toni Morrison's Beloved (1987) follows Sethe, a formerly enslaved woman haunted by the daughter she killed. Morrison became the first Black woman to win the Nobel Prize in Literature in 1993. Sula (1973) and Jazz (1992) are also hers, but neither is about a mother haunted by her child; The Color Purple is by Alice Walker.",
       "source": {"label": "Wikipedia: Beloved (novel)", "url": "https://en.wikipedia.org/wiki/Beloved_(novel)"},
       "learnMore": {"wiki": "Toni Morrison"}
     },
@@ -204,9 +204,9 @@
       "prompt": "What does 'Chekhov's gun' mean?",
       "options": [
         "If a gun appears early in a story, it should be fired later",
-        "A twist ending that undoes the story",
-        "A character who narrates their own death",
-        "A short story with no plot"
+        "A twist ending that reveals the whole story was a dream",
+        "A character who narrates the story after their own death",
+        "A short story with no plot, built only around a single mood"
       ],
       "answer": 0,
       "explanation": "Anton Chekhov wrote in letters that if you show a rifle hanging on the wall in the first act, it must go off by the end; otherwise, leave it out. Writers use the idea to cut details that set up nothing.",
@@ -229,9 +229,9 @@
       "prompt": "Who is the hero of the Aeneid?",
       "options": [
         "A Trojan prince who escapes the fall of Troy and travels to Italy",
-        "A Greek king returning from war",
-        "The twin founders of Rome",
-        "A Roman general fighting Carthage"
+        "A Greek king who spends ten years trying to get home from war",
+        "One of the twin brothers who were raised by a wolf and founded Rome",
+        "A Roman general who leads the final campaign to destroy Carthage"
       ],
       "answer": 0,
       "explanation": "Aeneas carries his father out of burning Troy and, after years of wandering, including a doomed love affair with Queen Dido of Carthage, founds the line that leads to Rome. Romulus and Remus come generations later.",
@@ -252,7 +252,7 @@
       "id": "lit-022", "subject": "literature", "topic": "German literature", "type": "single", "added": "2026-11-30",
       "intro": "In a two-part German drama, a scholar frustrated by the limits of knowledge makes a pact with the devil's agent, Mephistopheles.",
       "prompt": "Who wrote Faust?",
-      "options": ["Johann Wolfgang von Goethe", "Friedrich Schiller", "Thomas Mann", "Heinrich Heine"],
+      "options": ["Johann Wolfgang von Goethe", "Friedrich Schiller", "Gotthold Ephraim Lessing", "Heinrich Heine"],
       "answer": 0,
       "explanation": "Goethe worked on Faust for about 60 years; Part Two was published in 1832, just after his death. Thomas Mann wrote his own Faust novel, Doctor Faustus, in 1947.",
       "source": {"label": "Wikipedia: Goethe's Faust", "url": "https://en.wikipedia.org/wiki/Goethe%27s_Faust"},
@@ -282,7 +282,12 @@
       "id": "lit-025", "subject": "literature", "topic": "Irish literature", "type": "single", "added": "2026-11-30",
       "intro": "James Joyce's Ulysses (1922) retells the Odyssey through ordinary people in a single city.",
       "prompt": "When and where is Ulysses set?",
-      "options": ["One day, June 16, 1904, in Dublin", "One year in Paris", "A month at sea", "One night in London"],
+      "options": [
+        "One day, June 16, 1904, in Dublin",
+        "One year, 1914, in Paris and Trieste",
+        "One month, July 1922, on a ship at sea",
+        "One night, December 24, 1899, in London"
+      ],
       "answer": 0,
       "explanation": "The novel follows Leopold Bloom, Stephen Dedalus and Molly Bloom through one Dublin day. Fans celebrate June 16 as 'Bloomsday' with readings and walks around the city.",
       "source": {"label": "Wikipedia: Ulysses (novel)", "url": "https://en.wikipedia.org/wiki/Ulysses_(novel)"},
@@ -292,7 +297,12 @@
       "id": "lit-026", "subject": "literature", "topic": "English literature", "type": "single", "added": "2026-11-30",
       "intro": "In a 1929 essay based on lectures she gave at Cambridge, Virginia Woolf imagined Shakespeare having an equally gifted sister.",
       "prompt": "What did Woolf argue a woman needs in order to write fiction?",
-      "options": ["Money and a room of her own", "A university degree", "A famous patron", "A male pen name"],
+      "options": [
+        "Money and a room of her own",
+        "A degree and a teaching post",
+        "A patron and literary friends",
+        "A male pen name and solitude"
+      ],
       "answer": 0,
       "explanation": "In A Room of One's Own, Woolf argued that women's absence from literary history came from lack of money, privacy and education, not lack of talent. Shakespeare's imagined sister, Judith, never gets the chance to write.",
       "source": {"label": "Wikipedia: A Room of One's Own", "url": "https://en.wikipedia.org/wiki/A_Room_of_One%27s_Own"},

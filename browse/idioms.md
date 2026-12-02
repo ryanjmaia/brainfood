@@ -11,9 +11,9 @@
 *This idiom appears in its modern sense in Rudyard Kipling's 1891 novel The Light That Failed.*
 
 - A) To force yourself to do something unpleasant that you've been avoiding ✅
-- B) To get hurt by your own plan
-- C) To stay silent under pressure
-- D) To take a big risk for a reward
+- B) To get hurt by a plan you came up with to hurt someone else
+- C) To stay silent under pressure instead of telling what you know
+- D) To take a big gamble when the possible reward seems worth it
 
 **Meaning:** To accept or do something difficult or unpleasant that can't be avoided any longer.  
 **Tone and usage:** Neutral to encouraging. Common in work and money contexts, often for a decision put off too long.  
@@ -29,9 +29,9 @@ Source: [Wiktionary: bite the bullet](https://en.wiktionary.org/wiki/bite_the_bu
 *This idiom is also the name of a logical fallacy, and it's a favorite term of mystery writers.*
 
 - A) Something that misleads or distracts from the real issue ✅
-- B) An embarrassing mistake
-- C) A warning sign of danger
-- D) A rare and valuable find
+- B) An embarrassing mistake that everyone in the room notices
+- C) A warning sign that something dangerous is about to happen
+- D) A rare and valuable find that turns up where you least expect
 
 **Meaning:** A clue, argument or detail that misleads or distracts from the relevant question.  
 **Tone and usage:** Negative in arguments, where it suggests deliberate diversion. Neutral in mystery novels, where planting red herrings is part of the craft.  
@@ -47,9 +47,9 @@ Source: [Wiktionary: red herring](https://en.wiktionary.org/wiki/red_herring) ·
 *This idiom comes from sports and became common in British English in the 1980s.*
 
 - A) To unfairly change the rules or criteria after a process has started ✅
-- B) To set more ambitious goals for yourself
-- C) To give up on a plan halfway
-- D) To take credit for someone else's success
+- B) To set more ambitious goals for yourself after reaching your old ones
+- C) To give up on a plan halfway through when it starts to look difficult
+- D) To take credit for someone else's success after the work is finished
 
 **Meaning:** To change the rules or criteria of a process, usually to someone's disadvantage, once it's already under way.  
 **Tone and usage:** Negative. It's an accusation of bad faith, common in negotiations, politics and arguments.  
@@ -65,9 +65,9 @@ Source: [Wiktionary: move the goalposts](https://en.wiktionary.org/wiki/move_the
 *This idiom comes from an official role in the Catholic Church that was created in 1587.*
 
 - A) To argue against a position, not necessarily because you believe it, to test it ✅
-- B) To defend someone who's obviously guilty
-- C) To tempt someone into doing something wrong
-- D) To secretly work against your own team
+- B) To defend someone who's obviously guilty because it's your job to
+- C) To tempt someone into doing something you know they'll regret
+- D) To secretly work against your own team while pretending to help
 
 **Meaning:** To argue the opposing side of an issue for the sake of debate or to test an idea's strength.  
 **Tone and usage:** Neutral to positive in meetings and seminars. It can annoy people when it's used to dodge responsibility for an unpopular opinion.  
@@ -83,9 +83,9 @@ Source: [Wikipedia: Devil's advocate](https://en.wikipedia.org/wiki/Devil%27s_ad
 *This idiom came into English from German, where it was first recorded in 1512.*
 
 - A) To get rid of something valuable while getting rid of something unwanted ✅
-- B) To overreact to a small problem
-- C) To abandon a responsibility
-- D) To start over from scratch
+- B) To overreact to a small problem by changing everything at once
+- C) To abandon a responsibility just when people are counting on you
+- D) To give up on something and start over completely from scratch
 
 **Meaning:** To discard something good along with the bad parts you're trying to get rid of.  
 **Tone and usage:** A warning. Usually used to argue for reform instead of abolishing something.  
@@ -159,9 +159,9 @@ Source: [Wiktionary: beg the question](https://en.wiktionary.org/wiki/beg_the_qu
 *This idiom comes from Shakespeare's Hamlet, and it's often misquoted.*
 
 - A) To be harmed by your own plan to harm someone else ✅
-- B) To be promoted beyond your ability
-- C) To win by luck
-- D) To be stuck in a trap you saw coming
+- B) To be promoted beyond your ability and then fail in public
+- C) To win by pure luck after everyone expected you to lose
+- D) To walk into a trap that you had clearly seen coming
 
 **Meaning:** To be hurt or defeated by your own scheme against someone else.  
 **Tone and usage:** Wry and satisfied. People use it when a schemer gets what they deserve.  
@@ -195,9 +195,9 @@ Source: [Wikipedia: Hobson's choice](https://en.wikipedia.org/wiki/Hobson%27s_ch
 *This idiom names a city in northeast England and has been recorded since the 1600s.*
 
 - A) To bring something to a place that already has plenty of it ✅
-- B) To do dirty, thankless work
-- C) To deliver bad news
-- D) To make a long trip for nothing
+- B) To do the dirty, thankless work that nobody else will take on
+- C) To deliver bad news to people who are already struggling
+- D) To make a long and difficult journey that turns out to be for nothing
 
 **Meaning:** To do something pointless by supplying something where it's already abundant.  
 **Tone and usage:** Lightly mocking. More British than American, and it sounds a bit old-fashioned and witty.  
@@ -213,9 +213,9 @@ Source: [Wiktionary: carry coals to Newcastle](https://en.wiktionary.org/wiki/ca
 *This idiom is a misquotation of a line from Shakespeare's King John.*
 
 - A) To spoil something already beautiful by trying to improve it ✅
-- B) To flatter someone excessively
-- C) To hide a flaw behind decoration
-- D) To celebrate a victory too early
+- B) To flatter someone so much that the praise stops meaning anything
+- C) To hide a serious flaw behind attractive decoration or packaging
+- D) To celebrate a victory too early, before it's actually been won
 
 **Meaning:** To add unnecessary ornament or improvement to something that is already fine.  
 **Tone and usage:** Gently critical. Common in editing, design and cooking.  
@@ -231,9 +231,9 @@ Source: [Wiktionary: gild the lily](https://en.wiktionary.org/wiki/gild_the_lily
 *This idiom comes from an 1895 cartoon in the British humor magazine Punch.*
 
 - A) Something that's partly good and partly bad ✅
-- B) A small gift given out of duty
-- C) An easy job
-- D) A promise that's never kept
+- B) A small gift given out of duty, not affection
+- C) An easy job that pays far more than it should
+- D) A promise made with no intention of keeping it
 
 **Meaning:** Something with both good and bad parts, so it's hard to judge overall.  
 **Tone and usage:** Wry and British. Strictly, the joke is that a bad egg can't be good in parts, so it can imply polite evasion of the fact that something is bad.  
@@ -249,9 +249,9 @@ Source: [Wikipedia: Curate's egg](https://en.wikipedia.org/wiki/Curate%27s_egg) 
 *This idiom comes from a 1735 poem by Alexander Pope.*
 
 - A) To criticize by praising something so weakly it sounds like disapproval ✅
-- B) To praise someone who doesn't deserve it
-- C) To give praise you don't mean
-- D) To praise someone behind their back
+- B) To praise someone who doesn't deserve it in order to win their favor
+- C) To give praise you don't mean so that someone will return the favor
+- D) To praise someone warmly in public while criticizing them in private
 
 **Meaning:** To express disapproval indirectly by giving only weak or half-hearted praise.  
 **Tone and usage:** Describes a passive-aggressive move. Useful for spotting what reference letters and reviews really mean.  
@@ -267,9 +267,9 @@ Source: [Wiktionary: damn with faint praise](https://en.wiktionary.org/wiki/damn
 *This idiom comes from a medieval fable about a group of mice.*
 
 - A) To take on a dangerous task for the good of the group ✅
-- B) To warn people too late
-- C) To make a lot of noise about nothing
-- D) To trick a stronger opponent
+- B) To warn people about a danger after it's too late to avoid it
+- C) To make a lot of noise about a problem that doesn't really matter
+- D) To trick a stronger opponent into defeating themselves
 
 **Meaning:** To undertake a risky or difficult task that benefits others, especially one everyone agrees on but nobody wants to do.  
 **Tone and usage:** Admiring of whoever does it. Often used in the form 'who will bell the cat?' to point out that a plan is easy to approve but hard to carry out.  
@@ -285,9 +285,9 @@ Source: [Wikipedia: Belling the Cat](https://en.wikipedia.org/wiki/Belling_the_C
 *This idiom dates to the late 1800s and is more common in British English than American.*
 
 - A) Time off spent doing much the same thing as your work ✅
-- B) A very short vacation
-- C) A trip taken on a tight budget
-- D) A day off you didn't ask for
+- B) A vacation so short you're back at work before you've relaxed
+- C) A trip taken on a tight budget, using only public transportation
+- D) A day off your employer gives you that you didn't ask for
 
 **Meaning:** A vacation or break spent doing something similar to one's usual job.  
 **Tone and usage:** Lightly humorous, sometimes affectionate. Mostly British.  
@@ -365,9 +365,9 @@ Source: [Wikipedia: Crossing the Rubicon](https://en.wikipedia.org/wiki/Crossing
 *This idiom comes from a story told by the Roman writer Cicero about a courtier in the Greek city of Syracuse.*
 
 - A) A constant threat hanging over someone, especially someone in power ✅
-- B) A decisive solution to a hard problem
-- C) A weapon that turns against its owner
-- D) A reward that's out of reach
+- B) A bold, decisive solution to a problem that seemed impossible
+- C) A weapon or tactic that ends up turning against its owner
+- D) A reward that's always dangled just slightly out of reach
 
 **Meaning:** An ever-present danger, especially one that comes with power or good fortune.  
 **Tone and usage:** Ominous and somewhat formal. Common in politics and finance.  
@@ -413,9 +413,9 @@ Source: [Wikipedia: Alea iacta est](https://en.wikipedia.org/wiki/Alea_iacta_est
 *This idiom refers to a battle fought in present-day Belgium in 1815.*
 
 - A) To suffer a final, decisive defeat ✅
-- B) To win against the odds
-- C) To arrive just in time
-- D) To change sides
+- B) To win a battle against overwhelming odds
+- C) To arrive at the last moment, just in time
+- D) To switch sides at the worst possible time
 
 **Meaning:** To experience a decisive, final defeat.  
 **Tone and usage:** Dramatic and often a little ironic.  
@@ -431,9 +431,9 @@ Source: [Wiktionary: meet one's Waterloo](https://en.wiktionary.org/wiki/meet_on
 *This idiom dates back to the 1600s, when 'pale' meant a fence or a fenced-off area.*
 
 - A) Outside the bounds of acceptable behavior ✅
-- B) Very sickly
-- C) Too far away to reach
-- D) Exceptionally brilliant
+- B) Looking very sickly and pale from illness
+- C) Too far away from home to be reached easily
+- D) Brilliant beyond what anyone expected
 
 **Meaning:** Outside the bounds of acceptable behavior; unacceptable.  
 **Tone and usage:** Strongly disapproving, and a bit formal.  
@@ -449,9 +449,9 @@ Source: [Wiktionary: beyond the pale](https://en.wiktionary.org/wiki/beyond_the_
 *This idiom comes from a story about the kings of Siam, now Thailand.*
 
 - A) A possession that costs more to keep than it's worth ✅
-- B) A rare and lucky find
-- C) An obvious problem everyone ignores
-- D) A harmless lie
+- B) A rare and lucky find that brings good fortune
+- C) An obvious problem that everyone in the room ignores
+- D) A harmless lie told to spare someone's feelings
 
 **Meaning:** A possession or project that is expensive to maintain and hard to get rid of.  
 **Tone and usage:** Critical. Often used for big public projects like stadiums built for one event.  
@@ -503,9 +503,9 @@ Source: [Wiktionary: steal someone's thunder](https://en.wiktionary.org/wiki/ste
 *This idiom has been used for centuries to criticize government and bureaucracy.*
 
 - A) Excessive bureaucracy and paperwork ✅
-- B) Rules that protect workers
-- C) A warning sign
-- D) Censorship of the press
+- B) Safety rules that protect workers on the job
+- C) A warning sign marking off a dangerous area
+- D) Government censorship of the press and media
 
 **Meaning:** Excessive bureaucracy or adherence to rules and formalities.  
 **Tone and usage:** Negative. Common in business and policy debates.  
@@ -583,9 +583,9 @@ Source: [Wiktionary: Achilles' heel](https://en.wiktionary.org/wiki/Achilles%27_
 *This idiom comes from an ancient Greek myth recorded by the poet Hesiod around 700 BCE.*
 
 - A) To start something that causes many unforeseen problems ✅
-- B) To reveal a pleasant surprise
-- C) To solve a long-standing mystery
-- D) To betray a secret
+- B) To reveal a pleasant surprise that someone had been hiding
+- C) To solve a mystery that has puzzled people for a long time
+- D) To betray a secret that someone trusted you to keep safe
 
 **Meaning:** To do something that causes many unforeseen troubles.  
 **Tone and usage:** Warning or regretful. Used for actions that can't easily be undone.  
@@ -619,9 +619,9 @@ Source: [Wiktionary: Trojan horse](https://en.wiktionary.org/wiki/Trojan_horse) 
 *This idiom refers to a Trojan princess in Greek mythology.*
 
 - A) Someone whose accurate warnings are ignored ✅
-- B) Someone who spreads false rumors
-- C) A person who brings bad luck
-- D) A charismatic leader
+- B) Someone who spreads false and alarming rumors
+- C) A person who seems to bring bad luck wherever they go
+- D) A charismatic leader who wins people over easily
 
 **Meaning:** A person whose accurate predictions of disaster are not believed.  
 **Tone and usage:** Sympathetic, with a hint of tragedy.  
@@ -657,9 +657,9 @@ Source: [Wiktionary: Faustian bargain](https://en.wiktionary.org/wiki/Faustian_b
 *This idiom comes from a 17th-century Spanish novel about a would-be knight.*
 
 - A) To fight imaginary enemies or hopeless battles ✅
-- B) To work very hard with no pay
-- C) To change your mind often
-- D) To be easily distracted
+- B) To work very hard for a long time with no pay
+- C) To change your mind often about what you believe
+- D) To get easily distracted by small, shiny things
 
 **Meaning:** To attack imaginary enemies or wrongs, or to fight a battle that can't be won.  
 **Tone and usage:** Gently mocking, often with some sympathy for the idealist.  

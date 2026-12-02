@@ -124,10 +124,10 @@ Source: [AP via ABC7: Spain wins the World Cup](https://abc7news.com/amp/post/sp
 
 *Brazil held its presidential runoff on October 25, 2026, between President Luiz Inácio Lula da Silva and Senator Flávio Bolsonaro, the son of former president Jair Bolsonaro.*
 
-- A) He was the first candidate since 1989 to win the runoff after losing the first round ✅
-- B) He became the first president to win a fifth term
-- C) He won every single state
-- D) It was the first election held using paper ballots
+- A) He was the first since 1989 to win the runoff after losing the first round ✅
+- B) He became the first Brazilian president ever elected to a fifth term
+- C) He carried every state, the first sweep since the return to democracy
+- D) He was the first candidate elected under a new ranked-choice ballot
 
 Lula won about 51% to Bolsonaro's 48%, a fourth term. No candidate had come from behind in the first round to win the runoff since Brazil restored direct elections in 1989. Bolsonaro refused to accept the result and said he would seek to annul it.
 

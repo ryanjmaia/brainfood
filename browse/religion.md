@@ -43,9 +43,9 @@ Source: [Wikipedia: Five Pillars of Islam](https://en.wikipedia.org/wiki/Five_Pi
 *About 85 to 90% of Muslims today are Sunni and about 10 to 15% are Shia. Iran and Iraq have Shia majorities.*
 
 - A) Who should lead the Muslim community after the Prophet Muhammad's death ✅
-- B) Whether the Quran should be translated from Arabic
-- C) Which direction to face during prayer
-- D) Whether Jerusalem or Mecca was the holiest city
+- B) Whether the Quran could be translated out of Arabic
+- C) Which direction Muslims should face during daily prayer
+- D) Whether Jerusalem or Mecca was Islam's holiest city
 
 Shia means 'partisans' of Ali, Muhammad's cousin and son-in-law, whom they believe should have succeeded him. Sunnis accepted the elected caliphs, starting with Abu Bakr. The killing of Ali's son Husayn at Karbala in 680 is still mourned by Shia Muslims every year on Ashura.
 
@@ -63,9 +63,9 @@ Source: [Wikipedia: Shia–Sunni relations](https://en.wikipedia.org/wiki/Shia%E
 *During Ramadan, Muslims fast from dawn to sunset for a month. Over a lifetime, a Muslim will fast through Ramadan in every season of the year.*
 
 - A) The Islamic calendar is lunar, about 11 days shorter than the solar year ✅
-- B) Each country sets its own date
-- C) It's timed to the harvest, which varies
-- D) It always starts on the spring equinox
+- B) Each country's religious authorities set their own date for it
+- C) It's timed to the harvest, which changes from year to year
+- D) It's tied to the spring equinox, which shifts a little each year
 
 The Islamic calendar has 12 lunar months adding up to about 354 days, so Ramadan moves roughly 11 days earlier every year and cycles through the seasons about every 33 years. Each month traditionally begins with the sighting of the new crescent moon.
 
@@ -158,8 +158,8 @@ Source: [Wikipedia: Sufism](https://en.wikipedia.org/wiki/Sufism) · `rel-036`
 
 - A) Catholic and Protestant
 - B) Roman Catholic and Eastern Orthodox ✅
-- C) Orthodox and Coptic
-- D) Arian and Nicene
+- C) Eastern Orthodox and Coptic
+- D) Arian and Nicene Christians
 
 The main disputes were the pope's claim to authority over the whole church and the 'filioque,' a phrase the Western church added to the Nicene Creed about the Holy Spirit. The mutual excommunications were only lifted in 1965. The Catholic-Protestant split came with the Reformation, nearly 500 years later.
 
@@ -193,9 +193,9 @@ Source: [Wikipedia: Ninety-five Theses](https://en.wikipedia.org/wiki/Ninety-fiv
 *The Second Vatican Council (1962–1965) brought together around 2,500 bishops to update the Catholic Church for the modern world.*
 
 - A) Allowing Mass to be said in local languages instead of only Latin ✅
-- B) Ending the requirement of celibacy for priests
-- C) Declaring the pope infallible
-- D) Allowing women to become priests
+- B) Ending the requirement that Catholic priests remain celibate
+- C) Declaring that the pope is infallible on matters of faith
+- D) Allowing women to be ordained as deacons and priests
 
 Vatican II also opened dialogue with other Christian churches and other religions, and its declaration Nostra aetate rejected blaming Jews collectively for the death of Jesus. Papal infallibility was declared at the First Vatican Council in 1870.
 
@@ -223,9 +223,9 @@ Source: [Wikipedia: First Council of Nicaea](https://en.wikipedia.org/wiki/First
 *Christmas is always on December 25 in the Western calendar, but Easter moves from year to year.*
 
 - A) The first Sunday after the first full moon on or after the spring equinox ✅
-- B) The first Sunday in April
-- C) Forty days after Ash Wednesday
-- D) The Sunday closest to Passover
+- B) The first Sunday in April, fixed by a council in the Middle Ages
+- C) Exactly forty days after Ash Wednesday, at the end of Lent
+- D) The Sunday closest to Passover, following the Hebrew calendar
 
 The rule, set at the Council of Nicaea in 325, puts Easter between March 22 and April 25. Orthodox churches use the older Julian calendar, so their Easter usually falls later.
 
@@ -321,9 +321,9 @@ Source: [Wikipedia: Middle Way](https://en.wikipedia.org/wiki/Middle_Way) · `re
 *Nirvana is the goal of Buddhist practice, the end of the cycle of rebirth. In English it has come to mean any state of perfect bliss.*
 
 - A) Blowing out, as of a flame ✅
-- B) Heaven
-- C) Union with God
-- D) Perfect knowledge
+- B) Entering a heavenly paradise
+- C) Union with God, as of rivers
+- D) Perfect knowledge of all things
 
 Nirvana means 'blowing out' or 'extinguishing.' What gets extinguished is the fire of craving, hatred and delusion that keeps beings trapped in suffering and rebirth. It isn't a place, and it's different from the Hindu idea of union with Brahman.
 
@@ -364,9 +364,9 @@ Source: [Wikipedia: Three marks of existence](https://en.wikipedia.org/wiki/Thre
 *The 18th-century Japanese Zen master Hakuin famously asked his students: 'Two hands clap and there is a sound. What is the sound of one hand?'*
 
 - A) A paradoxical question or story used to push past logical thinking ✅
-- B) A short poem of 17 syllables
-- C) A sacred text that contains the Buddha's sermons
-- D) A breathing exercise for meditation
+- B) A short poem of 17 syllables written to capture a single moment
+- C) A sacred text collecting sermons the Buddha gave to his disciples
+- D) A breathing exercise used to calm the mind before meditation
 
 A koan has no logical answer. Students meditate on it for months or years until ordinary reasoning gives way to direct insight. Rinzai Zen uses koans heavily, while Sōtō Zen focuses more on 'just sitting' (shikantaza). A 17-syllable poem is a haiku.
 
@@ -394,9 +394,9 @@ Source: [Wikipedia: Tibetan Buddhism](https://en.wikipedia.org/wiki/Tibetan_Budd
 *Mahayana Buddhism places a special ideal at the center of the spiritual path.*
 
 - A) Someone who delays their own final nirvana to help all beings reach enlightenment ✅
-- B) A Buddhist monk who has taken a vow of silence
-- C) A sacred text read at funerals
-- D) A temple built over the Buddha's relics
+- B) A Buddhist monk who has taken a lifelong vow of silence and solitude
+- C) A sacred text read aloud at funerals to guide the dead to rebirth
+- D) A temple built over relics of the Buddha, such as a tooth or bone
 
 Bodhisattvas are driven by compassion. The most popular, Avalokiteshvara (Guanyin in China, Kannon in Japan), is believed to hear the cries of the world. A temple built over relics is a stupa.
 
@@ -427,9 +427,9 @@ Source: [Wikipedia: Schools of Buddhism](https://en.wikipedia.org/wiki/Schools_o
 *Taoism (or Daoism) grew up in China alongside Confucianism, but where Confucius stressed duty and ritual, Taoist thinkers urged living in harmony with the Tao, the natural 'Way' of things.*
 
 - A) Effortless action: acting in harmony with nature instead of forcing things ✅
-- B) Doing absolutely nothing
-- C) Strict obedience to one's parents
-- D) The balance of light and dark forces
+- B) Doing absolutely nothing and withdrawing completely from society
+- C) Strict obedience to one's parents, elders and the emperor
+- D) The balance of light and dark forces that run through all things
 
 Wu wei is often translated as 'non-action,' but it doesn't mean being passive. It means acting without strain, the way water flows around rocks or a skilled craftsman works without thinking. Strict obedience to parents is the Confucian virtue of filial piety, and the balance of light and dark describes yin and yang.
 
@@ -487,9 +487,9 @@ Source: [Wikipedia: Zhuangzi (book)](https://en.wikipedia.org/wiki/Zhuangzi_(boo
 *The black-and-white taijitu symbol, with a dot of each color inside the other, is one of the most recognizable images from Chinese thought.*
 
 - A) Opposite forces that depend on and turn into each other ✅
-- B) The eternal battle between good and evil
-- C) Heaven and hell
-- D) Male superiority over female
+- B) The eternal battle between good and evil that one side must win
+- C) Heaven and hell, the two places souls go after death
+- D) The natural superiority of the masculine over the feminine
 
 Yin (dark, cool, receptive) and yang (bright, warm, active) aren't good and evil. Each contains the seed of the other and needs the other to exist, like night and day or rest and activity. The idea runs through Taoism, Chinese medicine and the I Ching.
 
@@ -517,9 +517,9 @@ Source: [Wikipedia: Tao Te Ching](https://en.wikipedia.org/wiki/Tao_Te_Ching) ·
 *The Tao Te Ching, traditionally attributed to Laozi, is one of the most translated books in the world.*
 
 - A) About 5,000 Chinese characters, in 81 short chapters ✅
-- B) About 500 pages
-- C) About 50 pages of prose
-- D) Several volumes
+- B) About 500 pages, in 12 books of prose
+- C) About 50,000 characters, in 300 chapters
+- D) Several volumes of dialogues and sayings
 
 Its 81 chapters are short, poetic and open to many readings, which partly explains why there are so many translations. It's divided into two parts, on the Tao (the Way) and on Te (virtue or power).
 
@@ -580,9 +580,9 @@ Source: [Wikipedia: Vedas](https://en.wikipedia.org/wiki/Vedas) · `rel-025`
 *Part of the epic Mahabharata, this 700-verse poem is set on a battlefield just before a great war between cousins.*
 
 - A) The warrior Arjuna and the god Krishna, acting as his charioteer ✅
-- B) Rama and his wife Sita
-- C) Shiva and Parvati
-- D) The Buddha and his disciple Ananda
+- B) Prince Rama and his wife Sita, during their exile in the forest
+- C) The god Shiva and his wife Parvati, on Mount Kailash
+- D) The Buddha and his disciple Ananda, near the end of his life
 
 Arjuna loses heart at the thought of fighting his own relatives, and Krishna teaches him about duty (dharma), action without attachment to results, and devotion. Gandhi called it his 'spiritual dictionary.'
 
@@ -624,9 +624,9 @@ Source: [Wikipedia: Guru Nanak](https://en.wikipedia.org/wiki/Guru_Nanak) · `re
 *Judaism has a written scripture, the Hebrew Bible, and a vast tradition of rabbinic discussion about how to interpret and live by it.*
 
 - A) The central collection of rabbinic law and commentary, built around the Mishnah ✅
-- B) The first five books of the Hebrew Bible
-- C) The Jewish prayer book
-- D) The main text of Jewish mysticism
+- B) The first five books of the Hebrew Bible, also called the Five Books of Moses
+- C) The Jewish prayer book used for daily, Sabbath and holiday services
+- D) The main text of Kabbalah, the Jewish mystical tradition, written in Aramaic
 
 The Talmud combines the Mishnah (an early collection of oral law, around 200 CE) with the Gemara, centuries of rabbinic debate about it. The Babylonian Talmud runs to over 2,700 pages, and arguments are often recorded without a final ruling. The first five books are the Torah, the prayer book is the Siddur and the main mystical text is the Zohar.
 
@@ -690,9 +690,9 @@ Source: [Wikipedia: Passover](https://en.wikipedia.org/wiki/Passover) · `rel-03
 *Shinto, Japan's indigenous religion, has no founder and no single sacred text. Its shrines are marked by distinctive gates called torii.*
 
 - A) Spirits or divine presences found in nature, places, ancestors and people ✅
-- B) Priests who perform shrine rituals
-- C) The sacred scriptures of Shinto
-- D) Spiritual warriors who protect the emperor
+- B) Priests who perform the purification rituals at Shinto shrines
+- C) The sacred scriptures of Shinto, written down in ancient times
+- D) Spiritual warriors whose duty is to protect the emperor
 
 Kami can be a mountain like Fuji, a waterfall, an ancestor or a force like wind. The sun goddess Amaterasu is among the most important, and Japan's imperial family traditionally claims descent from her. Most Japanese people mix Shinto and Buddhist practices without seeing a conflict.
 
@@ -838,9 +838,9 @@ Source: [Wikipedia: Eastern philosophy](https://en.wikipedia.org/wiki/Eastern_ph
 *Jain monks may sweep the ground ahead of them and wear cloths over their mouths to avoid harming even tiny insects.*
 
 - A) Ahimsa, non-violence toward all living things ✅
-- B) Karma yoga, selfless action
-- C) Wu wei, effortless action
-- D) Bhakti, devotion to God
+- B) Karma yoga, selfless action without attachment
+- C) Wu wei, effortless action in harmony with nature
+- D) Bhakti, loving devotion to a personal god
 
 Ahimsa is central to Jainism and shapes a strictly vegetarian diet, often avoiding root vegetables too. The idea deeply influenced Gandhi, who grew up in Gujarat around Jain neighbors. Wu wei is Taoist.
 

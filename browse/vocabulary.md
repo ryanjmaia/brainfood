@@ -30,10 +30,10 @@ Source: [Merriam-Webster: sui generis](https://www.merriam-webster.com/dictionar
 
 *This adjective came into English through French in the 1300s. It also has an older, literal meaning that describes a color.*
 
-- A) Bloodthirsty
-- B) Gloomy and pessimistic
+- A) Bloodthirsty and eager for violence
+- B) Gloomy and pessimistic about the future
 - C) Optimistic, especially in a hard situation ✅
-- D) Cautious and hesitant
+- D) Cautious and hesitant in the face of risk
 
 **Definition:** Confidently optimistic and cheerful, especially in a difficult situation.  
 **Connotation:** Positive, but often with a hint that the optimism might not be justified.  
@@ -74,9 +74,9 @@ Source: [Merriam-Webster: insouciant](https://www.merriam-webster.com/dictionary
 *This adjective comes from Latin and is often used in sports and political reporting.*
 
 - A) Eager to argue or fight; aggressively defiant ✅
-- B) Truthful to a fault
-- C) Slow-moving
-- D) Easily fooled
+- B) Truthful to a fault, even when it hurts
+- C) Slow-moving and reluctant to act at all
+- D) Easily fooled; quick to believe anything
 
 **Definition:** Eager or quick to argue or fight; aggressively defiant.  
 **Connotation:** Negative. It suggests surly hostility rather than principled resistance.  
@@ -92,9 +92,9 @@ Source: [Merriam-Webster: truculent](https://www.merriam-webster.com/dictionary/
 *This noun is common in Stoic philosophy and in modern writing about leadership.*
 
 - A) Calm and composure, especially under pressure ✅
-- B) Equal treatment for everyone
-- C) A balanced diet
-- D) A fair division of property
+- B) Equal treatment for everyone under the law
+- C) A careful balance between work and rest
+- D) A fair and even division of shared property
 
 **Definition:** Mental calmness and evenness of temper, especially in a difficult situation.  
 **Connotation:** Positive and admiring.  
@@ -112,9 +112,9 @@ Source: [Merriam-Webster: equanimity](https://www.merriam-webster.com/dictionary
 *This five-syllable adjective comes from Latin and turns up most often in political commentary and editorials.*
 
 - A) Showing a lack of courage ✅
-- B) Small-minded and petty about money
-- C) Easily angered
-- D) Excessively proud
+- B) Petty about small sums of money
+- C) Easily angered by small things
+- D) Excessively proud of oneself
 
 **Definition:** Lacking courage and resolve; timid.  
 **Connotation:** Strongly negative and a bit theatrical. It's a high-register way to call someone cowardly, often aimed at leaders.  
@@ -148,9 +148,9 @@ Source: [Merriam-Webster: perfidious](https://www.merriam-webster.com/dictionary
 *This adjective has been in English since the 1400s and shares a Latin root with the word 'sequel.'*
 
 - A) Excessively eager to please or obey ✅
-- B) Quietly rebellious
-- C) Obsessed with details
-- D) Openly hostile
+- B) Quietly rebellious toward authority
+- C) Obsessed with the smallest details
+- D) Openly hostile and quick to argue
 
 **Definition:** Excessively eager to please or obey; fawning.  
 **Connotation:** Negative. It suggests servility and a lack of self-respect, often with an ulterior motive.  
@@ -166,9 +166,9 @@ Source: [Merriam-Webster: obsequious](https://www.merriam-webster.com/dictionary
 *This adjective entered English in the 1800s and shows up often in reporting on negotiations, courts and diplomacy.*
 
 - A) Stubbornly uncooperative toward authority ✅
-- B) Easily persuaded
-- C) Forgetful
-- D) Shy and withdrawn
+- B) Easily persuaded by anyone in charge
+- C) Forgetful about rules and obligations
+- D) Shy and withdrawn around authority
 
 **Definition:** Having an obstinately uncooperative attitude toward authority or discipline.  
 **Connotation:** Negative from the point of view of whoever is in charge. Common in politics and diplomacy.  
@@ -184,9 +184,9 @@ Source: [Merriam-Webster: recalcitrant](https://www.merriam-webster.com/dictiona
 *This adjective comes from Latin and has an exact opposite built from the same root word, 'animus.'*
 
 - A) Generous and forgiving, especially toward a rival ✅
-- B) Extremely large
-- C) Boastful about one's success
-- D) Wealthy and influential
+- B) Extremely large in size, scale or ambition
+- C) Boastful and smug about one's own success
+- D) Wealthy, powerful and very well connected
 
 **Definition:** Generous or forgiving, especially toward a rival or someone less powerful.  
 **Connotation:** Strongly positive. It implies the moral high ground, often in victory.  
@@ -283,9 +283,9 @@ Source: [Merriam-Webster: laconic](https://www.merriam-webster.com/dictionary/la
 *This four-syllable verb came into English from Latin in the 1500s.*
 
 - A) To make something unclear or hard to understand ✅
-- B) To delay something on purpose
-- C) To criticize harshly
-- D) To exaggerate
+- B) To delay something on purpose to avoid it
+- C) To criticize someone harshly and in public
+- D) To exaggerate something to make it sound bigger
 
 **Definition:** To make obscure, unclear or unintelligible.  
 **Connotation:** Negative. It usually implies a deliberate attempt to confuse or mislead.  
@@ -303,9 +303,9 @@ Source: [Merriam-Webster: obfuscate](https://www.merriam-webster.com/dictionary/
 *English borrowed this word from German, and it became widely used in English during the First World War.*
 
 - A) Made as an inferior substitute for something else ✅
-- B) Old-fashioned
-- C) Mass-produced
-- D) Illegal or smuggled
+- B) Old-fashioned and no longer in common use
+- C) Mass-produced cheaply in large factories
+- D) Brought in illegally, without paying tax
 
 **Definition:** Used as an imitation or substitute, usually for something better.  
 **Connotation:** Negative. It suggests something fake, cheap or disappointing compared to the real thing.  
@@ -341,9 +341,9 @@ Source: [Merriam-Webster: perspicacious](https://www.merriam-webster.com/diction
 *This adjective came into English from Latin in the 1600s and turns up most often in academic writing.*
 
 - A) Little known and hard to understand ✅
-- B) Recently renovated
-- C) Deeply regretted
-- D) Calmly reasonable
+- B) Recently restored or renovated
+- C) Deeply regretted after the fact
+- D) Calm, sensible and reasonable
 
 **Definition:** Little known; dealing with obscure or difficult knowledge.  
 **Connotation:** Neutral to admiring, though it can hint that something is needlessly obscure.  
@@ -359,9 +359,9 @@ Source: [Merriam-Webster: recondite](https://www.merriam-webster.com/dictionary/
 *This adjective is often used after the fact, in obituaries and in histories of financial crises.*
 
 - A) Having knowledge of events before they happen ✅
-- B) Present at the time
-- C) Officially prescribed
-- D) Painfully self-aware
+- B) Present at the time and place an event happens
+- C) Officially prescribed or ordered by authority
+- D) Painfully self-aware and easily embarrassed
 
 **Definition:** Having or showing knowledge of events before they take place.  
 **Connotation:** Admiring. It credits foresight, usually confirmed later.  
@@ -379,9 +379,9 @@ Source: [Merriam-Webster: prescient](https://www.merriam-webster.com/dictionary/
 *This phrase is named after a Greek king who fought the Roman Republic in the 3rd century BCE.*
 
 - A) A win that costs so much it's almost a defeat ✅
-- B) A victory won by trickery
-- C) A win against overwhelming odds
-- D) A win that's later overturned
+- B) A victory won by trickery instead of strength
+- C) A win against overwhelming, impossible odds
+- D) A win that's later overturned on appeal
 
 **Definition:** A victory won at such great cost to the victor that it is tantamount to defeat.  
 **Connotation:** Negative and ironic. Used to warn that a win isn't worth what it costs.  
@@ -419,9 +419,9 @@ Source: [Merriam-Webster: Sisyphean](https://www.merriam-webster.com/dictionary/
 *This noun comes from Ancient Greek and is a staple of international relations theory.*
 
 - A) Dominance of one group or state over others ✅
-- B) Rule by a small group
-- C) A balance of power among equals
-- D) Government by religious leaders
+- B) Rule by a small group of wealthy families
+- C) A balance of power among equal states
+- D) Government by religious leaders or clergy
 
 **Definition:** Leadership or dominance, especially by one country or social group over others.  
 **Connotation:** Neutral in political science, but often critical in everyday use, suggesting power that's imposed and taken for granted.  
@@ -625,9 +625,9 @@ Source: [Merriam-Webster](https://www.merriam-webster.com/) · `voc-i11`
 *This adjective came into English from Latin in the 1600s and is a favorite of theater and book critics.*
 
 - A) Naive and simplistic, or dull ✅
-- B) Youthfully energetic
-- C) Overly decorated
-- D) Sharply witty
+- B) Youthfully energetic and lively
+- C) Overly decorated, fussy, or ornate
+- D) Sharply witty and quick to joke
 
 **Definition:** Naive, simplistic and superficial; also, dull and lacking interest.  
 **Connotation:** Dismissive and condescending. Calling an argument jejune means it's immature or shallow.  
@@ -643,9 +643,9 @@ Source: [Merriam-Webster: jejune](https://www.merriam-webster.com/dictionary/jej
 *This word comes from Greek through Latin, and doctors once used it for a particular kind of medicine.*
 
 - A) Inoffensive and bland, unlikely to provoke anyone ✅
-- B) Harshly critical
-- C) Mysterious and hard to define
-- D) Legally binding
+- B) Harshly critical and meant to wound someone
+- C) Mysterious, elusive and very hard to define
+- D) Legally binding on everyone who has signed it
 
 **Definition:** Not likely to provoke disapproval; bland. As a noun, a painkiller.  
 **Connotation:** Usually mildly negative: something anodyne is safe to the point of saying nothing.  
@@ -663,9 +663,9 @@ Source: [Merriam-Webster: anodyne](https://www.merriam-webster.com/dictionary/an
 *This adjective is common in academic book reviews and media criticism.*
 
 - A) Promoting a particular point of view, especially a controversial one ✅
-- B) Hesitant and unsure
-- C) Caring and gentle
-- D) Long-lasting
+- B) Hesitant, tentative, and unsure of its own position
+- C) Caring and gentle, especially toward people who are hurting
+- D) Long-lasting and slow to change once it's established
 
 **Definition:** Expressing or promoting a particular cause or point of view, especially a contested one.  
 **Connotation:** Negative. It suggests a slanted presentation passing itself off as neutral.  
@@ -681,9 +681,9 @@ Source: [Merriam-Webster: tendentious](https://www.merriam-webster.com/dictionar
 *This adjective is common in formal writing and in judges' opinions.*
 
 - A) Apt; especially well suited to the situation ✅
-- B) Directly opposed
-- C) Placed side by side
-- D) Strangely unrelated
+- B) Directly opposed; on the opposite side
+- C) Placed side by side; next to each other
+- D) Strangely unrelated to the matter at hand
 
 **Definition:** Apt in the circumstances or in relation to something; relevant.  
 **Connotation:** Positive. Calling a remark apposite praises its timing and fit.  
@@ -701,9 +701,9 @@ Source: [Merriam-Webster: apposite](https://www.merriam-webster.com/dictionary/a
 *This adjective is mostly used in academic and legal writing.*
 
 - A) Serving no practical purpose; superfluous ✅
-- B) Extremely hard-working
-- C) Painfully slow
-- D) Openly hostile
+- B) Extremely hard-working; never resting
+- C) Painfully slow; dragging on too long
+- D) Openly hostile; looking for a fight
 
 **Definition:** Serving no practical purpose or result; unnecessary.  
 **Connotation:** Mildly dismissive and very formal. Editors use it about words or clauses that add nothing.  
@@ -719,9 +719,9 @@ Source: [Merriam-Webster: otiose](https://www.merriam-webster.com/dictionary/oti
 *This adjective came into English from Latin in the 1400s and is mostly used about writing and speeches.*
 
 - A) Using too many words; tediously long ✅
-- B) Very productive
-- C) Professional in manner
-- D) Fond of arguing
+- B) Very productive; producing a lot of work
+- C) Professional; polished and businesslike
+- D) Fond of arguing; always contradicting
 
 **Definition:** Using or containing too many words; tediously lengthy.  
 **Connotation:** Negative, but polite-sounding. A gentle way to say 'long-winded.'  
@@ -739,9 +739,9 @@ Source: [Merriam-Webster: prolix](https://www.merriam-webster.com/dictionary/pro
 *This adjective is often used in economics and business reporting, and sometimes about people.*
 
 - A) Extremely unwilling to spend money or resources ✅
-- B) Very generous
-- C) Related to religious ministry
-- D) Fond of luxury
+- B) Very generous with money and possessions
+- C) Related to the work of a church ministry
+- D) Fond of luxury and expensive possessions
 
 **Definition:** Very unwilling to spend money or use resources.  
 **Connotation:** Usually negative about people (stingy), but positive in science, where a parsimonious explanation is the simplest one that works.  
@@ -759,9 +759,9 @@ Source: [Merriam-Webster: parsimonious](https://www.merriam-webster.com/dictiona
 *This adjective is common in literary reviews and descriptions of music.*
 
 - A) Looking or sounding sad and dismal ✅
-- B) Slippery and smooth
-- C) Boastful
-- D) Light and cheerful
+- B) Slippery, smooth and well oiled
+- C) Boastful and loudly self-satisfied
+- D) Light, cheerful and full of energy
 
 **Definition:** Looking or sounding sad and dismal, often exaggeratedly so.  
 **Connotation:** Often slightly mocking: it suggests gloom laid on a bit thick.  
@@ -779,9 +779,9 @@ Source: [Merriam-Webster: lugubrious](https://www.merriam-webster.com/dictionary
 *This adjective comes from Latin and is common in workplace and legal writing.*
 
 - A) Done with minimal effort, as a routine duty ✅
-- B) Done perfectly
-- C) Done in secret
-- D) Done enthusiastically
+- B) Done perfectly, with no room for error
+- C) Done quietly and in complete secret
+- D) Done with enthusiasm and real interest
 
 **Definition:** Carried out with minimal effort or reflection, as a matter of routine.  
 **Connotation:** Negative. It suggests going through the motions.  
@@ -799,9 +799,9 @@ Source: [Merriam-Webster: perfunctory](https://www.merriam-webster.com/dictionar
 *This adjective is often used in writing about religion, music and love.*
 
 - A) Too great or extreme to be expressed in words ✅
-- B) Unable to be erased
-- C) Unbearably rude
-- D) Not effective
+- B) Impossible to erase or remove completely
+- C) Unbearably rude, crude, or offensive
+- D) Not effective; failing to produce results
 
 **Definition:** Too great or extreme to be expressed or described in words.  
 **Connotation:** Positive and elevated, usually about beauty, joy or the sacred.  

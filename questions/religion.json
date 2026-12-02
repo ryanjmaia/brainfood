@@ -20,8 +20,8 @@
       "options": [
         "Catholic and Protestant",
         "Roman Catholic and Eastern Orthodox",
-        "Orthodox and Coptic",
-        "Arian and Nicene"
+        "Eastern Orthodox and Coptic",
+        "Arian and Nicene Christians"
       ],
       "answer": 1,
       "explanation": "The main disputes were the pope's claim to authority over the whole church and the 'filioque,' a phrase the Western church added to the Nicene Creed about the Holy Spirit. The mutual excommunications were only lifted in 1965. The Catholic-Protestant split came with the Reformation, nearly 500 years later.",
@@ -50,9 +50,9 @@
       "prompt": "What was the original dispute that divided Sunni and Shia Muslims?",
       "options": [
         "Who should lead the Muslim community after the Prophet Muhammad's death",
-        "Whether the Quran should be translated from Arabic",
-        "Which direction to face during prayer",
-        "Whether Jerusalem or Mecca was the holiest city"
+        "Whether the Quran could be translated out of Arabic",
+        "Which direction Muslims should face during daily prayer",
+        "Whether Jerusalem or Mecca was Islam's holiest city"
       ],
       "answer": 0,
       "explanation": "Shia means 'partisans' of Ali, Muhammad's cousin and son-in-law, whom they believe should have succeeded him. Sunnis accepted the elected caliphs, starting with Abu Bakr. The killing of Ali's son Husayn at Karbala in 680 is still mourned by Shia Muslims every year on Ashura.",
@@ -93,7 +93,12 @@
       "id": "rel-007", "subject": "religion", "topic": "Buddhism", "type": "single", "added": "2026-11-27",
       "intro": "Nirvana is the goal of Buddhist practice, the end of the cycle of rebirth. In English it has come to mean any state of perfect bliss.",
       "prompt": "What does the Sanskrit word 'nirvana' literally mean?",
-      "options": ["Blowing out, as of a flame", "Heaven", "Union with God", "Perfect knowledge"],
+      "options": [
+        "Blowing out, as of a flame",
+        "Entering a heavenly paradise",
+        "Union with God, as of rivers",
+        "Perfect knowledge of all things"
+      ],
       "answer": 0,
       "explanation": "Nirvana means 'blowing out' or 'extinguishing.' What gets extinguished is the fire of craving, hatred and delusion that keeps beings trapped in suffering and rebirth. It isn't a place, and it's different from the Hindu idea of union with Brahman.",
       "source": {"label": "Wikipedia: Nirvana", "url": "https://en.wikipedia.org/wiki/Nirvana"},
@@ -117,9 +122,9 @@
       "prompt": "What is a koan in Zen Buddhism?",
       "options": [
         "A paradoxical question or story used to push past logical thinking",
-        "A short poem of 17 syllables",
-        "A sacred text that contains the Buddha's sermons",
-        "A breathing exercise for meditation"
+        "A short poem of 17 syllables written to capture a single moment",
+        "A sacred text collecting sermons the Buddha gave to his disciples",
+        "A breathing exercise used to calm the mind before meditation"
       ],
       "answer": 0,
       "explanation": "A koan has no logical answer. Students meditate on it for months or years until ordinary reasoning gives way to direct insight. Rinzai Zen uses koans heavily, while Sōtō Zen focuses more on 'just sitting' (shikantaza). A 17-syllable poem is a haiku.",
@@ -132,9 +137,9 @@
       "prompt": "What does the Taoist idea of 'wu wei' mean?",
       "options": [
         "Effortless action: acting in harmony with nature instead of forcing things",
-        "Doing absolutely nothing",
-        "Strict obedience to one's parents",
-        "The balance of light and dark forces"
+        "Doing absolutely nothing and withdrawing completely from society",
+        "Strict obedience to one's parents, elders and the emperor",
+        "The balance of light and dark forces that run through all things"
       ],
       "answer": 0,
       "explanation": "Wu wei is often translated as 'non-action,' but it doesn't mean being passive. It means acting without strain, the way water flows around rocks or a skilled craftsman works without thinking. Strict obedience to parents is the Confucian virtue of filial piety, and the balance of light and dark describes yin and yang.",
@@ -177,9 +182,9 @@
       "prompt": "What does yin and yang represent?",
       "options": [
         "Opposite forces that depend on and turn into each other",
-        "The eternal battle between good and evil",
-        "Heaven and hell",
-        "Male superiority over female"
+        "The eternal battle between good and evil that one side must win",
+        "Heaven and hell, the two places souls go after death",
+        "The natural superiority of the masculine over the feminine"
       ],
       "answer": 0,
       "explanation": "Yin (dark, cool, receptive) and yang (bright, warm, active) aren't good and evil. Each contains the seed of the other and needs the other to exist, like night and day or rest and activity. The idea runs through Taoism, Chinese medicine and the I Ching.",
@@ -215,9 +220,9 @@
       "prompt": "What is the Talmud?",
       "options": [
         "The central collection of rabbinic law and commentary, built around the Mishnah",
-        "The first five books of the Hebrew Bible",
-        "The Jewish prayer book",
-        "The main text of Jewish mysticism"
+        "The first five books of the Hebrew Bible, also called the Five Books of Moses",
+        "The Jewish prayer book used for daily, Sabbath and holiday services",
+        "The main text of Kabbalah, the Jewish mystical tradition, written in Aramaic"
       ],
       "answer": 0,
       "explanation": "The Talmud combines the Mishnah (an early collection of oral law, around 200 CE) with the Gemara, centuries of rabbinic debate about it. The Babylonian Talmud runs to over 2,700 pages, and arguments are often recorded without a final ruling. The first five books are the Torah, the prayer book is the Siddur and the main mystical text is the Zohar.",
@@ -231,9 +236,9 @@
       "prompt": "Which change did it bring about?",
       "options": [
         "Allowing Mass to be said in local languages instead of only Latin",
-        "Ending the requirement of celibacy for priests",
-        "Declaring the pope infallible",
-        "Allowing women to become priests"
+        "Ending the requirement that Catholic priests remain celibate",
+        "Declaring that the pope is infallible on matters of faith",
+        "Allowing women to be ordained as deacons and priests"
       ],
       "answer": 0,
       "explanation": "Vatican II also opened dialogue with other Christian churches and other religions, and its declaration Nostra aetate rejected blaming Jews collectively for the death of Jesus. Papal infallibility was declared at the First Vatican Council in 1870.",
@@ -246,9 +251,9 @@
       "prompt": "In Shinto, what are kami?",
       "options": [
         "Spirits or divine presences found in nature, places, ancestors and people",
-        "Priests who perform shrine rituals",
-        "The sacred scriptures of Shinto",
-        "Spiritual warriors who protect the emperor"
+        "Priests who perform the purification rituals at Shinto shrines",
+        "The sacred scriptures of Shinto, written down in ancient times",
+        "Spiritual warriors whose duty is to protect the emperor"
       ],
       "answer": 0,
       "explanation": "Kami can be a mountain like Fuji, a waterfall, an ancestor or a force like wind. The sun goddess Amaterasu is among the most important, and Japan's imperial family traditionally claims descent from her. Most Japanese people mix Shinto and Buddhist practices without seeing a conflict.",
@@ -306,9 +311,9 @@
       "prompt": "Why does Ramadan fall at a different time each year?",
       "options": [
         "The Islamic calendar is lunar, about 11 days shorter than the solar year",
-        "Each country sets its own date",
-        "It's timed to the harvest, which varies",
-        "It always starts on the spring equinox"
+        "Each country's religious authorities set their own date for it",
+        "It's timed to the harvest, which changes from year to year",
+        "It's tied to the spring equinox, which shifts a little each year"
       ],
       "answer": 0,
       "explanation": "The Islamic calendar has 12 lunar months adding up to about 354 days, so Ramadan moves roughly 11 days earlier every year and cycles through the seasons about every 33 years. Each month traditionally begins with the sighting of the new crescent moon.",
@@ -396,9 +401,9 @@
       "prompt": "Who are the two speakers in the Bhagavad Gita?",
       "options": [
         "The warrior Arjuna and the god Krishna, acting as his charioteer",
-        "Rama and his wife Sita",
-        "Shiva and Parvati",
-        "The Buddha and his disciple Ananda"
+        "Prince Rama and his wife Sita, during their exile in the forest",
+        "The god Shiva and his wife Parvati, on Mount Kailash",
+        "The Buddha and his disciple Ananda, near the end of his life"
       ],
       "answer": 0,
       "explanation": "Arjuna loses heart at the thought of fighting his own relatives, and Krishna teaches him about duty (dharma), action without attachment to results, and devotion. Gandhi called it his 'spiritual dictionary.'",
@@ -411,9 +416,9 @@
       "prompt": "What core Jain principle does this reflect?",
       "options": [
         "Ahimsa, non-violence toward all living things",
-        "Karma yoga, selfless action",
-        "Wu wei, effortless action",
-        "Bhakti, devotion to God"
+        "Karma yoga, selfless action without attachment",
+        "Wu wei, effortless action in harmony with nature",
+        "Bhakti, loving devotion to a personal god"
       ],
       "answer": 0,
       "explanation": "Ahimsa is central to Jainism and shapes a strictly vegetarian diet, often avoiding root vegetables too. The idea deeply influenced Gandhi, who grew up in Gujarat around Jain neighbors. Wu wei is Taoist.",
@@ -462,9 +467,9 @@
       "prompt": "How is the date of Easter set in Western churches?",
       "options": [
         "The first Sunday after the first full moon on or after the spring equinox",
-        "The first Sunday in April",
-        "Forty days after Ash Wednesday",
-        "The Sunday closest to Passover"
+        "The first Sunday in April, fixed by a council in the Middle Ages",
+        "Exactly forty days after Ash Wednesday, at the end of Lent",
+        "The Sunday closest to Passover, following the Hebrew calendar"
       ],
       "answer": 0,
       "explanation": "The rule, set at the Council of Nicaea in 325, puts Easter between March 22 and April 25. Orthodox churches use the older Julian calendar, so their Easter usually falls later.",
@@ -547,9 +552,9 @@
       "prompt": "What is a bodhisattva?",
       "options": [
         "Someone who delays their own final nirvana to help all beings reach enlightenment",
-        "A Buddhist monk who has taken a vow of silence",
-        "A sacred text read at funerals",
-        "A temple built over the Buddha's relics"
+        "A Buddhist monk who has taken a lifelong vow of silence and solitude",
+        "A sacred text read aloud at funerals to guide the dead to rebirth",
+        "A temple built over relics of the Buddha, such as a tooth or bone"
       ],
       "answer": 0,
       "explanation": "Bodhisattvas are driven by compassion. The most popular, Avalokiteshvara (Guanyin in China, Kannon in Japan), is believed to hear the cries of the world. A temple built over relics is a stupa.",
@@ -562,9 +567,9 @@
       "prompt": "About how long is it?",
       "options": [
         "About 5,000 Chinese characters, in 81 short chapters",
-        "About 500 pages",
-        "About 50 pages of prose",
-        "Several volumes"
+        "About 500 pages, in 12 books of prose",
+        "About 50,000 characters, in 300 chapters",
+        "Several volumes of dialogues and sayings"
       ],
       "answer": 0,
       "explanation": "Its 81 chapters are short, poetic and open to many readings, which partly explains why there are so many translations. It's divided into two parts, on the Tao (the Way) and on Te (virtue or power).",

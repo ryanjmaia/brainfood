@@ -19,9 +19,9 @@
       "prompt": "What does Article 5 of the North Atlantic Treaty establish?",
       "options": [
         "Collective defense: an armed attack on one member is an attack on all",
-        "The criteria for joining the alliance",
-        "The procedure for leaving the alliance",
-        "A target of spending 2% of GDP on defense"
+        "The criteria and procedure that new countries must follow to join the alliance",
+        "The procedure a member must follow, with a year's notice, to leave the alliance",
+        "A target for every member to spend at least 2% of its GDP on defense each year"
       ],
       "answer": 0,
       "explanation": "Article 5 is the core of the alliance, though each member decides for itself what action to take. It has been invoked only once, after the September 11, 2001 attacks on the United States. The 2% target is a political guideline agreed at summits, not part of the treaty.",
@@ -62,9 +62,9 @@
       "prompt": "Why did the Appellate Body stop functioning in December 2019?",
       "options": [
         "The United States blocked the appointment of new judges, leaving it without enough members",
-        "China withdrew from the WTO",
-        "Its funding ran out",
-        "Member states voted to abolish it"
+        "China withdrew from the WTO after a string of rulings went against it",
+        "Its budget ran out after member states refused to pay their dues",
+        "Member states voted to abolish it and send appeals to the ICJ instead"
       ],
       "answer": 0,
       "explanation": "Appointments need consensus among WTO members, and successive US administrations argued the body had overstepped its mandate. Once members' terms ran out, it couldn't hear appeals. Many countries, including the EU and China, set up a temporary workaround called the MPIA.",
@@ -179,9 +179,9 @@
       "prompt": "What did the Montreal Protocol target?",
       "options": [
         "Chemicals that destroy the ozone layer, such as CFCs",
-        "Carbon dioxide emissions",
-        "Mercury pollution",
-        "Commercial whaling"
+        "Carbon dioxide from power plants and cars",
+        "Mercury released by coal burning and mining",
+        "Acid rain caused by sulfur dioxide emissions"
       ],
       "answer": 0,
       "explanation": "It phased out chlorofluorocarbons (CFCs) and other ozone-depleting chemicals once used in aerosols and refrigerators. The ozone hole over Antarctica is expected to recover to 1980 levels by around 2066. Its 2016 Kigali Amendment also phases down HFCs, which are powerful greenhouse gases.",
@@ -395,9 +395,9 @@
       "prompt": "Whom do the Geneva Conventions mainly protect?",
       "options": [
         "People not taking part in fighting, such as civilians, the wounded and prisoners of war",
-        "Diplomats and embassies",
-        "Refugees fleeing persecution",
-        "Journalists covering elections"
+        "Diplomats, embassies and consular staff working in countries at war",
+        "Refugees fleeing persecution, along with asylum seekers at borders",
+        "Journalists and election observers working in conflict zones"
       ],
       "answer": 0,
       "explanation": "The conventions set rules for treating wounded soldiers, shipwrecked sailors, prisoners of war and civilians in occupied territory. Diplomats are protected by the Vienna Convention, and refugees by the 1951 Refugee Convention.",
@@ -409,10 +409,10 @@
       "intro": "After the genocides in Rwanda and Srebrenica in the 1990s, world leaders adopted a new principle at the 2005 UN World Summit.",
       "prompt": "What does the 'Responsibility to Protect' (R2P) say?",
       "options": [
-        "States must protect their people from mass atrocities, and if they fail, the international community has a responsibility to act",
-        "Powerful countries must defend their allies",
-        "Countries must protect their borders from migration",
-        "The UN must protect its peacekeepers"
+        "States must protect their people from mass atrocities, and if they fail, others have a responsibility to act",
+        "Powerful states have a duty to defend their allies militarily whenever any of them comes under attack",
+        "Every country is responsible for protecting its borders and controlling migration across them",
+        "The UN must protect its peacekeepers and can use force against anyone who attacks them"
       ],
       "answer": 0,
       "explanation": "R2P covers genocide, war crimes, ethnic cleansing and crimes against humanity. It was cited for the 2011 intervention in Libya, which made many countries wary of it afterward.",
@@ -435,9 +435,9 @@
       "prompt": "What does GDP measure?",
       "options": [
         "The market value of all final goods and services produced in a country in a period",
-        "The total wealth owned by a country's citizens",
-        "A country's exports minus its imports",
-        "The government's annual budget"
+        "The total wealth owned by a country's citizens and businesses at a given time",
+        "The value of a country's exports minus the value of its imports in a year",
+        "The total amount a country's government spends in a single budget year"
       ],
       "answer": 0,
       "explanation": "GDP counts output, not wealth or well-being. Critics note it misses unpaid work, inequality and environmental damage, which is why alternatives like the Human Development Index and Bhutan's Gross National Happiness exist.",
@@ -465,9 +465,9 @@
       "prompt": "What is the 'tragedy of the commons'?",
       "options": [
         "Individuals acting in their own interest overuse a shared resource until it's ruined",
-        "Governments taxing common land",
-        "Farmers abandoning shared land",
-        "A lack of public parks in cities"
+        "Governments taxing land that used to be shared by a community until no one can afford it",
+        "Farmers abandoning shared grazing land and moving to the cities for higher wages",
+        "A shortage of public parks and open space as cities grow denser and more crowded"
       ],
       "answer": 0,
       "explanation": "Each herder gains from adding another animal, but the cost of overgrazing is shared by all, so the pasture is destroyed. The idea applies to overfishing and climate change. Economist Elinor Ostrom won the 2009 Nobel for showing that communities often manage commons well without privatization or state control.",

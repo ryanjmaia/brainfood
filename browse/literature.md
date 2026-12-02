@@ -135,9 +135,9 @@ Source: [Wikipedia: Anna Karenina](https://en.wikipedia.org/wiki/Anna_Karenina) 
 *A writing principle named after a Russian playwright says that every element in a story should matter.*
 
 - A) If a gun appears early in a story, it should be fired later ✅
-- B) A twist ending that undoes the story
-- C) A character who narrates their own death
-- D) A short story with no plot
+- B) A twist ending that reveals the whole story was a dream
+- C) A character who narrates the story after their own death
+- D) A short story with no plot, built only around a single mood
 
 Anton Chekhov wrote in letters that if you show a rifle hanging on the wall in the first act, it must go off by the end; otherwise, leave it out. Writers use the idea to cut details that set up nothing.
 
@@ -270,12 +270,12 @@ Source: [Wikipedia: Oedipus Rex](https://en.wikipedia.org/wiki/Oedipus_Rex) · `
 
 *In 1856, Margaret Garner, an enslaved woman who had escaped from Kentucky to Ohio, killed her young daughter rather than let her be returned to slavery. More than a century later, her story inspired a novel that won the Pulitzer Prize.*
 
-- A) Song of Solomon
+- A) Jazz
 - B) Beloved ✅
-- C) The Color Purple
-- D) Their Eyes Were Watching God
+- C) Sula
+- D) The Color Purple
 
-Toni Morrison's Beloved (1987) follows Sethe, a formerly enslaved woman haunted by the daughter she killed. Morrison became the first Black woman to win the Nobel Prize in Literature in 1993. Song of Solomon is also hers; the other novels are by Alice Walker, Zora Neale Hurston and Ralph Ellison.
+Toni Morrison's Beloved (1987) follows Sethe, a formerly enslaved woman haunted by the daughter she killed. Morrison became the first Black woman to win the Nobel Prize in Literature in 1993. Sula (1973) and Jazz (1992) are also hers, but neither is about a mother haunted by her child; The Color Purple is by Alice Walker.
 
 Source: [Wikipedia: Beloved (novel)](https://en.wikipedia.org/wiki/Beloved_(novel)) · `lit-009`
 
@@ -564,9 +564,9 @@ Source: [Wikipedia: Timeline of literature](https://en.wikipedia.org/wiki/Timeli
 *Virgil wrote his epic poem for the emperor Augustus in the 20s BCE, partly to give Rome a heroic origin story.*
 
 - A) A Trojan prince who escapes the fall of Troy and travels to Italy ✅
-- B) A Greek king returning from war
-- C) The twin founders of Rome
-- D) A Roman general fighting Carthage
+- B) A Greek king who spends ten years trying to get home from war
+- C) One of the twin brothers who were raised by a wolf and founded Rome
+- D) A Roman general who leads the final campaign to destroy Carthage
 
 Aeneas carries his father out of burning Troy and, after years of wandering, including a doomed love affair with Queen Dido of Carthage, founds the line that leads to Rome. Romulus and Remus come generations later.
 
@@ -582,7 +582,7 @@ Source: [Wikipedia: Aeneid](https://en.wikipedia.org/wiki/Aeneid) · `lit-020`
 
 - A) Johann Wolfgang von Goethe ✅
 - B) Friedrich Schiller
-- C) Thomas Mann
+- C) Gotthold Ephraim Lessing
 - D) Heinrich Heine
 
 Goethe worked on Faust for about 60 years; Part Two was published in 1832, just after his death. Thomas Mann wrote his own Faust novel, Doctor Faustus, in 1947.
@@ -598,9 +598,9 @@ Source: [Wikipedia: Goethe's Faust](https://en.wikipedia.org/wiki/Goethe%27s_Fau
 *James Joyce's Ulysses (1922) retells the Odyssey through ordinary people in a single city.*
 
 - A) One day, June 16, 1904, in Dublin ✅
-- B) One year in Paris
-- C) A month at sea
-- D) One night in London
+- B) One year, 1914, in Paris and Trieste
+- C) One month, July 1922, on a ship at sea
+- D) One night, December 24, 1899, in London
 
 The novel follows Leopold Bloom, Stephen Dedalus and Molly Bloom through one Dublin day. Fans celebrate June 16 as 'Bloomsday' with readings and walks around the city.
 
@@ -615,9 +615,9 @@ Source: [Wikipedia: Ulysses (novel)](https://en.wikipedia.org/wiki/Ulysses_(nove
 *In a 1929 essay based on lectures she gave at Cambridge, Virginia Woolf imagined Shakespeare having an equally gifted sister.*
 
 - A) Money and a room of her own ✅
-- B) A university degree
-- C) A famous patron
-- D) A male pen name
+- B) A degree and a teaching post
+- C) A patron and literary friends
+- D) A male pen name and solitude
 
 In A Room of One's Own, Woolf argued that women's absence from literary history came from lack of money, privacy and education, not lack of talent. Shakespeare's imagined sister, Judith, never gets the chance to write.
 

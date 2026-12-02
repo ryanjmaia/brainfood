@@ -39,6 +39,12 @@ for (const file of idx.files) {
       if (!Array.isArray(q.options) || q.options.length !== 4) err('needs exactly 4 options');
       if (new Set(q.options).size !== q.options?.length) err('duplicate options');
       if (q.type === 'single' && !(Number.isInteger(q.answer) && q.answer >= 0 && q.answer < 4)) err('single answer must be an index 0-3');
+      else if (q.type === 'single') {
+        // The right answer shouldn't stand out by length: at least one wrong option of similar length, and no big outlier.
+        const c = q.options[q.answer].length, w = q.options.filter((_, i) => i !== q.answer).map(o => o.length);
+        const near = w.some(x => Math.abs(x - c) <= Math.max(6, 0.25 * c));
+        if (!near || c > 1.35 * Math.max(...w) + 3 || c < Math.min(...w) / 1.35 - 3) err(`correct answer (${c} chars) stands out by length from the others (${w.join(', ')})`);
+      }
       if (q.type === 'multi') {
         if (!Array.isArray(q.answer) || q.answer.length < 2 || q.answer.length > 3) err('multi answer must list 2 or 3 correct indexes');
         else if (q.answer.some(a => !(Number.isInteger(a) && a >= 0 && a < 4))) err('multi answer index out of range');

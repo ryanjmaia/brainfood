@@ -7,9 +7,9 @@
       "prompt": "What does it mean to 'bite the bullet'?",
       "options": [
         "To force yourself to do something unpleasant that you've been avoiding",
-        "To get hurt by your own plan",
-        "To stay silent under pressure",
-        "To take a big risk for a reward"
+        "To get hurt by a plan you came up with to hurt someone else",
+        "To stay silent under pressure instead of telling what you know",
+        "To take a big gamble when the possible reward seems worth it"
       ],
       "answer": 0,
       "vocab": {
@@ -28,9 +28,9 @@
       "prompt": "What is a 'red herring'?",
       "options": [
         "Something that misleads or distracts from the real issue",
-        "An embarrassing mistake",
-        "A warning sign of danger",
-        "A rare and valuable find"
+        "An embarrassing mistake that everyone in the room notices",
+        "A warning sign that something dangerous is about to happen",
+        "A rare and valuable find that turns up where you least expect"
       ],
       "answer": 0,
       "vocab": {
@@ -50,9 +50,9 @@
       "prompt": "What does it mean to 'move the goalposts'?",
       "options": [
         "To unfairly change the rules or criteria after a process has started",
-        "To set more ambitious goals for yourself",
-        "To give up on a plan halfway",
-        "To take credit for someone else's success"
+        "To set more ambitious goals for yourself after reaching your old ones",
+        "To give up on a plan halfway through when it starts to look difficult",
+        "To take credit for someone else's success after the work is finished"
       ],
       "answer": 0,
       "vocab": {
@@ -94,9 +94,9 @@
       "prompt": "What does it mean to 'play devil's advocate'?",
       "options": [
         "To argue against a position, not necessarily because you believe it, to test it",
-        "To defend someone who's obviously guilty",
-        "To tempt someone into doing something wrong",
-        "To secretly work against your own team"
+        "To defend someone who's obviously guilty because it's your job to",
+        "To tempt someone into doing something you know they'll regret",
+        "To secretly work against your own team while pretending to help"
       ],
       "answer": 0,
       "vocab": {
@@ -116,9 +116,9 @@
       "prompt": "What does it mean to be 'hoist with one's own petard'?",
       "options": [
         "To be harmed by your own plan to harm someone else",
-        "To be promoted beyond your ability",
-        "To win by luck",
-        "To be stuck in a trap you saw coming"
+        "To be promoted beyond your ability and then fail in public",
+        "To win by pure luck after everyone expected you to lose",
+        "To walk into a trap that you had clearly seen coming"
       ],
       "answer": 0,
       "vocab": {
@@ -160,9 +160,9 @@
       "prompt": "What does it mean to 'carry coals to Newcastle'?",
       "options": [
         "To bring something to a place that already has plenty of it",
-        "To do dirty, thankless work",
-        "To deliver bad news",
-        "To make a long trip for nothing"
+        "To do the dirty, thankless work that nobody else will take on",
+        "To deliver bad news to people who are already struggling",
+        "To make a long and difficult journey that turns out to be for nothing"
       ],
       "answer": 0,
       "vocab": {
@@ -182,9 +182,9 @@
       "prompt": "What does it mean to 'gild the lily'?",
       "options": [
         "To spoil something already beautiful by trying to improve it",
-        "To flatter someone excessively",
-        "To hide a flaw behind decoration",
-        "To celebrate a victory too early"
+        "To flatter someone so much that the praise stops meaning anything",
+        "To hide a serious flaw behind attractive decoration or packaging",
+        "To celebrate a victory too early, before it's actually been won"
       ],
       "answer": 0,
       "vocab": {
@@ -203,9 +203,9 @@
       "prompt": "What is a 'curate's egg'?",
       "options": [
         "Something that's partly good and partly bad",
-        "A small gift given out of duty",
-        "An easy job",
-        "A promise that's never kept"
+        "A small gift given out of duty, not affection",
+        "An easy job that pays far more than it should",
+        "A promise made with no intention of keeping it"
       ],
       "answer": 0,
       "vocab": {
@@ -247,9 +247,9 @@
       "prompt": "What does it mean to 'damn with faint praise'?",
       "options": [
         "To criticize by praising something so weakly it sounds like disapproval",
-        "To praise someone who doesn't deserve it",
-        "To give praise you don't mean",
-        "To praise someone behind their back"
+        "To praise someone who doesn't deserve it in order to win their favor",
+        "To give praise you don't mean so that someone will return the favor",
+        "To praise someone warmly in public while criticizing them in private"
       ],
       "answer": 0,
       "vocab": {
@@ -268,9 +268,9 @@
       "prompt": "What does it mean to 'bell the cat'?",
       "options": [
         "To take on a dangerous task for the good of the group",
-        "To warn people too late",
-        "To make a lot of noise about nothing",
-        "To trick a stronger opponent"
+        "To warn people about a danger after it's too late to avoid it",
+        "To make a lot of noise about a problem that doesn't really matter",
+        "To trick a stronger opponent into defeating themselves"
       ],
       "answer": 0,
       "vocab": {
@@ -290,9 +290,9 @@
       "prompt": "What is a 'busman's holiday'?",
       "options": [
         "Time off spent doing much the same thing as your work",
-        "A very short vacation",
-        "A trip taken on a tight budget",
-        "A day off you didn't ask for"
+        "A vacation so short you're back at work before you've relaxed",
+        "A trip taken on a tight budget, using only public transportation",
+        "A day off your employer gives you that you didn't ask for"
       ],
       "answer": 0,
       "vocab": {
@@ -332,9 +332,9 @@
       "prompt": "What does a 'Sword of Damocles' refer to?",
       "options": [
         "A constant threat hanging over someone, especially someone in power",
-        "A decisive solution to a hard problem",
-        "A weapon that turns against its owner",
-        "A reward that's out of reach"
+        "A bold, decisive solution to a problem that seemed impossible",
+        "A weapon or tactic that ends up turning against its owner",
+        "A reward that's always dangled just slightly out of reach"
       ],
       "answer": 0,
       "vocab": {
@@ -376,9 +376,9 @@
       "prompt": "What does it mean to 'throw the baby out with the bathwater'?",
       "options": [
         "To get rid of something valuable while getting rid of something unwanted",
-        "To overreact to a small problem",
-        "To abandon a responsibility",
-        "To start over from scratch"
+        "To overreact to a small problem by changing everything at once",
+        "To abandon a responsibility just when people are counting on you",
+        "To give up on something and start over completely from scratch"
       ],
       "answer": 0,
       "vocab": {
@@ -469,9 +469,9 @@
       "prompt": "What does it mean to 'open Pandora's box'?",
       "options": [
         "To start something that causes many unforeseen problems",
-        "To reveal a pleasant surprise",
-        "To solve a long-standing mystery",
-        "To betray a secret"
+        "To reveal a pleasant surprise that someone had been hiding",
+        "To solve a mystery that has puzzled people for a long time",
+        "To betray a secret that someone trusted you to keep safe"
       ],
       "answer": 0,
       "vocab": {
@@ -511,9 +511,9 @@
       "prompt": "What does it mean to 'meet your Waterloo'?",
       "options": [
         "To suffer a final, decisive defeat",
-        "To win against the odds",
-        "To arrive just in time",
-        "To change sides"
+        "To win a battle against overwhelming odds",
+        "To arrive at the last moment, just in time",
+        "To switch sides at the worst possible time"
       ],
       "answer": 0,
       "vocab": {
@@ -532,9 +532,9 @@
       "prompt": "What does 'beyond the pale' mean?",
       "options": [
         "Outside the bounds of acceptable behavior",
-        "Very sickly",
-        "Too far away to reach",
-        "Exceptionally brilliant"
+        "Looking very sickly and pale from illness",
+        "Too far away from home to be reached easily",
+        "Brilliant beyond what anyone expected"
       ],
       "answer": 0,
       "vocab": {
@@ -553,9 +553,9 @@
       "prompt": "What is a 'white elephant'?",
       "options": [
         "A possession that costs more to keep than it's worth",
-        "A rare and lucky find",
-        "An obvious problem everyone ignores",
-        "A harmless lie"
+        "A rare and lucky find that brings good fortune",
+        "An obvious problem that everyone in the room ignores",
+        "A harmless lie told to spare someone's feelings"
       ],
       "answer": 0,
       "vocab": {
@@ -637,9 +637,9 @@
       "prompt": "What is 'red tape'?",
       "options": [
         "Excessive bureaucracy and paperwork",
-        "Rules that protect workers",
-        "A warning sign",
-        "Censorship of the press"
+        "Safety rules that protect workers on the job",
+        "A warning sign marking off a dangerous area",
+        "Government censorship of the press and media"
       ],
       "answer": 0,
       "vocab": {
@@ -716,9 +716,9 @@
       "prompt": "What is a 'Cassandra'?",
       "options": [
         "Someone whose accurate warnings are ignored",
-        "Someone who spreads false rumors",
-        "A person who brings bad luck",
-        "A charismatic leader"
+        "Someone who spreads false and alarming rumors",
+        "A person who seems to bring bad luck wherever they go",
+        "A charismatic leader who wins people over easily"
       ],
       "answer": 0,
       "vocab": {
@@ -737,9 +737,9 @@
       "prompt": "What does it mean to 'tilt at windmills'?",
       "options": [
         "To fight imaginary enemies or hopeless battles",
-        "To work very hard with no pay",
-        "To change your mind often",
-        "To be easily distracted"
+        "To work very hard for a long time with no pay",
+        "To change your mind often about what you believe",
+        "To get easily distracted by small, shiny things"
       ],
       "answer": 0,
       "vocab": {
