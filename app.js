@@ -3,7 +3,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '2.8.0';
+  const VERSION = '2.8.1';
   const STORE_KEY = 'brainfood:v1';
   const LM_PREFIX = 'brainfood:lm:';
   const REPO_URL = 'https://github.com/ryanjmaia/brainfood';
@@ -494,19 +494,28 @@
 
   /* ---------- answer animations ---------- */
   const calmFX = () => window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function sparks(anchor) {
-    const box = document.createElement('div'); box.className = 'sparks';
+  // Sparks fly outward from all around the edge of the answer.
+  function sparks(anchor, delay = 0) {
     const r = anchor.getBoundingClientRect();
-    box.style.left = (r.left + Math.min(70, r.width / 2)) + 'px'; box.style.top = (r.top + r.height / 2 + window.scrollY) + 'px';
-    for (let i = 0; i < 16; i++) {
-      const a = (i / 16) * Math.PI * 2 + Math.random() * .4, d = 28 + Math.random() * 34;
+    if (!r.width) return;
+    const box = document.createElement('div'); box.className = 'sparks';
+    box.style.left = (r.left + window.scrollX) + 'px'; box.style.top = (r.top + window.scrollY) + 'px';
+    const per = 2 * (r.width + r.height), n = Math.max(14, Math.min(34, Math.round(per / 28)));
+    for (let i = 0; i < n; i++) {
+      let t = ((i + Math.random() * .8) / n) * per, x, y, nx, ny;
+      if (t < r.width) { x = t; y = 0; nx = 0; ny = -1; }
+      else if ((t -= r.width) < r.height) { x = r.width; y = t; nx = 1; ny = 0; }
+      else if ((t -= r.height) < r.width) { x = r.width - t; y = r.height; nx = 0; ny = 1; }
+      else { t -= r.width; x = 0; y = r.height - t; nx = -1; ny = 0; }
+      const d = 14 + Math.random() * 22, wob = (Math.random() - .5) * 18;
       const sp = document.createElement('i');
-      sp.style.setProperty('--dx', Math.cos(a) * d + 'px'); sp.style.setProperty('--dy', Math.sin(a) * d + 'px');
-      sp.style.animationDelay = Math.random() * 80 + 'ms';
+      sp.style.left = x + 'px'; sp.style.top = y + 'px';
+      sp.style.setProperty('--dx', (nx * d + (ny ? wob : 0)) + 'px'); sp.style.setProperty('--dy', (ny * d + (nx ? wob : 0)) + 'px');
+      sp.style.animationDelay = (delay + Math.random() * 120) + 'ms';
       if (i % 3 === 0) sp.className = 'gold';
       box.appendChild(sp);
     }
-    document.body.appendChild(box); setTimeout(() => box.remove(), 1100);
+    document.body.appendChild(box); setTimeout(() => box.remove(), delay + 1200);
   }
   function revealFX(correct) {
     const area = $app.querySelector('#answer-area'), after = $app.querySelector('#after');
@@ -523,14 +532,18 @@
         if (!state) return;
         const delay = multi ? 150 + k++ * 260 : 0;
         wait = Math.max(wait, delay + 300);
+        if (correct && el.classList.contains('right')) sparks(el, delay + 120);
         if (state === 'wrong') el.animate([{ transform: 'translateX(0)', filter: multi ? 'grayscale(1)' : 'none' }, { transform: 'translateX(-7px)', filter: 'none', offset: .2 }, { transform: 'translateX(6px)', offset: .4 }, { transform: 'translateX(-4px)', offset: .6 }, { transform: 'translateX(2px)', offset: .8 }, { transform: 'none' }], { duration: 420, delay, easing: 'ease-out', fill: 'backwards' });
         else el.animate([{ transform: 'scale(.96)', filter: multi ? 'grayscale(1)' : 'none' }, { transform: 'scale(1.035)', filter: 'none', offset: .55 }, { transform: 'none' }], { duration: 380, delay, easing: 'ease-out', fill: 'backwards' });
       });
     } else if (cur.q.type === 'order' || cur.q.type === 'timeline') wait = 700;
     if (verdict) {
-      if (correct) setTimeout(() => sparks(verdict), wait);
-      else verdict.animate([{ transform: 'none' }, { transform: 'translateX(-6px)', offset: .25 }, { transform: 'translateX(5px)', offset: .5 }, { transform: 'translateX(-3px)', offset: .75 }, { transform: 'none' }], { duration: 400, delay: wait, easing: 'ease-out' });
-      if (correct) verdict.animate([{ transform: 'scale(.9)', opacity: 0 }, { transform: 'scale(1.06)', opacity: 1, offset: .6 }, { transform: 'none' }], { duration: 420, delay: wait, easing: 'ease-out', fill: 'backwards' });
+      if (!correct) verdict.animate([{ transform: 'none' }, { transform: 'translateX(-6px)', offset: .25 }, { transform: 'translateX(5px)', offset: .5 }, { transform: 'translateX(-3px)', offset: .75 }, { transform: 'none' }], { duration: 400, delay: wait, easing: 'ease-out' });
+      if (correct && verdict.textContent.trim()) verdict.animate([{ transform: 'scale(.9)', opacity: 0 }, { transform: 'scale(1.06)', opacity: 1, offset: .6 }, { transform: 'none' }], { duration: 420, delay: wait, easing: 'ease-out', fill: 'backwards' });
+    }
+    if (correct && !opts.length) {
+      const target = area.querySelector('.ia-result, .tl-q, .mapwrap, .est, .cw, .diagram') || area;
+      setTimeout(() => sparks(target), wait);
     }
     [...after.children].slice(1).forEach((el, i) => el.animate([{ transform: 'translateY(10px)', opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 360, delay: wait + 120 + i * 60, easing: 'ease-out', fill: 'backwards' }));
   }
@@ -580,7 +593,7 @@
     $app.querySelector('#after').innerHTML = `
       <div class="verdict ${cur.correct ? 'good' : 'bad'}">${isIA(q) && cur.result
         ? (cur.result.score >= 0.999 ? 'Perfect. ' : cur.correct ? 'Nearly. ' : 'Not quite. ') + `<span class="vsum">${esc(cur.result.text)}</span>`
-        : cur.correct ? 'Correct.' : (q.type === 'map' ? 'Not quite. The answer is highlighted.' : 'Not quite.')}</div>
+        : cur.correct ? '' : (q.type === 'map' ? 'Not quite. The answer is highlighted.' : 'Not quite.')}</div>
       ${explanationHTML(q)}
       <div class="actions">
         ${q.source?.url ? `<a class="btn" href="${esc(q.source.url)}" target="_blank" rel="noopener">Source ↗</a>` : '<span></span>'}
