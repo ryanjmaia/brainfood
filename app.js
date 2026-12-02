@@ -3,7 +3,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '2.9.1';
+  const VERSION = '2.10.0';
   const STORE_KEY = 'brainfood:v1';
   const LM_PREFIX = 'brainfood:lm:';
   const REPO_URL = 'https://github.com/ryanjmaia/brainfood';
@@ -37,7 +37,7 @@
     weekly: [],         // [{ date, correct, total }]
     saved: [],          // [{ id, at, note }] questions saved to research later
     points: null,       // { bal, earned, spent, run, best, dayBonus } see the points section
-    settings: { sessionSize: 25, newMin: 8, newMax: 15, reviewCap: 20 }
+    settings: { sessionSize: 25, newMin: 8, newMax: 15, reviewCap: 20, dailyNew: 15, dailyReview: 10 }
   });
   /* Progress is saved in two places: localStorage (fast) and an IndexedDB backup.
      The storage key never changes between app versions, so updates don't touch it.
@@ -232,16 +232,20 @@
     const newReg = pickNew(Math.max(0, nNew - newIA.length), q => filter(q) && !isIA(q));
     return mixIn([...dueReg, ...newReg], shuffle([...dueIA, ...newIA]));
   }
+  /* Today's set: new questions first (10 or 15), then reviews (5, 10 or 15), both set in Settings.
+     Reviews are the most overdue first; if fewer are due, the set is just shorter. */
   function buildDaily() {
     const st = S.settings;
-    const due = dueReviews().slice(0, st.reviewCap);
-    const nNew = Math.max(st.newMin, Math.min(st.newMax, st.sessionSize - due.length));
-    return buildMixed(due, nNew);
+    const fresh = buildMixed([], st.dailyNew);
+    const due = dueReviews().slice(0, st.dailyReview);
+    const reviews = mixIn(due.filter(id => !isIAid(id)), shuffle(due.filter(isIAid)));
+    return { queue: [...fresh, ...reviews], nNew: fresh.length };
   }
   function ensureDaily() {
-    const stale = S.daily && S.daily.v !== 3 && !S.daily.done.length; // built by an older version, untouched
+    const stale = S.daily && S.daily.v !== 4 && !S.daily.done.length; // built by an older version, untouched
     if (!S.daily || S.daily.date !== today() || stale) {
-      S.daily = { date: today(), queue: buildDaily(), done: [], v: 3 };
+      const b = buildDaily();
+      S.daily = { date: today(), queue: b.queue, nNew: b.nNew, done: [], v: 4 };
       if (S.session?.kind === 'daily') S.session = null;
       save();
     }
@@ -600,8 +604,14 @@
     const s = S.session;
     const n = s.queue.length;
     const label = s.kind === 'daily' ? "Today's set" : s.label;
+    let counter = `${label} · ${s.i + 1} of ${n}`;
+    const D = S.daily;
+    if (s.kind === 'daily' && D && D.nNew !== undefined) {
+      const k = D.queue.indexOf(q.id), nR = D.queue.length - D.nNew;
+      if (k >= 0) counter = k < D.nNew ? `New · ${k + 1} of ${D.nNew}` : `Review · ${k - D.nNew + 1} of ${nR}`;
+    }
     $app.innerHTML = `
-      ${topbar(label, `${label} · ${s.i + 1} of ${n}`)}
+      ${topbar(label, counter)}
       <div class="bar"><span style="width:${pct(s.i, n)}%"></span></div>
       <div class="chip">${esc(SUBJECTS[q.subject] || q.subject)}${q.topic ? ` <span class="topic">· ${esc(q.topic)}</span>` : ''}</div>
       ${q.intro ? `<p class="intro">${esc(q.intro)}</p>` : ''}
@@ -1157,16 +1167,22 @@
       <h2>Retired questions</h2>
       ${retired.length ? `<div class="list">${retired.map(q => `<div class="item"><span>${esc(q.prompt)}<div class="sub">${esc(SUBJECTS[q.subject])}</div></span><button class="btn ghost small" data-restore="${q.id}">Restore</button></div>`).join('')}</div>` : '<p class="muted">Nothing marked "too easy" yet.</p>'}
       <h2>Settings</h2>
-      <div class="field"><span>Daily set size</span><select id="set-size">${[15, 20, 25, 30, 40].map(n => `<option ${n === st.sessionSize ? 'selected' : ''}>${n}</option>`).join('')}</select></div>
-      <div class="field"><span>Most new questions per day</span><select id="set-new">${[8, 10, 12, 15, 20].map(n => `<option ${n === st.newMax ? 'selected' : ''}>${n}</option>`).join('')}</select></div>
+      <div class="field"><span>New questions each day (first)</span><select id="set-new">${[10, 15].map(n => `<option ${n === st.dailyNew ? 'selected' : ''}>${n}</option>`).join('')}</select></div>
+      <div class="field"><span>Review questions after that</span><select id="set-rev">${[5, 10, 15].map(n => `<option ${n === st.dailyReview ? 'selected' : ''}>${n}</option>`).join('')}</select></div>
       <h2>Backup</h2>
       <p class="muted small">Progress is saved on this phone only. Export a backup now and then, or to move to a new device.</p>
       <div class="row"><button class="btn" id="export">Export progress</button><label class="btn" style="position:relative">Import<input id="import" type="file" accept="application/json" style="position:absolute;inset:0;opacity:0"></label></div>
       <p class="small muted" style="margin-top:24px">Brainfood ${VERSION} · <a href="${REPO_URL}" target="_blank" rel="noopener">GitHub</a></p>`;
     bindBack();
     $app.querySelectorAll('[data-restore]').forEach(b => b.addEventListener('click', () => { unretire(b.dataset.restore); toast('Restored.'); renderProgress(); }));
-    $app.querySelector('#set-size').addEventListener('change', e => { st.sessionSize = +e.target.value; save(); toast('Applies from tomorrow\'s set.'); });
-    $app.querySelector('#set-new').addEventListener('change', e => { st.newMax = +e.target.value; st.newMin = Math.min(st.newMin, st.newMax); save(); toast('Applies from tomorrow\'s set.'); });
+    const applySet = () => {
+      // rebuild today's set if you haven't started it yet; otherwise the change starts tomorrow
+      if (!S.daily || S.daily.date !== today() || !S.daily.done.length) { S.daily = null; if (S.session?.kind === 'daily') S.session = null; ensureDaily(); toast('Today\'s set updated.'); }
+      else toast('Applies from tomorrow\'s set.');
+      save();
+    };
+    $app.querySelector('#set-new').addEventListener('change', e => { st.dailyNew = +e.target.value; applySet(); });
+    $app.querySelector('#set-rev').addEventListener('change', e => { st.dailyReview = +e.target.value; applySet(); });
     on('#export', () => {
       const blob = new Blob([JSON.stringify(S, null, 1)], { type: 'application/json' });
       const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `brainfood-progress-${today()}.json`; a.click();

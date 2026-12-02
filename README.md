@@ -7,7 +7,7 @@ A daily encyclopedic quiz for your phone: history, science, vocabulary, idioms, 
 
 ## How it works
 
-- **Today's set.** About 25 questions a day: reviews that are due, plus new questions spread across subjects. It saves after every answer, so you can split it up over the day.
+- **Today's set.** New questions first (10 or 15, spread across subjects), then review questions that are due (5, 10 or 15). Both numbers are in Settings. It saves after every answer, so you can split it up over the day.
 - **Spaced repetition.** Miss a question and it comes back tomorrow. Get it right and it comes back in 3 days, then 7, then 21, then longer.
 - **Too easy.** Retires a question for good. You can restore it from Progress.
 - **Keep going and Deep dive.** Extra sessions for the train or before bed. New questions from these only join your reviews if you miss them (or tap "Add to reviews"), so a long session doesn't bury you in reviews the next week.
