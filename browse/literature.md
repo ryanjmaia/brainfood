@@ -1,6 +1,6 @@
 # Literature
 
-43 questions. [Back to all subjects](README.md)
+53 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -48,6 +48,21 @@ Source: [Wikipedia: Jorge Luis Borges](https://en.wikipedia.org/wiki/Jorge_Luis_
 Gabriela Mistral was a poet, educator and diplomat. Her fellow Chilean Pablo Neruda won in 1971, and Mexico's Octavio Paz in 1990. Isabel Allende is a best-selling novelist who hasn't won the prize.
 
 Source: [Wikipedia: Gabriela Mistral](https://en.wikipedia.org/wiki/Gabriela_Mistral) · `lit-030`
+
+---
+
+### Who wrote One Hundred Years of Solitude?
+
+*In One Hundred Years of Solitude, a plague of insomnia makes Macondo's people forget the names of things, so they label everything.*
+
+- A) Gabriel García Márquez ✅
+- B) Mario Vargas Llosa
+- C) Julio Cortázar
+- D) Carlos Fuentes
+
+Gabriel García Márquez, from Colombia, won the Nobel Prize in 1982. Vargas Llosa (Peru) wrote The Time of the Hero, Cortázar (Argentina) wrote Hopscotch and Fuentes (Mexico) wrote The Death of Artemio Cruz. All four were stars of the 1960s Latin American 'Boom.'
+
+Source: [Wikipedia: Gabriel García Márquez](https://en.wikipedia.org/wiki/Gabriel_García_Márquez) · `lit-038`
 
 ---
 
@@ -142,6 +157,36 @@ Source: [Wikipedia: Anna Karenina](https://en.wikipedia.org/wiki/Anna_Karenina) 
 Anton Chekhov wrote in letters that if you show a rifle hanging on the wall in the first act, it must go off by the end; otherwise, leave it out. Writers use the idea to cut details that set up nothing.
 
 Source: [Wikipedia: Chekhov's gun](https://en.wikipedia.org/wiki/Chekhov%27s_gun) · `lit-018`
+
+---
+
+### Who wrote Crime and Punishment?
+
+*Crime and Punishment was first published in monthly installments in a Russian magazine in 1866, while its author was racing to pay off gambling debts.*
+
+- A) Fyodor Dostoevsky ✅
+- B) Leo Tolstoy
+- C) Ivan Turgenev
+- D) Nikolai Gogol
+
+Fyodor Dostoevsky also wrote The Idiot and The Brothers Karamazov. Tolstoy wrote War and Peace, Turgenev wrote Fathers and Sons and Gogol wrote Dead Souls.
+
+Source: [Wikipedia: Fyodor Dostoevsky](https://en.wikipedia.org/wiki/Fyodor_Dostoevsky) · `lit-037`
+
+---
+
+### Who wrote Anna Karenina?
+
+*Anna Karenina's last fateful scene takes place at a railway station, and trains appear throughout the novel as an omen.*
+
+- A) Leo Tolstoy ✅
+- B) Anton Chekhov
+- C) Fyodor Dostoevsky
+- D) Ivan Goncharov
+
+Leo Tolstoy published Anna Karenina in 1878, after War and Peace. Chekhov wrote The Cherry Orchard, Dostoevsky wrote Crime and Punishment, and Goncharov wrote Oblomov.
+
+Source: [Wikipedia: Leo Tolstoy](https://en.wikipedia.org/wiki/Leo_Tolstoy) · `lit-039`
 
 ---
 
@@ -281,6 +326,21 @@ Source: [Wikipedia: Beloved (novel)](https://en.wikipedia.org/wiki/Beloved_(nove
 
 ---
 
+### Who wrote Beloved?
+
+*Beloved is dedicated to 'Sixty Million and more,' an estimate of the Africans who died in the Atlantic slave trade.*
+
+- A) Toni Morrison ✅
+- B) Alice Walker
+- C) Zora Neale Hurston
+- D) Maya Angelou
+
+Toni Morrison wrote Beloved (1987) and won the Nobel Prize in 1993. Alice Walker wrote The Color Purple, Zora Neale Hurston wrote Their Eyes Were Watching God, and Maya Angelou wrote I Know Why the Caged Bird Sings.
+
+Source: [Wikipedia: Toni Morrison](https://en.wikipedia.org/wiki/Toni_Morrison) · `lit-034`
+
+---
+
 ## Shakespeare
 
 ### Which play is it?
@@ -369,6 +429,36 @@ Source: [Wikipedia: Les Misérables](https://en.wikipedia.org/wiki/Les_Misérabl
 Proust published the novel between 1913 and 1927. The madeleine scene is why 'Proustian' now describes involuntary memories triggered by a smell or taste. It's one of the longest novels ever written, at well over a million words.
 
 Source: [Wikipedia: In Search of Lost Time](https://en.wikipedia.org/wiki/In_Search_of_Lost_Time) · `lit-024`
+
+---
+
+### Who wrote The Stranger?
+
+*The Stranger opens with one of fiction's flattest first lines: 'Mother died today. Or maybe yesterday, I don't know.'*
+
+- A) Albert Camus ✅
+- B) Jean-Paul Sartre
+- C) André Gide
+- D) Simone de Beauvoir
+
+Albert Camus, born in French Algeria, published The Stranger in 1942 and won the Nobel Prize in 1957. Sartre wrote Nausea, Gide wrote The Immoralist, and de Beauvoir wrote The Second Sex.
+
+Source: [Wikipedia: Albert Camus](https://en.wikipedia.org/wiki/Albert_Camus) · `lit-035`
+
+---
+
+### Who wrote Les Misérables?
+
+*Les Misérables is so long that its author breaks off the story for about 50 pages to describe the Battle of Waterloo.*
+
+- A) Victor Hugo ✅
+- B) Gustave Flaubert
+- C) Émile Zola
+- D) Alexandre Dumas
+
+Victor Hugo published Les Misérables in 1862 while in exile on Guernsey, and also wrote The Hunchback of Notre-Dame. Flaubert wrote Madame Bovary, Zola wrote Germinal and Dumas wrote The Three Musketeers.
+
+Source: [Wikipedia: Victor Hugo](https://en.wikipedia.org/wiki/Victor_Hugo) · `lit-036`
 
 ---
 
@@ -608,6 +698,21 @@ Source: [Wikipedia: Ulysses (novel)](https://en.wikipedia.org/wiki/Ulysses_(nove
 
 ---
 
+### Who wrote Ulysses?
+
+*Ulysses was banned in the United States until a 1933 court ruling decided it was not obscene.*
+
+- A) James Joyce ✅
+- B) Samuel Beckett
+- C) W. B. Yeats
+- D) Oscar Wilde
+
+James Joyce, who left Ireland in his twenties, wrote Dublin over and over from abroad: Dubliners, A Portrait of the Artist as a Young Man, Ulysses and Finnegans Wake. Beckett, once his assistant in Paris, wrote Waiting for Godot.
+
+Source: [Wikipedia: James Joyce](https://en.wikipedia.org/wiki/James_Joyce) · `lit-040`
+
+---
+
 ## English literature
 
 ### What did Woolf argue a woman needs in order to write fiction?
@@ -637,6 +742,36 @@ Source: [Wikipedia: A Room of One's Own](https://en.wikipedia.org/wiki/A_Room_of
 Prometheus stole fire from the gods to give to humans and was punished for it, a parallel to Victor Frankenstein's overreaching creation of life. Frankenstein is the scientist, not the creature, which has no name.
 
 Source: [Wikipedia: Frankenstein](https://en.wikipedia.org/wiki/Frankenstein) · `lit-031`
+
+---
+
+### Who wrote Nineteen Eighty-Four?
+
+*Nineteen Eighty-Four's Ministry of Truth rewrites old newspapers so that the Party has always been right.*
+
+- A) George Orwell ✅
+- B) Aldous Huxley
+- C) H. G. Wells
+- D) Ray Bradbury
+
+George Orwell (the pen name of Eric Blair) also wrote Animal Farm. Huxley wrote Brave New World (1932), Bradbury wrote Fahrenheit 451 (1953) and Wells wrote The Time Machine.
+
+Source: [Wikipedia: George Orwell](https://en.wikipedia.org/wiki/George_Orwell) · `lit-033`
+
+---
+
+### Who wrote Frankenstein?
+
+*Frankenstein was first published anonymously in 1818, and many early readers assumed it was written by a well-known male poet.*
+
+- A) Mary Shelley ✅
+- B) Emily Brontë
+- C) Ann Radcliffe
+- D) Jane Austen
+
+Mary Shelley wrote it at 18 and her name first appeared on the 1823 edition. Her mother was the feminist writer Mary Wollstonecraft. Emily Brontë wrote Wuthering Heights, and Ann Radcliffe wrote Gothic novels like The Mysteries of Udolpho.
+
+Source: [Wikipedia: Mary Shelley](https://en.wikipedia.org/wiki/Mary_Shelley) · `lit-041`
 
 ---
 
@@ -740,6 +875,23 @@ Source: [Wikipedia: Moby-Dick](https://en.wikipedia.org/wiki/Moby-Dick) · `lit-
 Answers: Hamlet, Ahab, Gatsby, Lear, Faust, Oedipus and Homer.
 
 Source: [Wikipedia: World literature](https://en.wikipedia.org/wiki/World_literature) · `lit-i09`
+
+---
+
+## Classics
+
+### Who wrote the Aeneid?
+
+*The Aeneid was unfinished when its author died in 19 BCE. He asked for it to be burned, but Augustus had it published.*
+
+- A) Virgil ✅
+- B) Ovid
+- C) Horace
+- D) Homer
+
+Virgil (Publius Vergilius Maro) wrote the Aeneid in Latin. Ovid wrote the Metamorphoses, Horace wrote the Odes, and Homer, centuries earlier, composed the Greek Iliad and Odyssey.
+
+Source: [Wikipedia: Virgil](https://en.wikipedia.org/wiki/Virgil) · `lit-042`
 
 ---
 

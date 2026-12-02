@@ -3,7 +3,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '2.8.2';
+  const VERSION = '2.9.0';
   const STORE_KEY = 'brainfood:v1';
   const LM_PREFIX = 'brainfood:lm:';
   const REPO_URL = 'https://github.com/ryanjmaia/brainfood';
@@ -36,6 +36,7 @@
     daily: null,        // { date, queue } today's daily set
     weekly: [],         // [{ date, correct, total }]
     saved: [],          // [{ id, at, note }] questions saved to research later
+    points: null,       // { bal, earned, spent, run, best, dayBonus } see the points section
     settings: { sessionSize: 25, newMin: 8, newMax: 15, reviewCap: 20 }
   });
   /* Progress is saved in two places: localStorage (fast) and an IndexedDB backup.
@@ -44,7 +45,16 @@
      and it never writes an empty state over saved progress. */
   let readFailed = false;
   let S = load();
-  function hydrate(s) { return Object.assign(DEFAULT_STATE(), s, { settings: Object.assign(DEFAULT_STATE().settings, s.settings || {}), saved: Array.isArray(s.saved) ? s.saved : [] }); }
+  function hydrate(s) {
+    const h = Object.assign(DEFAULT_STATE(), s, { settings: Object.assign(DEFAULT_STATE().settings, s.settings || {}), saved: Array.isArray(s.saved) ? s.saved : [] });
+    if (!h.points) {
+      // First time with points: credit what you've already answered (10 per correct, 2 per miss) plus 50 to start.
+      let past = 0;
+      Object.values(h.cards || {}).forEach(c => (c.history || []).forEach(x => { past += x[1] ? 10 : 2; }));
+      h.points = { bal: 50 + past, earned: 50 + past, spent: 0, run: 0, best: 0, dayBonus: null };
+    }
+    return h;
+  }
   function load() {
     try {
       const raw = localStorage.getItem(STORE_KEY);
@@ -353,7 +363,7 @@
     const greeting = (() => { const h = new Date().getHours(); return h < 12 ? 'Good morning' : h < 18 ? 'Good afternoon' : 'Good evening'; })();
     $app.innerHTML = `
       <h1>Brainfood</h1>
-      <div class="streak">${greeting}. ${st ? `🔥 ${st}-day streak` : 'Start a streak today.'}</div>
+      <div class="streak">${greeting}. ${st ? `🔥 ${st}-day streak` : 'Start a streak today.'} <span class="balpill">★ ${P().bal}</span></div>
       <div class="hero">
         <svg class="ring" viewBox="0 0 100 100" aria-hidden="true">
           <circle class="track" cx="50" cy="50" r="42"/>
@@ -398,6 +408,115 @@
   function topbar(label, right = '') { return `<div class="topbar"><button class="back" id="back">‹ Home</button><span class="counter">${right}</span></div>`; }
   function bindBack(to = 'home') { on('#back', () => go(to)); }
 
+  /* ---------- points ----------
+     Every answer earns points: 10 for a right answer (interactive ones scale with your score), 2 for trying.
+     Three or more right in a row adds a streak bonus (+3, +6 ... up to +15 a question).
+     The first time each day counts toward your day streak (today's set done, or 10 answers),
+     you get 20 points plus 10 for every extra day in the streak (up to 100).
+     Points buy a hint (10) or a 50:50 (20). Answers you got help on earn half and don't extend
+     your run, but they don't break it either. */
+  const COST = { hint: 10, fifty: 20 };
+  const P = () => S.points || (S.points = { bal: 50, earned: 50, spent: 0, run: 0, best: 0, dayBonus: null });
+  function spend(n) { if (P().bal < n) return false; P().bal -= n; P().spent += n; return true; }
+  function dayStreakBonus() {
+    const t = today();
+    if (P().dayBonus === t || !dayCounts(t)) return 0;
+    const st = streak(); P().dayBonus = t;
+    return 20 + 10 * Math.min(Math.max(st - 1, 0), 8);
+  }
+  function award(correct, result, helped) {
+    const p = P();
+    let base = correct ? (result ? Math.max(1, Math.round(10 * result.score)) : 10) : (result ? 1 + Math.round(4 * result.score) : 2);
+    if (helped) base = Math.ceil(base / 2);
+    let bonus = 0;
+    if (!correct) p.run = 0;
+    else if (!helped) { p.run += 1; p.best = Math.max(p.best, p.run); if (p.run >= 3) bonus = 3 * Math.min(p.run - 2, 5); }
+    const day = dayStreakBonus();
+    const gain = base + bonus + day;
+    p.bal += gain; p.earned += gain;
+    if (S.session) S.session.pts = (S.session.pts || 0) + gain;
+    return { base, bonus, day, run: correct && !helped ? p.run : (correct ? p.run : 0), helped: !!helped, streak: day ? streak() : 0 };
+  }
+  function pointsLineHTML(g) {
+    if (!g) return '';
+    const bits = [`<span><b>+${g.base + g.bonus + g.day}</b> points</span>`];
+    if (g.bonus) bits.push(`<span>🔥 ${g.run} in a row, +${g.bonus}</span>`);
+    if (g.day) bits.push(`<span>📅 ${g.streak}-day streak, +${g.day}</span>`);
+    if (g.helped) bits.push('<span>half points with help</span>');
+    return `<div class="ptsline">${bits.join('')}<span class="bal">★ ${P().bal}</span></div>`;
+  }
+
+  /* Hints come in order, cheapest information first. Each one costs the same. */
+  const yearText = y => y < 0 ? `${-y} BCE` : String(y);
+  function fmtVal(q, v) {
+    if (q.format === 'year') return yearText(Math.round(v));
+    const d = q.decimals ?? 0;
+    return `${Number(v).toLocaleString(undefined, { maximumFractionDigits: d, minimumFractionDigits: d })}${q.unit ? ' ' + q.unit : ''}`;
+  }
+  function hintList(q) {
+    const pick = (arr, n) => shuffle(arr).slice(0, n);
+    switch (q.type) {
+      case 'single':
+        return [...(q.vocab?.example ? [{ text: `In a sentence: “${q.vocab.example}”` }] : []), { remove: 1 }];
+      case 'multi': {
+        const k = q.answer.length, one = q.options[pick(q.answer, 1)[0]];
+        return [{ text: `${k} of these ${k === 1 ? 'is' : 'are'} correct.` }, { text: `“${one}” is one of them.` }];
+      }
+      case 'order': case 'timeline': {
+        const its = q.items, w = it => it.when || (typeof it.year === 'number' ? yearText(it.year) : it.detail || '');
+        return q.type === 'order'
+          ? [{ text: `First: ${its[0].text}.` }, { text: `Last: ${its[its.length - 1].text}.` }]
+          : pick(its, 2).map(it => ({ text: `${it.text}: ${w(it)}.` }));
+      }
+      case 'match': return pick(q.pairs, 2).map(([a, b]) => ({ text: `${a} goes with ${b}.` }));
+      case 'sort': return pick(q.items, 2).map(it => ({ text: `${it.text} goes in ${q.groups[it.group]}.` }));
+      case 'blank': return q.blanks.slice(0, 3).map((b, i) => ({ text: q.blanks.length > 1 ? `Blank ${i + 1} starts with “${b[0]}”.` : `The missing word starts with “${b[0]}” and has ${b.length} letters.` }));
+      case 'crossword': return pick(q.entries, 2).map(e => ({ text: `${e.clue}: ${e.answer}` }));
+      case 'multimap': { const k = q.answer.length; return [{ text: `There are ${k} countries to tap.` }, { text: `${pick(q.answer, 1)[0]} is one of them.` }]; }
+      case 'diagram': { const r = q.diagram.regions; return [{ text: `${r[0].label} is the ${q.diagram.shape === 'rings' ? 'outermost' : 'top'} ${q.diagram.shape === 'rings' ? 'layer' : 'layer'}.` }]; }
+      case 'estimate': {
+        const span = q.max - q.min, a = q.answer;
+        const nice = w => { const r = Math.pow(10, Math.floor(Math.log10(w / 4))); return [1, 2, 5, 10].map(m => m * r).find(x => w / x <= 10) || r * 10; };
+        const band = w => { const u = q.format === 'year' ? Math.max(1, nice(w)) : nice(w); let lo = Math.floor((a - w * (0.2 + Math.random() * 0.6)) / u) * u; lo = Math.max(q.min, lo); const hi = Math.min(q.max, Math.max(Math.ceil((lo + w) / u) * u, Math.ceil(a / u) * u)); return { text: `It's between ${fmtVal(q, lo)} and ${fmtVal(q, hi)}.` }; };
+        return [band(Math.min(span / 3, (q.tolerance || span / 20) * 8)), band(Math.min(span / 6, (q.tolerance || span / 20) * 3))];
+      }
+    }
+    return [];
+  }
+  function helpsHTML(q) {
+    const h = cur.help, list = cur.hints || (cur.hints = hintList(q));
+    const texts = h.texts.map(t => `<p class="hinttext">💡 ${esc(t)}</p>`).join('');
+    const nextHint = list[h.n];
+    const wrongLeft = q.type === 'single' ? q.options.map((_, i) => i).filter(i => i !== q.answer && !h.removed.includes(i)) : [];
+    const canHint = nextHint && (!nextHint.remove || wrongLeft.length > 1);
+    const canFifty = q.type === 'single' && !h.fifty && wrongLeft.length >= 2;
+    if (!canHint && !canFifty && !texts) return '';
+    const btn = (id, label, cost, ok) => ok ? `<button class="helpbtn" id="${id}" ${P().bal < cost ? 'disabled' : ''}>${label} <small>★${cost}</small></button>` : '';
+    return `${texts}<div class="helps">${btn('use-hint', h.n ? 'Another hint' : '💡 Hint', COST.hint, canHint)}${btn('use-fifty', '½ 50:50', COST.fifty, canFifty)}<span class="bal">★ ${P().bal}</span></div>`;
+  }
+  function renderHelps(q) {
+    const el = $app.querySelector('#helps'); if (!el) return;
+    if (cur.answered || !cur.help) { el.innerHTML = ''; return; }
+    el.innerHTML = helpsHTML(q);
+    const persist = () => { if (S.session?.cur) S.session.cur.help = cur.help; save(); };
+    const removeWrong = n => {
+      const left = shuffle(q.options.map((_, i) => i).filter(i => i !== q.answer && !cur.help.removed.includes(i)));
+      cur.help.removed.push(...left.slice(0, n));
+    };
+    el.querySelector('#use-hint')?.addEventListener('click', () => {
+      if (!spend(COST.hint)) return toast('Not enough points yet.');
+      const hint = cur.hints[cur.help.n++];
+      if (hint.remove) { removeWrong(1); cur.help.texts.push('One wrong answer removed.'); renderOptions(q); }
+      else cur.help.texts.push(hint.text);
+      persist(); renderHelps(q);
+    });
+    el.querySelector('#use-fifty')?.addEventListener('click', () => {
+      if (!spend(COST.fifty)) return toast('Not enough points yet.');
+      cur.help.fifty = true; removeWrong(2); cur.help.texts.push('50:50: two wrong answers removed.');
+      persist(); renderOptions(q); renderHelps(q);
+    });
+  }
+
   /* ---------- quiz ---------- */
   /* Select-all questions with a `pool` draw a fresh set of four options each time they're asked,
      with anywhere from one to four correct answers (as many as the pool allows). */
@@ -426,6 +545,8 @@
         ? { q: qq, inst, perm: saved.perm, picked: new Set(saved.picked || []), mapPick: saved.mapPick || null, answered: !!saved.answered, correct: !!saved.correct, ia: saved.ia, result: saved.result }
         : { q: qq, inst, perm: shuffle([0, 1, 2, 3, 4].slice(0, (qq.options || []).length)), picked: new Set(), mapPick: null, answered: false, correct: false };
       if (isIA(q) && !cur.ia) cur.ia = Interactive.initState(q);
+      cur.help = (saved && saved.help) || { n: 0, texts: [], removed: [], fifty: false };
+      cur.gain = saved && saved.gain;
       if (!saved || (inst && !saved.inst)) { s.cur = { ...(saved || {}), id: q.id, perm: cur.perm, ia: cur.ia, inst }; save(); }
     }
     return renderQuizView(cur.q);
@@ -442,9 +563,11 @@
       <p class="prompt">${esc(q.prompt)}</p>
       ${q.type === 'multi' ? `<p class="hint">Select all that apply${q.pool ? '. It could be just one, or more' : ''}</p>` : ''}
       <div id="answer-area" class="${isIA(q) ? 'ia ia-' + q.type : ''}"></div>
+      <div id="helps"></div>
       <div id="after"></div>`;
     bindBack();
     if (isIA(q)) renderInteractive(q); else if (q.type === 'map') renderMapQuestion(q); else renderOptions(q);
+    renderHelps(q);
     if (cur.answered) renderAfter();
   }
 
@@ -461,7 +584,9 @@
         else if (!isRight && was) { cls += ' wrong'; tag = multi ? 'not correct' : ''; }
         else if (isRight && !was) { cls += multi ? ' missed' : ' right'; tag = multi ? 'missed' : ''; }
       } else if (cur.picked.has(oi)) cls += ' sel';
-      return `<button class="${cls}" data-oi="${oi}" ${cur.answered ? 'disabled' : ''}><span class="key">${LETTERS[k]}</span><span>${esc(q.options[oi])}</span>${tag ? `<span class="tag">${tag}</span>` : ''}</button>`;
+      const gone = !cur.answered && cur.help && cur.help.removed.includes(oi);
+      if (gone) cls += ' gone';
+      return `<button class="${cls}" data-oi="${oi}" ${cur.answered || gone ? 'disabled' : ''}><span class="key">${LETTERS[k]}</span><span>${esc(q.options[oi])}</span>${tag ? `<span class="tag">${tag}</span>` : ''}</button>`;
     }).join('')}</div>
     ${multi && !cur.answered ? `<button class="btn primary block" id="submit" style="margin-top:14px" ${cur.picked.size ? '' : 'disabled'}>Check answer</button>` : ''}`;
     if (cur.answered) return;
@@ -481,10 +606,12 @@
     cur.answered = true; cur.correct = correct; cur.result = result || null;
     const s = S.session;
     grade(cur.q.id, correct, s.kind === 'daily' ? 'daily' : s.kind);
+    cur.gain = award(correct, result, cur.help && (cur.help.n > 0 || cur.help.fifty));
     s.results.push({ id: cur.q.id, correct, score: result ? Math.round(result.score * 100) / 100 : undefined });
     if (s.kind === 'daily' && S.daily && !S.daily.done.includes(cur.q.id)) S.daily.done.push(cur.q.id);
-    s.cur = { id: cur.q.id, perm: cur.perm, picked: [...cur.picked], mapPick: cur.mapPick, answered: true, correct, ia: cur.ia, result: cur.result, inst: cur.inst };
+    s.cur = { id: cur.q.id, perm: cur.perm, picked: [...cur.picked], mapPick: cur.mapPick, answered: true, correct, ia: cur.ia, result: cur.result, inst: cur.inst, help: cur.help, gain: cur.gain };
     save();
+    renderHelps(cur.q);
     cur.fresh = true;
     if (isIA(cur.q)) renderInteractive(cur.q); else if (cur.q.type === 'map') renderMapQuestion(cur.q); else renderOptions(cur.q);
     renderAfter();
@@ -594,6 +721,7 @@
       <div class="verdict ${cur.correct ? 'good' : 'bad'}">${isIA(q) && cur.result
         ? (cur.result.score >= 0.999 ? 'Perfect. ' : cur.correct ? 'Nearly. ' : 'Not quite. ') + `<span class="vsum">${esc(cur.result.text)}</span>`
         : cur.correct ? '' : (q.type === 'map' ? 'Not quite. The answer is highlighted.' : 'Not quite.')}</div>
+      ${pointsLineHTML(cur.gain)}
       ${explanationHTML(q)}
       <div class="actions">
         ${q.source?.url ? `<a class="btn" href="${esc(q.source.url)}" target="_blank" rel="noopener">Source ↗</a>` : '<span></span>'}
@@ -623,8 +751,9 @@
     const right = s.results.filter(r => r.correct).length;
     const total = s.results.length;
     if (s.kind === 'daily' && S.daily) { const d = S.days[today()] || (S.days[today()] = { answered: 0, correct: 0, dailyDone: false }); d.dailyDone = true; }
+    const dayB = dayStreakBonus(); if (dayB) { P().bal += dayB; P().earned += dayB; s.pts = (s.pts || 0) + dayB; }
     if (s.kind === 'weekly' && total) S.weekly.push({ date: today(), correct: right, total });
-    const summary = { kind: s.kind, label: s.label, right, total, results: s.results };
+    const summary = { kind: s.kind, label: s.label, right, total, results: s.results, pts: s.pts || 0, dayB };
     S.session = null; cur = null; save();
     go('results', summary);
   }
@@ -638,6 +767,7 @@
       <h1>${title}</h1>
       <p class="score">${r.right}<span class="muted" style="font-size:28px"> / ${r.total}</span></p>
       <p class="muted">${pct(r.right, r.total)}% correct${prev ? ` · last week ${pct(prev.correct, prev.total)}%` : ''}</p>
+      <p class="ptsum">★ +${r.pts || 0} points this session${r.dayB ? ` (including a ${streak()}-day streak bonus of ${r.dayB})` : ''}. Balance: ${P().bal}.</p>
       ${misses.length ? `<h2>Worth another look</h2><div class="list">${misses.map(q => `<button class="item" data-id="${q.id}"><span>${esc(shortPrompt(q))}<div class="sub">${esc(SUBJECTS[q.subject])}</div></span><span>›</span></button>`).join('')}</div>` : ''}
       <div class="row" style="margin-top:22px">
         <button class="btn primary" id="more">Keep going</button>
@@ -958,6 +1088,8 @@
     $app.innerHTML = `${topbar('Progress')}<h1>Progress</h1>
       <div class="stats" style="margin-top:14px">
         <div class="stat"><b>${streak()}</b><span>day streak</span></div>
+        <div class="stat"><b>★ ${P().bal}</b><span>points to spend</span></div>
+        <div class="stat"><b>${P().best}</b><span>best run in a row</span></div>
         <div class="stat"><b>${all.length}</b><span>answers</span></div>
         <div class="stat"><b>${pct(right, all.length)}%</b><span>correct overall</span></div>
         <div class="stat"><b>${status.learning + status.holding}</b><span>learning</span></div>

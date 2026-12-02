@@ -466,6 +466,116 @@
       "explanation": "Earliest: The Iliad (8th century BCE). Latest: Ulysses (1922). The longest gap, about 1,600 years, falls between The Aeneid and Hamlet. The shortest, 104 years, falls between Frankenstein and Ulysses.",
       "source": {"label": "Wikipedia: Timeline of literature", "url": "https://en.wikipedia.org/wiki/Timeline_of_literature"},
       "learnMore": {"wiki": "Timeline of literature"}
+    },
+    {
+      "id": "lit-033", "subject": "literature", "topic": "English literature", "type": "single", "added": "2026-12-02",
+      "intro": "Nineteen Eighty-Four's Ministry of Truth rewrites old newspapers so that the Party has always been right.",
+      "prompt": "Who wrote Nineteen Eighty-Four?",
+      "options": ["George Orwell", "Aldous Huxley", "H. G. Wells", "Ray Bradbury"],
+      "answer": 0,
+      "explanation": "George Orwell (the pen name of Eric Blair) also wrote Animal Farm. Huxley wrote Brave New World (1932), Bradbury wrote Fahrenheit 451 (1953) and Wells wrote The Time Machine.",
+      "source": {"label": "Wikipedia: George Orwell", "url": "https://en.wikipedia.org/wiki/George_Orwell"},
+      "learnMore": {"wiki": "George Orwell"},
+      "requires": ["lit-006"]
+    },
+    {
+      "id": "lit-034", "subject": "literature", "topic": "American literature", "type": "single", "added": "2026-12-02",
+      "intro": "Beloved is dedicated to 'Sixty Million and more,' an estimate of the Africans who died in the Atlantic slave trade.",
+      "prompt": "Who wrote Beloved?",
+      "options": ["Toni Morrison", "Alice Walker", "Zora Neale Hurston", "Maya Angelou"],
+      "answer": 0,
+      "explanation": "Toni Morrison wrote Beloved (1987) and won the Nobel Prize in 1993. Alice Walker wrote The Color Purple, Zora Neale Hurston wrote Their Eyes Were Watching God, and Maya Angelou wrote I Know Why the Caged Bird Sings.",
+      "source": {"label": "Wikipedia: Toni Morrison", "url": "https://en.wikipedia.org/wiki/Toni_Morrison"},
+      "learnMore": {"wiki": "Toni Morrison"},
+      "requires": ["lit-009"]
+    },
+    {
+      "id": "lit-035", "subject": "literature", "topic": "French literature", "type": "single", "added": "2026-12-02",
+      "intro": "The Stranger opens with one of fiction's flattest first lines: 'Mother died today. Or maybe yesterday, I don't know.'",
+      "prompt": "Who wrote The Stranger?",
+      "options": ["Albert Camus", "Jean-Paul Sartre", "André Gide", "Simone de Beauvoir"],
+      "answer": 0,
+      "explanation": "Albert Camus, born in French Algeria, published The Stranger in 1942 and won the Nobel Prize in 1957. Sartre wrote Nausea, Gide wrote The Immoralist, and de Beauvoir wrote The Second Sex.",
+      "source": {"label": "Wikipedia: Albert Camus", "url": "https://en.wikipedia.org/wiki/Albert_Camus"},
+      "learnMore": {"wiki": "Albert Camus"},
+      "requires": ["lit-011"]
+    },
+    {
+      "id": "lit-036", "subject": "literature", "topic": "French literature", "type": "single", "added": "2026-12-02",
+      "intro": "Les Misérables is so long that its author breaks off the story for about 50 pages to describe the Battle of Waterloo.",
+      "prompt": "Who wrote Les Misérables?",
+      "options": ["Victor Hugo", "Gustave Flaubert", "Émile Zola", "Alexandre Dumas"],
+      "answer": 0,
+      "explanation": "Victor Hugo published Les Misérables in 1862 while in exile on Guernsey, and also wrote The Hunchback of Notre-Dame. Flaubert wrote Madame Bovary, Zola wrote Germinal and Dumas wrote The Three Musketeers.",
+      "source": {"label": "Wikipedia: Victor Hugo", "url": "https://en.wikipedia.org/wiki/Victor_Hugo"},
+      "learnMore": {"wiki": "Victor Hugo"},
+      "requires": ["lit-023"]
+    },
+    {
+      "id": "lit-037", "subject": "literature", "topic": "Russian literature", "type": "single", "added": "2026-12-02",
+      "intro": "Crime and Punishment was first published in monthly installments in a Russian magazine in 1866, while its author was racing to pay off gambling debts.",
+      "prompt": "Who wrote Crime and Punishment?",
+      "options": ["Fyodor Dostoevsky", "Leo Tolstoy", "Ivan Turgenev", "Nikolai Gogol"],
+      "answer": 0,
+      "explanation": "Fyodor Dostoevsky also wrote The Idiot and The Brothers Karamazov. Tolstoy wrote War and Peace, Turgenev wrote Fathers and Sons and Gogol wrote Dead Souls.",
+      "source": {"label": "Wikipedia: Fyodor Dostoevsky", "url": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky"},
+      "learnMore": {"wiki": "Fyodor Dostoevsky"},
+      "requires": ["lit-003"]
+    },
+    {
+      "id": "lit-038", "subject": "literature", "topic": "Latin American literature", "type": "single", "added": "2026-12-02",
+      "intro": "In One Hundred Years of Solitude, a plague of insomnia makes Macondo's people forget the names of things, so they label everything.",
+      "prompt": "Who wrote One Hundred Years of Solitude?",
+      "options": ["Gabriel García Márquez", "Mario Vargas Llosa", "Julio Cortázar", "Carlos Fuentes"],
+      "answer": 0,
+      "explanation": "Gabriel García Márquez, from Colombia, won the Nobel Prize in 1982. Vargas Llosa (Peru) wrote The Time of the Hero, Cortázar (Argentina) wrote Hopscotch and Fuentes (Mexico) wrote The Death of Artemio Cruz. All four were stars of the 1960s Latin American 'Boom.'",
+      "source": {"label": "Wikipedia: Gabriel García Márquez", "url": "https://en.wikipedia.org/wiki/Gabriel_García_Márquez"},
+      "learnMore": {"wiki": "Gabriel García Márquez"},
+      "requires": ["lit-001"]
+    },
+    {
+      "id": "lit-039", "subject": "literature", "topic": "Russian literature", "type": "single", "added": "2026-12-02",
+      "intro": "Anna Karenina's last fateful scene takes place at a railway station, and trains appear throughout the novel as an omen.",
+      "prompt": "Who wrote Anna Karenina?",
+      "options": ["Leo Tolstoy", "Anton Chekhov", "Fyodor Dostoevsky", "Ivan Goncharov"],
+      "answer": 0,
+      "explanation": "Leo Tolstoy published Anna Karenina in 1878, after War and Peace. Chekhov wrote The Cherry Orchard, Dostoevsky wrote Crime and Punishment, and Goncharov wrote Oblomov.",
+      "source": {"label": "Wikipedia: Leo Tolstoy", "url": "https://en.wikipedia.org/wiki/Leo_Tolstoy"},
+      "learnMore": {"wiki": "Leo Tolstoy"},
+      "requires": ["lit-017"]
+    },
+    {
+      "id": "lit-040", "subject": "literature", "topic": "Irish literature", "type": "single", "added": "2026-12-02",
+      "intro": "Ulysses was banned in the United States until a 1933 court ruling decided it was not obscene.",
+      "prompt": "Who wrote Ulysses?",
+      "options": ["James Joyce", "Samuel Beckett", "W. B. Yeats", "Oscar Wilde"],
+      "answer": 0,
+      "explanation": "James Joyce, who left Ireland in his twenties, wrote Dublin over and over from abroad: Dubliners, A Portrait of the Artist as a Young Man, Ulysses and Finnegans Wake. Beckett, once his assistant in Paris, wrote Waiting for Godot.",
+      "source": {"label": "Wikipedia: James Joyce", "url": "https://en.wikipedia.org/wiki/James_Joyce"},
+      "learnMore": {"wiki": "James Joyce"},
+      "requires": ["lit-025"]
+    },
+    {
+      "id": "lit-041", "subject": "literature", "topic": "English literature", "type": "single", "added": "2026-12-02",
+      "intro": "Frankenstein was first published anonymously in 1818, and many early readers assumed it was written by a well-known male poet.",
+      "prompt": "Who wrote Frankenstein?",
+      "options": ["Mary Shelley", "Emily Brontë", "Ann Radcliffe", "Jane Austen"],
+      "answer": 0,
+      "explanation": "Mary Shelley wrote it at 18 and her name first appeared on the 1823 edition. Her mother was the feminist writer Mary Wollstonecraft. Emily Brontë wrote Wuthering Heights, and Ann Radcliffe wrote Gothic novels like The Mysteries of Udolpho.",
+      "source": {"label": "Wikipedia: Mary Shelley", "url": "https://en.wikipedia.org/wiki/Mary_Shelley"},
+      "learnMore": {"wiki": "Mary Shelley"},
+      "requires": ["lit-031"]
+    },
+    {
+      "id": "lit-042", "subject": "literature", "topic": "Classics", "type": "single", "added": "2026-12-02",
+      "intro": "The Aeneid was unfinished when its author died in 19 BCE. He asked for it to be burned, but Augustus had it published.",
+      "prompt": "Who wrote the Aeneid?",
+      "options": ["Virgil", "Ovid", "Horace", "Homer"],
+      "answer": 0,
+      "explanation": "Virgil (Publius Vergilius Maro) wrote the Aeneid in Latin. Ovid wrote the Metamorphoses, Horace wrote the Odes, and Homer, centuries earlier, composed the Greek Iliad and Odyssey.",
+      "source": {"label": "Wikipedia: Virgil", "url": "https://en.wikipedia.org/wiki/Virgil"},
+      "learnMore": {"wiki": "Virgil"},
+      "requires": ["lit-020"]
     }
   ]
 }

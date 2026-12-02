@@ -594,7 +594,13 @@ Source: [Wikipedia: Tide](https://en.wikipedia.org/wiki/Tide) · `sci-032`
 - C) Water vapor ✅
 - D) Ozone
 
-Water vapor causes the most greenhouse warming overall, but it acts as an amplifier rather than a driver. Its levels rise and fall with temperature and it leaves the air within days. Carbon dioxide stays for centuries, so it's the 'control knob' that sets the temperature, and water vapor then multiplies the effect.
+'Abundant' here means concentration, the share of molecules in the air. Water vapor averages about 0.4% (around 4,000 ppm, and up to 3–4% in warm, humid places), roughly ten times CO₂ at about 0.042% (420+ ppm). A water molecule is lighter than a CO₂ molecule, but there are so many more of them that water vapor also wins by total mass. It causes the most greenhouse warming overall, but it acts as an amplifier rather than a driver. Its levels rise and fall with temperature and it leaves the air within days. Carbon dioxide stays for centuries, so it's the 'control knob' that sets the temperature, and water vapor then multiplies the effect.
+
+**Average share of the air (parts per million)**
+
+- Water vapor: ~4,000
+- Carbon dioxide: ~425
+- Methane: ~1.9
 
 1. **Sunlight arrives**: Most of it passes straight through the atmosphere.
 2. **The surface warms**: Land and oceans absorb sunlight and heat up.

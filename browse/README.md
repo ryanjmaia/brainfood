@@ -9,7 +9,7 @@ Every question in the app, organized by subject. These pages are generated from 
 | [Vocabulary](vocabulary.md) | 44 |
 | [Idioms](idioms.md) | 43 |
 | [Geography](geography.md) | 63 |
-| [Literature](literature.md) | 43 |
+| [Literature](literature.md) | 53 |
 | [Religion](religion.md) | 55 |
 | [Global politics](politics.md) | 47 |
 | [Current events](current.md) | 10 |
