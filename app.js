@@ -3,7 +3,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '2.12.2';
+  const VERSION = '2.13.0';
   const STORE_KEY = 'brainfood:v1';
   const LM_PREFIX = 'brainfood:lm:';
   const REPO_URL = 'https://github.com/ryanjmaia/brainfood';
@@ -351,6 +351,47 @@
   }
 
   /* ---------- home ---------- */
+  /* Once today's set is done, Home shows a line chart of your daily-set score over the past week.
+     It draws point by point the first time Home opens, and the latest day pops like a right answer. */
+  let chartPlayed = false;
+  function weekDailyScores() {
+    const days = [...Array(7)].map((_, i) => addDays(today(), i - 6));
+    const by = Object.fromEntries(days.map(d => [d, [0, 0]]));
+    for (const c of Object.values(S.cards)) for (const h of c.history || []) if (h[2] === 'daily' && by[h[0]]) { by[h[0]][1]++; if (h[1]) by[h[0]][0]++; }
+    return days.map(d => ({ d, v: by[d][1] ? pct(by[d][0], by[d][1]) : null }));
+  }
+  function weekChartHTML() {
+    const pts = weekDailyScores();
+    const W = 340, H = 150, L = 14, Rr = 14, T = 30, B = 26;
+    const x = i => L + i * (W - L - Rr) / 6, y = v => T + (100 - v) * (H - T - B) / 100;
+    const known = pts.map((p, i) => ({ ...p, i })).filter(p => p.v !== null);
+    const wd = d => 'SMTWTFS'[new Date(d + 'T12:00:00').getDay()];
+    const segs = known.slice(1).map((p, k) => { const a = known[k]; return `<line class="seg" data-k="${k + 1}" x1="${x(a.i)}" y1="${y(a.v)}" x2="${x(p.i)}" y2="${y(p.v)}"/>`; }).join('');
+    const grid = [0, 50, 100].map(v => `<line class="grid" x1="${L}" x2="${W - Rr}" y1="${y(v)}" y2="${y(v)}"/>`).join('');
+    const dots = known.map((p, k) => `<g class="pt${k === known.length - 1 ? ' last' : ''}" data-k="${k}" style="transform-origin:${x(p.i)}px ${y(p.v)}px"><circle cx="${x(p.i)}" cy="${y(p.v)}" r="${k === known.length - 1 ? 6 : 4.5}"/><text x="${x(p.i)}" y="${y(p.v) - 12}">${p.v}%</text></g>`).join('');
+    const labels = pts.map((p, i) => `<text class="day${i === 6 ? ' today' : ''}" x="${x(i)}" y="${H - 6}">${i === 6 ? 'Today' : wd(p.d)}</text>`).join('');
+    return `<div class="weekchart"><div class="chip">Daily set · past 7 days</div>
+      <svg id="wchart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Daily set percent correct over the past week">${grid}${segs}${dots}${labels}</svg></div>`;
+  }
+  function playWeekChart() {
+    const svg = $app.querySelector('#wchart'); if (!svg) return;
+    if (chartPlayed || calmFX() || !svg.animate) { chartPlayed = true; return; }
+    chartPlayed = true;
+    const STEP = 320;
+    svg.querySelectorAll('.pt').forEach(g => {
+      const k = +g.dataset.k, last = g.classList.contains('last');
+      const kf = last
+        ? [{ transform: 'scale(0)', opacity: 0 }, { transform: 'scale(1.35)', opacity: 1, offset: .55 }, { transform: 'scale(1)', opacity: 1 }]
+        : [{ transform: 'scale(0)', opacity: 0 }, { transform: 'scale(1.1)', opacity: 1, offset: .7 }, { transform: 'scale(1)', opacity: 1 }];
+      g.animate(kf, { duration: last ? 480 : 300, delay: 150 + k * STEP, easing: 'ease-out', fill: 'backwards' });
+      if (last) setTimeout(() => sparks(g.querySelector('text')), 150 + k * STEP + 200);
+    });
+    svg.querySelectorAll('.seg').forEach(l => {
+      const k = +l.dataset.k, len = Math.hypot(l.x2.baseVal.value - l.x1.baseVal.value, l.y2.baseVal.value - l.y1.baseVal.value);
+      l.style.strokeDasharray = len;
+      l.animate([{ strokeDashoffset: len }, { strokeDashoffset: 0 }], { duration: STEP - 40, delay: 150 + (k - 1) * STEP + 120, easing: 'ease-in-out', fill: 'backwards' });
+    });
+  }
   function renderHome() {
     const d = ensureDaily();
     const total = d.queue.filter(id => BY_ID[id]).length;
@@ -364,24 +405,20 @@
     $app.innerHTML = `
       <h1>Brainfood</h1>
       <div class="streak">${greeting}. ${st ? `🔥 ${st}-day streak` : 'Start a streak today.'} <span class="balpill">★ ${P().bal}</span></div>
-      <div class="hero">
+      ${finished ? weekChartHTML() : `<div class="hero">
         <div class="hring">
           <svg class="ring" viewBox="0 0 100 100" aria-hidden="true">
             <circle class="track" cx="50" cy="50" r="42"/>
             <circle class="fill" cx="50" cy="50" r="42" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - frac)}"/>
           </svg>
-          <div class="hnum">${finished ? (() => {
-            // today's set questions answered today
-            const hs = d.queue.flatMap(id => (S.cards[id]?.history || []).filter(h => h[0] === d.date && h[2] === 'daily'));
-            return `<span class="row1"><b>${pct(hs.filter(h => h[1]).length, hs.length)}</b><i>%</i></span><small>CORRECT</small>`;
-          })() : `<span class="row1"><b>${done}</b><em>/${total}</em></span>`}</div>
+          <div class="hnum"><span class="row1"><b>${done}</b><em>/${total}</em></span></div>
         </div>
         <div style="flex:1">
           <div class="chip">Today's set</div>
-          <p class="muted small" style="margin:4px 0 10px">${total ? (finished ? 'Done for today. Nice work.' : `${total - done} questions left, about ${Math.max(1, Math.round((total - done) * 0.6))} min. It saves as you go.`) : 'No questions available yet.'}</p>
-          ${finished ? '' : `<button class="btn primary block" id="go-daily">${done ? 'Continue' : 'Start'}</button>`}
+          <p class="muted small" style="margin:4px 0 10px">${total ? `${total - done} questions left, about ${Math.max(1, Math.round((total - done) * 0.6))} min. It saves as you go.` : 'No questions available yet.'}</p>
+          ${total ? `<button class="btn primary block" id="go-daily">${done ? 'Continue' : 'Start'}</button>` : ''}
         </div>
-      </div>
+      </div>`}
       ${S.session && S.session.kind !== 'daily' && S.session.i < S.session.queue.length ? `<button class="hbtn resume" id="go-resume">Resume ${esc(S.session.label || 'session')}<i class="badge">${S.session.i + 1}/${S.session.queue.length}</i></button>` : ''}
       <div class="hbtns">
         ${finished || !total ? '<button class="hbtn big more" id="go-more">Keep going</button>' : ''}
@@ -392,6 +429,7 @@
         <button class="hbtn small prog" id="go-progress">Progress</button>
       </div>
       <p class="small muted" style="margin-top:22px;text-align:center">${BANK.length} questions in the bank · <a href="${REPO_URL}" target="_blank" rel="noopener">view on GitHub</a></p>`;
+    playWeekChart();
     on('#go-daily', startDaily);
     on('#go-resume', () => go('quiz'));
     on('#go-more', () => startExtended(null));

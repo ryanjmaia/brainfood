@@ -503,3 +503,15 @@ div.tl-card.bad { border-color: var(--bad); background: var(--bad-soft); }
 .hnum em { font: 400 14px var(--serif); font-style: normal; color: var(--muted); margin-left: 1px; }
 .hnum i { font: 600 16px var(--serif); font-style: normal; align-self: flex-start; margin: 3px 0 0 1px; }
 .hnum small { font-size: 9px; letter-spacing: .08em; font-weight: 600; color: var(--muted); margin-top: 3px; }
+
+/* home: past-week chart once today's set is done */
+.weekchart { margin: 16px 0 18px; }
+.weekchart svg { width: 100%; height: auto; display: block; margin-top: 6px; overflow: visible; }
+.weekchart .grid { stroke: var(--line); stroke-width: 1; stroke-dasharray: 2 4; }
+.weekchart .seg { stroke: var(--accent); stroke-width: 2.5; stroke-linecap: round; }
+.weekchart .pt circle { fill: var(--bg); stroke: var(--accent); stroke-width: 2.5; }
+.weekchart .pt.last circle { fill: var(--accent); }
+.weekchart .pt text { font: 600 12px var(--sans); fill: var(--muted); text-anchor: middle; }
+.weekchart .pt.last text { font-size: 15px; fill: var(--ink); }
+.weekchart .day { font: 500 11px var(--sans); fill: var(--muted); text-anchor: middle; }
+.weekchart .day.today { fill: var(--ink); font-weight: 700; }
