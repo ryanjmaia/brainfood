@@ -3,7 +3,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '2.14.0';
+  const VERSION = '2.14.1';
   const STORE_KEY = 'brainfood:v1';
   const LM_PREFIX = 'brainfood:lm:';
   const REPO_URL = 'https://github.com/ryanjmaia/brainfood';
@@ -428,9 +428,13 @@
           ${total ? `<button class="btn primary block" id="go-daily">${done ? 'Continue' : 'Start'}</button>` : ''}
         </div>
       </div>`}
-      ${S.session && S.session.kind !== 'daily' && S.session.i < S.session.queue.length ? `<button class="hbtn resume" id="go-resume">Resume ${esc(S.session.label || 'session')}<i class="badge">${S.session.i + 1}/${S.session.queue.length}</i></button>` : ''}
       <div class="hbtns">
-        ${finished || !total ? '<button class="hbtn big more" id="go-more">Keep going</button>' : ''}
+        ${(() => {
+          // One big button: pick up an unfinished extra session where you left off, otherwise start a new one.
+          const xs = S.session && S.session.kind !== 'daily' && S.session.i < S.session.queue.length ? S.session : null;
+          if (xs) return `<button class="hbtn big more" id="go-resume">${esc(xs.label || 'Keep going')}<i class="badge">${xs.i + 1}/${xs.queue.length}</i></button>`;
+          return finished || !total ? '<button class="hbtn big more" id="go-more">Keep going</button>' : '';
+        })()}
         <button class="hbtn mid deep" id="go-deep">Deep dive</button>
         <button class="hbtn mid weekly ${wk ? 'ready' : ''}" id="go-weekly">Weekly review${wk ? '<i class="dot"></i>' : ''}</button>
         <button class="hbtn small saved" id="go-saved">Saved${S.saved.length ? `<i class="badge">${S.saved.length}</i>` : ''}</button>
