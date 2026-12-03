@@ -3,7 +3,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '2.11.0';
+  const VERSION = '2.11.1';
   const STORE_KEY = 'brainfood:v1';
   const LM_PREFIX = 'brainfood:lm:';
   const REPO_URL = 'https://github.com/ryanjmaia/brainfood';
@@ -829,7 +829,7 @@
       <div class="res">
         <div class="ring">
           <svg viewBox="0 0 160 160"><circle class="track" cx="80" cy="80" r="${R}"/><circle class="fill" id="ring" cx="80" cy="80" r="${R}" stroke-dasharray="${C}" stroke-dashoffset="${C}"/></svg>
-          <div class="ringnum"><b id="pctnum">0</b><span>%</span><small>right</small></div>
+          <div class="ringnum"><b id="pctnum">0</b><span>%</span><small>CORRECT</small></div>
         </div>
         <div class="weekavg">
           <span class="muted">Past 7 days</span>

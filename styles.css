@@ -462,7 +462,7 @@ div.tl-card.bad { border-color: var(--bad); background: var(--bad-soft); }
 .ringnum { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; align-content: center; }
 .ringnum b { font: 600 56px var(--serif); line-height: 1; }
 .ringnum span { font: 600 26px var(--serif); margin-left: 2px; align-self: flex-start; margin-top: 6px; }
-.ringnum small { flex-basis: 100%; text-align: center; color: var(--muted); font-size: 14px; margin-top: 4px; }
+.ringnum small { flex-basis: 100%; text-align: center; color: var(--muted); font-size: 11px; letter-spacing: .08em; font-weight: 600; margin-top: 5px; }
 .weekavg { display: flex; align-items: baseline; gap: 10px; margin-top: 18px; font-size: 16px; }
 .weekavg b { font-size: 22px; font-variant-numeric: tabular-nums; }
 .delta { font-size: 14px; font-weight: 600; }
