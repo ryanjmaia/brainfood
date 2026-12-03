@@ -3,7 +3,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '2.14.1';
+  const VERSION = '2.15.0';
   const STORE_KEY = 'brainfood:v1';
   const LM_PREFIX = 'brainfood:lm:';
   const REPO_URL = 'https://github.com/ryanjmaia/brainfood';
@@ -106,6 +106,11 @@
     const idx = await (await fetch('questions/index.json', { cache: 'no-cache' })).json();
     const files = await Promise.all(idx.files.map(f => fetch('questions/' + f, { cache: 'no-cache' }).then(r => r.json())));
     BANK = files.flatMap(f => f.questions);
+    // Questions without their own Learn More get one from their Wikipedia source.
+    for (const q of BANK) {
+      const m = !q.learnMore && !q.vocab && /^https:\/\/en\.wikipedia\.org\/wiki\/([^#?]+)/.exec(q.source?.url || '');
+      if (m) q.learnMore = { wiki: decodeURIComponent(m[1]).replace(/_/g, ' ') };
+    }
     BY_ID = Object.fromEntries(BANK.map(q => [q.id, q]));
     computeRequirements();
   }
@@ -337,7 +342,7 @@
     $app.innerHTML = `${topbar('Saved')}<h1>Saved</h1>
       <p class="muted">Questions you saved to research later. Tap one to see the answer, source and Learn More, and to add notes.</p>
       ${items.length ? `<div class="row" style="margin:6px 0 16px"><button class="btn" id="share-saved">Share or copy list</button></div>
-      <div class="list">${items.map(e => { const q = BY_ID[e.id]; return `<button class="item" data-id="${q.id}"><span>${esc(q.prompt)}<div class="sub">${esc(SUBJECTS[q.subject])}${q.topic ? ' · ' + esc(q.topic) : ''} · saved ${esc(e.at)}</div>${e.note ? `<div class="sub note-prev">✎ ${esc(e.note)}</div>` : ''}</span><span>›</span></button>`; }).join('')}</div>`
+      <div class="list">${items.map(e => { const q = BY_ID[e.id]; return `<button class="item" data-id="${q.id}"><span>${contextLine(q)}${esc(q.prompt)}<div class="sub">${esc(SUBJECTS[q.subject])}${q.topic ? ' · ' + esc(q.topic) : ''} · saved ${esc(e.at)}</div>${e.note ? `<div class="sub note-prev">✎ ${esc(e.note)}</div>` : ''}</span><span>›</span></button>`; }).join('')}</div>`
       : '<p class="muted">Nothing saved yet. Tap “☆ Save for later” on any answer screen.</p>'}`;
     bindBack();
     $app.querySelectorAll('[data-id]').forEach(b => b.addEventListener('click', () => go('review', { id: b.dataset.id, back: 'saved' })));
@@ -410,6 +415,8 @@
     const finished = total > 0 && done >= total;
     const st = streak();
     const wk = weeklyDue();
+    // an unfinished extra session; its own button is greyed out while the Continue button picks it up
+    const xs = S.session && S.session.kind !== 'daily' && S.session.i < S.session.queue.length ? S.session : null;
     const greeting = (() => { const h = new Date().getHours(); return h < 12 ? 'Good morning' : h < 18 ? 'Good afternoon' : 'Good evening'; })();
     $app.innerHTML = `
       <h1>Brainfood</h1>
@@ -428,15 +435,11 @@
           ${total ? `<button class="btn primary block" id="go-daily">${done ? 'Continue' : 'Start'}</button>` : ''}
         </div>
       </div>`}
+      ${xs ? `<button class="hbtn resume" id="go-resume">${esc(xs.kind === 'deep' ? 'Deep dive: ' + (xs.label || '') : xs.label || 'Keep going')}<i class="badge">${xs.i + 1}/${xs.queue.length}</i></button>` : ''}
       <div class="hbtns">
-        ${(() => {
-          // One big button: pick up an unfinished extra session where you left off, otherwise start a new one.
-          const xs = S.session && S.session.kind !== 'daily' && S.session.i < S.session.queue.length ? S.session : null;
-          if (xs) return `<button class="hbtn big more" id="go-resume">${esc(xs.label || 'Keep going')}<i class="badge">${xs.i + 1}/${xs.queue.length}</i></button>`;
-          return finished || !total ? '<button class="hbtn big more" id="go-more">Keep going</button>' : '';
-        })()}
-        <button class="hbtn mid deep" id="go-deep">Deep dive</button>
-        <button class="hbtn mid weekly ${wk ? 'ready' : ''}" id="go-weekly">Weekly review${wk ? '<i class="dot"></i>' : ''}</button>
+        ${finished || !total ? `<button class="hbtn big more ${xs?.kind === 'extended' ? 'busy' : ''}" id="go-more" ${xs?.kind === 'extended' ? 'disabled' : ''}>Keep going</button>` : ''}
+        <button class="hbtn mid deep ${xs?.kind === 'deep' ? 'busy' : ''}" id="go-deep" ${xs?.kind === 'deep' ? 'disabled' : ''}>Deep dive</button>
+        <button class="hbtn mid weekly ${wk && xs?.kind !== 'weekly' ? 'ready' : ''} ${xs?.kind === 'weekly' ? 'busy' : ''}" id="go-weekly" ${xs?.kind === 'weekly' ? 'disabled' : ''}>Weekly review${wk && xs?.kind !== 'weekly' ? '<i class="dot"></i>' : ''}</button>
         <button class="hbtn small saved" id="go-saved">Saved${S.saved.length ? `<i class="badge">${S.saved.length}</i>` : ''}</button>
         <button class="hbtn small browse" id="go-browse">Browse</button>
         <button class="hbtn small prog" id="go-progress">Progress</button>
@@ -452,6 +455,11 @@
     on('#go-progress', () => go('progress'));
     on('#go-saved', () => go('saved'));
   }
+  // 🔊 on vocabulary answers: the phone's built-in voice says the word
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-say]'); if (!b || !('speechSynthesis' in window)) return;
+    speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(b.dataset.say); u.lang = 'en-US'; u.rate = 0.9; speechSynthesis.speak(u);
+  });
   function on(sel, fn) { const el = $app.querySelector(sel); if (el) el.addEventListener('click', fn); }
 
   function renderDeepPicker() {
@@ -550,6 +558,7 @@
     const canHint = nextHint && (!nextHint.remove || wrongLeft.length > 1);
     const canFifty = q.type === 'single' && !h.fifty && wrongLeft.length >= 2;
     if (!canHint && !canFifty && !texts) return '';
+    if (P().bal < COST.hint) return texts; // nothing affordable yet: keep the screen clean
     const btn = (id, label, cost, ok) => ok ? `<button class="helpbtn" id="${id}" ${P().bal < cost ? 'disabled' : ''}>${label} <small>★${cost}</small></button>` : '';
     return `${texts}<div class="helps">${btn('use-hint', h.n ? 'Another hint' : '💡 Hint', COST.hint, canHint)}${btn('use-fifty', '½ 50:50', COST.fifty, canFifty)}<span class="bal">★ ${P().bal}</span></div>`;
   }
@@ -805,7 +814,7 @@
     let body = '';
     if (q.vocab) {
       const v = q.vocab, L = vocabLabels(q);
-      body = `<dl>
+      body = `<div class="vhead"><b>${esc(v.word)}</b><span class="muted">${[v.pronunciation, v.partOfSpeech].filter(Boolean).map(esc).join(' · ')}</span>${'speechSynthesis' in window ? `<button class="speak" data-say="${esc(v.word)}" aria-label="Hear it">🔊</button>` : ''}</div><dl>
         <dt>${L.def}</dt><dd>${esc(v.definition)}</dd>
         <dt>${L.con}</dt><dd>${esc(v.connotation)}</dd>
         <dt>In a sentence</dt><dd class="example">“${esc(v.example)}”</dd>
@@ -892,7 +901,7 @@
         </div>
         <div class="balwrap"><span class="balbig" id="balbig">★ <b id="balnum">${balStart}</b></span><span class="plus" id="plus">+${gained}</span></div>
       </div>
-      ${misses.length ? `<h2>Worth another look</h2><div class="list">${misses.map(q => `<button class="item" data-id="${q.id}"><span>${esc(shortPrompt(q))}</span><span>›</span></button>`).join('')}</div>` : ''}
+      ${misses.length ? `<h2>Worth another look</h2><div class="list">${misses.map(q => `<button class="item" data-id="${q.id}"><span>${contextLine(q)}${esc(shortPrompt(q))}</span><span>›</span></button>`).join('')}</div>` : ''}
       <div class="row" style="margin-top:22px">
         <button class="btn primary" id="more">Keep going</button>
         <button class="btn" id="home">Home</button>
@@ -944,7 +953,14 @@
       }, 3350);
     }
   }
-  function shortPrompt(q) { return q.type === 'map' ? q.prompt : q.prompt; }
+  // Some prompts lean on their lead-in ("What was it called?"). In lists, add the lead-in so they make sense alone.
+  const LEANS = /\b(it|its|that|this|these|they|them|their|he|she|his|her|the city|the war|the country|the agreement)\b|^(put|label|match|complete|place|solve|tap|sort)\b/i;
+  function shortPrompt(q) { return q.prompt; }
+  function contextLine(q) {
+    if (!LEANS.test(q.prompt)) return '';
+    const first = (q.intro || '').split(/(?<=[.!?])\s/)[0];
+    return first ? `<div class="ctx">${esc(first.length > 90 ? first.slice(0, 87).replace(/\s\S*$/, '') + '…' : first)}</div>` : '';
+  }
 
   /* ---------- map questions ---------- */
   let WORLD = null, WORLD_NB = [];
@@ -1200,7 +1216,7 @@
     const qs = BANK.filter(q => q.subject === params.s && peekCard(q.id).history.length);
     $app.innerHTML = `<div class="topbar"><button class="back" id="back">‹ Browse</button></div><h1>${SUBJECTS[params.s]}</h1>
       <div class="list">${qs.map(q => { const c = peekCard(q.id); const h = c.history; const ok = h.filter(x => x[1]).length;
-        return `<button class="item" data-id="${q.id}"><span>${esc(q.prompt)}<div class="sub">${q.topic ? esc(q.topic) + ' · ' : ''}${ok}/${h.length} right${c.status === 'retired' ? ' · retired' : ''}</div></span><span>›</span></button>`; }).join('')}</div>`;
+        return `<button class="item" data-id="${q.id}"><span>${contextLine(q)}${esc(q.prompt)}<div class="sub">${q.topic ? esc(q.topic) + ' · ' : ''}${ok}/${h.length} right${c.status === 'retired' ? ' · retired' : ''}</div></span><span>›</span></button>`; }).join('')}</div>`;
     bindBack('browse');
     $app.querySelectorAll('[data-id]').forEach(b => b.addEventListener('click', () => go('review', { id: b.dataset.id, back: 'browseSubject', s: params.s })));
   }

@@ -515,3 +515,11 @@ div.tl-card.bad { border-color: var(--bad); background: var(--bad-soft); }
 .weekchart .pt.last text { font-size: 15px; fill: var(--ink); }
 .weekchart .day { font: 500 11px var(--sans); fill: var(--muted); text-anchor: middle; }
 .weekchart .day.today { fill: var(--ink); font-weight: 700; }
+
+.hbtn.busy, .hbtn:disabled { --c: #6b7280; opacity: .45; cursor: default; box-shadow: none; }
+.hbtn.busy:active { transform: none; }
+
+.item .ctx { font-size: 13px; color: var(--muted); line-height: 1.35; margin-bottom: 3px; }
+.vhead { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; margin-bottom: 8px; }
+.vhead b { font: 600 22px var(--serif); }
+.vhead .speak { margin-left: auto; background: none; border: 1px solid var(--line); border-radius: 999px; padding: 4px 10px; font-size: 16px; cursor: pointer; }

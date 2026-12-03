@@ -8,7 +8,7 @@
 
 ### Türkiye hosted COP31, but which country presided over the formal negotiations?
 
-*The UN's COP31 climate conference ran from November 9 to 20, 2026, in Antalya, Türkiye. Türkiye and Australia had both bid to host it, and they ended the standoff with an unusual compromise.*
+*The UN's COP31 climate conference ran from November 9 to 20, 2026, in Antalya, Türkiye. Two countries had both bid to host it, and they ended the standoff with an unusual compromise.*
 
 - A) Australia ✅
 - B) Brazil

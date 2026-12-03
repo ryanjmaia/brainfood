@@ -4,7 +4,7 @@
   "questions": [
     {
       "id": "cur-2611-01", "subject": "current", "topic": "Climate", "type": "single", "added": "2026-11-27", "expires": "2027-05-31",
-      "intro": "The UN's COP31 climate conference ran from November 9 to 20, 2026, in Antalya, Türkiye. Türkiye and Australia had both bid to host it, and they ended the standoff with an unusual compromise.",
+      "intro": "The UN's COP31 climate conference ran from November 9 to 20, 2026, in Antalya, Türkiye. Two countries had both bid to host it, and they ended the standoff with an unusual compromise.",
       "prompt": "Türkiye hosted COP31, but which country presided over the formal negotiations?",
       "options": ["Australia", "Brazil", "Azerbaijan", "Egypt"],
       "answer": 0,
