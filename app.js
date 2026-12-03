@@ -3,7 +3,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '2.13.1';
+  const VERSION = '2.14.0';
   const STORE_KEY = 'brainfood:v1';
   const LM_PREFIX = 'brainfood:lm:';
   const REPO_URL = 'https://github.com/ryanjmaia/brainfood';
@@ -48,6 +48,9 @@
   function hydrate(s) {
     const h = Object.assign(DEFAULT_STATE(), s, { settings: Object.assign(DEFAULT_STATE().settings, s.settings || {}), saved: Array.isArray(s.saved) ? s.saved : [] });
     // Everyone starts at 0. (v2 resets the starting balance an earlier version handed out.)
+    // Questions that were 'held' out of reviews (an older version) now join them, spread over the next week.
+    let k = 0;
+    for (const c of Object.values(h.cards || {})) if (c.status === 'holding') { c.status = 'learning'; c.reps = 1; c.interval = 3; c.due = addDays(today(), 1 + (k++ % 7)); }
     if (!h.points || h.points.v !== 2) h.points = { v: 2, bal: 0, earned: 0, spent: 0, run: 0, best: 0, dayBonus: null };
     return h;
   }
@@ -158,9 +161,10 @@
     } else if (mode === 'weekly') {
       if (!correct) scheduleMiss(c);
     } else {
-      // Extended, deep dive: brand-new questions only join your reviews if you miss them.
+      // Keep going and deep dive: every new question joins your reviews, right or wrong.
+      // A review you answer early (before it's due) only counts if you miss it.
       if (c.status === 'new' || c.status === 'holding') {
-        if (correct) c.status = 'holding'; else scheduleMiss(c);
+        correct ? scheduleCorrect(c) : scheduleMiss(c);
       } else if (c.status === 'learning') {
         if (!correct) scheduleMiss(c);
         else if (c.due && c.due <= d) scheduleCorrect(c);
@@ -266,7 +270,10 @@
   }
   function startExtended(subject) {
     const filter = subject ? (q => q.subject === subject) : (() => true);
-    let q = buildMixed([], 15, filter);
+    // If reviews have piled up past what today's set covers, each extra session clears up to 5 of them.
+    const todays = new Set(S.daily?.date === today() ? S.daily.queue : []);
+    const backlog = dueReviews().filter(id => filter(BY_ID[id]) && !todays.has(id)).slice(0, 5);
+    let q = buildMixed(backlog, 15 - backlog.length, filter);
     if (q.length < 15) {
       // out of new questions: fall back to ones you've seen, least recently first
       const seen = BANK.filter(x => live(x) && filter(x) && ['holding', 'learning'].includes(peekCard(x.id).status) && !q.includes(x.id))
@@ -446,7 +453,7 @@
   function renderDeepPicker() {
     const counts = {};
     for (const q of BANK.filter(live)) { const c = counts[q.subject] ||= { all: 0, fresh: 0 }; c.all++; if (peekCard(q.id).status === 'new') c.fresh++; }
-    $app.innerHTML = `${topbar('Deep dive')}<h1>Deep dive</h1><p class="muted">Fifteen questions from one subject. New questions only join your reviews if you miss them.</p>
+    $app.innerHTML = `${topbar('Deep dive')}<h1>Deep dive</h1><p class="muted">Fifteen questions from one subject.</p>
       <div class="subjgrid">${Object.entries(SUBJECTS).map(([k, v]) => `<button class="tile" data-s="${k}"><strong>${v}</strong><span>${counts[k] ? `${counts[k].fresh} new of ${counts[k].all}` : 'Coming soon'}</span></button>`).join('')}</div>`;
     bindBack();
     $app.querySelectorAll('[data-s]').forEach(b => b.addEventListener('click', () => startExtended(b.dataset.s)));
@@ -815,7 +822,6 @@
   function renderAfter() {
     const q = cur.q, s = S.session, c = peekCard(q.id);
     const retired = c.status === 'retired';
-    const canKeep = (s.kind === 'extended' || s.kind === 'deep') && cur.correct && c.status === 'holding';
     const last = s.i + 1 >= s.queue.length;
     const hasLM = !!(q.learnMore || q.vocab);
     $app.querySelector('#after').innerHTML = `
@@ -829,10 +835,9 @@
         ${hasLM ? `<button class="btn" id="lm">Learn more</button>` : '<span></span>'}
         <button class="btn easy ${retired ? 'done' : ''}" id="easy">${retired ? 'Retired · undo' : 'Too easy'}</button>
         ${saveBtnHTML(q.id)}
-        ${canKeep ? `<button class="btn wide" id="keep">Add to reviews</button>` : ''}
         <button class="btn primary wide" id="next">${last ? 'Finish' : 'Next'}</button>
       </div>
-      ${!canKeep && c.status === 'learning' && !retired ? `<p class="small muted" style="margin:10px 0 0;text-align:center">This question comes back in ${c.interval} day${c.interval === 1 ? '' : 's'}.</p>` : ''}
+      ${c.status === 'learning' && !retired ? `<p class="small muted" style="margin:10px 0 0;text-align:center">This question comes back in ${c.interval} day${c.interval === 1 ? '' : 's'}.</p>` : ''}
       ${q.source?.label ? `<p class="small muted" style="margin:10px 0 0">Source: ${esc(q.source.label)}</p>` : ''}
       <a class="report" href="${REPO_URL}/issues/new?title=${encodeURIComponent('Question ' + q.id + ': ')}&body=${encodeURIComponent('Question: ' + q.prompt + '\n\nWhat looks wrong:\n')}" target="_blank" rel="noopener">Something wrong with this question?</a>`;
     mountVisual(q);
@@ -843,7 +848,6 @@
       else { retire(q.id); toast('Retired. It won\'t be asked again.', 'Undo', () => { unretire(q.id); renderAfter(); }); }
       renderAfter();
     });
-    on('#keep', () => { addToReviews(q.id); toast('Added. It comes back tomorrow.'); renderAfter(); });
     on('#next', () => { s.i += 1; s.cur = null; cur = null; save(); renderQuiz(); window.scrollTo(0, 0); });
   }
 
