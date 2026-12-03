@@ -3,7 +3,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '2.10.0';
+  const VERSION = '2.11.0';
   const STORE_KEY = 'brainfood:v1';
   const LM_PREFIX = 'brainfood:lm:';
   const REPO_URL = 'https://github.com/ryanjmaia/brainfood';
@@ -816,14 +816,29 @@
   function renderResults() {
     const r = params;
     const misses = r.results.filter(x => !x.correct).map(x => BY_ID[x.id]).filter(Boolean);
-    const title = r.kind === 'daily' ? "Today's set: done" : r.kind === 'weekly' ? 'Weekly review: done' : 'Session done';
-    const prev = r.kind === 'weekly' && S.weekly.length > 1 ? S.weekly[S.weekly.length - 2] : null;
+    const score = pct(r.right, r.total);
+    // 7-day average, before and after this session (this session's answers are already in the history)
+    const since = addDays(today(), -6);
+    const week = Object.values(S.cards).flatMap(c => c.history).filter(h => h[0] >= since);
+    const wRight = week.filter(h => h[1]).length, wTotal = week.length;
+    const before = wTotal - r.total > 0 ? pct(wRight - r.right, wTotal - r.total) : null;
+    const after = pct(wRight, wTotal);
+    const gained = r.pts || 0, balEnd = P().bal, balStart = balEnd - gained;
+    const R = 66, C = 2 * Math.PI * R;
     $app.innerHTML = `${topbar('')}
-      <h1>${title}</h1>
-      <p class="score">${r.right}<span class="muted" style="font-size:28px"> / ${r.total}</span></p>
-      <p class="muted">${pct(r.right, r.total)}% correct${prev ? ` · last week ${pct(prev.correct, prev.total)}%` : ''}</p>
-      <p class="ptsum">★ +${r.pts || 0} points this session${r.dayB ? ` (including a ${streak()}-day streak bonus of ${r.dayB})` : ''}. Balance: ${P().bal}.</p>
-      ${misses.length ? `<h2>Worth another look</h2><div class="list">${misses.map(q => `<button class="item" data-id="${q.id}"><span>${esc(shortPrompt(q))}<div class="sub">${esc(SUBJECTS[q.subject])}</div></span><span>›</span></button>`).join('')}</div>` : ''}
+      <div class="res">
+        <div class="ring">
+          <svg viewBox="0 0 160 160"><circle class="track" cx="80" cy="80" r="${R}"/><circle class="fill" id="ring" cx="80" cy="80" r="${R}" stroke-dasharray="${C}" stroke-dashoffset="${C}"/></svg>
+          <div class="ringnum"><b id="pctnum">0</b><span>%</span><small>right</small></div>
+        </div>
+        <div class="weekavg">
+          <span class="muted">Past 7 days</span>
+          <b id="weeknum">${before ?? after}%</b>
+          <span class="delta" id="delta"></span>
+        </div>
+        <div class="balwrap"><span class="balbig" id="balbig">★ <b id="balnum">${balStart}</b></span><span class="plus" id="plus">+${gained}</span></div>
+      </div>
+      ${misses.length ? `<h2>Worth another look</h2><div class="list">${misses.map(q => `<button class="item" data-id="${q.id}"><span>${esc(shortPrompt(q))}</span><span>›</span></button>`).join('')}</div>` : ''}
       <div class="row" style="margin-top:22px">
         <button class="btn primary" id="more">Keep going</button>
         <button class="btn" id="home">Home</button>
@@ -832,6 +847,48 @@
     on('#more', () => startExtended(null));
     on('#home', () => go('home'));
     $app.querySelectorAll('[data-id]').forEach(b => b.addEventListener('click', () => go('review', { id: b.dataset.id, back: 'home' })));
+
+    const $ = id => $app.querySelector('#' + id);
+    const calm = calmFX();
+    const ease = t => 1 - Math.pow(1 - t, 3);
+    const count = (el, from, to, ms, delay, suffix = '') => {
+      if (calm) { el.textContent = to + suffix; return; }
+      setTimeout(() => {
+        const t0 = performance.now();
+        const step = now => { const t = Math.min(1, (now - t0) / ms); el.textContent = Math.round(from + (to - from) * ease(t)) + suffix; if (t < 1) requestAnimationFrame(step); };
+        requestAnimationFrame(step);
+      }, delay);
+    };
+    // 1. the ring fills to this session's score
+    const ring = $('ring');
+    ring.style.stroke = score >= 80 ? 'var(--good)' : score >= 50 ? 'var(--warn)' : 'var(--bad)';
+    if (calm) ring.style.strokeDashoffset = C * (1 - score / 100);
+    else requestAnimationFrame(() => { ring.style.transition = 'stroke-dashoffset 1.2s cubic-bezier(.2,.8,.2,1)'; ring.style.strokeDashoffset = C * (1 - score / 100); });
+    count($('pctnum'), 0, score, 1200, 0);
+    // 2. the 7-day average moves to include this session
+    const showDelta = () => {
+      if (before === null || before === after) return;
+      const d = $('delta'); d.textContent = `${after > before ? '▲' : '▼'} ${Math.abs(after - before)}`; d.className = 'delta ' + (after > before ? 'up' : 'down');
+      if (!calm) d.animate([{ opacity: 0, transform: 'translateY(4px)' }, { opacity: 1, transform: 'none' }], { duration: 300, fill: 'backwards' });
+    };
+    if (before !== null) count($('weeknum'), before, after, 900, 1300, '%');
+    setTimeout(showDelta, calm ? 0 : 2250);
+    // 3. the points you earned pop up and drop into your total
+    const plus = $('plus'), balnum = $('balnum'), balbig = $('balbig');
+    if (!gained) plus.remove();
+    else if (calm) { plus.remove(); balnum.textContent = balEnd; }
+    else {
+      plus.animate([
+        { opacity: 0, transform: 'translate(0, 10px) scale(.6)' },
+        { opacity: 1, transform: 'translate(0, -16px) scale(1.15)', offset: .35 },
+        { opacity: 1, transform: 'translate(0, -16px) scale(1)', offset: .6 },
+        { opacity: 0, transform: 'translate(-40px, 4px) scale(.5)' }
+      ], { duration: 1300, delay: 2300, easing: 'ease-in-out', fill: 'both' });
+      setTimeout(() => {
+        count(balnum, balStart, balEnd, 700, 0);
+        balbig.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.18)', offset: .4 }, { transform: 'scale(1)' }], { duration: 650, easing: 'ease-out' });
+      }, 3350);
+    }
   }
   function shortPrompt(q) { return q.type === 'map' ? q.prompt : q.prompt; }
 
