@@ -3,7 +3,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '2.12.1';
+  const VERSION = '2.12.2';
   const STORE_KEY = 'brainfood:v1';
   const LM_PREFIX = 'brainfood:lm:';
   const REPO_URL = 'https://github.com/ryanjmaia/brainfood';
@@ -365,11 +365,17 @@
       <h1>Brainfood</h1>
       <div class="streak">${greeting}. ${st ? `🔥 ${st}-day streak` : 'Start a streak today.'} <span class="balpill">★ ${P().bal}</span></div>
       <div class="hero">
-        <svg class="ring" viewBox="0 0 100 100" aria-hidden="true">
-          <circle class="track" cx="50" cy="50" r="42"/>
-          <circle class="fill" cx="50" cy="50" r="42" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - frac)}"/>
-          <text x="50" y="50"><tspan class="num">${done}</tspan><tspan class="den" dx="1" dy="5">/${total}</tspan></text>
-        </svg>
+        <div class="hring">
+          <svg class="ring" viewBox="0 0 100 100" aria-hidden="true">
+            <circle class="track" cx="50" cy="50" r="42"/>
+            <circle class="fill" cx="50" cy="50" r="42" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - frac)}"/>
+          </svg>
+          <div class="hnum">${finished ? (() => {
+            // today's set questions answered today
+            const hs = d.queue.flatMap(id => (S.cards[id]?.history || []).filter(h => h[0] === d.date && h[2] === 'daily'));
+            return `<span class="row1"><b>${pct(hs.filter(h => h[1]).length, hs.length)}</b><i>%</i></span><small>CORRECT</small>`;
+          })() : `<span class="row1"><b>${done}</b><em>/${total}</em></span>`}</div>
+        </div>
         <div style="flex:1">
           <div class="chip">Today's set</div>
           <p class="muted small" style="margin:4px 0 10px">${total ? (finished ? 'Done for today. Nice work.' : `${total - done} questions left, about ${Math.max(1, Math.round((total - done) * 0.6))} min. It saves as you go.`) : 'No questions available yet.'}</p>
