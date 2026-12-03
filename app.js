@@ -3,7 +3,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '2.13.0';
+  const VERSION = '2.13.1';
   const STORE_KEY = 'brainfood:v1';
   const LM_PREFIX = 'brainfood:lm:';
   const REPO_URL = 'https://github.com/ryanjmaia/brainfood';
@@ -361,16 +361,18 @@
     return days.map(d => ({ d, v: by[d][1] ? pct(by[d][0], by[d][1]) : null }));
   }
   function weekChartHTML() {
-    const pts = weekDailyScores();
+    // Until there's a full week, start the chart at your first day with a score.
+    const all = weekDailyScores(), first = Math.max(0, all.findIndex(p => p.v !== null));
+    const pts = all.slice(first), n = pts.length;
     const W = 340, H = 150, L = 14, Rr = 14, T = 30, B = 26;
-    const x = i => L + i * (W - L - Rr) / 6, y = v => T + (100 - v) * (H - T - B) / 100;
+    const x = i => n === 1 ? W / 2 : L + i * (W - L - Rr) / (n - 1), y = v => T + (100 - v) * (H - T - B) / 100;
     const known = pts.map((p, i) => ({ ...p, i })).filter(p => p.v !== null);
     const wd = d => 'SMTWTFS'[new Date(d + 'T12:00:00').getDay()];
     const segs = known.slice(1).map((p, k) => { const a = known[k]; return `<line class="seg" data-k="${k + 1}" x1="${x(a.i)}" y1="${y(a.v)}" x2="${x(p.i)}" y2="${y(p.v)}"/>`; }).join('');
     const grid = [0, 50, 100].map(v => `<line class="grid" x1="${L}" x2="${W - Rr}" y1="${y(v)}" y2="${y(v)}"/>`).join('');
     const dots = known.map((p, k) => `<g class="pt${k === known.length - 1 ? ' last' : ''}" data-k="${k}" style="transform-origin:${x(p.i)}px ${y(p.v)}px"><circle cx="${x(p.i)}" cy="${y(p.v)}" r="${k === known.length - 1 ? 6 : 4.5}"/><text x="${x(p.i)}" y="${y(p.v) - 12}">${p.v}%</text></g>`).join('');
-    const labels = pts.map((p, i) => `<text class="day${i === 6 ? ' today' : ''}" x="${x(i)}" y="${H - 6}">${i === 6 ? 'Today' : wd(p.d)}</text>`).join('');
-    return `<div class="weekchart"><div class="chip">Daily set · past 7 days</div>
+    const labels = pts.map((p, i) => `<text class="day${i === n - 1 ? ' today' : ''}" x="${x(i)}" y="${H - 6}">${i === n - 1 ? 'Today' : wd(p.d)}</text>`).join('');
+    return `<div class="weekchart"><div class="chip">Daily set${n > 1 ? ` · past ${n} days` : ''}</div>
       <svg id="wchart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Daily set percent correct over the past week">${grid}${segs}${dots}${labels}</svg></div>`;
   }
   function playWeekChart() {
