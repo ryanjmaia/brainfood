@@ -3,7 +3,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '2.12.0';
+  const VERSION = '2.12.1';
   const STORE_KEY = 'brainfood:v1';
   const LM_PREFIX = 'brainfood:lm:';
   const REPO_URL = 'https://github.com/ryanjmaia/brainfood';
@@ -378,7 +378,7 @@
       </div>
       ${S.session && S.session.kind !== 'daily' && S.session.i < S.session.queue.length ? `<button class="hbtn resume" id="go-resume">Resume ${esc(S.session.label || 'session')}<i class="badge">${S.session.i + 1}/${S.session.queue.length}</i></button>` : ''}
       <div class="hbtns">
-        <button class="hbtn big more" id="go-more">Keep going</button>
+        ${finished || !total ? '<button class="hbtn big more" id="go-more">Keep going</button>' : ''}
         <button class="hbtn mid deep" id="go-deep">Deep dive</button>
         <button class="hbtn mid weekly ${wk ? 'ready' : ''}" id="go-weekly">Weekly review${wk ? '<i class="dot"></i>' : ''}</button>
         <button class="hbtn small saved" id="go-saved">Saved${S.saved.length ? `<i class="badge">${S.saved.length}</i>` : ''}</button>
