@@ -3,7 +3,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '2.11.1';
+  const VERSION = '2.12.0';
   const STORE_KEY = 'brainfood:v1';
   const LM_PREFIX = 'brainfood:lm:';
   const REPO_URL = 'https://github.com/ryanjmaia/brainfood';
@@ -368,7 +368,7 @@
         <svg class="ring" viewBox="0 0 100 100" aria-hidden="true">
           <circle class="track" cx="50" cy="50" r="42"/>
           <circle class="fill" cx="50" cy="50" r="42" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - frac)}"/>
-          <text x="50" y="50">${done}/${total}</text>
+          <text x="50" y="50"><tspan class="num">${done}</tspan><tspan class="den" dx="1" dy="5">/${total}</tspan></text>
         </svg>
         <div style="flex:1">
           <div class="chip">Today's set</div>
@@ -376,14 +376,14 @@
           ${finished ? '' : `<button class="btn primary block" id="go-daily">${done ? 'Continue' : 'Start'}</button>`}
         </div>
       </div>
-      ${S.session && S.session.kind !== 'daily' && S.session.i < S.session.queue.length ? `<button class="tile hl" id="go-resume" style="width:100%;margin-bottom:10px;min-height:0"><strong>Resume ${esc(S.session.label || 'session')}</strong><span>Question ${S.session.i + 1} of ${S.session.queue.length}</span></button>` : ''}
-      <div class="tiles">
-        <button class="tile ${finished ? 'hl' : ''}" id="go-more"><strong>Keep going</strong><span>15 new questions across subjects</span></button>
-        <button class="tile" id="go-deep"><strong>Deep dive</strong><span>Stick to one subject</span></button>
-        <button class="tile ${wk ? 'hl' : ''}" id="go-weekly"><strong>Weekly review</strong><span>${wk ? 'Ready for this week' : 'This week\'s questions, misses first'}</span></button>
-        <button class="tile" id="go-browse"><strong>Browse</strong><span>Reread answers and Learn More</span></button>
-        <button class="tile" id="go-saved"><strong>Saved</strong><span>${S.saved.length ? `${S.saved.length} question${S.saved.length === 1 ? '' : 's'} to research` : 'Questions to research later'}</span></button>
-        <button class="tile" id="go-progress"><strong>Progress</strong><span>Streak, accuracy by subject, retired questions</span></button>
+      ${S.session && S.session.kind !== 'daily' && S.session.i < S.session.queue.length ? `<button class="hbtn resume" id="go-resume">Resume ${esc(S.session.label || 'session')}<i class="badge">${S.session.i + 1}/${S.session.queue.length}</i></button>` : ''}
+      <div class="hbtns">
+        <button class="hbtn big more" id="go-more">Keep going</button>
+        <button class="hbtn mid deep" id="go-deep">Deep dive</button>
+        <button class="hbtn mid weekly ${wk ? 'ready' : ''}" id="go-weekly">Weekly review${wk ? '<i class="dot"></i>' : ''}</button>
+        <button class="hbtn small saved" id="go-saved">Saved${S.saved.length ? `<i class="badge">${S.saved.length}</i>` : ''}</button>
+        <button class="hbtn small browse" id="go-browse">Browse</button>
+        <button class="hbtn small prog" id="go-progress">Progress</button>
       </div>
       <p class="small muted" style="margin-top:22px;text-align:center">${BANK.length} questions in the bank · <a href="${REPO_URL}" target="_blank" rel="noopener">view on GitHub</a></p>`;
     on('#go-daily', startDaily);
