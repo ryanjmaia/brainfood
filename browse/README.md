@@ -12,4 +12,4 @@ Every question in the app, organized by subject. These pages are generated from 
 | [Literature](literature.md) | 53 |
 | [Religion](religion.md) | 55 |
 | [Global politics](politics.md) | 47 |
-| [Current events](current.md) | 10 |
+| [Current events](current.md) | 30 |

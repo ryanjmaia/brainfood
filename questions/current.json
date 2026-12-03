@@ -25,12 +25,12 @@
     },
     {
       "id": "cur-2611-03", "subject": "current", "topic": "US politics", "type": "multi", "added": "2026-11-27", "expires": "2027-06-30",
-      "intro": "In the November 3, 2026 midterm elections, Democrats won control of both the House and the Senate, ending Republican control of Congress. In the Senate, they flipped seven Republican-held seats.",
+      "intro": "In the November 3, 2026 midterm elections, Democrats won control of both the House and the Senate, ending Republican control of Congress. In the Senate, they flipped a string of Republican-held seats, some in deep-red states.",
       "prompt": "Which of these states had Senate seats flip from Republican to Democratic?",
       "options": ["Texas", "Ohio", "Georgia", "Arizona"],
       "answer": [0, 1],
-      "pool": {"correct": ["North Carolina", "South Carolina", "Ohio", "Texas", "Kansas", "Iowa", "Maine"], "wrong": ["Georgia", "Arizona", "Pennsylvania", "Nevada", "Wisconsin"], "notes": {"Georgia": "Already Democratic. Jon Ossoff won reelection, so it was a hold, not a flip.", "Arizona": "No Senate race in 2026. Its seats are up in 2028 and 2030.", "Pennsylvania": "No Senate race in 2026. Its seats are up in 2028 and 2030.", "Nevada": "No Senate race in 2026. Its seats are up in 2028 and 2030.", "Wisconsin": "No Senate race in 2026. Its seats are up in 2028 and 2030."}},
-      "explanation": "According to NPR's tally of AP race calls, the seven flips were North Carolina, South Carolina, Ohio, Texas, Kansas, Iowa and Maine.",
+      "pool": {"correct": ["North Carolina", "South Carolina", "Ohio", "Texas", "Kansas", "Iowa", "Maine", "Alaska", "Mississippi"], "wrong": ["Georgia", "Arizona", "Pennsylvania", "Nevada", "Wisconsin"], "notes": {"Georgia": "Already Democratic. Jon Ossoff won reelection, so it was a hold, not a flip.", "Arizona": "No Senate race in 2026. Its seats are up in 2028 and 2030.", "Pennsylvania": "No Senate race in 2026. Its seats are up in 2028 and 2030.", "Nevada": "No Senate race in 2026. Its seats are up in 2028 and 2030.", "Wisconsin": "No Senate race in 2026. Its seats are up in 2028 and 2030."}},
+      "explanation": "Democrats flipped nine seats, the most since 1958: North Carolina, South Carolina, Ohio, Texas, Kansas, Iowa, Maine, then Mississippi (Scott Colom) and Alaska (Mary Peltola) once late counts finished. That gives them 56 seats.",
       "source": {"label": "NPR: Democrats win full control of Congress", "url": "https://www.kut.org/politics/2026-11-04/democrats-win-full-control-of-congress-ushering-in-a-new-era-of-divided-government"},
       "learnMore": {"wiki": "2026 United States elections"}
     },
@@ -103,6 +103,229 @@
       "answer": 0,
       "explanation": "All nine Secretaries-General since 1946 have been men. Candidates this year include Michelle Bachelet of Chile and Rebeca Grynspan of Costa Rica, either of whom would be the first woman in the job. In practice, the Security Council decides, and any permanent member can veto a candidate.",
       "source": {"label": "UN News: Race for next UN chief", "url": "https://news.un.org/en/story/2026/04/1167323"}
+    },
+    {
+      "id": "cur-2612-06", "subject": "current", "topic": "Europe", "type": "single", "added": "2026-12-02", "expires": "2027-06-30",
+      "intro": "Spaniards voted in a general election on November 29, 2026. Pedro Sánchez, prime minister since 2018, had governed with a fragile left-wing coalition.",
+      "prompt": "Whose party won the most seats?",
+      "options": ["Alberto Núñez Feijóo", "Pedro Sánchez", "Santiago Abascal", "Yolanda Díaz"],
+      "answer": 0,
+      "explanation": "Feijóo's conservative People's Party (PP) won the most seats, about 138 of 350, ending Sánchez's run. Abascal leads the far-right Vox, which the PP is likely to need for a majority, and Díaz led Sánchez's left-wing coalition partner, Sumar.",
+      "source": {"label": "Havana Times: Spanish voters oust Sánchez", "url": "https://havanatimes.org/news/international-news-briefs-for-monday-november-30-2026"},
+      "learnMore": {"wiki": "Alberto Núñez Feijóo"}
+    },
+    {
+      "id": "cur-2612-07", "subject": "current", "topic": "International justice", "type": "single", "added": "2026-12-02", "expires": "2027-09-30",
+      "intro": "On November 30, 2026, the International Criminal Court in The Hague opened a trial over thousands of killings in a 'war on drugs.' The accused, now in his eighties, is the first former Asian head of state tried there.",
+      "prompt": "Who is on trial?",
+      "options": ["Rodrigo Duterte", "Thaksin Shinawatra", "Imran Khan", "Joseph Estrada"],
+      "answer": 0,
+      "explanation": "Rodrigo Duterte, president of the Philippines from 2016 to 2022 and earlier mayor of Davao City, pleaded not guilty to crimes against humanity of murder. He was arrested and flown to The Hague in March 2025.",
+      "source": {"label": "ICC: The Prosecutor v. Rodrigo Roa Duterte", "url": "https://www.icc-cpi.int/philippines/duterte"},
+      "learnMore": {"wiki": "Rodrigo Duterte"}
+    },
+    {
+      "id": "cur-2612-08", "subject": "current", "topic": "International justice", "type": "single", "added": "2026-12-02", "expires": "2027-12-31",
+      "intro": "On November 19, 2026, the UN's top court ruled 9 to 6 that Myanmar committed genocide against the Rohingya in its 2017 military crackdown. It was the first time the court has found a state itself responsible for genocide.",
+      "prompt": "Which country brought the case?",
+      "options": ["The Gambia", "Bangladesh", "Malaysia", "Canada"],
+      "answer": 0,
+      "explanation": "The Gambia, a small, mostly Muslim West African nation, sued Myanmar in 2019 under the 1948 Genocide Convention. Bangladesh hosts around a million Rohingya refugees, mostly in camps around Cox's Bazar.",
+      "source": {"label": "RFA: World Court finds Myanmar responsible for Rohingya genocide", "url": "https://rfa.org/english/myanmar/2026/11/19/rohingya-genocide-icj-ruling-myanmar/"},
+      "learnMore": {"wiki": "Rohingya genocide"}
+    },
+    {
+      "id": "cur-2612-09", "subject": "current", "topic": "Europe", "type": "single", "added": "2026-12-02", "expires": "2027-06-30",
+      "intro": "On December 1, 2026, a NATO country shut every road crossing on its border with Russia for at least six months, after blaming Russian military intelligence (the GRU) for a sabotage plot against a drone maker.",
+      "prompt": "Which country closed the border?",
+      "options": ["Estonia", "Latvia", "Poland", "Norway"],
+      "answer": 0,
+      "explanation": "Estonia closed its road crossings, including the bridge at Narva, and Moscow called it a 'new Iron Curtain.' Finland, its neighbor across the Gulf of Finland, had already closed its land border with Russia indefinitely in 2024.",
+      "source": {"label": "Euronews: Estonia to shut border with Russia", "url": "https://euronews.com/2026/11/20/estonia-to-shut-border-with-russia-over-gru-linked-sabotage-attack"},
+      "learnMore": {"wiki": "Estonia–Russia border"}
+    },
+    {
+      "id": "cur-2612-10", "subject": "current", "topic": "US politics", "type": "single", "added": "2026-12-02", "expires": "2027-06-30",
+      "intro": "On December 1, 2026, Senate Democrats held their first contested race for party leader since 1994, a secret ballot that ended 38 to 12.",
+      "prompt": "Who won and will lead the new Democratic majority?",
+      "options": ["Chuck Schumer", "Chris Van Hollen", "Dick Durbin", "Brian Schatz"],
+      "answer": 0,
+      "explanation": "Chuck Schumer of New York, leader of Senate Democrats since 2017, beat a challenge from Chris Van Hollen of Maryland, who argued that voters wanted new leadership. Schumer becomes majority leader when the new Congress meets in January.",
+      "source": {"label": "NPR: Senate Democrats pick Schumer", "url": "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen"},
+      "learnMore": {"wiki": "Chuck Schumer"}
+    },
+    {
+      "id": "cur-2612-11", "subject": "current", "topic": "US politics", "type": "estimate", "added": "2026-12-02", "expires": "2027-06-30",
+      "intro": "In the November 2026 midterms, Democrats flipped more Senate seats than in any election since 1958, from North Carolina to Alaska.",
+      "prompt": "How many Senate seats will Democrats (with the two independents who caucus with them) hold in January?",
+      "min": 40,
+      "max": 70,
+      "step": 1,
+      "answer": 56,
+      "tolerance": 1,
+      "explanation": "56 of 100. Democrats flipped nine Republican-held seats, the most for either party since 1958, giving them their largest Senate majority since 2011.",
+      "source": {"label": "The Hill: Democrats flip nine Senate seats", "url": "https://thehill.com/homenews/senate/6228009-democrats-flip-nine-senate-seats/"},
+      "learnMore": {"wiki": "2026 United States Senate elections"}
+    },
+    {
+      "id": "cur-2612-12", "subject": "current", "topic": "US politics", "type": "single", "added": "2026-12-02", "expires": "2027-06-30",
+      "intro": "In November 2026, House Democrats chose their nominee for Speaker by 251 to 11. If elected by the full House on January 3, he will be the first Black Speaker in American history.",
+      "prompt": "Who is he?",
+      "options": ["Hakeem Jeffries", "Pete Aguilar", "Ted Lieu", "Jamie Raskin"],
+      "answer": 0,
+      "explanation": "Hakeem Jeffries of New York, House Democratic leader since 2023, led his party to its largest House majority in decades. Pete Aguilar is set to be the first Latino majority whip, and Ted Lieu chairs the House Democratic Caucus.",
+      "source": {"label": "AP via OPB: Jeffries nominated for Speaker", "url": "https://www.opb.org/article/2026/11/18/democrat-hakeem-jeffries-is-nominated-to-become-house-speaker-a-historic-first/"},
+      "learnMore": {"wiki": "Hakeem Jeffries"}
+    },
+    {
+      "id": "cur-2612-13", "subject": "current", "topic": "US politics", "type": "single", "added": "2026-12-02", "expires": "2027-06-30",
+      "intro": "After losing their House majority in the 2026 midterms, House Republicans chose a new leader for their time in the minority.",
+      "prompt": "Whom did they pick?",
+      "options": ["Jim Jordan", "Mike Johnson", "Steve Scalise", "Elise Stefanik"],
+      "answer": 0,
+      "explanation": "Jim Jordan of Ohio, a founder of the conservative House Freedom Caucus and chair of the Judiciary Committee, will lead House Republicans. Mike Johnson had been Speaker since October 2023.",
+      "source": {"label": "NPR via KUOW: leadership elections", "url": "https://www.kuow.org/npr-news/2026-11-18/democrats-formally-nominate-hakeem-jeffries-for-speaker-of-the-house"},
+      "learnMore": {"wiki": "Jim Jordan"}
+    },
+    {
+      "id": "cur-2612-14", "subject": "current", "topic": "US politics", "type": "single", "added": "2026-12-02", "expires": "2027-06-30",
+      "intro": "On November 11, 2026, a district attorney named Scott Colom became the first Democrat elected to the US Senate from his state since 1982, and its first Black senator since Reconstruction.",
+      "prompt": "Which state elected him?",
+      "options": ["Mississippi", "Alabama", "Louisiana", "South Carolina"],
+      "answer": 0,
+      "explanation": "Colom beat Republican Sen. Cindy Hyde-Smith by fewer than 5,000 votes after days of counting. Mississippi's two earlier Black senators, Hiram Revels and Blanche K. Bruce, served in the 1870s and were chosen by the legislature, not by voters.",
+      "source": {"label": "Axios: Colom pulls off Mississippi upset", "url": "https://www.axios.com/2026/11/11/mississippi-ms-senate-scott-colom-cindy-hyde-smith"},
+      "learnMore": {"wiki": "Scott Colom"}
+    },
+    {
+      "id": "cur-2612-15", "subject": "current", "topic": "US politics", "type": "single", "added": "2026-12-02", "expires": "2027-06-30",
+      "intro": "In November 2026, New York City's mayor released a plan to close the city's notorious island jail complex by 2032 and replace it with four smaller jails, one in each of four boroughs.",
+      "prompt": "Who is the mayor behind the plan?",
+      "options": ["Zohran Mamdani", "Eric Adams", "Bill de Blasio", "Andrew Cuomo"],
+      "answer": 0,
+      "explanation": "Mayor Zohran Mamdani's plan would close Rikers Island five years after the original 2027 legal deadline, which the city was set to miss. His predecessor, Eric Adams, had resisted the borough jails and federal oversight.",
+      "source": {"label": "Al Jazeera: Mamdani's plan to close Rikers", "url": "https://www.aljazeera.com/amp/news/2026/11/20/mamdani-unveils-plan-to-close-new-yorks-rikers-island-by-2032"},
+      "learnMore": {"wiki": "Rikers Island"}
+    },
+    {
+      "id": "cur-2612-16", "subject": "current", "topic": "Sports", "type": "single", "added": "2026-12-02", "expires": "2027-06-30",
+      "intro": "The team with baseball's best regular-season record in 2026 (103 wins) won the World Series in five games on October 28, its first title in 57 seasons.",
+      "prompt": "Which team won?",
+      "options": ["Milwaukee Brewers", "Tampa Bay Rays", "Los Angeles Dodgers", "Seattle Mariners"],
+      "answer": 0,
+      "explanation": "The Brewers beat the Tampa Bay Rays 4 to 1 in Game 5, and catcher William Contreras was named World Series MVP. Milwaukee's only earlier World Series, in 1982, came when it was still an American League team.",
+      "source": {"label": "NBC Sports: Brewers earn first title", "url": "https://www.nbcsports.com/mlb/news/brewers-earn-first-world-series-title-in-franchise-history-with-4-1-win-over-rays-in-game-5"},
+      "learnMore": {"wiki": "Milwaukee Brewers"}
+    },
+    {
+      "id": "cur-2612-17", "subject": "current", "topic": "Sports", "type": "single", "added": "2026-12-02", "expires": "2027-09-30",
+      "intro": "At the 2026 Ballon d'Or ceremony in London, the men's award went to a striker who scored 73 goals across all competitions, the first Englishman to win since Michael Owen in 2001.",
+      "prompt": "Who won?",
+      "options": ["Harry Kane", "Kylian Mbappé", "Lamine Yamal", "Ousmane Dembélé"],
+      "answer": 0,
+      "explanation": "Harry Kane of Bayern Munich and England edged out Kylian Mbappé and Lamine Yamal. Ousmane Dembélé won in 2025. In the women's award, Alexia Putellas won her third Ballon d'Or.",
+      "source": {"label": "theScore: Kane ends England's drought", "url": "https://www.thescore.com/news/3635375/2026-ballon-d-or-kane-ends-englands-drought-putellas-claims-3-rd-trophy"},
+      "learnMore": {"wiki": "Ballon d'Or"}
+    },
+    {
+      "id": "cur-2612-18", "subject": "current", "topic": "Nobel Prizes", "type": "single", "added": "2026-12-02", "expires": "2027-09-30",
+      "intro": "The 2026 Nobel Prize in Physics went to Francis Halzen, who led an observatory that proved some high-energy neutrinos come from outside our galaxy. The detector is a cubic kilometer of ice wired with sensors.",
+      "prompt": "Where is it?",
+      "options": [
+        "Under the ice at the South Pole",
+        "Deep in a mine in Canada",
+        "Inside a mountain in Japan",
+        "On the floor of the Mediterranean"
+      ],
+      "answer": 0,
+      "explanation": "The IceCube Neutrino Observatory sits under the ice at the US Amundsen-Scott South Pole Station. The other three are real neutrino sites too: SNOLAB in a Canadian nickel mine, Super-Kamiokande in a Japanese mountain, and KM3NeT on the Mediterranean seafloor.",
+      "source": {"label": "Nobel Prize: all 2026 prizes", "url": "https://www.nobelprize.org/prizes/info/all-nobel-prizes/"},
+      "learnMore": {"wiki": "IceCube Neutrino Observatory"}
+    },
+    {
+      "id": "cur-2612-19", "subject": "current", "topic": "Nobel Prizes", "type": "single", "added": "2026-12-02", "expires": "2027-09-30",
+      "intro": "The 2026 Nobel Prize in Physiology or Medicine went to Karl Deisseroth, Peter Hegemann and Georg Nagel for optogenetics, built on proteins from algae that open in response to light.",
+      "prompt": "What does optogenetics let scientists do?",
+      "options": [
+        "Turn chosen brain cells on or off with light",
+        "Read a person's DNA using beams of light",
+        "Grow new nerve cells from a patient's skin",
+        "See inside the brain through the skull"
+      ],
+      "answer": 0,
+      "explanation": "Scientists put a light-sensitive algae protein into specific neurons, then flash light to switch just those cells on or off. That shows which nerve cells control which behaviors, which is why it changed neuroscience.",
+      "source": {"label": "Nobel Prize: all 2026 prizes", "url": "https://www.nobelprize.org/prizes/info/all-nobel-prizes/"},
+      "learnMore": {"wiki": "Optogenetics"}
+    },
+    {
+      "id": "cur-2612-20", "subject": "current", "topic": "Nobel Prizes", "type": "single", "added": "2026-12-02", "expires": "2027-09-30",
+      "intro": "The 2026 Nobel Prize in Chemistry went to Henri Kagan and Kenso Soai for discoveries about how reactions can favor one 'hand' of a molecule over the other.",
+      "prompt": "What is that property called?",
+      "options": ["Chirality", "Isotopy", "Polarity", "Valence"],
+      "answer": 0,
+      "explanation": "Chiral molecules come in mirror-image pairs, like left and right hands, and the two forms can act very differently in the body, which matters enormously for drugs. Kagan and Soai showed how a small imbalance can amplify itself in a reaction.",
+      "source": {"label": "Nobel Prize: all 2026 prizes", "url": "https://www.nobelprize.org/prizes/info/all-nobel-prizes/"},
+      "learnMore": {"wiki": "Chirality (chemistry)"}
+    },
+    {
+      "id": "cur-2612-21", "subject": "current", "topic": "Nobel Prizes", "type": "single", "added": "2026-12-02", "expires": "2027-09-30",
+      "intro": "The 2026 economics prize went to Robert Hall and Michael Woodford, whose models shaped how today's central banks think about interest rates and expectations.",
+      "prompt": "What question does their work address?",
+      "options": [
+        "How to steady the economy through booms and busts",
+        "Why some nations grow rich while others stay poor",
+        "How new technology drives growth over the long run",
+        "How auctions should be designed to sell rare goods"
+      ],
+      "answer": 0,
+      "explanation": "They were honored 'for microeconomic foundations of macroeconomic stabilisation.' The other options describe recent prizes: institutions and national wealth (2024), innovation-driven growth (2025) and auction theory (2020).",
+      "source": {"label": "Nobel Prize: all 2026 prizes", "url": "https://www.nobelprize.org/prizes/info/all-nobel-prizes/"},
+      "learnMore": {"wiki": "Michael Woodford"}
+    },
+    {
+      "id": "cur-2612-22", "subject": "current", "topic": "Space", "type": "single", "added": "2026-12-02", "expires": "2027-06-30",
+      "intro": "The European Space Agency's Euclid telescope was launched in 2023 to map billions of distant galaxies and study dark matter and dark energy. In September 2026 its images caught something much closer to home.",
+      "prompt": "What did it discover?",
+      "options": [
+        "Its first new comet",
+        "A new moon of Saturn",
+        "A planet beyond Neptune",
+        "An asteroid headed for Earth"
+      ],
+      "answer": 0,
+      "explanation": "The comet, named C/2026 S1 (Euclid), was about 1.3 billion km away on an orbit lasting thousands of years. Euclid rarely sees comets because it avoids the plane of the Solar System, where most of them travel.",
+      "source": {"label": "ESA: Euclid discovers new comet", "url": "https://www.esa.int/Science_Exploration/Space_Science/Euclid/Euclid_discovers_new_comet"},
+      "learnMore": {"wiki": "Euclid (spacecraft)"}
+    },
+    {
+      "id": "cur-2612-23", "subject": "current", "topic": "Science", "type": "single", "added": "2026-12-02", "expires": "2027-12-31",
+      "intro": "A study in Nature in November 2026 analyzed ancient proteins from fossil teeth in caves in Guangxi, southern China. Some matched a group of human relatives first identified from DNA in a Siberian cave in 2010.",
+      "prompt": "Which group?",
+      "options": ["Denisovans", "Neanderthals", "Homo floresiensis", "Homo naledi"],
+      "answer": 0,
+      "explanation": "Denisovans are known mostly from DNA, a few teeth and bones, so every new find matters. Another tooth from the study, at least 100,000 years old, matched no known group, hinting at yet another branch of the human family tree.",
+      "source": {"label": "Nature World News: teeth point to Denisovans", "url": "https://www.natureworldnews.com/articles/74078/20261126/100000-year-old-teeth-southern-china-point-denisovans-second-unidentified-human-group.htm"},
+      "learnMore": {"wiki": "Denisovan"}
+    },
+    {
+      "id": "cur-2612-24", "subject": "current", "topic": "Diplomacy", "type": "single", "added": "2026-12-02", "expires": "2027-06-30",
+      "intro": "In June 2026, Xi Jinping chose for his first trip abroad of the year a capital he hadn't visited in seven years. Its leader called him 'the greatest state guest.'",
+      "prompt": "Which capital did he visit?",
+      "options": ["Pyongyang", "Moscow", "Hanoi", "Islamabad"],
+      "answer": 0,
+      "explanation": "Xi's two-day state visit to North Korea's capital was meant to pull Kim Jong Un back toward Beijing after years of closer ties with Russia. Kim then paid a state visit to China in early December 2026.",
+      "source": {"label": "Al Jazeera: Xi, Kim pledge to boost ties", "url": "https://www.aljazeera.com/amp/economy/2026/6/9/xi-kim-pledge-to-boost-ties-at-rare-pyongyang-summit"},
+      "learnMore": {"wiki": "China–North Korea relations"}
+    },
+    {
+      "id": "cur-2612-25", "subject": "current", "topic": "Sports", "type": "single", "added": "2026-12-02", "expires": "2027-09-30",
+      "intro": "Spanish players have won the women's Ballon d'Or every year since 2021. In October 2026, a Barcelona midfielder won it for the third time, four years after her second.",
+      "prompt": "Who won?",
+      "options": ["Alexia Putellas", "Aitana Bonmatí", "Patri Guijarro", "Salma Paralluelo"],
+      "answer": 0,
+      "explanation": "Alexia Putellas won in 2021, 2022 and 2026. Her Barcelona and Spain teammate Aitana Bonmatí won the three years in between, 2023 to 2025.",
+      "source": {"label": "theScore: Putellas claims 3rd trophy", "url": "https://www.thescore.com/news/3635375/2026-ballon-d-or-kane-ends-englands-drought-putellas-claims-3-rd-trophy"},
+      "learnMore": {"wiki": "Alexia Putellas"}
     }
   ]
 }
