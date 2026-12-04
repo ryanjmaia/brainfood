@@ -3,7 +3,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '2.15.0';
+  const VERSION = '2.16.0';
   const STORE_KEY = 'brainfood:v1';
   const LM_PREFIX = 'brainfood:lm:';
   const REPO_URL = 'https://github.com/ryanjmaia/brainfood';
@@ -51,7 +51,7 @@
     // Questions that were 'held' out of reviews (an older version) now join them, spread over the next week.
     let k = 0;
     for (const c of Object.values(h.cards || {})) if (c.status === 'holding') { c.status = 'learning'; c.reps = 1; c.interval = 3; c.due = addDays(today(), 1 + (k++ % 7)); }
-    if (!h.points || h.points.v !== 2) h.points = { v: 2, bal: 0, earned: 0, spent: 0, run: 0, best: 0, dayBonus: null };
+    if (!h.points || h.points.v !== 3) h.points = { v: 3, bal: 0, earned: 0, spent: 0, run: 0, best: 0, dayBonus: null };
     return h;
   }
   function load() {
@@ -420,7 +420,7 @@
     const greeting = (() => { const h = new Date().getHours(); return h < 12 ? 'Good morning' : h < 18 ? 'Good afternoon' : 'Good evening'; })();
     $app.innerHTML = `
       <h1>Brainfood</h1>
-      <div class="streak">${greeting}. ${st ? `🔥 ${st}-day streak` : 'Start a streak today.'} <span class="balpill">★ ${P().bal}</span></div>
+      <div class="streak">${greeting}. ${st ? `🔥 ${st}-day streak` : 'Start a streak today.'} <span class="balpill">★ ${pt(P().bal)}</span></div>
       ${finished ? weekChartHTML() : `<div class="hero">
         <div class="hring">
           <svg class="ring" viewBox="0 0 100 100" aria-hidden="true">
@@ -474,14 +474,16 @@
   function bindBack(to = 'home') { on('#back', () => go(to)); }
 
   /* ---------- points ----------
-     Every answer earns points: 10 for a right answer (interactive ones scale with your score), 2 for trying.
-     Three or more right in a row adds a streak bonus (+3, +6 ... up to +15 a question).
+     Every answer earns points: 1 for a right answer (interactive ones scale with your score), 0.2 for trying.
+     Three or more right in a row adds a streak bonus (+0.3, +0.6 ... up to +1.5 a question).
      The first time each day counts toward your day streak (today's set done, or 10 answers),
-     you get 10 points plus 5 for every extra day in the streak, up to 30.
+     you get 1 point plus 0.5 for every extra day in the streak, up to 3.
      You start at 0. Points buy a hint (10) or a 50:50 (20). Answers you got help on earn half and don't extend
      your run, but they don't break it either. */
-  const COST = { hint: 10, fifty: 20 };
-  const P = () => S.points || (S.points = { v: 2, bal: 0, earned: 0, spent: 0, run: 0, best: 0, dayBonus: null });
+  // Points are stored in tenths so earning can be slow (a right answer is 1, trying is 0.2) while prices stay round.
+  const COST = { hint: 100, fifty: 200 };
+  const pt = x => { const v = Math.round(x) / 10; return Number.isInteger(v) ? String(v) : v.toFixed(1); };
+  const P = () => S.points || (S.points = { v: 3, bal: 0, earned: 0, spent: 0, run: 0, best: 0, dayBonus: null });
   function spend(n) { if (P().bal < n) return false; P().bal -= n; P().spent += n; return true; }
   function dayStreakBonus() {
     const t = today();
@@ -504,11 +506,11 @@
   }
   function pointsLineHTML(g) {
     if (!g) return '';
-    const bits = [`<span><b>+${g.base + g.bonus + g.day}</b> points</span>`];
-    if (g.bonus) bits.push(`<span>🔥 ${g.run} in a row, +${g.bonus}</span>`);
-    if (g.day) bits.push(`<span>📅 ${g.streak}-day streak, +${g.day}</span>`);
+    const bits = [`<span><b>+${pt(g.base + g.bonus + g.day)}</b> points</span>`];
+    if (g.bonus) bits.push(`<span>🔥 ${g.run} in a row, +${pt(g.bonus)}</span>`);
+    if (g.day) bits.push(`<span>📅 ${g.streak}-day streak, +${pt(g.day)}</span>`);
     if (g.helped) bits.push('<span>half points with help</span>');
-    return `<div class="ptsline">${bits.join('')}<span class="bal">★ ${P().bal}</span></div>`;
+    return `<div class="ptsline">${bits.join('')}<span class="bal">★ ${pt(P().bal)}</span></div>`;
   }
 
   /* Hints come in order, cheapest information first. Each one costs the same. */
@@ -559,8 +561,8 @@
     const canFifty = q.type === 'single' && !h.fifty && wrongLeft.length >= 2;
     if (!canHint && !canFifty && !texts) return '';
     if (P().bal < COST.hint) return texts; // nothing affordable yet: keep the screen clean
-    const btn = (id, label, cost, ok) => ok ? `<button class="helpbtn" id="${id}" ${P().bal < cost ? 'disabled' : ''}>${label} <small>★${cost}</small></button>` : '';
-    return `${texts}<div class="helps">${btn('use-hint', h.n ? 'Another hint' : '💡 Hint', COST.hint, canHint)}${btn('use-fifty', '½ 50:50', COST.fifty, canFifty)}<span class="bal">★ ${P().bal}</span></div>`;
+    const btn = (id, label, cost, ok) => ok ? `<button class="helpbtn" id="${id}" ${P().bal < cost ? 'disabled' : ''}>${label} <small>★${pt(cost)}</small></button>` : '';
+    return `${texts}<div class="helps">${btn('use-hint', h.n ? 'Another hint' : '💡 Hint', COST.hint, canHint)}${btn('use-fifty', '½ 50:50', COST.fifty, canFifty)}<span class="bal">★ ${pt(P().bal)}</span></div>`;
   }
   // Map hints: fill in one part of a multi-part map, or show a neighboring country on a one-tap map.
   function fillOne(q) {
@@ -899,7 +901,7 @@
           <b id="weeknum">${before ?? after}%</b>
           <span class="delta" id="delta"></span>
         </div>
-        <div class="balwrap"><span class="balbig" id="balbig">★ <b id="balnum">${balStart}</b></span><span class="plus" id="plus">+${gained}</span></div>
+        <div class="balwrap"><span class="balbig" id="balbig">★ <b id="balnum">${pt(balStart)}</b></span><span class="plus" id="plus">+${pt(gained)}</span></div>
       </div>
       ${misses.length ? `<h2>Worth another look</h2><div class="list">${misses.map(q => `<button class="item" data-id="${q.id}"><span>${contextLine(q)}${esc(shortPrompt(q))}</span><span>›</span></button>`).join('')}</div>` : ''}
       <div class="row" style="margin-top:22px">
@@ -914,11 +916,11 @@
     const $ = id => $app.querySelector('#' + id);
     const calm = calmFX();
     const ease = t => 1 - Math.pow(1 - t, 3);
-    const count = (el, from, to, ms, delay, suffix = '') => {
-      if (calm) { el.textContent = to + suffix; return; }
+    const count = (el, from, to, ms, delay, suffix = '', fmt = Math.round) => {
+      if (calm) { el.textContent = fmt(to) + suffix; return; }
       setTimeout(() => {
         const t0 = performance.now();
-        const step = now => { const t = Math.min(1, (now - t0) / ms); el.textContent = Math.round(from + (to - from) * ease(t)) + suffix; if (t < 1) requestAnimationFrame(step); };
+        const step = now => { const t = Math.min(1, (now - t0) / ms); el.textContent = fmt(from + (to - from) * ease(t)) + suffix; if (t < 1) requestAnimationFrame(step); };
         requestAnimationFrame(step);
       }, delay);
     };
@@ -939,7 +941,7 @@
     // 3. the points you earned pop up and drop into your total
     const plus = $('plus'), balnum = $('balnum'), balbig = $('balbig');
     if (!gained) plus.remove();
-    else if (calm) { plus.remove(); balnum.textContent = balEnd; }
+    else if (calm) { plus.remove(); balnum.textContent = pt(balEnd); }
     else {
       plus.animate([
         { opacity: 0, transform: 'translate(0, 10px) scale(.6)' },
@@ -948,7 +950,7 @@
         { opacity: 0, transform: 'translate(-40px, 4px) scale(.5)' }
       ], { duration: 1300, delay: 2300, easing: 'ease-in-out', fill: 'both' });
       setTimeout(() => {
-        count(balnum, balStart, balEnd, 700, 0);
+        count(balnum, balStart, balEnd, 700, 0, '', pt);
         balbig.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.18)', offset: .4 }, { transform: 'scale(1)' }], { duration: 650, easing: 'ease-out' });
       }, 3350);
     }
@@ -1277,7 +1279,7 @@
     $app.innerHTML = `${topbar('Progress')}<h1>Progress</h1>
       <div class="stats" style="margin-top:14px">
         <div class="stat"><b>${streak()}</b><span>day streak</span></div>
-        <div class="stat"><b>★ ${P().bal}</b><span>points to spend</span></div>
+        <div class="stat"><b>★ ${pt(P().bal)}</b><span>points to spend</span></div>
         <div class="stat"><b>${P().best}</b><span>best run in a row</span></div>
         <div class="stat"><b>${all.length}</b><span>answers</span></div>
         <div class="stat"><b>${pct(right, all.length)}%</b><span>correct overall</span></div>
