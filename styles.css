@@ -523,3 +523,8 @@ div.tl-card.bad { border-color: var(--bad); background: var(--bad-soft); }
 .vhead { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; margin-bottom: 8px; }
 .vhead b { font: 600 22px var(--serif); }
 .vhead .speak { margin-left: auto; background: none; border: 1px solid var(--line); border-radius: 999px; padding: 4px 10px; font-size: 16px; cursor: pointer; }
+
+/* Browse: answers / practice toggle */
+.seg { display: flex; padding: 3px; margin: 4px 0 14px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); }
+.seg button { flex: 1; padding: 9px 10px; border: 0; border-radius: 999px; background: none; color: var(--muted); font: 600 15px var(--sans); cursor: pointer; }
+.seg button.on { background: var(--accent); color: #16181d; }

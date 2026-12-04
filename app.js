@@ -3,7 +3,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '2.16.0';
+  const VERSION = '2.17.0';
   const STORE_KEY = 'brainfood:v1';
   const LM_PREFIX = 'brainfood:lm:';
   const REPO_URL = 'https://github.com/ryanjmaia/brainfood';
@@ -37,7 +37,7 @@
     weekly: [],         // [{ date, correct, total }]
     saved: [],          // [{ id, at, note }] questions saved to research later
     points: null,       // { bal, earned, spent, run, best, dayBonus } see the points section
-    settings: { sessionSize: 25, newMin: 8, newMax: 15, reviewCap: 20, dailyNew: 15, dailyReview: 10 }
+    settings: { sessionSize: 25, newMin: 8, newMax: 15, reviewCap: 20, dailyNew: 15, dailyReview: 10, browsePractice: false }
   });
   /* Progress is saved in two places: localStorage (fast) and an IndexedDB backup.
      The storage key never changes between app versions, so updates don't touch it.
@@ -265,6 +265,18 @@
     save();
     prefetchLearnMore(queue.slice(0, 12));
     go('quiz');
+  }
+  /* Practice from Browse: answer questions you've seen without touching your schedule or points.
+     Any session you had going is set aside and comes back when you leave practice. */
+  function startPractice(queue, subject) {
+    if (S.session && S.session.kind !== 'practice') S.stash = S.session;
+    S.session = { kind: 'practice', queue, i: 0, results: [], started: Date.now(), label: 'Practice', subject };
+    cur = null; save(); go('quiz');
+  }
+  function endPractice() {
+    const subject = S.session?.subject;
+    S.session = S.stash || null; delete S.stash; cur = null; save();
+    go('browseSubject', { s: subject });
   }
   function startDaily() {
     const d = ensureDaily();
@@ -652,7 +664,7 @@
     if (!s) return go('home');
     // skip anything removed from the bank
     while (s.i < s.queue.length && !BY_ID[s.queue[s.i]]) s.i++;
-    if (s.i >= s.queue.length) return finishSession();
+    if (s.i >= s.queue.length) return s.kind === 'practice' ? endPractice() : finishSession();
     const q = BY_ID[s.queue[s.i]];
     if (!cur || cur.q.id !== q.id || !s.cur || s.cur.id !== q.id) {
       const saved = s.cur && s.cur.id === q.id ? s.cur : null;
@@ -673,6 +685,7 @@
     const n = s.queue.length;
     const label = s.kind === 'daily' ? "Today's set" : s.label;
     let counter = `${label} · ${s.i + 1} of ${n}`;
+    if (s.kind === 'practice') counter = `Practice · ${s.i + 1} of ${n}`;
     const D = S.daily;
     if (s.kind === 'daily' && D && D.nNew !== undefined) {
       const k = D.queue.indexOf(q.id), nR = D.queue.length - D.nNew;
@@ -688,7 +701,7 @@
       <div id="answer-area" class="${isIA(q) ? 'ia ia-' + q.type : ''}"></div>
       <div id="helps"></div>
       <div id="after"></div>`;
-    bindBack();
+    if (s.kind === 'practice') on('#back', endPractice); else bindBack();
     if (isIA(q)) renderInteractive(q); else if (q.type === 'map') renderMapQuestion(q); else renderOptions(q);
     renderHelps(q);
     if (cur.answered) renderAfter();
@@ -728,8 +741,10 @@
   function submit(correct, result) {
     cur.answered = true; cur.correct = correct; cur.result = result || null;
     const s = S.session;
-    grade(cur.q.id, correct, s.kind === 'daily' ? 'daily' : s.kind);
-    cur.gain = award(correct, result, cur.help && (cur.help.n > 0 || cur.help.fifty));
+    if (s.kind !== 'practice') {
+      grade(cur.q.id, correct, s.kind === 'daily' ? 'daily' : s.kind);
+      cur.gain = award(correct, result, cur.help && (cur.help.n > 0 || cur.help.fifty));
+    }
     s.results.push({ id: cur.q.id, correct, score: result ? Math.round(result.score * 100) / 100 : undefined });
     if (s.kind === 'daily' && S.daily && !S.daily.done.includes(cur.q.id)) S.daily.done.push(cur.q.id);
     s.cur = { id: cur.q.id, perm: cur.perm, picked: [...cur.picked], mapPick: cur.mapPick, answered: true, correct, ia: cur.ia, result: cur.result, inst: cur.inst, help: cur.help, gain: cur.gain };
@@ -850,9 +865,10 @@
         ${hasLM ? `<button class="btn" id="lm">Learn more</button>` : '<span></span>'}
         <button class="btn easy ${retired ? 'done' : ''}" id="easy">${retired ? 'Retired · undo' : 'Too easy'}</button>
         ${saveBtnHTML(q.id)}
-        <button class="btn primary wide" id="next">${last ? 'Finish' : 'Next'}</button>
+        <button class="btn primary wide" id="next">${last ? (s.kind === 'practice' ? 'Back to the list' : 'Finish') : 'Next'}</button>
       </div>
-      ${c.status === 'learning' && !retired ? `<p class="small muted" style="margin:10px 0 0;text-align:center">This question comes back in ${c.interval} day${c.interval === 1 ? '' : 's'}.</p>` : ''}
+      ${s.kind === 'practice' ? '<p class="small muted" style="margin:10px 0 0;text-align:center">Practice only: your review schedule and points are unchanged.</p>' : ''}
+      ${s.kind !== 'practice' && c.status === 'learning' && !retired ? `<p class="small muted" style="margin:10px 0 0;text-align:center">This question comes back in ${c.interval} day${c.interval === 1 ? '' : 's'}.</p>` : ''}
       ${q.source?.label ? `<p class="small muted" style="margin:10px 0 0">Source: ${esc(q.source.label)}</p>` : ''}
       <a class="report" href="${REPO_URL}/issues/new?title=${encodeURIComponent('Question ' + q.id + ': ')}&body=${encodeURIComponent('Question: ' + q.prompt + '\n\nWhat looks wrong:\n')}" target="_blank" rel="noopener">Something wrong with this question?</a>`;
     mountVisual(q);
@@ -1209,18 +1225,38 @@
     const seen = BANK.filter(q => peekCard(q.id).history.length);
     const by = {}; for (const q of seen) (by[q.subject] ||= []).push(q);
     $app.innerHTML = `${topbar('Browse')}<h1>Browse</h1>
-      <p class="muted">Questions you've answered, with their explanations and Learn More. To see the whole bank (spoilers), <a href="${REPO_URL}/tree/main/browse" target="_blank" rel="noopener">browse it on GitHub</a>.</p>
+      <p class="muted">Questions you've answered. To see the whole bank (spoilers), <a href="${REPO_URL}/tree/main/browse" target="_blank" rel="noopener">browse it on GitHub</a>.</p>
+      ${browseToggleHTML()}
       <div class="list">${Object.entries(SUBJECTS).map(([k, v]) => `<button class="item" data-s="${k}" ${by[k] ? '' : 'disabled'}><span>${v}<div class="sub">${by[k] ? by[k].length + ' answered' : 'Nothing yet'}</div></span><span>›</span></button>`).join('')}</div>`;
-    bindBack();
+    bindBack(); bindBrowseToggle();
     $app.querySelectorAll('[data-s]').forEach(b => b.addEventListener('click', () => go('browseSubject', { s: b.dataset.s })));
+  }
+  // Choose before tapping a question: see it answered, or try it again for practice.
+  function browseToggleHTML() {
+    const pr = !!S.settings.browsePractice;
+    return `<div class="seg" role="radiogroup" aria-label="Open questions as">
+      <button role="radio" aria-checked="${!pr}" class="${pr ? '' : 'on'}" data-mode="answers">Show answers</button>
+      <button role="radio" aria-checked="${pr}" class="${pr ? 'on' : ''}" data-mode="practice">Practice</button></div>`;
+  }
+  function bindBrowseToggle() {
+    $app.querySelectorAll('.seg [data-mode]').forEach(b => b.addEventListener('click', () => {
+      S.settings.browsePractice = b.dataset.mode === 'practice'; save();
+      $app.querySelectorAll('.seg [data-mode]').forEach(x => { const on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-checked', on); });
+    }));
   }
   function renderBrowseSubject() {
     const qs = BANK.filter(q => q.subject === params.s && peekCard(q.id).history.length);
     $app.innerHTML = `<div class="topbar"><button class="back" id="back">‹ Browse</button></div><h1>${SUBJECTS[params.s]}</h1>
+      ${browseToggleHTML()}
       <div class="list">${qs.map(q => { const c = peekCard(q.id); const h = c.history; const ok = h.filter(x => x[1]).length;
         return `<button class="item" data-id="${q.id}"><span>${contextLine(q)}${esc(q.prompt)}<div class="sub">${q.topic ? esc(q.topic) + ' · ' : ''}${ok}/${h.length} right${c.status === 'retired' ? ' · retired' : ''}</div></span><span>›</span></button>`; }).join('')}</div>`;
-    bindBack('browse');
-    $app.querySelectorAll('[data-id]').forEach(b => b.addEventListener('click', () => go('review', { id: b.dataset.id, back: 'browseSubject', s: params.s })));
+    bindBack('browse'); bindBrowseToggle();
+    const ids = qs.map(q => q.id);
+    $app.querySelectorAll('[data-id]').forEach(b => b.addEventListener('click', () => {
+      // Practice starts at the tapped question and carries on down the list.
+      if (S.settings.browsePractice) startPractice(ids.slice(ids.indexOf(b.dataset.id)), params.s);
+      else go('review', { id: b.dataset.id, back: 'browseSubject', s: params.s });
+    }));
   }
   function renderReviewOne() {
     const q = BY_ID[params.id]; if (!q) return go('home');
