@@ -1,6 +1,6 @@
 # Science
 
-64 questions. [Back to all subjects](README.md)
+71 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -157,6 +157,23 @@ Source: [Wikipedia: Chimpanzee genome project](https://en.wikipedia.org/wiki/Chi
 Mitochondria produce most of the cell's ATP, its usable energy, which is why they're called the powerhouse of the cell.
 
 Source: [Wikipedia: Mitochondrion](https://en.wikipedia.org/wiki/Mitochondrion) · `sci-i21`
+
+---
+
+### What are telomeres?
+
+*Each time most of your cells divide, the ends of their chromosomes get a little shorter. Elizabeth Blackburn, Carol Greider and Jack Szostak shared the 2009 Nobel Prize in Physiology or Medicine for showing how they're protected.*
+
+- A) Repeating DNA caps that protect chromosome ends ✅
+- B) Proteins that pull chromosomes apart in division
+- C) Pores that let RNA leave the nucleus of a cell
+- D) Enzymes that copy DNA before a cell divides
+
+In humans, telomeres are thousands of repeats of the sequence TTAGGG. When they get too short, the cell stops dividing, which is one reason tissues age. An enzyme called telomerase rebuilds them in stem cells and in most cancer cells. The enzyme that copies DNA is DNA polymerase, and the fibers that pull chromosomes apart form the spindle.
+
+> **ELI5:** Telomeres are like the plastic tips on shoelaces. Each time a cell copies itself, the tips wear down a bit, and when they're gone the lace starts to fray, so the cell stops copying.
+
+Source: [Wikipedia: Telomere](https://en.wikipedia.org/wiki/Telomere) · `sci-045`
 
 ---
 
@@ -345,6 +362,40 @@ Source: [Wikipedia: Speed of sound](https://en.wikipedia.org/wiki/Speed_of_sound
 
 ---
 
+### Why is the daytime sky blue?
+
+*Sunlight looks white, but it's a mix of every color. The nitrogen and oxygen molecules it passes through on its way down are far smaller than the wavelength of any of those colors.*
+
+- A) Air scatters short blue wavelengths far more than red ✅
+- B) The oceans reflect their blue color back onto the sky
+- C) Ozone absorbs every color of sunlight except blue
+- D) Water vapor glows faintly blue when sunlight hits it
+
+This is Rayleigh scattering: small molecules scatter light much more strongly at short wavelengths, so blue light bounces all over the sky and reaches your eyes from every direction. At sunset, light crosses far more air, most of the blue is scattered away, and reds and oranges are left. The ocean is blue partly because it reflects the sky, not the other way around.
+
+> **ELI5:** Sunlight is a mix of colors. When it hits the tiny bits that make up air, the blue part gets bounced around the most, like a small ball pinging off everything, so blue comes at you from all over the sky.
+
+Source: [Wikipedia: Rayleigh scattering](https://en.wikipedia.org/wiki/Rayleigh_scattering) · `sci-044`
+
+---
+
+### Can entanglement be used to send a message faster than light?
+
+*Einstein disliked quantum entanglement, calling it 'spooky action at a distance.' The 2022 Nobel Prize in Physics went to Alain Aspect, John Clauser and Anton Zeilinger for experiments showing it's real.*
+
+- A) No, because each measurement result is random ✅
+- B) Yes, but only over distances within our galaxy
+- C) Yes, which is how GPS satellites stay in sync
+- D) No, because entangled particles can't be separated
+
+Measuring one entangled particle tells you instantly about its partner, but you can't choose what result you get, so there's nothing to encode. The correlation only shows up when the two sides compare notes over an ordinary channel, at light speed or slower. Entangled particles can be separated by great distances; Chinese scientists linked them over more than 1,000 km by satellite in 2017.
+
+> **ELI5:** Imagine two magic coins that always land opposite each other, however far apart they are. When you flip yours and get heads, you know your friend got tails. But you can't make yours land heads, so you can't use the coins to send your friend a message.
+
+Source: [Wikipedia: No-communication theorem](https://en.wikipedia.org/wiki/No-communication_theorem) · `sci-046`
+
+---
+
 ## Medicine
 
 ### What does an mRNA vaccine actually give your body?
@@ -457,6 +508,26 @@ Source: [Wikipedia: Placebo](https://en.wikipedia.org/wiki/Placebo) · `sci-034`
 O-negative red cells lack A, B and Rh markers, so they can go to almost anyone. AB-positive patients are universal recipients: they can receive red cells of any type.
 
 Source: [Wikipedia: Blood type](https://en.wikipedia.org/wiki/Blood_type) · `sci-038`
+
+---
+
+### Match each disease to what causes it.
+
+*Infectious diseases come from very different kinds of agents, which is why one drug can't treat them all.*
+
+🔗 **Matching**
+
+| Disease | Cause |
+|---|---|
+| Malaria | A single-celled parasite (Plasmodium, spread by Anopheles mosquitoes) |
+| Cholera | A bacterium (Vibrio cholerae, spread through dirty water) |
+| Measles | A virus (One of the most contagious human viruses) |
+| Ringworm | A fungus (Not a worm at all; named for its ring-shaped rash) |
+| Mad cow disease | A misfolded protein (A prion, which makes normal proteins misfold too) |
+
+Malaria is caused by Plasmodium parasites, cholera by the bacterium Vibrio cholerae, measles by a virus, ringworm by fungi and mad cow disease by prions. Antibiotics work only on bacteria; the others need antiparasitic, antiviral or antifungal drugs, and prions have no cure.
+
+Source: [Wikipedia: Pathogen](https://en.wikipedia.org/wiki/Pathogen) · `sci-i22`
 
 ---
 
@@ -580,6 +651,28 @@ Source: [Wikipedia: Season](https://en.wikipedia.org/wiki/Season) · `sci-031`
 The Moon pulls the ocean into bulges on both the near and far sides of Earth, and Earth rotates through them. The Sun matters too: when Sun and Moon line up at new and full moon, we get extra-large 'spring tides.'
 
 Source: [Wikipedia: Tide](https://en.wikipedia.org/wiki/Tide) · `sci-032`
+
+---
+
+### Which element makes up the most of Earth's crust by mass?
+
+*Earth's crust is made mostly of silicate minerals like quartz and feldspar, the stuff of granite and sand.*
+
+- A) Oxygen ✅
+- B) Silicon
+- C) Iron
+- D) Aluminum
+
+Oxygen makes up about 46% of the crust by mass, locked into minerals, followed by silicon at about 28%, then aluminum and iron. For the planet as a whole, iron leads, because the core is mostly iron.
+
+**Elements in Earth's crust (% by mass)**
+
+- Oxygen: ~46%
+- Silicon: ~28%
+- Aluminum: ~8%
+- Iron: ~5%
+
+Source: [Wikipedia: Abundance of elements in Earth's crust](https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth's_crust) · `sci-047`
 
 ---
 
@@ -1138,6 +1231,39 @@ Source: [Wikipedia: Median](https://en.wikipedia.org/wiki/Median) · `sci-035`
 The first life appeared at least 3.5 billion years ago. Oxygen built up in the air about 2.4 billion years ago. Complex animals appeared about 600 million years ago. The dinosaurs (except birds) died out 66 million years ago, and Homo sapiens appeared about 300,000 years ago.
 
 Source: [Wikipedia: Timeline of the evolutionary history of life](https://en.wikipedia.org/wiki/Timeline_of_the_evolutionary_history_of_life) · `sci-i16`
+
+---
+
+## Space
+
+### What makes that spot, called L2, useful?
+
+*The James Webb Space Telescope doesn't orbit Earth. It sits about 1.5 million kilometers away, on the side facing away from the Sun, and keeps pace with Earth as it goes around the Sun.*
+
+- A) The Sun and Earth pull together to keep it in step with Earth ✅
+- B) Earth's magnetic field shields it from solar radiation
+- C) There is no gravity there, so it floats without any fuel
+- D) It's in Earth's full shadow, so it never sees the Sun
+
+Farther from the Sun, an object would normally orbit more slowly, but at L2 Earth's extra pull speeds it up just enough to circle the Sun in one year. That keeps the Sun, Earth and Moon all on one side, behind Webb's sunshield. Gravity is very much present there, and L2 is slightly unstable, so Webb fires small thrusters every few weeks.
+
+> **ELI5:** L2 is a spot where the Sun and Earth together hold a spacecraft in a steady place behind Earth, like a kid running alongside a merry-go-round who stays in the same spot next to it.
+
+Source: [Wikipedia: Lagrange point](https://en.wikipedia.org/wiki/Lagrange_point) · `sci-048`
+
+---
+
+## Human body
+
+### How many bones are in a typical adult human skeleton?
+
+*A newborn has many more separate bones than an adult, because many of them, in the skull and spine for example, fuse together during childhood.*
+
+🎚️ **Estimate:** 206 (full credit within 8)
+
+A typical adult has 206 bones, more than half of them in the hands and feet. The skull has 22, each hand 27, and the smallest is the stapes in the middle ear, about 3 mm long.
+
+Source: [Wikipedia: List of bones of the human skeleton](https://en.wikipedia.org/wiki/List_of_bones_of_the_human_skeleton) · `sci-i23`
 
 ---
 

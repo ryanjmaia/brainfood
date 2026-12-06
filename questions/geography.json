@@ -645,6 +645,55 @@
       "explanation": "Answers: Nile, Amazon, Danube, Mekong, Volga, Indus and Rhine.",
       "source": {"label": "Wikipedia: List of rivers by length", "url": "https://en.wikipedia.org/wiki/List_of_rivers_by_length"},
       "learnMore": {"wiki": "List of rivers by length"}
+    },
+    {
+      "id": "geo-039", "subject": "geography", "topic": "Coastlines", "type": "single", "added": "2026-12-05",
+      "intro": "A coastline's length depends on the scale you measure at, a puzzle the mathematician Benoit Mandelbrot used in 1967 to introduce the idea behind fractals.",
+      "prompt": "Which country has the longest coastline by the usual measure?",
+      "options": ["Canada", "Russia", "Indonesia", "Norway"],
+      "answer": 0,
+      "explanation": "Canada's coastline, wrapped around thousands of Arctic islands, runs about 200,000 km by the CIA World Factbook's count, several times anyone else's. Indonesia, with some 17,000 islands, and Norway, with its fjords and islands, come next in most rankings. Russia's Arctic coast is long but far smoother.",
+      "source": {"label": "Wikipedia: List of countries by length of coastline", "url": "https://en.wikipedia.org/wiki/List_of_countries_by_length_of_coastline"},
+      "learnMore": {"wiki": "Coastline paradox"}
+    },
+    {
+      "id": "geo-040", "subject": "geography", "topic": "South America", "type": "map", "added": "2026-12-05",
+      "intro": "South America's smallest independent country is a former Dutch colony where Dutch is still the official language. Rainforest covers more than 90% of its land.",
+      "prompt": "Tap Suriname.",
+      "map": {"bounds": [[-82, -20], [-34, 14]], "aspect": 1, "target": {"kind": "country", "name": "Suriname"}},
+      "explanation": "Suriname sits on the north coast between Guyana and French Guiana; its capital is Paramaribo. The Dutch traded New Amsterdam (New York) to England for it in 1667. Its people descend from Africans, Indians, Javanese, Chinese and Indigenous peoples, among others.",
+      "source": {"label": "Wikipedia: Suriname", "url": "https://en.wikipedia.org/wiki/Suriname"},
+      "learnMore": {"wiki": "Suriname"}
+    },
+    {
+      "id": "geo-041", "subject": "geography", "topic": "Americas", "type": "single", "added": "2026-12-05",
+      "intro": "The Pan-American Highway runs about 30,000 km from Alaska to the southern tip of Argentina, with a single break: roughly 100 km of roadless rainforest, swamp and mountains.",
+      "prompt": "Which two countries does the Darién Gap separate?",
+      "options": ["Panama and Colombia", "Costa Rica and Panama", "Colombia and Ecuador", "Nicaragua and Costa Rica"],
+      "answer": 0,
+      "explanation": "The Darién Gap straddles the border of Panama and Colombia, where Central America meets South America. No road has ever been built through it, and in 2023 more than half a million migrants crossed it on foot heading north.",
+      "source": {"label": "Wikipedia: Darién Gap", "url": "https://en.wikipedia.org/wiki/Dari%C3%A9n_Gap"},
+      "learnMore": {"wiki": "Darién Gap"}
+    },
+    {
+      "id": "geo-042", "subject": "geography", "topic": "Central Asia", "type": "single", "added": "2026-12-05",
+      "intro": "Kazakhstan moved its capital about 1,000 km north from Almaty in 1997, to a city on the steppe that has changed its name more than once since.",
+      "prompt": "What is Kazakhstan's capital called today?",
+      "options": ["Astana", "Nur-Sultan", "Almaty", "Shymkent"],
+      "answer": 0,
+      "explanation": "The city was renamed Astana, Kazakh for 'capital,' in 1998, became Nur-Sultan in 2019 to honor longtime president Nursultan Nazarbayev, and went back to Astana in 2022. Almaty, the old capital, is still the largest city, and Shymkent is the third largest.",
+      "source": {"label": "Wikipedia: Astana", "url": "https://en.wikipedia.org/wiki/Astana"},
+      "learnMore": {"wiki": "Astana"}
+    },
+    {
+      "id": "geo-i26", "subject": "geography", "topic": "Seas", "type": "multimap", "added": "2026-12-05",
+      "intro": "The Black Sea connects to the Mediterranean only through the narrow Bosporus and Dardanelles straits. Below about 150 to 200 meters, its water has almost no oxygen.",
+      "prompt": "Tap every country with a Black Sea coast.",
+      "map": {"bounds": [[25, 39], [45, 49]]},
+      "answer": ["Turkey", "Bulgaria", "Romania", "Ukraine", "Russia", "Georgia"],
+      "explanation": "Six countries have a Black Sea coast: Türkiye, Bulgaria, Romania, Ukraine, Russia and Georgia. Moldova comes within a few kilometers but has no coastline. The oxygen-free deep water has preserved ancient shipwrecks almost intact.",
+      "source": {"label": "Wikipedia: Black Sea", "url": "https://en.wikipedia.org/wiki/Black_Sea"},
+      "learnMore": {"wiki": "Black Sea"}
     }
   ]
 }

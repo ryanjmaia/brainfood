@@ -794,6 +794,86 @@
       "explanation": "Mitochondria produce most of the cell's ATP, its usable energy, which is why they're called the powerhouse of the cell.",
       "source": {"label": "Wikipedia: Mitochondrion", "url": "https://en.wikipedia.org/wiki/Mitochondrion"},
       "learnMore": {"wiki": "Mitochondrion"}
+    },
+    {
+      "id": "sci-044", "subject": "science", "topic": "Physics", "type": "single", "added": "2026-12-05",
+      "intro": "Sunlight looks white, but it's a mix of every color. The nitrogen and oxygen molecules it passes through on its way down are far smaller than the wavelength of any of those colors.",
+      "prompt": "Why is the daytime sky blue?",
+      "options": ["Air scatters short blue wavelengths far more than red", "The oceans reflect their blue color back onto the sky", "Ozone absorbs every color of sunlight except blue", "Water vapor glows faintly blue when sunlight hits it"],
+      "answer": 0,
+      "explanation": "This is Rayleigh scattering: small molecules scatter light much more strongly at short wavelengths, so blue light bounces all over the sky and reaches your eyes from every direction. At sunset, light crosses far more air, most of the blue is scattered away, and reds and oranges are left. The ocean is blue partly because it reflects the sky, not the other way around.",
+      "eli5": "Sunlight is a mix of colors. When it hits the tiny bits that make up air, the blue part gets bounced around the most, like a small ball pinging off everything, so blue comes at you from all over the sky.",
+      "source": {"label": "Wikipedia: Rayleigh scattering", "url": "https://en.wikipedia.org/wiki/Rayleigh_scattering"},
+      "learnMore": {"wiki": "Rayleigh scattering"}
+    },
+    {
+      "id": "sci-045", "subject": "science", "topic": "Biology", "type": "single", "added": "2026-12-05",
+      "intro": "Each time most of your cells divide, the ends of their chromosomes get a little shorter. Elizabeth Blackburn, Carol Greider and Jack Szostak shared the 2009 Nobel Prize in Physiology or Medicine for showing how they're protected.",
+      "prompt": "What are telomeres?",
+      "options": ["Repeating DNA caps that protect chromosome ends", "Proteins that pull chromosomes apart in division", "Pores that let RNA leave the nucleus of a cell", "Enzymes that copy DNA before a cell divides"],
+      "answer": 0,
+      "explanation": "In humans, telomeres are thousands of repeats of the sequence TTAGGG. When they get too short, the cell stops dividing, which is one reason tissues age. An enzyme called telomerase rebuilds them in stem cells and in most cancer cells. The enzyme that copies DNA is DNA polymerase, and the fibers that pull chromosomes apart form the spindle.",
+      "eli5": "Telomeres are like the plastic tips on shoelaces. Each time a cell copies itself, the tips wear down a bit, and when they're gone the lace starts to fray, so the cell stops copying.",
+      "source": {"label": "Wikipedia: Telomere", "url": "https://en.wikipedia.org/wiki/Telomere"},
+      "learnMore": {"wiki": "Telomere"}
+    },
+    {
+      "id": "sci-046", "subject": "science", "topic": "Physics", "type": "single", "added": "2026-12-05",
+      "intro": "Einstein disliked quantum entanglement, calling it 'spooky action at a distance.' The 2022 Nobel Prize in Physics went to Alain Aspect, John Clauser and Anton Zeilinger for experiments showing it's real.",
+      "prompt": "Can entanglement be used to send a message faster than light?",
+      "options": ["No, because each measurement result is random", "Yes, but only over distances within our galaxy", "Yes, which is how GPS satellites stay in sync", "No, because entangled particles can't be separated"],
+      "answer": 0,
+      "explanation": "Measuring one entangled particle tells you instantly about its partner, but you can't choose what result you get, so there's nothing to encode. The correlation only shows up when the two sides compare notes over an ordinary channel, at light speed or slower. Entangled particles can be separated by great distances; Chinese scientists linked them over more than 1,000 km by satellite in 2017.",
+      "eli5": "Imagine two magic coins that always land opposite each other, however far apart they are. When you flip yours and get heads, you know your friend got tails. But you can't make yours land heads, so you can't use the coins to send your friend a message.",
+      "source": {"label": "Wikipedia: No-communication theorem", "url": "https://en.wikipedia.org/wiki/No-communication_theorem"},
+      "learnMore": {"wiki": "Quantum entanglement"}
+    },
+    {
+      "id": "sci-047", "subject": "science", "topic": "Earth science", "type": "single", "added": "2026-12-05",
+      "intro": "Earth's crust is made mostly of silicate minerals like quartz and feldspar, the stuff of granite and sand.",
+      "prompt": "Which element makes up the most of Earth's crust by mass?",
+      "options": ["Oxygen", "Silicon", "Iron", "Aluminum"],
+      "answer": 0,
+      "explanation": "Oxygen makes up about 46% of the crust by mass, locked into minerals, followed by silicon at about 28%, then aluminum and iron. For the planet as a whole, iron leads, because the core is mostly iron.",
+      "visual": {"kind": "bars", "title": "Elements in Earth's crust (% by mass)", "items": [{"label": "Oxygen", "value": 46, "display": "~46%", "key": true}, {"label": "Silicon", "value": 28, "display": "~28%"}, {"label": "Aluminum", "value": 8, "display": "~8%"}, {"label": "Iron", "value": 5, "display": "~5%"}], "caption": "Calcium, sodium, potassium and magnesium make up most of the rest."},
+      "source": {"label": "Wikipedia: Abundance of elements in Earth's crust", "url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth's_crust"},
+      "learnMore": {"wiki": "Abundance of elements in Earth's crust"}
+    },
+    {
+      "id": "sci-048", "subject": "science", "topic": "Space", "type": "single", "added": "2026-12-05",
+      "intro": "The James Webb Space Telescope doesn't orbit Earth. It sits about 1.5 million kilometers away, on the side facing away from the Sun, and keeps pace with Earth as it goes around the Sun.",
+      "prompt": "What makes that spot, called L2, useful?",
+      "options": ["The Sun and Earth pull together to keep it in step with Earth", "Earth's magnetic field shields it from solar radiation", "There is no gravity there, so it floats without any fuel", "It's in Earth's full shadow, so it never sees the Sun"],
+      "answer": 0,
+      "explanation": "Farther from the Sun, an object would normally orbit more slowly, but at L2 Earth's extra pull speeds it up just enough to circle the Sun in one year. That keeps the Sun, Earth and Moon all on one side, behind Webb's sunshield. Gravity is very much present there, and L2 is slightly unstable, so Webb fires small thrusters every few weeks.",
+      "eli5": "L2 is a spot where the Sun and Earth together hold a spacecraft in a steady place behind Earth, like a kid running alongside a merry-go-round who stays in the same spot next to it.",
+      "source": {"label": "Wikipedia: Lagrange point", "url": "https://en.wikipedia.org/wiki/Lagrange_point"},
+      "learnMore": {"wiki": "Lagrange point"}
+    },
+    {
+      "id": "sci-i22", "subject": "science", "topic": "Medicine", "type": "match", "added": "2026-12-05",
+      "intro": "Infectious diseases come from very different kinds of agents, which is why one drug can't treat them all.",
+      "prompt": "Match each disease to what causes it.",
+      "pairs": [["Malaria", "A single-celled parasite"], ["Cholera", "A bacterium"], ["Measles", "A virus"], ["Ringworm", "A fungus"], ["Mad cow disease", "A misfolded protein"]],
+      "pairAbout": ["Plasmodium, spread by Anopheles mosquitoes", "Vibrio cholerae, spread through dirty water", "One of the most contagious human viruses", "Not a worm at all; named for its ring-shaped rash", "A prion, which makes normal proteins misfold too"],
+      "leftLabel": "Disease",
+      "rightLabel": "Cause",
+      "explanation": "Malaria is caused by Plasmodium parasites, cholera by the bacterium Vibrio cholerae, measles by a virus, ringworm by fungi and mad cow disease by prions. Antibiotics work only on bacteria; the others need antiparasitic, antiviral or antifungal drugs, and prions have no cure.",
+      "source": {"label": "Wikipedia: Pathogen", "url": "https://en.wikipedia.org/wiki/Pathogen"},
+      "learnMore": {"wiki": "Pathogen"}
+    },
+    {
+      "id": "sci-i23", "subject": "science", "topic": "Human body", "type": "estimate", "added": "2026-12-05",
+      "intro": "A newborn has many more separate bones than an adult, because many of them, in the skull and spine for example, fuse together during childhood.",
+      "prompt": "How many bones are in a typical adult human skeleton?",
+      "min": 100,
+      "max": 400,
+      "step": 1,
+      "answer": 206,
+      "tolerance": 8,
+      "explanation": "A typical adult has 206 bones, more than half of them in the hands and feet. The skull has 22, each hand 27, and the smallest is the stapes in the middle ear, about 3 mm long.",
+      "source": {"label": "Wikipedia: List of bones of the human skeleton", "url": "https://en.wikipedia.org/wiki/List_of_bones_of_the_human_skeleton"},
+      "learnMore": {"wiki": "Human skeleton"}
     }
   ]
 }

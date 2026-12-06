@@ -570,6 +570,90 @@
       "explanation": "Earliest: Universal Declaration of Human Rights (1948). Latest: Paris Agreement (2015). The longest gap, 40 years, falls between Treaty of Rome and Kyoto Protocol. The shortest, 1 years, falls between Universal Declaration of Human Rights and Geneva Conventions.",
       "source": {"label": "Wikipedia: International law", "url": "https://en.wikipedia.org/wiki/International_law"},
       "learnMore": {"wiki": "International law"}
+    },
+    {
+      "id": "pol-032", "subject": "politics", "topic": "Elections", "type": "single", "added": "2026-12-05",
+      "intro": "The French political scientist Maurice Duverger described a pattern in the 1950s that still fits the US well and Britain less neatly.",
+      "prompt": "What does Duverger's law say?",
+      "options": ["Winner-take-all districts tend to produce two parties", "Proportional voting always leads to coalition crises", "Parties drift to the center as elections approach", "Turnout falls wherever voting isn't compulsory"],
+      "answer": 0,
+      "explanation": "In single-member districts decided by plurality, small parties rarely win seats and voters avoid 'wasting' votes on them, so two big parties dominate. Proportional systems tend to sustain many parties. Drifting to the center is a different idea, the median voter theorem, and strong regional parties in Canada and India show the law has exceptions.",
+      "source": {"label": "Wikipedia: Duverger's law", "url": "https://en.wikipedia.org/wiki/Duverger%27s_law"},
+      "learnMore": {"wiki": "Duverger's law"}
+    },
+    {
+      "id": "pol-033", "subject": "politics", "topic": "Political ideas", "type": "single", "added": "2026-12-05",
+      "intro": "This idea is named after Joseph Overton, a vice president at a Michigan think tank who died in a plane crash in 2003. It spread widely in the 2010s.",
+      "prompt": "What is the 'Overton window'?",
+      "options": ["The range of ideas the public sees as acceptable", "The period after an election when bills pass easily", "The share of voters who could swing either way", "The time a leader has to act before a crisis peaks"],
+      "answer": 0,
+      "explanation": "Policies outside the window sound radical or unthinkable, so advocates try to shift it by making fringe ideas familiar. The period after an election is a honeymoon, and persuadable voters are swing voters.",
+      "source": {"label": "Wikipedia: Overton window", "url": "https://en.wikipedia.org/wiki/Overton_window"},
+      "learnMore": {"wiki": "Overton window"}
+    },
+    {
+      "id": "pol-034", "subject": "politics", "topic": "International relations", "type": "single", "added": "2026-12-05",
+      "intro": "Harvard's Graham Allison popularized this term in 2012, borrowing from an ancient historian who wrote that 'it was the rise of Athens and the fear that this instilled in Sparta that made war inevitable.'",
+      "prompt": "What is the 'Thucydides Trap'?",
+      "options": ["The danger of war when a rising power threatens a ruling one", "The habit of leaders blaming foreign enemies for problems at home", "The risk of a small ally dragging a great power into war", "The way democracies vote for wars they later regret"],
+      "answer": 0,
+      "explanation": "Allison studied 16 cases over 500 years in which a rising power challenged an established one and found that 12 ended in war; his book Destined for War (2017) applies it to China and the US. Blaming foreign enemies to rally support at home is called diversionary war, and being dragged in by an ally is entrapment.",
+      "source": {"label": "Wikipedia: Thucydides Trap", "url": "https://en.wikipedia.org/wiki/Thucydides_Trap"},
+      "learnMore": {"wiki": "Thucydides Trap"}
+    },
+    {
+      "id": "pol-035", "subject": "politics", "topic": "Political systems", "type": "single", "added": "2026-12-05",
+      "intro": "France's Fifth Republic, founded in 1958 under Charles de Gaulle, gives real power to both the president and the prime minister, and the two don't always come from the same side.",
+      "prompt": "What do the French call it when they come from opposing parties?",
+      "options": ["Cohabitation", "Alternance", "Dirigisme", "Laïcité"],
+      "answer": 0,
+      "explanation": "There have been three cohabitations: Mitterrand with Chirac (1986 to 1988) and with Balladur (1993 to 1995), and Chirac with Jospin (1997 to 2002). The prime minister then runs domestic policy while the president keeps a lead on foreign affairs and defense. Alternance is a handover of power between parties, dirigisme is a state-directed economy and laïcité is French secularism.",
+      "source": {"label": "Wikipedia: Cohabitation (government)", "url": "https://en.wikipedia.org/wiki/Cohabitation_(government)"},
+      "learnMore": {"wiki": "Cohabitation (government)"}
+    },
+    {
+      "id": "pol-036", "subject": "politics", "topic": "United Nations", "type": "multi", "added": "2026-12-05",
+      "intro": "The UN Charter, signed in San Francisco in 1945, set up six 'principal organs.' One of them has had nothing to do since 1994.",
+      "prompt": "Which of these are among the UN's six principal organs?",
+      "options": ["The International Court of Justice", "The Human Rights Council", "The Economic and Social Council", "The International Criminal Court"],
+      "answer": [0, 2],
+      "pool": {"correct": ["The International Court of Justice", "The Economic and Social Council", "The General Assembly", "The Security Council", "The Trusteeship Council", "The Secretariat"], "wrong": ["The Human Rights Council", "The International Criminal Court", "The World Health Organization", "UNICEF", "The World Bank"], "notes": {"The Trusteeship Council": "Suspended in 1994 after Palau, the last trust territory, became independent.", "The Human Rights Council": "A body created by the General Assembly in 2006.", "The International Criminal Court": "An independent court set up by treaty in 2002, not part of the UN.", "The World Health Organization": "A specialized agency, linked to the UN by agreement.", "UNICEF": "A fund created by the General Assembly in 1946.", "The World Bank": "A specialized agency born at Bretton Woods."}},
+      "explanation": "The six principal organs are the General Assembly, the Security Council, the Economic and Social Council, the Trusteeship Council, the International Court of Justice and the Secretariat. The Human Rights Council reports to the General Assembly, and the International Criminal Court isn't a UN body at all.",
+      "source": {"label": "Wikipedia: United Nations System", "url": "https://en.wikipedia.org/wiki/United_Nations_System"},
+      "learnMore": {"wiki": "United Nations System"}
+    },
+    {
+      "id": "pol-037", "subject": "politics", "topic": "Elections", "type": "single", "added": "2026-12-05",
+      "intro": "Some countries try to combine local representatives with proportional results by giving each voter two votes: one for a local candidate and one for a party.",
+      "prompt": "Which of these countries elects its national parliament this way?",
+      "options": ["Germany", "United Kingdom", "France", "Israel"],
+      "answer": 0,
+      "explanation": "In Germany's Bundestag elections, the first vote picks a constituency member and the second, for a party list, sets each party's overall share of seats. New Zealand adopted a version in 1996. The UK uses first-past-the-post, France holds two-round runoffs in single-member districts, and Israel elects its whole Knesset from national party lists.",
+      "source": {"label": "Wikipedia: Mixed-member proportional representation", "url": "https://en.wikipedia.org/wiki/Mixed-member_proportional_representation"},
+      "learnMore": {"wiki": "Mixed-member proportional representation"}
+    },
+    {
+      "id": "pol-i17", "subject": "politics", "topic": "Political systems", "type": "sort", "added": "2026-12-05",
+      "intro": "More than 40 countries still have a monarch as head of state, though in most of them elected politicians hold the real power.",
+      "prompt": "Sort these countries by system.",
+      "groups": ["Constitutional monarchy", "Republic"],
+      "items": [{"text": "Japan", "group": 0}, {"text": "Sweden", "group": 0}, {"text": "Thailand", "group": 0}, {"text": "Canada", "group": 0}, {"text": "India", "group": 1}, {"text": "Ireland", "group": 1}, {"text": "Germany", "group": 1}, {"text": "Barbados", "group": 1}],
+      "explanation": "Japan has an emperor, Sweden and Thailand have kings, and Canada shares King Charles III with the UK and other Commonwealth realms. India, Ireland and Germany are republics with largely ceremonial presidents, and Barbados removed the British monarch as head of state in 2021.",
+      "source": {"label": "Wikipedia: List of current monarchies", "url": "https://en.wikipedia.org/wiki/List_of_current_monarchies"},
+      "learnMore": {"wiki": "Constitutional monarchy"}
+    },
+    {
+      "id": "pol-i18", "subject": "politics", "topic": "European Union", "type": "estimate", "added": "2026-12-05",
+      "intro": "Members of the European Parliament are elected every five years, with seats shared out among EU countries roughly by population.",
+      "prompt": "How many seats does the European Parliament have?",
+      "min": 300,
+      "max": 1200,
+      "step": 1,
+      "answer": 720,
+      "tolerance": 30,
+      "explanation": "It has 720 seats since the 2024 election, from 96 for Germany down to 6 each for Cyprus, Luxembourg and Malta. Smaller countries get more seats per person than big ones, a principle called degressive proportionality.",
+      "source": {"label": "Wikipedia: European Parliament", "url": "https://en.wikipedia.org/wiki/European_Parliament"},
+      "learnMore": {"wiki": "European Parliament"}
     }
   ]
 }

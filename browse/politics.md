@@ -1,6 +1,6 @@
 # Global politics
 
-47 questions. [Back to all subjects](README.md)
+55 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -182,6 +182,32 @@ Source: [Wikipedia: Member states of the United Nations](https://en.wikipedia.or
 
 ---
 
+### Which of these are among the UN's six principal organs?
+
+*The UN Charter, signed in San Francisco in 1945, set up six 'principal organs.' One of them has had nothing to do since 1994.*
+
+_Select all that apply._
+
+_The app shows four of these at a time, with one to four correct:_
+
+- The International Court of Justice ✅
+- The Economic and Social Council ✅
+- The General Assembly ✅
+- The Security Council ✅
+- The Trusteeship Council ✅
+- The Secretariat ✅
+- The Human Rights Council (A body created by the General Assembly in 2006.)
+- The International Criminal Court (An independent court set up by treaty in 2002, not part of the UN.)
+- The World Health Organization (A specialized agency, linked to the UN by agreement.)
+- UNICEF (A fund created by the General Assembly in 1946.)
+- The World Bank (A specialized agency born at Bretton Woods.)
+
+The six principal organs are the General Assembly, the Security Council, the Economic and Social Council, the Trusteeship Council, the International Court of Justice and the Secretariat. The Human Rights Council reports to the General Assembly, and the International Criminal Court isn't a UN body at all.
+
+Source: [Wikipedia: United Nations System](https://en.wikipedia.org/wiki/United_Nations_System) · `pol-036`
+
+---
+
 ## European Union
 
 ### Which EU body has the main right to propose new EU laws?
@@ -276,6 +302,18 @@ Source: [Wikipedia: Eurozone](https://en.wikipedia.org/wiki/Eurozone) · `pol-02
 After years of negotiation and two extensions, the UK left on January 31, 2020, followed by a transition period to the end of that year. The original March 2019 deadline was postponed after Parliament repeatedly rejected the withdrawal deal.
 
 Source: [Wikipedia: Brexit](https://en.wikipedia.org/wiki/Brexit) · `pol-024`
+
+---
+
+### How many seats does the European Parliament have?
+
+*Members of the European Parliament are elected every five years, with seats shared out among EU countries roughly by population.*
+
+🎚️ **Estimate:** 720 (full credit within 30)
+
+It has 720 seats since the 2024 election, from 96 for Germany down to 6 each for Cyprus, Luxembourg and Malta. Smaller countries get more seats per person than big ones, a principle called degressive proportionality.
+
+Source: [Wikipedia: European Parliament](https://en.wikipedia.org/wiki/European_Parliament) · `pol-i18`
 
 ---
 
@@ -873,6 +911,104 @@ Source: [Wikipedia: List of legislatures by country](https://en.wikipedia.org/wi
 The full line is 'Power tends to corrupt, and absolute power corrupts absolutely.' Acton was writing about popes and kings, arguing they should be judged by the same moral standards as anyone else.
 
 Source: [Wikipedia: John Dalberg-Acton, 1st Baron Acton](https://en.wikipedia.org/wiki/John_Dalberg-Acton,_1st_Baron_Acton) · `pol-i13`
+
+---
+
+## Elections
+
+### What does Duverger's law say?
+
+*The French political scientist Maurice Duverger described a pattern in the 1950s that still fits the US well and Britain less neatly.*
+
+- A) Winner-take-all districts tend to produce two parties ✅
+- B) Proportional voting always leads to coalition crises
+- C) Parties drift to the center as elections approach
+- D) Turnout falls wherever voting isn't compulsory
+
+In single-member districts decided by plurality, small parties rarely win seats and voters avoid 'wasting' votes on them, so two big parties dominate. Proportional systems tend to sustain many parties. Drifting to the center is a different idea, the median voter theorem, and strong regional parties in Canada and India show the law has exceptions.
+
+Source: [Wikipedia: Duverger's law](https://en.wikipedia.org/wiki/Duverger%27s_law) · `pol-032`
+
+---
+
+### Which of these countries elects its national parliament this way?
+
+*Some countries try to combine local representatives with proportional results by giving each voter two votes: one for a local candidate and one for a party.*
+
+- A) Germany ✅
+- B) United Kingdom
+- C) France
+- D) Israel
+
+In Germany's Bundestag elections, the first vote picks a constituency member and the second, for a party list, sets each party's overall share of seats. New Zealand adopted a version in 1996. The UK uses first-past-the-post, France holds two-round runoffs in single-member districts, and Israel elects its whole Knesset from national party lists.
+
+Source: [Wikipedia: Mixed-member proportional representation](https://en.wikipedia.org/wiki/Mixed-member_proportional_representation) · `pol-037`
+
+---
+
+## Political ideas
+
+### What is the 'Overton window'?
+
+*This idea is named after Joseph Overton, a vice president at a Michigan think tank who died in a plane crash in 2003. It spread widely in the 2010s.*
+
+- A) The range of ideas the public sees as acceptable ✅
+- B) The period after an election when bills pass easily
+- C) The share of voters who could swing either way
+- D) The time a leader has to act before a crisis peaks
+
+Policies outside the window sound radical or unthinkable, so advocates try to shift it by making fringe ideas familiar. The period after an election is a honeymoon, and persuadable voters are swing voters.
+
+Source: [Wikipedia: Overton window](https://en.wikipedia.org/wiki/Overton_window) · `pol-033`
+
+---
+
+## International relations
+
+### What is the 'Thucydides Trap'?
+
+*Harvard's Graham Allison popularized this term in 2012, borrowing from an ancient historian who wrote that 'it was the rise of Athens and the fear that this instilled in Sparta that made war inevitable.'*
+
+- A) The danger of war when a rising power threatens a ruling one ✅
+- B) The habit of leaders blaming foreign enemies for problems at home
+- C) The risk of a small ally dragging a great power into war
+- D) The way democracies vote for wars they later regret
+
+Allison studied 16 cases over 500 years in which a rising power challenged an established one and found that 12 ended in war; his book Destined for War (2017) applies it to China and the US. Blaming foreign enemies to rally support at home is called diversionary war, and being dragged in by an ally is entrapment.
+
+Source: [Wikipedia: Thucydides Trap](https://en.wikipedia.org/wiki/Thucydides_Trap) · `pol-034`
+
+---
+
+## Political systems
+
+### What do the French call it when they come from opposing parties?
+
+*France's Fifth Republic, founded in 1958 under Charles de Gaulle, gives real power to both the president and the prime minister, and the two don't always come from the same side.*
+
+- A) Cohabitation ✅
+- B) Alternance
+- C) Dirigisme
+- D) Laïcité
+
+There have been three cohabitations: Mitterrand with Chirac (1986 to 1988) and with Balladur (1993 to 1995), and Chirac with Jospin (1997 to 2002). The prime minister then runs domestic policy while the president keeps a lead on foreign affairs and defense. Alternance is a handover of power between parties, dirigisme is a state-directed economy and laïcité is French secularism.
+
+Source: [Wikipedia: Cohabitation (government)](https://en.wikipedia.org/wiki/Cohabitation_(government)) · `pol-035`
+
+---
+
+### Sort these countries by system.
+
+*More than 40 countries still have a monarch as head of state, though in most of them elected politicians hold the real power.*
+
+🗂️ **Sort into groups**
+
+- **Constitutional monarchy:** Japan, Sweden, Thailand, Canada
+- **Republic:** India, Ireland, Germany, Barbados
+
+Japan has an emperor, Sweden and Thailand have kings, and Canada shares King Charles III with the UK and other Commonwealth realms. India, Ireland and Germany are republics with largely ceremonial presidents, and Barbados removed the British monarch as head of state in 2021.
+
+Source: [Wikipedia: List of current monarchies](https://en.wikipedia.org/wiki/List_of_current_monarchies) · `pol-i17`
 
 ---
 

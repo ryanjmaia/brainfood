@@ -1,6 +1,6 @@
 # Religion
 
-55 questions. [Back to all subjects](README.md)
+63 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -275,6 +275,21 @@ Source: [Wikipedia: Christianity by country](https://en.wikipedia.org/wiki/Chris
 
 ---
 
+### What did the word 'filioque' add?
+
+*Western churches added a single Latin word to the Nicene Creed, starting at a council in Toledo, Spain, in 589. The change took centuries to spread and is still disputed between Catholic and Orthodox churches.*
+
+- A) That the Holy Spirit proceeds from the Father 'and the Son' ✅
+- B) That Mary was conceived without original sin
+- C) That the pope cannot err when defining doctrine
+- D) That bread and wine become Christ's body and blood
+
+Filioque means 'and the Son.' The Eastern churches objected to the theology and to changing an ecumenical creed without an ecumenical council, and it became one of the issues behind the Great Schism of 1054. The other options are the Immaculate Conception (defined in 1854), papal infallibility (1870) and transubstantiation.
+
+Source: [Wikipedia: Filioque](https://en.wikipedia.org/wiki/Filioque) · `rel-047`
+
+---
+
 ## Buddhism
 
 ### What is the first of the Four Noble Truths?
@@ -420,6 +435,63 @@ Source: [Wikipedia: Schools of Buddhism](https://en.wikipedia.org/wiki/Schools_o
 
 ---
 
+### What is the saying meant to teach?
+
+*A 9th-century Chinese Chan master named Linji is credited with one of the most startling lines in Buddhism: 'If you meet the Buddha, kill the Buddha.'*
+
+- A) Don't cling, even to ideas of the Buddha ✅
+- B) Violence is justified to defend the faith
+- C) Beware teachers who claim to be the Buddha
+- D) The Buddha's teachings ended with his death
+
+Linji pushed students to drop every outside authority and fixed concept, even a revered image of the Buddha, because awakening has to be found directly. It is a figure of speech: Buddhist precepts forbid killing. The Rinzai school of Zen takes its name from him (Rinzai is Linji in Japanese).
+
+Source: [Wikipedia: Linji Yixuan](https://en.wikipedia.org/wiki/Linji_Yixuan) · `rel-044`
+
+---
+
+### What does 'emptiness' (śūnyatā) mean here?
+
+*The Heart Sutra, one of the most chanted texts in East Asian Buddhism, fits into a single page. Its most famous line is 'Form is emptiness, emptiness is form.'*
+
+- A) Things lack any fixed, independent self-nature ✅
+- B) The physical world is an illusion with nothing real in it
+- C) Meditation should empty the mind of every thought
+- D) Desire leaves us feeling hollow and unsatisfied
+
+In Mahayana thought, everything arises from causes and conditions, so nothing exists entirely on its own. Emptiness is not nothingness: things still appear and work, which is why the line runs both ways. The 2nd-century philosopher Nagarjuna built a whole school, Madhyamaka, on this idea.
+
+Source: [Wikipedia: Heart Sutra](https://en.wikipedia.org/wiki/Heart_Sutra) · `rel-045`
+
+---
+
+### What point does the Buddha make with the raft?
+
+*In an early Buddhist sutra, the Buddha describes a traveler who lashes together grass, sticks and branches into a raft to cross a dangerous river to the safe far shore.*
+
+- A) Teachings are for crossing over, not for clinging to ✅
+- B) Only those who build their own path reach nirvana
+- C) The river of desire can never be crossed alone
+- D) A raft built in haste will break in the current
+
+Once across, the Buddha says, it would be foolish to carry the raft on your head; you leave it on the shore. His teaching, the Dharma, is the same: a tool for crossing over, not something to hold onto. The parable comes from the Alagaddupama Sutta in the Pali Canon.
+
+Source: [Wikipedia: Parable of the raft](https://en.wikipedia.org/wiki/Parable_of_the_raft) · `rel-046`
+
+---
+
+### Complete the verse.
+
+*The Dhammapada, a collection of 423 verses attributed to the Buddha, is among the most widely read Buddhist scriptures. This is its opening verse in Max Müller's 1881 translation.*
+
+✍️ **Fill in the blank:** All that we are is the result of what we have **thought**: it is founded on our thoughts, it is made up of our thoughts. (decoys: done, felt, desired)
+
+The verse goes on: if a man speaks or acts with an evil thought, pain follows him, as the wheel follows the foot of the ox that draws the carriage. The emphasis on the mind is why Buddhist practice centers on training attention and intention.
+
+Source: [Wikipedia: Dhammapada](https://en.wikipedia.org/wiki/Dhammapada) · `rel-i16`
+
+---
+
 ## Taoism
 
 ### What does the Taoist idea of 'wu wei' mean?
@@ -524,6 +596,36 @@ Source: [Wikipedia: Tao Te Ching](https://en.wikipedia.org/wiki/Tao_Te_Ching) ·
 Its 81 chapters are short, poetic and open to many readings, which partly explains why there are so many translations. It's divided into two parts, on the Tao (the Way) and on Te (virtue or power).
 
 Source: [Wikipedia: Tao Te Ching](https://en.wikipedia.org/wiki/Tao_Te_Ching) · `rel-039`
+
+---
+
+### What lesson does the story draw from the tree's long life?
+
+*In the Zhuangzi, a master carpenter walks past an enormous old tree at a village shrine without a second glance, telling his apprentice its wood is good for nothing.*
+
+- A) Being useless to others can keep you whole ✅
+- B) The old must make way for the young
+- C) Everything has a use if you look closely
+- D) Neglect slowly destroys what we value
+
+That night the tree appears in the carpenter's dream and explains that useful trees get chopped down, while its own uselessness let it grow huge and old. Zhuangzi calls this the usefulness of the useless, a jab at the Confucian drive to be useful in office. The idea that everything has a use is close to what the story mocks.
+
+Source: [Wikipedia: Zhuangzi (book)](https://en.wikipedia.org/wiki/Zhuangzi_(book)) · `rel-042`
+
+---
+
+### What does the uncarved block stand for?
+
+*The Tao Te Ching returns again and again to a few images: water, the valley, the infant, and pu, a block of wood that hasn't been carved.*
+
+- A) Simplicity and original, unshaped nature ✅
+- B) Raw talent that only training can shape
+- C) The hard discipline of daily meditation
+- D) A ruler's firm, unbending authority
+
+Pu is the state before desires, labels and social roles carve us into fixed shapes, and the Taoist sage tries to return to it. That's the reverse of the Confucian ideal of shaping a person through study and ritual. Benjamin Hoff's The Tao of Pooh (1982) casts Winnie-the-Pooh as an uncarved block.
+
+Source: [Wikipedia: Pu (Taoism)](https://en.wikipedia.org/wiki/Pu_(Taoism)) · `rel-043`
 
 ---
 
@@ -828,6 +930,26 @@ Source: [Wikipedia: Timeline of Christianity](https://en.wikipedia.org/wiki/Time
 Answers: koan, nirvana, karma, Tao, dukkha, kami and yin.
 
 Source: [Wikipedia: Eastern philosophy](https://en.wikipedia.org/wiki/Eastern_philosophy) · `rel-i06`
+
+---
+
+### Match each term to its meaning.
+
+*Buddhism and Taoism each have a handful of key terms that don't translate neatly into English.*
+
+🔗 **Matching**
+
+| Term | Meaning |
+|---|---|
+| Dukkha | Suffering or unsatisfactoriness (Buddhist; the subject of the first Noble Truth) |
+| Anatta | No permanent self (Buddhist; one of the three marks of existence) |
+| Karuna | Compassion (Buddhist; the wish to free others from suffering) |
+| Ziran | Naturalness, being so of itself (Taoist; acting spontaneously, without forcing) |
+| De | Virtue, or inner power (Taoist; the 'Te' in Tao Te Ching) |
+
+Dukkha, anatta and karuna are Buddhist terms in Pali; dukkha and anatta are two of the three marks of existence. Ziran and De are Chinese Taoist terms: ziran is spontaneous naturalness, and De is the virtue or power that comes from living in line with the Tao.
+
+Source: [Wikipedia: Glossary of Buddhism](https://en.wikipedia.org/wiki/Glossary_of_Buddhism) · `rel-i15`
 
 ---
 

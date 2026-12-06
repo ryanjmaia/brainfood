@@ -822,6 +822,174 @@
       "entries": [{"r": 3, "c": 0, "dir": "across", "answer": "PRESCIENT", "clue": "Knowing events before they happen"}, {"r": 2, "c": 2, "dir": "down", "answer": "JEJUNE", "clue": "Naive and simplistic"}, {"r": 3, "c": 0, "dir": "down", "answer": "PROLIX", "clue": "Tediously wordy"}, {"r": 2, "c": 7, "dir": "down", "answer": "ANODYNE", "clue": "Bland; also, a painkiller"}, {"r": 0, "c": 4, "dir": "down", "answer": "TRUCULENT", "clue": "Eager to fight"}, {"r": 0, "c": 3, "dir": "across", "answer": "OTIOSE", "clue": "Serving no purpose"}],
       "explanation": "Answers: prolix, otiose, jejune, anodyne, prescient and truculent.",
       "source": {"label": "Merriam-Webster", "url": "https://www.merriam-webster.com/"}
+    },
+    {
+      "id": "voc-033", "subject": "vocabulary", "topic": "Politics and power", "type": "single", "added": "2026-12-05",
+      "intro": "This word turns up most in political reporting, and it's almost always aimed at somebody else's appointment.",
+      "prompt": "What is a 'sinecure'?",
+      "options": ["A paid post that requires little or no work", "A remedy that cures nothing but does no harm", "A formal apology made in writing to a court", "An oath of loyalty sworn by a new official"],
+      "answer": 0,
+      "vocab": {
+        "word": "sinecure",
+        "pronunciation": "SY-nih-kyoor",
+        "partOfSpeech": "noun",
+        "definition": "A position that brings income or status but requires little or no work.",
+        "connotation": "Critical. It suggests an undeserved reward, often political patronage.",
+        "example": "Critics called the ambassadorship a sinecure for a major donor who spoke none of the local language.",
+        "etymology": "From Medieval Latin beneficium sine cura, 'a benefice without care (of souls)': a church income that came without the duty of looking after a parish. English clergy who collected such incomes from parishes they rarely visited were a long-running scandal.",
+        "related": "Distractors here: a placebo (a harmless remedy with no active effect), an oath of allegiance."
+      },
+      "source": {"label": "Merriam-Webster: sinecure", "url": "https://www.merriam-webster.com/dictionary/sinecure"}
+    },
+    {
+      "id": "voc-034", "subject": "vocabulary", "topic": "Literary words", "type": "single", "added": "2026-12-05",
+      "intro": "Historians, architects and literary critics all borrow this word, and it shows up a lot in writing about old cities.",
+      "prompt": "What is a 'palimpsest'?",
+      "options": ["Something reused or rewritten that still shows traces of earlier forms", "A word or phrase that reads the same forward and backward", "A short poem written in praise of someone who has died", "A list of everyone who copied a manuscript over time"],
+      "answer": 0,
+      "vocab": {
+        "word": "palimpsest",
+        "pronunciation": "PAL-imp-sest",
+        "partOfSpeech": "noun",
+        "definition": "A manuscript page scraped or washed clean and written over, with traces of the old writing still visible; by extension, anything with layers of its past showing through.",
+        "connotation": "Literary and admiring. It suggests depth and layered history.",
+        "example": "Rome is a palimpsest: a Baroque church sits on a medieval one, which sits on a Roman temple.",
+        "etymology": "Greek palimpsēstos, 'scraped again' (palin, 'again' + psēn, 'to rub smooth'). Parchment was expensive, so medieval scribes reused it. In the Archimedes Palimpsest, a prayer book finished in 1229, modern imaging recovered works by Archimedes that a scribe had scraped off to make room.",
+        "related": "Distractors here: palindrome (reads the same both ways), elegy (a poem of mourning)."
+      },
+      "source": {"label": "Merriam-Webster: palimpsest", "url": "https://www.merriam-webster.com/dictionary/palimpsest"},
+      "learnMore": {"wiki": "Palimpsest"}
+    },
+    {
+      "id": "voc-035", "subject": "vocabulary", "topic": "Often confused", "type": "single", "added": "2026-12-05",
+      "intro": "Lawyers and HR departments use this word a lot, and plenty of careful writers mix it up with a look-alike.",
+      "prompt": "What does 'invidious' mean?",
+      "options": ["Likely to cause resentment, especially by being unfair", "Spreading harm slowly in a way that is hard to see", "Full of envy toward someone else's success or luck", "Willing to take bold risks for the sake of others"],
+      "answer": 0,
+      "vocab": {
+        "word": "invidious",
+        "pronunciation": "in-VID-ee-us",
+        "partOfSpeech": "adjective",
+        "definition": "Unfairly discriminating, or likely to stir up resentment or ill will.",
+        "connotation": "Negative and formal. Common in phrases like 'an invidious comparison' or 'an invidious choice.'",
+        "example": "Ranking the volunteers by hours worked would set up invidious comparisons among people who all gave what they could.",
+        "etymology": "Latin invidiosus, 'full of envy, causing envy,' from invidia, 'envy,' itself from in- ('upon') + videre ('to see'): looking at someone with ill will. English kept the sense of causing envy and resentment rather than feeling it.",
+        "related": "Often confused with insidious (harmful in a slow, hidden way). Envious means feeling envy."
+      },
+      "source": {"label": "Merriam-Webster: invidious", "url": "https://www.merriam-webster.com/dictionary/invidious"}
+    },
+    {
+      "id": "voc-036", "subject": "vocabulary", "topic": "Literary words", "type": "single", "added": "2026-12-05",
+      "intro": "This is one of those words that's rarely heard aloud but turns up regularly in book reviews.",
+      "prompt": "What does 'pellucid' mean?",
+      "options": ["Translucently clear, or easy to understand", "Shining with a pale, cold kind of light", "Rambling and hard to follow from start to end", "Thin and delicate enough to tear easily"],
+      "answer": 0,
+      "vocab": {
+        "word": "pellucid",
+        "pronunciation": "puh-LOO-sid",
+        "partOfSpeech": "adjective",
+        "definition": "Transparently clear; in writing or speech, easy to understand.",
+        "connotation": "Admiring. Often used for prose style, or for very clear water.",
+        "example": "Her pellucid explanation of monetary policy had a room of senators nodding along.",
+        "etymology": "Latin pellucidus, from perlucere, 'to shine through' (per-, 'through' + lucere, 'to shine'). It's a cousin of lucid and translucent.",
+        "related": "Near synonyms: limpid, lucid, crystalline."
+      },
+      "source": {"label": "Merriam-Webster: pellucid", "url": "https://www.merriam-webster.com/dictionary/pellucid"}
+    },
+    {
+      "id": "voc-037", "subject": "vocabulary", "topic": "Words from literature", "type": "single", "added": "2026-12-05",
+      "intro": "This adjective comes from a character in a short French satire published in 1759.",
+      "prompt": "What does 'Panglossian' mean?",
+      "options": ["Blindly optimistic, whatever happens", "Fluent in many languages at once", "Wordy and full of flattering praise", "Obsessed with tiny points of grammar"],
+      "answer": 0,
+      "vocab": {
+        "word": "Panglossian",
+        "pronunciation": "pan-GLOSS-ee-un",
+        "partOfSpeech": "adjective",
+        "definition": "Naively or unreasonably optimistic, insisting all is for the best despite clear evidence otherwise.",
+        "connotation": "Mocking. It implies the optimism is willfully blind.",
+        "example": "The minister's Panglossian forecast assumed exports would boom after three straight years of decline.",
+        "etymology": "From Dr. Pangloss, the tutor in Voltaire's Candide, who insists through earthquake, war and disease that all is for the best in 'the best of all possible worlds,' a jab at the philosopher Leibniz. The name is Greek for 'all tongue.'",
+        "related": "A gentler cousin: Pollyannaish."
+      },
+      "source": {"label": "Merriam-Webster: Panglossian", "url": "https://www.merriam-webster.com/dictionary/Panglossian"},
+      "learnMore": {"wiki": "Candide"}
+    },
+    {
+      "id": "voc-038", "subject": "vocabulary", "topic": "Formal words", "type": "single", "added": "2026-12-05",
+      "intro": "This noun appears in art history about as often as it does in sports writing.",
+      "prompt": "What does 'apotheosis' mean?",
+      "options": ["The highest point or perfect example of something", "A sudden reversal of fortune near a story's end", "A formal speech given in praise of the dead", "A slow decline from greatness into ruin"],
+      "answer": 0,
+      "vocab": {
+        "word": "apotheosis",
+        "pronunciation": "uh-POTH-ee-OH-sis",
+        "partOfSpeech": "noun",
+        "definition": "The highest point in the development of something; a perfect example. Originally, the raising of a person to the rank of a god.",
+        "connotation": "Grand and admiring, sometimes used ironically.",
+        "example": "For many critics, Chartres Cathedral is the apotheosis of Gothic architecture.",
+        "etymology": "Greek apotheōsis, from apotheoun, 'to make a god of' (apo- + theos, 'god'). Roman emperors were often declared gods after death. The Apotheosis of Washington, painted inside the US Capitol dome in 1865, shows Washington rising into the heavens.",
+        "related": "Distractors here: peripeteia (a sudden reversal), eulogy (praise of the dead)."
+      },
+      "source": {"label": "Merriam-Webster: apotheosis", "url": "https://www.merriam-webster.com/dictionary/apotheosis"}
+    },
+    {
+      "id": "voc-039", "subject": "vocabulary", "topic": "Often confused", "type": "single", "added": "2026-12-05",
+      "intro": "This short adjective has been in English, in one form or another, for more than a thousand years.",
+      "prompt": "What does 'callow' mean?",
+      "options": ["Inexperienced and immature", "Cruelly indifferent to others", "Pale and sickly in appearance", "Stubbornly set in old habits"],
+      "answer": 0,
+      "vocab": {
+        "word": "callow",
+        "pronunciation": "KAL-oh",
+        "partOfSpeech": "adjective",
+        "definition": "Young and inexperienced; lacking adult judgment or sophistication.",
+        "connotation": "Mildly disparaging, often indulgent. Usually about youth.",
+        "example": "The memoir is honest about the callow junior diplomat he was in 1970s Cairo.",
+        "etymology": "Old English calu, 'bald.' It came to describe young birds that hadn't grown their feathers yet, and from there unfledged young people.",
+        "related": "Often confused with callous (cruelly indifferent). Sallow means sickly pale."
+      },
+      "source": {"label": "Merriam-Webster: callow", "url": "https://www.merriam-webster.com/dictionary/callow"}
+    },
+    {
+      "id": "voc-040", "subject": "vocabulary", "topic": "Often confused", "type": "single", "added": "2026-12-05",
+      "intro": "Usage guides have argued about this word for decades, and editors still split over whether one of its common uses is a mistake.",
+      "prompt": "In its traditional sense, what is 'fulsome' praise?",
+      "options": ["Praise so lavish it seems insincere", "Praise that is generous and complete", "Praise given only in private letters", "Praise that thinly hides a criticism"],
+      "answer": 0,
+      "vocab": {
+        "word": "fulsome",
+        "pronunciation": "FUL-sum",
+        "partOfSpeech": "adjective",
+        "definition": "Flattering or effusive to an excessive, insincere degree. Now also used to mean abundant or generous.",
+        "connotation": "Traditionally negative. Many readers hear 'fulsome praise' as a dig even when the writer meant a compliment, so careful writers avoid the ambiguity.",
+        "example": "The CEO's fulsome tribute to the board, which had just doubled his pay, embarrassed even the board.",
+        "etymology": "Middle English fulsom, 'abundant,' from full + -some. By the 1600s it had come to mean cloying or offensively excessive. The older 'abundant' sense has since come back, which is where the arguments start.",
+        "related": "The opposite move is to damn with faint praise."
+      },
+      "source": {"label": "Merriam-Webster: fulsome", "url": "https://www.merriam-webster.com/dictionary/fulsome"}
+    },
+    {
+      "id": "voc-i13", "subject": "vocabulary", "topic": "Review", "type": "match", "added": "2026-12-05",
+      "intro": "All five of these words have appeared in Brainfood's vocabulary questions.",
+      "prompt": "Match each word to its meaning.",
+      "pairs": [["Sinecure", "A paid post with little work"], ["Palimpsest", "Something with traces of earlier layers"], ["Pellucid", "Transparently clear"], ["Callow", "Young and inexperienced"], ["Panglossian", "Blindly optimistic"]],
+      "leftLabel": "Word",
+      "rightLabel": "Meaning",
+      "requires": ["voc-033", "voc-034", "voc-036", "voc-039", "voc-037"],
+      "explanation": "Sinecure comes from the Latin for 'without care (of souls).' A palimpsest was a reused manuscript. Pellucid means 'shining through.' Callow first meant bald, then featherless. Panglossian comes from Dr. Pangloss in Voltaire's Candide.",
+      "source": {"label": "Merriam-Webster", "url": "https://www.merriam-webster.com/"}
+    },
+    {
+      "id": "voc-i14", "subject": "vocabulary", "topic": "In context", "type": "blank", "added": "2026-12-05",
+      "intro": "Use words from Brainfood's vocabulary questions.",
+      "prompt": "Fill in the blanks.",
+      "text": "Calling her board seat a ___ was unfair: she chaired three committees. Ranking her against colleagues who had given just as much would be ___.",
+      "blanks": ["sinecure", "invidious"],
+      "extra": ["palimpsest", "apotheosis", "pellucid"],
+      "requires": ["voc-033", "voc-035"],
+      "explanation": "A sinecure is a post with pay but little work. An invidious comparison is unfair and likely to breed resentment.",
+      "source": {"label": "Merriam-Webster", "url": "https://www.merriam-webster.com/"}
     }
   ]
 }

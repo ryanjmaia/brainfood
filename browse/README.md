@@ -4,12 +4,12 @@ Every question in the app, organized by subject. These pages are generated from 
 
 | Subject | Questions |
 |---|---|
-| [History](history.md) | 105 |
-| [Science](science.md) | 64 |
-| [Vocabulary](vocabulary.md) | 44 |
-| [Idioms](idioms.md) | 43 |
-| [Geography](geography.md) | 63 |
-| [Literature](literature.md) | 53 |
-| [Religion](religion.md) | 55 |
-| [Global politics](politics.md) | 47 |
-| [Current events](current.md) | 30 |
+| [History](history.md) | 114 |
+| [Science](science.md) | 71 |
+| [Vocabulary](vocabulary.md) | 54 |
+| [Idioms](idioms.md) | 53 |
+| [Geography](geography.md) | 68 |
+| [Literature](literature.md) | 62 |
+| [Religion](religion.md) | 63 |
+| [Global politics](politics.md) | 55 |
+| [Current events](current.md) | 45 |

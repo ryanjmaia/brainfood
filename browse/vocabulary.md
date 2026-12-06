@@ -1,6 +1,6 @@
 # Vocabulary
 
-44 questions. [Back to all subjects](README.md)
+54 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -255,6 +255,24 @@ Source: [Merriam-Webster: sanctimonious](https://www.merriam-webster.com/diction
 **Etymology:** From Don Quixote, Cervantes's knight who mistakes windmills for giants and sets out to revive chivalry.
 
 Source: [Merriam-Webster: quixotic](https://www.merriam-webster.com/dictionary/quixotic) · `voc-004`
+
+---
+
+### What does 'Panglossian' mean?
+
+*This adjective comes from a character in a short French satire published in 1759.*
+
+- A) Blindly optimistic, whatever happens ✅
+- B) Fluent in many languages at once
+- C) Wordy and full of flattering praise
+- D) Obsessed with tiny points of grammar
+
+**Definition:** Naively or unreasonably optimistic, insisting all is for the best despite clear evidence otherwise.  
+**Connotation:** Mocking. It implies the optimism is willfully blind.  
+**In a sentence:** *"The minister's Panglossian forecast assumed exports would boom after three straight years of decline."*  
+**Etymology:** From Dr. Pangloss, the tutor in Voltaire's Candide, who insists through earthquake, war and disease that all is for the best in 'the best of all possible worlds,' a jab at the philosopher Leibniz. The name is Greek for 'all tongue.'
+
+Source: [Merriam-Webster: Panglossian](https://www.merriam-webster.com/dictionary/Panglossian) · `voc-037`
 
 ---
 
@@ -524,6 +542,26 @@ Source: [Merriam-Webster](https://www.merriam-webster.com/) · `voc-i12`
 
 ---
 
+### Match each word to its meaning.
+
+*All five of these words have appeared in Brainfood's vocabulary questions.*
+
+🔗 **Matching**
+
+| Word | Meaning |
+|---|---|
+| Sinecure | A paid post with little work |
+| Palimpsest | Something with traces of earlier layers |
+| Pellucid | Transparently clear |
+| Callow | Young and inexperienced |
+| Panglossian | Blindly optimistic |
+
+Sinecure comes from the Latin for 'without care (of souls).' A palimpsest was a reused manuscript. Pellucid means 'shining through.' Callow first meant bald, then featherless. Panglossian comes from Dr. Pangloss in Voltaire's Candide.
+
+Source: [Merriam-Webster](https://www.merriam-webster.com/) · `voc-i13`
+
+---
+
 ## Connotation
 
 ### Sort these words by whether they're usually a compliment or a criticism.
@@ -615,6 +653,18 @@ Source: [Merriam-Webster: perfunctory](https://www.merriam-webster.com/dictionar
 Equanimity is calm under pressure; a tendentious account is slanted toward one side.
 
 Source: [Merriam-Webster](https://www.merriam-webster.com/) · `voc-i11`
+
+---
+
+### Fill in the blanks.
+
+*Use words from Brainfood's vocabulary questions.*
+
+✍️ **Fill in the blank:** Calling her board seat a **sinecure** was unfair: she chaired three committees. Ranking her against colleagues who had given just as much would be **invidious**. (decoys: palimpsest, apotheosis, pellucid)
+
+A sinecure is a post with pay but little work. An invidious comparison is unfair and likely to breed resentment.
+
+Source: [Merriam-Webster](https://www.merriam-webster.com/) · `voc-i14`
 
 ---
 
@@ -809,6 +859,140 @@ Source: [Merriam-Webster: perfunctory](https://www.merriam-webster.com/dictionar
 **Etymology:** Latin ineffabilis, from in- ('not') + effari ('to utter').
 
 Source: [Merriam-Webster: ineffable](https://www.merriam-webster.com/dictionary/ineffable) · `voc-032`
+
+---
+
+## Politics and power
+
+### What is a 'sinecure'?
+
+*This word turns up most in political reporting, and it's almost always aimed at somebody else's appointment.*
+
+- A) A paid post that requires little or no work ✅
+- B) A remedy that cures nothing but does no harm
+- C) A formal apology made in writing to a court
+- D) An oath of loyalty sworn by a new official
+
+**Definition:** A position that brings income or status but requires little or no work.  
+**Connotation:** Critical. It suggests an undeserved reward, often political patronage.  
+**In a sentence:** *"Critics called the ambassadorship a sinecure for a major donor who spoke none of the local language."*  
+**Etymology:** From Medieval Latin beneficium sine cura, 'a benefice without care (of souls)': a church income that came without the duty of looking after a parish. English clergy who collected such incomes from parishes they rarely visited were a long-running scandal.
+
+Source: [Merriam-Webster: sinecure](https://www.merriam-webster.com/dictionary/sinecure) · `voc-033`
+
+---
+
+## Literary words
+
+### What is a 'palimpsest'?
+
+*Historians, architects and literary critics all borrow this word, and it shows up a lot in writing about old cities.*
+
+- A) Something reused or rewritten that still shows traces of earlier forms ✅
+- B) A word or phrase that reads the same forward and backward
+- C) A short poem written in praise of someone who has died
+- D) A list of everyone who copied a manuscript over time
+
+**Definition:** A manuscript page scraped or washed clean and written over, with traces of the old writing still visible; by extension, anything with layers of its past showing through.  
+**Connotation:** Literary and admiring. It suggests depth and layered history.  
+**In a sentence:** *"Rome is a palimpsest: a Baroque church sits on a medieval one, which sits on a Roman temple."*  
+**Etymology:** Greek palimpsēstos, 'scraped again' (palin, 'again' + psēn, 'to rub smooth'). Parchment was expensive, so medieval scribes reused it. In the Archimedes Palimpsest, a prayer book finished in 1229, modern imaging recovered works by Archimedes that a scribe had scraped off to make room.
+
+Source: [Merriam-Webster: palimpsest](https://www.merriam-webster.com/dictionary/palimpsest) · `voc-034`
+
+---
+
+### What does 'pellucid' mean?
+
+*This is one of those words that's rarely heard aloud but turns up regularly in book reviews.*
+
+- A) Translucently clear, or easy to understand ✅
+- B) Shining with a pale, cold kind of light
+- C) Rambling and hard to follow from start to end
+- D) Thin and delicate enough to tear easily
+
+**Definition:** Transparently clear; in writing or speech, easy to understand.  
+**Connotation:** Admiring. Often used for prose style, or for very clear water.  
+**In a sentence:** *"Her pellucid explanation of monetary policy had a room of senators nodding along."*  
+**Etymology:** Latin pellucidus, from perlucere, 'to shine through' (per-, 'through' + lucere, 'to shine'). It's a cousin of lucid and translucent.
+
+Source: [Merriam-Webster: pellucid](https://www.merriam-webster.com/dictionary/pellucid) · `voc-036`
+
+---
+
+## Often confused
+
+### What does 'invidious' mean?
+
+*Lawyers and HR departments use this word a lot, and plenty of careful writers mix it up with a look-alike.*
+
+- A) Likely to cause resentment, especially by being unfair ✅
+- B) Spreading harm slowly in a way that is hard to see
+- C) Full of envy toward someone else's success or luck
+- D) Willing to take bold risks for the sake of others
+
+**Definition:** Unfairly discriminating, or likely to stir up resentment or ill will.  
+**Connotation:** Negative and formal. Common in phrases like 'an invidious comparison' or 'an invidious choice.'  
+**In a sentence:** *"Ranking the volunteers by hours worked would set up invidious comparisons among people who all gave what they could."*  
+**Etymology:** Latin invidiosus, 'full of envy, causing envy,' from invidia, 'envy,' itself from in- ('upon') + videre ('to see'): looking at someone with ill will. English kept the sense of causing envy and resentment rather than feeling it.
+
+Source: [Merriam-Webster: invidious](https://www.merriam-webster.com/dictionary/invidious) · `voc-035`
+
+---
+
+### What does 'callow' mean?
+
+*This short adjective has been in English, in one form or another, for more than a thousand years.*
+
+- A) Inexperienced and immature ✅
+- B) Cruelly indifferent to others
+- C) Pale and sickly in appearance
+- D) Stubbornly set in old habits
+
+**Definition:** Young and inexperienced; lacking adult judgment or sophistication.  
+**Connotation:** Mildly disparaging, often indulgent. Usually about youth.  
+**In a sentence:** *"The memoir is honest about the callow junior diplomat he was in 1970s Cairo."*  
+**Etymology:** Old English calu, 'bald.' It came to describe young birds that hadn't grown their feathers yet, and from there unfledged young people.
+
+Source: [Merriam-Webster: callow](https://www.merriam-webster.com/dictionary/callow) · `voc-039`
+
+---
+
+### In its traditional sense, what is 'fulsome' praise?
+
+*Usage guides have argued about this word for decades, and editors still split over whether one of its common uses is a mistake.*
+
+- A) Praise so lavish it seems insincere ✅
+- B) Praise that is generous and complete
+- C) Praise given only in private letters
+- D) Praise that thinly hides a criticism
+
+**Definition:** Flattering or effusive to an excessive, insincere degree. Now also used to mean abundant or generous.  
+**Connotation:** Traditionally negative. Many readers hear 'fulsome praise' as a dig even when the writer meant a compliment, so careful writers avoid the ambiguity.  
+**In a sentence:** *"The CEO's fulsome tribute to the board, which had just doubled his pay, embarrassed even the board."*  
+**Etymology:** Middle English fulsom, 'abundant,' from full + -some. By the 1600s it had come to mean cloying or offensively excessive. The older 'abundant' sense has since come back, which is where the arguments start.
+
+Source: [Merriam-Webster: fulsome](https://www.merriam-webster.com/dictionary/fulsome) · `voc-040`
+
+---
+
+## Formal words
+
+### What does 'apotheosis' mean?
+
+*This noun appears in art history about as often as it does in sports writing.*
+
+- A) The highest point or perfect example of something ✅
+- B) A sudden reversal of fortune near a story's end
+- C) A formal speech given in praise of the dead
+- D) A slow decline from greatness into ruin
+
+**Definition:** The highest point in the development of something; a perfect example. Originally, the raising of a person to the rank of a god.  
+**Connotation:** Grand and admiring, sometimes used ironically.  
+**In a sentence:** *"For many critics, Chartres Cathedral is the apotheosis of Gothic architecture."*  
+**Etymology:** Greek apotheōsis, from apotheoun, 'to make a god of' (apo- + theos, 'god'). Roman emperors were often declared gods after death. The Apotheosis of Washington, painted inside the US Capitol dome in 1865, shows Washington rising into the heavens.
+
+Source: [Merriam-Webster: apotheosis](https://www.merriam-webster.com/dictionary/apotheosis) · `voc-038`
 
 ---
 

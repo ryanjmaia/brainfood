@@ -1,6 +1,6 @@
 # Geography
 
-63 questions. [Back to all subjects](README.md)
+68 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -205,6 +205,21 @@ Source: [Wikipedia: Afghanistan](https://en.wikipedia.org/wiki/Afghanistan) · `
 
 ---
 
+### What is Kazakhstan's capital called today?
+
+*Kazakhstan moved its capital about 1,000 km north from Almaty in 1997, to a city on the steppe that has changed its name more than once since.*
+
+- A) Astana ✅
+- B) Nur-Sultan
+- C) Almaty
+- D) Shymkent
+
+The city was renamed Astana, Kazakh for 'capital,' in 1998, became Nur-Sultan in 2019 to honor longtime president Nursultan Nazarbayev, and went back to Astana in 2022. Almaty, the old capital, is still the largest city, and Shymkent is the third largest.
+
+Source: [Wikipedia: Astana](https://en.wikipedia.org/wiki/Astana) · `geo-042`
+
+---
+
 ## Eastern Europe
 
 ### Tap Moldova.
@@ -304,6 +319,18 @@ Source: [Wikipedia: Uruguay](https://en.wikipedia.org/wiki/Uruguay) · `geo-035`
 The Andes pass through seven countries: Venezuela, Colombia, Ecuador, Peru, Bolivia, Chile and Argentina. Aconcagua, in Argentina, is the highest peak outside Asia at 6,961 meters.
 
 Source: [Wikipedia: Andes](https://en.wikipedia.org/wiki/Andes) · `geo-i21`
+
+---
+
+### Tap Suriname.
+
+*South America's smallest independent country is a former Dutch colony where Dutch is still the official language. Rainforest covers more than 90% of its land.*
+
+🗺️ **Map question.** Answer: **Suriname**
+
+Suriname sits on the north coast between Guyana and French Guiana; its capital is Paramaribo. The Dutch traded New Amsterdam (New York) to England for it in 1667. Its people descend from Africans, Indians, Javanese, Chinese and Indigenous peoples, among others.
+
+Source: [Wikipedia: Suriname](https://en.wikipedia.org/wiki/Suriname) · `geo-040`
 
 ---
 
@@ -636,6 +663,18 @@ Source: [Wikipedia: Balkans](https://en.wikipedia.org/wiki/Balkans) · `geo-i09`
 Five countries border it: Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan. In 2018 they signed a convention giving it a special legal status, neither fully a sea nor a lake.
 
 Source: [Wikipedia: Caspian Sea](https://en.wikipedia.org/wiki/Caspian_Sea) · `geo-i12`
+
+---
+
+### Tap every country with a Black Sea coast.
+
+*The Black Sea connects to the Mediterranean only through the narrow Bosporus and Dardanelles straits. Below about 150 to 200 meters, its water has almost no oxygen.*
+
+🗺️ **Tap every country:** Turkey, Bulgaria, Romania, Ukraine, Russia, Georgia
+
+Six countries have a Black Sea coast: Türkiye, Bulgaria, Romania, Ukraine, Russia and Georgia. Moldova comes within a few kilometers but has no coastline. The oxygen-free deep water has preserved ancient shipwrecks almost intact.
+
+Source: [Wikipedia: Black Sea](https://en.wikipedia.org/wiki/Black_Sea) · `geo-i26`
 
 ---
 
@@ -975,6 +1014,40 @@ Source: [Wikipedia: Germany](https://en.wikipedia.org/wiki/Germany) · `geo-i20`
 Denmark, Norway and Sweden are Scandinavia proper. Finland and Iceland are Nordic but not Scandinavian; Finnish isn't even related to the Scandinavian languages. All five rank near the top of global happiness surveys.
 
 Source: [Wikipedia: Nordic countries](https://en.wikipedia.org/wiki/Nordic_countries) · `geo-i18`
+
+---
+
+## Coastlines
+
+### Which country has the longest coastline by the usual measure?
+
+*A coastline's length depends on the scale you measure at, a puzzle the mathematician Benoit Mandelbrot used in 1967 to introduce the idea behind fractals.*
+
+- A) Canada ✅
+- B) Russia
+- C) Indonesia
+- D) Norway
+
+Canada's coastline, wrapped around thousands of Arctic islands, runs about 200,000 km by the CIA World Factbook's count, several times anyone else's. Indonesia, with some 17,000 islands, and Norway, with its fjords and islands, come next in most rankings. Russia's Arctic coast is long but far smoother.
+
+Source: [Wikipedia: List of countries by length of coastline](https://en.wikipedia.org/wiki/List_of_countries_by_length_of_coastline) · `geo-039`
+
+---
+
+## Americas
+
+### Which two countries does the Darién Gap separate?
+
+*The Pan-American Highway runs about 30,000 km from Alaska to the southern tip of Argentina, with a single break: roughly 100 km of roadless rainforest, swamp and mountains.*
+
+- A) Panama and Colombia ✅
+- B) Costa Rica and Panama
+- C) Colombia and Ecuador
+- D) Nicaragua and Costa Rica
+
+The Darién Gap straddles the border of Panama and Colombia, where Central America meets South America. No road has ever been built through it, and in 2023 more than half a million migrants crossed it on foot heading north.
+
+Source: [Wikipedia: Darién Gap](https://en.wikipedia.org/wiki/Dari%C3%A9n_Gap) · `geo-041`
 
 ---
 

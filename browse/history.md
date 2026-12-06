@@ -1,6 +1,6 @@
 # History
 
-105 questions. [Back to all subjects](README.md)
+114 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -108,6 +108,36 @@ Source: [Wikipedia: Early modern Europe](https://en.wikipedia.org/wiki/Early_mod
 Earliest: Henry VIII breaks with Rome (1534). Latest: Glorious Revolution (1688). The longest gap, 70 years, falls between Thirty Years' War begins and Glorious Revolution. The shortest, 10 years, falls between Defeat of the Spanish Armada and Edict of Nantes.
 
 Source: [Wikipedia: Early modern Europe](https://en.wikipedia.org/wiki/Early_modern_Europe) · `hist-i53`
+
+---
+
+### Whose fleet did the Holy League defeat at Lepanto?
+
+*On October 7, 1571, more than 400 oared galleys met in the Gulf of Patras off western Greece. A 24-year-old Spanish soldier named Miguel de Cervantes was shot twice and lost the use of his left hand.*
+
+- A) The Ottoman Empire ✅
+- B) The Mamluk Sultanate
+- C) The Kingdom of France
+- D) The Republic of Genoa
+
+A Holy League of Spain, Venice, the Papal States and smaller allies, led by Don John of Austria, destroyed most of the Ottoman fleet. It was the last great battle fought mainly between galleys. The Mamluks had fallen to the Ottomans in 1517, and Genoa fought on the League's side.
+
+Source: [Wikipedia: Battle of Lepanto](https://en.wikipedia.org/wiki/Battle_of_Lepanto) · `hist-040`
+
+---
+
+### Which king revoked it?
+
+*In 1598, Henry IV gave French Protestants, the Huguenots, the right to worship in many towns under the Edict of Nantes. When it was revoked less than a century later, perhaps 200,000 Huguenots fled to England, the Netherlands, Prussia and beyond.*
+
+- A) Louis XIV ✅
+- B) Louis XIII
+- C) Louis XV
+- D) Louis XVI
+
+Louis XIV revoked it with the Edict of Fontainebleau in 1685, wanting one king, one law, one faith. France lost thousands of skilled craftsmen, and Prussia's Edict of Potsdam welcomed them to Berlin within weeks. Louis XIII had already stripped the Huguenots of their fortified towns, but left their worship alone.
+
+Source: [Wikipedia: Edict of Fontainebleau](https://en.wikipedia.org/wiki/Edict_of_Fontainebleau) · `hist-042`
 
 ---
 
@@ -263,6 +293,21 @@ _Select all that apply._
 Bismarck hosted, no Africans were present, and the conference set the principle that a claim needed real occupation. A common myth is that it carved up the continent then and there. Most borders were drawn in separate deals over the following decades, but the conference set the rules that sped up the land grab.
 
 Source: [Wikipedia: Berlin Conference](https://en.wikipedia.org/wiki/Berlin_Conference) · `hist-007`
+
+---
+
+### Whom did Clive defeat at Plassey?
+
+*In June 1757, near a village in Bengal, Robert Clive's East India Company army of about 3,000 men beat a force many times its size. A key commander on the other side had secretly agreed to hold his troops back.*
+
+- A) Siraj ud-Daulah, Nawab of Bengal ✅
+- B) Tipu Sultan, ruler of Mysore
+- C) Aurangzeb, the Mughal emperor
+- D) Ranjit Singh, the Sikh maharaja
+
+Siraj ud-Daulah was betrayed by his general Mir Jafar, whom Clive then installed as nawab. The battle began the Company's rule over Bengal and, in time, much of India. Tipu Sultan fought the British later in the century, Aurangzeb died in 1707, and Ranjit Singh's Sikh Empire fell in the 1840s.
+
+Source: [Wikipedia: Battle of Plassey](https://en.wikipedia.org/wiki/Battle_of_Plassey) · `hist-044`
 
 ---
 
@@ -1111,6 +1156,18 @@ Source: [Wikipedia: Dissolution of the Soviet Union](https://en.wikipedia.org/wi
 
 ---
 
+### In what year was the Battle of Plassey?
+
+*The Battle of Plassey, in Bengal, is often taken as the start of British rule in India, though Britain needed nearly another century to bring the last big independent states, like the Sikh Empire, under its control.*
+
+🎚️ **Estimate:** 1757 (full credit within 10)
+
+Plassey was fought on June 23, 1757. Company rule spread from Bengal over the next century, until the British Crown took over directly after the Indian Rebellion of 1857.
+
+Source: [Wikipedia: Battle of Plassey](https://en.wikipedia.org/wiki/Battle_of_Plassey) · `hist-i69`
+
+---
+
 ## World War I
 
 ### What did its famous Article 231, the 'war guilt clause,' do?
@@ -1125,6 +1182,31 @@ Source: [Wikipedia: Dissolution of the Soviet Union](https://en.wikipedia.org/wi
 Article 231 was the legal basis for reparations, and Germans bitterly resented it as a national humiliation. The treaty did also create the League of Nations, limit Germany's army to 100,000 men and return Alsace-Lorraine to France, but those were other articles.
 
 Source: [Wikipedia: War guilt clause](https://en.wikipedia.org/wiki/War_guilt_clause) · `hist-019`
+
+---
+
+### Which of these were among the Fourteen Points?
+
+*In January 1918, with the war still raging, Woodrow Wilson laid out his Fourteen Points to Congress as a program for the peace to come.*
+
+_Select all that apply._
+
+_The app shows four of these at a time, with one to four correct:_
+
+- Open diplomacy, with no secret treaties ✅
+- A general association of nations ✅
+- Freedom of navigation on the seas ✅
+- Reducing national armaments ✅
+- An independent Poland with access to the sea ✅
+- Removing barriers to trade between nations ✅
+- Heavy reparations paid by Germany (Imposed by the Treaty of Versailles in 1919, against the spirit of Wilson's plan.)
+- A ban on Austria uniting with Germany (Written into the Versailles and Saint-Germain treaties in 1919.)
+- Blaming Germany alone for the war (This is the Versailles war guilt clause, Article 231.)
+- Giving Germany's colonies to the victors outright (Wilson asked for an impartial adjustment of colonial claims; the colonies became League mandates.)
+
+Wilson called for open diplomacy and a general association of nations, which became the League of Nations, along with free seas, lower trade barriers, arms cuts and an independent Poland. Reparations and the ban on Austro-German union came from the Versailles settlement, which the Germans said betrayed the Fourteen Points.
+
+Source: [Wikipedia: Fourteen Points](https://en.wikipedia.org/wiki/Fourteen_Points) · `hist-045`
 
 ---
 
@@ -1369,6 +1451,23 @@ Source: [Wikipedia: Industrial Revolution](https://en.wikipedia.org/wiki/Industr
 Tutu, the Anglican archbishop and 1984 Nobel Peace laureate, chaired it from 1996. Mandela, then president, created it. Its model of 'restorative justice' has been studied and copied in other countries emerging from conflict.
 
 Source: [Wikipedia: Truth and Reconciliation Commission (South Africa)](https://en.wikipedia.org/wiki/Truth_and_Reconciliation_Commission_(South_Africa)) · `hist-031`
+
+---
+
+### Which empire did Mansa Musa rule?
+
+*On a pilgrimage to Mecca in 1324, a West African king passed through Cairo with thousands of attendants and gave away so much gold that, Arab writers said, its value there was depressed for years.*
+
+- A) The Mali Empire ✅
+- B) The Songhai Empire
+- C) The Ghana Empire
+- D) The Kanem-Bornu Empire
+
+Mansa Musa ruled Mali at its height, including Timbuktu, where he had the Djinguereber Mosque built. The older Ghana Empire, farther north and west, came before Mali, and Songhai rose to replace it in the 15th century. Kanem-Bornu lay far to the east, around Lake Chad.
+
+🗺️ *The app shows a map here: Mansa Musa's route took him across the Sahara to Cairo and on to Mecca.*
+
+Source: [Wikipedia: Mansa Musa](https://en.wikipedia.org/wiki/Mansa_Musa) · `hist-043`
 
 ---
 
@@ -1770,6 +1869,67 @@ Source: [Wikipedia: Post–Cold War era](https://en.wikipedia.org/wiki/Post–Co
 Earliest: Soviet Union dissolves (1991). Latest: Arab Spring (2011). The longest gap, 7 years, falls between September 11 attacks and Global financial crisis. The shortest, 3 years, falls between Soviet Union dissolves and Rwandan genocide.
 
 Source: [Wikipedia: Post–Cold War era](https://en.wikipedia.org/wiki/Post–Cold_War_era) · `hist-i62`
+
+---
+
+## Napoleonic era
+
+### How did the episode that followed, the Hundred Days, end?
+
+*In February 1815, a deposed emperor slipped away from the small Mediterranean island he had been given to rule and landed in southern France with about a thousand men. Within three weeks he was back in Paris.*
+
+- A) Defeat at Waterloo and exile to Saint Helena ✅
+- B) A peace treaty that let him keep the throne
+- C) His assassination by royalist officers
+- D) Retreat from Russia and a return to Elba
+
+Napoleon was beaten by Wellington and Blücher at Waterloo on June 18, 1815, abdicated again, and was sent to Saint Helena in the South Atlantic, where he died in 1821. The disastrous retreat from Russia came earlier, in 1812, and led to his first exile, on Elba.
+
+- **1812**: Invasion of Russia ends in disaster
+- **1814**: First abdication; exile to Elba
+- **Mar 1815**: Lands in France and retakes Paris
+- **Jun 1815**: Defeated at Waterloo
+- **1821**: Dies on Saint Helena
+
+Source: [Wikipedia: Hundred Days](https://en.wikipedia.org/wiki/Hundred_Days) · `hist-041`
+
+---
+
+## History of Russia
+
+### Put these events in chronological order.
+
+*Five turning points in Russian history, from the first tsar to the end of serfdom.*
+
+↕️ **Put in order** (Earliest to Latest)
+
+1. **Ivan IV crowned tsar** (1547): Ivan the Terrible was the first ruler crowned Tsar of All Russia
+2. **Peter the Great founds St. Petersburg** (1703): Built on the Neva as Russia's 'window to the West'; it became the capital in 1712
+3. **Catherine the Great takes the throne** (1762): A German-born princess, she seized power from her husband, Peter III, in a coup
+4. **Napoleon enters Moscow** (1812): The city burned, and the Grande Armée was destroyed on its winter retreat
+5. **Emancipation of the serfs** (1861): Alexander II freed about 23 million privately owned serfs
+
+Ivan IV was crowned tsar in 1547, Peter the Great founded St. Petersburg in 1703, Catherine the Great took power in 1762, Napoleon entered Moscow in 1812, and Alexander II freed the serfs in 1861.
+
+Source: [Wikipedia: History of Russia](https://en.wikipedia.org/wiki/History_of_Russia) · `hist-i67`
+
+---
+
+### Place each event on the timeline.
+
+*The same five turning points in Russian history, from the first tsar to the end of serfdom. This time, give each one its date.*
+
+📅 **Place on the timeline**
+
+- **1547:** Ivan IV crowned tsar: Ivan the Terrible was the first ruler crowned Tsar of All Russia
+- **1703:** Peter the Great founds St. Petersburg: Built on the Neva as Russia's 'window to the West'; it became the capital in 1712
+- **1762:** Catherine the Great takes the throne: A German-born princess, she seized power from her husband, Peter III, in a coup
+- **1812:** Napoleon enters Moscow: The city burned, and the Grande Armée was destroyed on its winter retreat
+- **1861:** Emancipation of the serfs: Alexander II freed about 23 million privately owned serfs
+
+Earliest: Ivan IV crowned tsar (1547). Latest: Emancipation of the serfs (1861). The longest gap, 156 years, falls between Ivan's coronation and the founding of St. Petersburg. The shortest, 49 years, falls between Napoleon entering Moscow and the emancipation.
+
+Source: [Wikipedia: History of Russia](https://en.wikipedia.org/wiki/History_of_Russia) · `hist-i68`
 
 ---
 

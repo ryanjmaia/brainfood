@@ -1247,6 +1247,103 @@
       "explanation": "Earliest: Alexander conquers Persia (334–330 BCE). Latest: Ottomans take Constantinople (1453). The longest gap, 730 years, falls between Fall of the Western Roman Empire and Genghis Khan founds the Mongol Empire. The shortest, 247 years, falls between Genghis Khan founds the Mongol Empire and Ottomans take Constantinople.",
       "source": {"label": "Wikipedia: Timeline of ancient history", "url": "https://en.wikipedia.org/wiki/Timeline_of_ancient_history"},
       "learnMore": {"wiki": "Timeline of ancient history"}
+    },
+    {
+      "id": "hist-040", "subject": "history", "topic": "Early modern Europe", "type": "single", "added": "2026-12-05",
+      "intro": "On October 7, 1571, more than 400 oared galleys met in the Gulf of Patras off western Greece. A 24-year-old Spanish soldier named Miguel de Cervantes was shot twice and lost the use of his left hand.",
+      "prompt": "Whose fleet did the Holy League defeat at Lepanto?",
+      "options": ["The Ottoman Empire", "The Mamluk Sultanate", "The Kingdom of France", "The Republic of Genoa"],
+      "answer": 0,
+      "explanation": "A Holy League of Spain, Venice, the Papal States and smaller allies, led by Don John of Austria, destroyed most of the Ottoman fleet. It was the last great battle fought mainly between galleys. The Mamluks had fallen to the Ottomans in 1517, and Genoa fought on the League's side.",
+      "source": {"label": "Wikipedia: Battle of Lepanto", "url": "https://en.wikipedia.org/wiki/Battle_of_Lepanto"},
+      "learnMore": {"wiki": "Battle of Lepanto"}
+    },
+    {
+      "id": "hist-041", "subject": "history", "topic": "Napoleonic era", "type": "single", "added": "2026-12-05",
+      "intro": "In February 1815, a deposed emperor slipped away from the small Mediterranean island he had been given to rule and landed in southern France with about a thousand men. Within three weeks he was back in Paris.",
+      "prompt": "How did the episode that followed, the Hundred Days, end?",
+      "options": ["Defeat at Waterloo and exile to Saint Helena", "A peace treaty that let him keep the throne", "His assassination by royalist officers", "Retreat from Russia and a return to Elba"],
+      "answer": 0,
+      "explanation": "Napoleon was beaten by Wellington and Blücher at Waterloo on June 18, 1815, abdicated again, and was sent to Saint Helena in the South Atlantic, where he died in 1821. The disastrous retreat from Russia came earlier, in 1812, and led to his first exile, on Elba.",
+      "visual": {"kind": "timeline", "events": [{"year": "1812", "label": "Invasion of Russia ends in disaster"}, {"year": "1814", "label": "First abdication; exile to Elba"}, {"year": "Mar 1815", "label": "Lands in France and retakes Paris", "key": true}, {"year": "Jun 1815", "label": "Defeated at Waterloo", "key": true}, {"year": "1821", "label": "Dies on Saint Helena"}]},
+      "source": {"label": "Wikipedia: Hundred Days", "url": "https://en.wikipedia.org/wiki/Hundred_Days"},
+      "learnMore": {"wiki": "Hundred Days"}
+    },
+    {
+      "id": "hist-042", "subject": "history", "topic": "Early modern Europe", "type": "single", "added": "2026-12-05",
+      "intro": "In 1598, Henry IV gave French Protestants, the Huguenots, the right to worship in many towns under the Edict of Nantes. When it was revoked less than a century later, perhaps 200,000 Huguenots fled to England, the Netherlands, Prussia and beyond.",
+      "prompt": "Which king revoked it?",
+      "options": ["Louis XIV", "Louis XIII", "Louis XV", "Louis XVI"],
+      "answer": 0,
+      "explanation": "Louis XIV revoked it with the Edict of Fontainebleau in 1685, wanting one king, one law, one faith. France lost thousands of skilled craftsmen, and Prussia's Edict of Potsdam welcomed them to Berlin within weeks. Louis XIII had already stripped the Huguenots of their fortified towns, but left their worship alone.",
+      "source": {"label": "Wikipedia: Edict of Fontainebleau", "url": "https://en.wikipedia.org/wiki/Edict_of_Fontainebleau"},
+      "learnMore": {"wiki": "Edict of Fontainebleau"}
+    },
+    {
+      "id": "hist-043", "subject": "history", "topic": "Africa", "type": "single", "added": "2026-12-05",
+      "intro": "On a pilgrimage to Mecca in 1324, a West African king passed through Cairo with thousands of attendants and gave away so much gold that, Arab writers said, its value there was depressed for years.",
+      "prompt": "Which empire did Mansa Musa rule?",
+      "options": ["The Mali Empire", "The Songhai Empire", "The Ghana Empire", "The Kanem-Bornu Empire"],
+      "answer": 0,
+      "explanation": "Mansa Musa ruled Mali at its height, including Timbuktu, where he had the Djinguereber Mosque built. The older Ghana Empire, farther north and west, came before Mali, and Songhai rose to replace it in the 15th century. Kanem-Bornu lay far to the east, around Lake Chad.",
+      "visual": {"kind": "map", "bounds": [[-18, 8], [44, 30]], "groups": [{"names": ["Mali"], "tone": "accent", "label": "Mali today (the empire was larger)"}], "points": [{"lon": -3, "lat": 16.77, "label": "Timbuktu"}, {"lon": 31.24, "lat": 30.04, "label": "Cairo", "dy": 14}, {"lon": 39.83, "lat": 21.42, "label": "Mecca"}], "caption": "Mansa Musa's route took him across the Sahara to Cairo and on to Mecca."},
+      "source": {"label": "Wikipedia: Mansa Musa", "url": "https://en.wikipedia.org/wiki/Mansa_Musa"},
+      "learnMore": {"wiki": "Mansa Musa"}
+    },
+    {
+      "id": "hist-044", "subject": "history", "topic": "Colonialism", "type": "single", "added": "2026-12-05",
+      "intro": "In June 1757, near a village in Bengal, Robert Clive's East India Company army of about 3,000 men beat a force many times its size. A key commander on the other side had secretly agreed to hold his troops back.",
+      "prompt": "Whom did Clive defeat at Plassey?",
+      "options": ["Siraj ud-Daulah, Nawab of Bengal", "Tipu Sultan, ruler of Mysore", "Aurangzeb, the Mughal emperor", "Ranjit Singh, the Sikh maharaja"],
+      "answer": 0,
+      "explanation": "Siraj ud-Daulah was betrayed by his general Mir Jafar, whom Clive then installed as nawab. The battle began the Company's rule over Bengal and, in time, much of India. Tipu Sultan fought the British later in the century, Aurangzeb died in 1707, and Ranjit Singh's Sikh Empire fell in the 1840s.",
+      "source": {"label": "Wikipedia: Battle of Plassey", "url": "https://en.wikipedia.org/wiki/Battle_of_Plassey"},
+      "learnMore": {"wiki": "Battle of Plassey"}
+    },
+    {
+      "id": "hist-045", "subject": "history", "topic": "World War I", "type": "multi", "added": "2026-12-05",
+      "intro": "In January 1918, with the war still raging, Woodrow Wilson laid out his Fourteen Points to Congress as a program for the peace to come.",
+      "prompt": "Which of these were among the Fourteen Points?",
+      "options": ["Open diplomacy, with no secret treaties", "A general association of nations", "Heavy reparations paid by Germany", "A ban on Austria uniting with Germany"],
+      "answer": [0, 1],
+      "pool": {"correct": ["Open diplomacy, with no secret treaties", "A general association of nations", "Freedom of navigation on the seas", "Reducing national armaments", "An independent Poland with access to the sea", "Removing barriers to trade between nations"], "wrong": ["Heavy reparations paid by Germany", "A ban on Austria uniting with Germany", "Blaming Germany alone for the war", "Giving Germany's colonies to the victors outright"], "notes": {"Heavy reparations paid by Germany": "Imposed by the Treaty of Versailles in 1919, against the spirit of Wilson's plan.", "A ban on Austria uniting with Germany": "Written into the Versailles and Saint-Germain treaties in 1919.", "Blaming Germany alone for the war": "This is the Versailles war guilt clause, Article 231.", "Giving Germany's colonies to the victors outright": "Wilson asked for an impartial adjustment of colonial claims; the colonies became League mandates."}},
+      "explanation": "Wilson called for open diplomacy and a general association of nations, which became the League of Nations, along with free seas, lower trade barriers, arms cuts and an independent Poland. Reparations and the ban on Austro-German union came from the Versailles settlement, which the Germans said betrayed the Fourteen Points.",
+      "source": {"label": "Wikipedia: Fourteen Points", "url": "https://en.wikipedia.org/wiki/Fourteen_Points"},
+      "learnMore": {"wiki": "Fourteen Points"}
+    },
+    {
+      "id": "hist-i67", "subject": "history", "topic": "History of Russia", "type": "order", "added": "2026-12-05",
+      "intro": "Five turning points in Russian history, from the first tsar to the end of serfdom.",
+      "prompt": "Put these events in chronological order.",
+      "items": [{"text": "Ivan IV crowned tsar", "detail": "1547", "about": "Ivan the Terrible was the first ruler crowned Tsar of All Russia"}, {"text": "Peter the Great founds St. Petersburg", "detail": "1703", "about": "Built on the Neva as Russia's 'window to the West'; it became the capital in 1712"}, {"text": "Catherine the Great takes the throne", "detail": "1762", "about": "A German-born princess, she seized power from her husband, Peter III, in a coup"}, {"text": "Napoleon enters Moscow", "detail": "1812", "about": "The city burned, and the Grande Armée was destroyed on its winter retreat"}, {"text": "Emancipation of the serfs", "detail": "1861", "about": "Alexander II freed about 23 million privately owned serfs"}],
+      "orderLabel": {"first": "Earliest", "last": "Latest"},
+      "explanation": "Ivan IV was crowned tsar in 1547, Peter the Great founded St. Petersburg in 1703, Catherine the Great took power in 1762, Napoleon entered Moscow in 1812, and Alexander II freed the serfs in 1861.",
+      "source": {"label": "Wikipedia: History of Russia", "url": "https://en.wikipedia.org/wiki/History_of_Russia"},
+      "learnMore": {"wiki": "History of Russia"}
+    },
+    {
+      "id": "hist-i68", "subject": "history", "topic": "History of Russia", "type": "timeline", "added": "2026-12-05",
+      "intro": "The same five turning points in Russian history, from the first tsar to the end of serfdom. This time, give each one its date.",
+      "prompt": "Place each event on the timeline.",
+      "items": [{"text": "Ivan IV crowned tsar", "year": 1547, "about": "Ivan the Terrible was the first ruler crowned Tsar of All Russia"}, {"text": "Peter the Great founds St. Petersburg", "year": 1703, "about": "Built on the Neva as Russia's 'window to the West'; it became the capital in 1712"}, {"text": "Catherine the Great takes the throne", "year": 1762, "about": "A German-born princess, she seized power from her husband, Peter III, in a coup"}, {"text": "Napoleon enters Moscow", "year": 1812, "about": "The city burned, and the Grande Armée was destroyed on its winter retreat"}, {"text": "Emancipation of the serfs", "year": 1861, "about": "Alexander II freed about 23 million privately owned serfs"}],
+      "requires": ["hist-i67"],
+      "explanation": "Earliest: Ivan IV crowned tsar (1547). Latest: Emancipation of the serfs (1861). The longest gap, 156 years, falls between Ivan's coronation and the founding of St. Petersburg. The shortest, 49 years, falls between Napoleon entering Moscow and the emancipation.",
+      "source": {"label": "Wikipedia: History of Russia", "url": "https://en.wikipedia.org/wiki/History_of_Russia"},
+      "learnMore": {"wiki": "History of Russia"}
+    },
+    {
+      "id": "hist-i69", "subject": "history", "topic": "Dates", "type": "estimate", "added": "2026-12-05",
+      "intro": "The Battle of Plassey, in Bengal, is often taken as the start of British rule in India, though Britain needed nearly another century to bring the last big independent states, like the Sikh Empire, under its control.",
+      "prompt": "In what year was the Battle of Plassey?",
+      "min": 1600,
+      "max": 1850,
+      "step": 1,
+      "answer": 1757,
+      "tolerance": 10,
+      "format": "year",
+      "explanation": "Plassey was fought on June 23, 1757. Company rule spread from Bengal over the next century, until the British Crown took over directly after the Indian Rebellion of 1857.",
+      "source": {"label": "Wikipedia: Battle of Plassey", "url": "https://en.wikipedia.org/wiki/Battle_of_Plassey"},
+      "learnMore": {"wiki": "Battle of Plassey"}
     }
   ]
 }

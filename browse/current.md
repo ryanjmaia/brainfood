@@ -1,6 +1,6 @@
 # Current events
 
-30 questions. [Back to all subjects](README.md)
+45 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -18,6 +18,23 @@
 Under the deal, Türkiye hosted the conference and led its Action Agenda, while Australia presided over the negotiations, a first for the UN climate process. Brazil hosted COP30 in Belém in 2025, Azerbaijan hosted COP29 in 2024, and Egypt hosted COP27 in 2022.
 
 Source: [EESI: Looking to COP31](https://www.eesi.org/articles/view/looking-to-cop31-heres-where-key-past-cop-announcements-stand) · expires 2027-05-31 · `cur-2611-01`
+
+---
+
+### What did it say about the current El Niño?
+
+*In early December 2026, the World Meteorological Organization forecast that sea temperatures in the central Pacific would run about 3.6°C above normal this winter, and stay high until at least March.*
+
+- A) It's the strongest since records began in 1950 ✅
+- B) It ended months earlier than forecasters expected
+- C) It's the weakest on record but the longest-lasting
+- D) It has already flipped into a strong La Niña
+
+The WMO called it the strongest El Niño since modern records began in 1950. El Niño warms the eastern tropical Pacific, nudges global temperatures up, and shifts rain, bringing drought to places like Indonesia and Australia and floods to Peru. La Niña is the cool opposite phase.
+
+> **ELI5:** Normally the Pacific's trade winds push warm water toward Asia. In El Niño they weaken, the warm water sloshes back east, and the weather around the world shifts with it.
+
+Source: [WMO: Record-breaking El Niño set to continue until at least March 2027](https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027) · expires 2027-06-30 · `cur-2612-35`
 
 ---
 
@@ -173,6 +190,21 @@ Source: [Al Jazeera: Mamdani's plan to close Rikers](https://www.aljazeera.com/a
 
 ---
 
+### What does the law require of new data centers?
+
+*On December 3, 2026, President Trump signed a bipartisan law to speed up permits for energy and infrastructure projects. It shortens the window for environmental lawsuits, and the White House says it will unlock $1.5 trillion in investment.*
+
+- A) Plan to pay for the extra power they use, or build their own ✅
+- B) Run entirely on solar, wind or nuclear power by 2030
+- C) Sit at least 50 miles from any city of 100,000 people
+- D) Share spare computing power with federal agencies
+
+New data centers have to plan to cover the cost of the extra electricity they draw or supply their own, a response to fears that AI's power demand would push up household bills. The law also rewrites reviews under the National Environmental Policy Act and the Endangered Species Act and revises nuclear licensing.
+
+Source: [AP via AJC: Trump signs bill to speed up permitting for energy projects](https://www.ajc.com/news/2026/12/trump-signs-bill-to-speed-up-permitting-for-energy-projects-promising-15t-in-investment/) · expires 2027-06-30 · `cur-2612-27`
+
+---
+
 ## Diplomacy
 
 ### Which city hosted this year's APEC summit?
@@ -267,6 +299,36 @@ Source: [theScore: Putellas claims 3rd trophy](https://www.thescore.com/news/363
 
 ---
 
+### How many Davis Cups in a row has Italy now won?
+
+*In Bologna on November 29, 2026, Italy beat Spain 2 to 1 in the Davis Cup final. Carlos Alcaraz won his singles, but Italy took the deciding doubles.*
+
+- A) Four ✅
+- B) Three
+- C) Two
+- D) Five
+
+Italy won 2023, 2024, 2025 and 2026, the first country to win four straight since the United States won five from 1968 to 1972. Lorenzo Musetti won his singles and then the doubles with Andrea Vavassori.
+
+Source: [Al Jazeera: Musetti guides Italy past Alcaraz's Spain to fourth straight Davis Cup](https://www.aljazeera.com/sports/2026/11/30/musetti-guides-italy-past-alcarazs-spain-to-fourth-straight-davis-cup-win) · expires 2027-08-31 · `cur-2612-36`
+
+---
+
+### Which team was he playing for?
+
+*On November 25, 2026, LeBron James had 25 points, 12 assists and 10 rebounds against Miami. At 41, he broke his own record as the oldest player to post an NBA triple-double.*
+
+- A) Philadelphia 76ers ✅
+- B) Los Angeles Lakers
+- C) Cleveland Cavaliers
+- D) Golden State Warriors
+
+James left the Lakers after the 2025-26 season and signed with the 76ers; this was his first triple-double for Philadelphia. He played for Cleveland twice and Miami once, and has never played for Golden State.
+
+Source: [Al Jazeera: LeBron James becomes oldest NBA player to post triple-double](https://www.aljazeera.com/sports/2026/11/26/lebron-james-nba-oldest-player-triple-double-philadelphia-76ers) · expires 2027-06-30 · `cur-2612-37`
+
+---
+
 ## Elections
 
 ### What made Lula's victory historic?
@@ -281,6 +343,21 @@ Source: [theScore: Putellas claims 3rd trophy](https://www.thescore.com/news/363
 Lula won about 51% to Bolsonaro's 48%, a fourth term. No candidate had come from behind in the first round to win the runoff since Brazil restored direct elections in 1989. Bolsonaro refused to accept the result and said he would seek to annul it.
 
 Source: [NPR via OPB: Lula elected for fourth term](https://www.opb.org/article/2026/10/26/in-stunning-victory-brazils-lula-wins-fourth-presidential-term/) · expires 2027-06-30 · `cur-2612-02`
+
+---
+
+### Which country held the election?
+
+*On November 15, 2026, an Atlantic island nation off West Africa re-elected President José Maria Neves in the first round, with about 64% of the vote. Only about a third of voters turned out.*
+
+- A) Cape Verde ✅
+- B) São Tomé and Príncipe
+- C) Guinea-Bissau
+- D) Equatorial Guinea
+
+Neves, of the centre-left PAICV, won a second five-year term, and his centre-right rival Joana Rosa quickly conceded. Cape Verde, a former Portuguese colony of ten islands, is one of Africa's most stable democracies. São Tomé and Príncipe is another Portuguese-speaking island state, in the Gulf of Guinea.
+
+Source: [Reuters via The Star: Cape Verde President Neves wins second term](https://www.thestar.com.my/news/world/2026/11/16/cape-verde-president-neves-wins-second-term-provisional-election-results-show) · expires 2027-08-31 · `cur-2612-28`
 
 ---
 
@@ -425,6 +502,21 @@ Source: [Euronews: Estonia to shut border with Russia](https://euronews.com/2026
 
 ---
 
+### Which British prime minister made the deal?
+
+*At a summit in Brussels on November 20, 2026, Britain and the EU agreed to cut checks on food trade, link their carbon markets, and let up to 100,000 people under 30 from each side live in the other for up to three years.*
+
+- A) Andy Burnham ✅
+- B) Keir Starmer
+- C) Rachel Reeves
+- D) Wes Streeting
+
+Andy Burnham, the former mayor of Greater Manchester, succeeded Keir Starmer as Labour leader and prime minister in July 2026, and called the deal a line under the Brexit years. Rachel Reeves was Starmer's chancellor, and Wes Streeting his health secretary.
+
+Source: [Euronews: Burnham drew a line under Brexit at the EU-UK summit](https://www.euronews.com/2026/11/20/burnham-drew-a-line-under-brexit-at-the-eu-uk-summit-but-where-does-britain-go-next) · expires 2027-06-30 · `cur-2612-29`
+
+---
+
 ## International justice
 
 ### Who is on trial?
@@ -474,6 +566,66 @@ Source: [ESA: Euclid discovers new comet](https://www.esa.int/Science_Exploratio
 
 ---
 
+### What is Artemis III now planned to do?
+
+*In November 2026, the four Artemis III astronauts, including Italy's Luca Parmitano of the European Space Agency, got their first look at their Orion capsule at Kennedy Space Center. They are due to fly in 2027.*
+
+- A) Practice docking with moon landers in Earth orbit ✅
+- B) Land two astronauts near the lunar south pole
+- C) Fly around the Moon without landing
+- D) Deliver the first module of a lunar station
+
+NASA turned Artemis III into a test flight in low Earth orbit, where the crew will rehearse docking with Blue Origin's Blue Moon and SpaceX's Starship landers. The first landing since Apollo 17 in 1972 now falls to Artemis IV. Flying around the Moon was Artemis II's job.
+
+Source: [Space.com: Artemis III astronauts meet their spacecraft](https://space.com/space-exploration/artemis/artemis-iii-astronauts-meet-their-moonship-space-photo-of-the-day-for-nov-27-2026) · expires 2027-06-30 · `cur-2612-31`
+
+---
+
+### Which spacecraft is it?
+
+*On November 18, 2026, a probe launched in 1977 became the first human-made object to sit one light-day from Earth, more than 16 billion miles away. A radio message now takes a full day to reach it.*
+
+- A) Voyager 1 ✅
+- B) Voyager 2
+- C) Pioneer 10
+- D) New Horizons
+
+Voyager 1 is traveling about 38,000 mph and crossed into interstellar space in 2012. Its twin, Voyager 2, launched about two weeks earlier but on a slower path. Pioneer 10 went silent in 2003, and New Horizons, which flew past Pluto in 2015, is much closer.
+
+Source: [ABC News: Voyager 1 to reach exactly 1 light-day away from Earth](https://abc7ny.com/story/voyager-1-nasa-probe-70s-reach-light-day-away-earth/20047626/) · expires 2027-08-31 · `cur-2612-32`
+
+---
+
+### Which country is he from?
+
+*On November 25, 2026, China's Shenzhou-24 lifted off from the Jiuquan launch center carrying the first foreign astronaut ever to visit China's Tiangong space station.*
+
+- A) Pakistan ✅
+- B) Saudi Arabia
+- C) Indonesia
+- D) Hungary
+
+Muhammad Zeeshan Ali became Pakistan's first astronaut to reach orbit, a product of China and Pakistan's long partnership. His crewmate Tang Hongbo became the first person to fly to Tiangong three times.
+
+Source: [AP via ClickOrlando: China launches Shenzhou 24 with a Pakistani astronaut](https://www.clickorlando.com/tech/2026/11/25/china-launches-shenzhou-24-spacecraft-carrying-2-chinese-and-a-pakistani-astronaut/) · expires 2027-06-30 · `cur-2612-33`
+
+---
+
+### What happened at the end for the first time?
+
+*On its 15th test flight, SpaceX's Starship circled Earth 14 times and released 26 Starlink satellites before heading home to Starbase, Texas, on November 14, 2026.*
+
+- A) The launch tower's arms caught the ship ✅
+- B) The ship splashed down and was towed home
+- C) The ship and booster landed side by side
+- D) The ship docked with a second Starship
+
+The tower's 'chopstick' arms had caught Super Heavy boosters since October 2024, but never the upper stage coming back from orbit. The booster on this flight failed and was destroyed over the Gulf of Mexico, so the hoped-for double catch didn't happen.
+
+Source: [Al Jazeera: SpaceX's Starship captured by launchpad arms in dramatic first](https://www.aljazeera.com/news/2026/11/15/spacexs-starship-captured-by-launchpad-arms-in-dramatic-first) · expires 2027-06-30 · `cur-2612-34`
+
+---
+
 ## Science
 
 ### Which group?
@@ -488,6 +640,89 @@ Source: [ESA: Euclid discovers new comet](https://www.esa.int/Science_Exploratio
 Denisovans are known mostly from DNA, a few teeth and bones, so every new find matters. Another tooth from the study, at least 100,000 years old, matched no known group, hinting at yet another branch of the human family tree.
 
 Source: [Nature World News: teeth point to Denisovans](https://www.natureworldnews.com/articles/74078/20261126/100000-year-old-teeth-southern-china-point-denisovans-second-unidentified-human-group.htm) · expires 2027-12-31 · `cur-2612-23`
+
+---
+
+## Courts
+
+### Which state's ban did the court hear?
+
+*On December 2, 2026, the Supreme Court heard its first big case in years on bans of AR-15-style rifles. One of the two laws before the justices was passed by a state legislature months after a 2012 school shooting there.*
+
+- A) Connecticut ✅
+- B) New York
+- C) California
+- D) Maryland
+
+Connecticut tightened its ban after the Sandy Hook shooting in Newtown; the other case is about Cook County, Illinois. Several other states, including New York and California, have similar laws. Chief Justice Roberts and Justice Barrett were seen as the swing votes, and a ruling is expected by mid-2027.
+
+Source: [NPR via OPB: In Supreme Court gun case arguments, no slam dunk for either side](https://www.opb.org/article/2026/12/03/in-gun-case-supreme-court-justices-final-stance-is-unclear/) · expires 2027-06-30 · `cur-2612-26`
+
+---
+
+## Economy
+
+### What did the Bank of Korea do?
+
+*On November 26, 2026, South Korea's central bank moved its key interest rate for the third time since July, pointing to the Middle East war, a boom in AI chip exports and record household debt.*
+
+- A) Raised it a quarter point, to 3.25% ✅
+- B) Cut it a quarter point, to 2.75%
+- C) Held it steady at 3.00%
+- D) Raised it half a point, to 3.50%
+
+The bank raised its base rate from 3.00% to 3.25%, with two of seven board members voting to hold. Inflation was 2.8% in October, above the 2% target. Central banks raise rates to cool spending and borrowing, and cut them to stimulate it.
+
+Source: [AP via ABC News: South Korea's central bank raises key interest rate](https://abcnews.com/Business/wireStory/south-koreas-central-bank-raises-key-interest-rate-138458863) · expires 2027-06-30 · `cur-2612-30`
+
+---
+
+## Culture
+
+### Whom did he play in Christopher Nolan's Batman films?
+
+*Sir Michael Caine, born Maurice Micklewhite in south London in 1933, died at home on December 1, 2026, at 93. He won Oscars for Hannah and Her Sisters and The Cider House Rules.*
+
+- A) Alfred Pennyworth, the butler ✅
+- B) Commissioner Jim Gordon
+- C) Lucius Fox, the gadget maker
+- D) Ra's al Ghul, the villain
+
+Caine played Bruce Wayne's butler Alfred in all three films, from 2005 to 2012. Gary Oldman played Gordon, Morgan Freeman played Lucius Fox and Liam Neeson played Ra's al Ghul. Caine's earlier classics include Zulu, Alfie and The Italian Job.
+
+Source: [Al Jazeera: Michael Caine, Oscar-winning British actor, dies aged 93](https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93) · expires 2027-08-31 · `cur-2612-38`
+
+---
+
+### Who leads the field, with 11 nominations?
+
+*Nominations for the 2027 Grammy Awards were announced on November 16, 2026. The ceremony is on February 7, 2027, in Los Angeles.*
+
+- A) Raye ✅
+- B) Rosalía
+- C) Taylor Swift
+- D) Olivia Rodrigo
+
+British singer Raye is up for record, song and album of the year. Rosalía has nine nominations and Olivia Rodrigo seven. Taylor Swift's The Life of a Showgirl is among the album of the year nominees.
+
+Source: [CBS News: Grammy Awards 2027 nominations list](https://www.cbsnews.com/news/grammy-awards-2027-nominations-list/) · expires 2027-06-30 · `cur-2612-40`
+
+---
+
+## Language
+
+### Which word won?
+
+*Oxford University Press picked its 2026 Word of the Year over a shortlist of 'doomerism,' 'microdrama' and 'post-literate.'*
+
+- A) Slopaganda ✅
+- B) Brain rot
+- C) Rage bait
+- D) Enshittification
+
+'Slopaganda' means AI-generated propaganda spread online to sway beliefs, a blend of 'slop' and 'propaganda.' Brain rot was Oxford's 2024 word and rage bait its 2025 word. Enshittification, Cory Doctorow's term for platforms decaying, was Macquarie Dictionary's 2024 pick.
+
+Source: [AP via Korea Times: 'Slopaganda' is Oxford's word of the year](https://www.koreatimes.co.kr/world/20261201/slopaganda-is-oxfords-word-of-the-year-reflecting-concern-about-flood-of-ai-generated-content) · expires 2027-08-31 · `cur-2612-39`
 
 ---
 

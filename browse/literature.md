@@ -1,6 +1,6 @@
 # Literature
 
-53 questions. [Back to all subjects](README.md)
+62 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -63,6 +63,36 @@ Source: [Wikipedia: Gabriela Mistral](https://en.wikipedia.org/wiki/Gabriela_Mis
 Gabriel García Márquez, from Colombia, won the Nobel Prize in 1982. Vargas Llosa (Peru) wrote The Time of the Hero, Cortázar (Argentina) wrote Hopscotch and Fuentes (Mexico) wrote The Death of Artemio Cruz. All four were stars of the 1960s Latin American 'Boom.'
 
 Source: [Wikipedia: Gabriel García Márquez](https://en.wikipedia.org/wiki/Gabriel_García_Márquez) · `lit-038`
+
+---
+
+### In Pedro Páramo, what does the narrator find in the town of Comala?
+
+*Gabriel García Márquez said he knew this short 1955 Mexican novel so well he could recite it, and that it showed him how to write One Hundred Years of Solitude.*
+
+- A) A town full of the murmuring dead ✅
+- B) A town rebuilt by American oil money
+- C) A town at war with a rival village
+- D) A town that no one is allowed to leave
+
+Juan Preciado goes to Comala to find his father, Pedro Páramo, at his dying mother's request. He finds a ghost town of whispers and echoes, and partway through we learn that he himself is dead and speaking from the grave.
+
+Source: [Wikipedia: Pedro Páramo](https://en.wikipedia.org/wiki/Pedro_P%C3%A1ramo) · `lit-047`
+
+---
+
+### Who wrote Pedro Páramo?
+
+*Pedro Páramo was its author's only novel. He had already published a celebrated book of short stories, The Burning Plain, and was also a fine photographer.*
+
+- A) Juan Rulfo ✅
+- B) Carlos Fuentes
+- C) Octavio Paz
+- D) Mario Vargas Llosa
+
+Juan Rulfo wrote almost nothing else after 1955, yet he is counted among the most influential Latin American writers. Carlos Fuentes was a Mexican novelist, Octavio Paz a Mexican poet who won the 1990 Nobel Prize, and Mario Vargas Llosa a Peruvian novelist.
+
+Source: [Wikipedia: Juan Rulfo](https://en.wikipedia.org/wiki/Juan_Rulfo) · `lit-048`
 
 ---
 
@@ -187,6 +217,36 @@ Source: [Wikipedia: Fyodor Dostoevsky](https://en.wikipedia.org/wiki/Fyodor_Dost
 Leo Tolstoy published Anna Karenina in 1878, after War and Peace. Chekhov wrote The Cherry Orchard, Dostoevsky wrote Crime and Punishment, and Goncharov wrote Oblomov.
 
 Source: [Wikipedia: Leo Tolstoy](https://en.wikipedia.org/wiki/Leo_Tolstoy) · `lit-039`
+
+---
+
+### Which novel is it?
+
+*Written in secret through the 1930s and published only decades after its author's death, this Soviet novel brings a mysterious foreign 'professor' and a huge talking cat to Moscow.*
+
+- A) The Master and Margarita ✅
+- B) Doctor Zhivago
+- C) The Twelve Chairs
+- D) The Foundation Pit
+
+The professor, Woland, is the Devil, and the cat is Behemoth. A censored version ran in a Moscow magazine in 1966 and 1967. Doctor Zhivago was first published in Italy in 1957, The Twelve Chairs is a 1928 comic novel by Ilf and Petrov, and Andrei Platonov's The Foundation Pit, another 1930s novel written for the drawer, wasn't published in the USSR until 1987.
+
+Source: [Wikipedia: The Master and Margarita](https://en.wikipedia.org/wiki/The_Master_and_Margarita) · `lit-045`
+
+---
+
+### Who wrote The Master and Margarita?
+
+*The Master and Margarita weaves its Moscow chapters together with a novel-within-the-novel about Pontius Pilate. Its author died in 1940, still revising it.*
+
+- A) Mikhail Bulgakov ✅
+- B) Boris Pasternak
+- C) Vladimir Nabokov
+- D) Aleksandr Solzhenitsyn
+
+Bulgakov, a doctor turned writer, burned an early draft, which may lie behind the novel's famous line 'Manuscripts don't burn.' Pasternak wrote Doctor Zhivago, Nabokov wrote Lolita, and Solzhenitsyn wrote The Gulag Archipelago.
+
+Source: [Wikipedia: Mikhail Bulgakov](https://en.wikipedia.org/wiki/Mikhail_Bulgakov) · `lit-046`
 
 ---
 
@@ -459,6 +519,36 @@ Source: [Wikipedia: Albert Camus](https://en.wikipedia.org/wiki/Albert_Camus) ·
 Victor Hugo published Les Misérables in 1862 while in exile on Guernsey, and also wrote The Hunchback of Notre-Dame. Flaubert wrote Madame Bovary, Zola wrote Germinal and Dumas wrote The Three Musketeers.
 
 Source: [Wikipedia: Victor Hugo](https://en.wikipedia.org/wiki/Victor_Hugo) · `lit-036`
+
+---
+
+### Which novel was it?
+
+*In 1857, a French novelist, his editor and his printer were tried for offending public morals over a novel about a doctor's wife in Normandy who escapes into affairs and debt. All three were acquitted.*
+
+- A) Madame Bovary ✅
+- B) Thérèse Raquin
+- C) Sentimental Education
+- D) Nana
+
+Madame Bovary was serialized in the Revue de Paris in 1856, and the trial came the next January. The same year, Baudelaire was convicted over the poems of Les Fleurs du mal. Thérèse Raquin and Nana are Zola novels, and Sentimental Education is a later novel by the same author as Madame Bovary.
+
+Source: [Wikipedia: Madame Bovary](https://en.wikipedia.org/wiki/Madame_Bovary) · `lit-043`
+
+---
+
+### Who wrote Madame Bovary?
+
+*Madame Bovary's heroine, Emma, learned to expect grand passion from the romantic novels she read as a girl in a convent school.*
+
+- A) Gustave Flaubert ✅
+- B) Émile Zola
+- C) Honoré de Balzac
+- D) Stendhal
+
+Flaubert spent about five years on it, famously agonizing over le mot juste, the exact word. Zola led the naturalist movement, Balzac wrote the vast cycle La Comédie humaine, and Stendhal wrote The Red and the Black.
+
+Source: [Wikipedia: Gustave Flaubert](https://en.wikipedia.org/wiki/Gustave_Flaubert) · `lit-044`
 
 ---
 
@@ -775,6 +865,36 @@ Source: [Wikipedia: Mary Shelley](https://en.wikipedia.org/wiki/Mary_Shelley) ·
 
 ---
 
+### Which novel was she praising?
+
+*Virginia Woolf called one Victorian novel 'one of the few English novels written for grown-up people.' It's subtitled 'A Study of Provincial Life.'*
+
+- A) Middlemarch ✅
+- B) Bleak House
+- C) Vanity Fair
+- D) Jude the Obscure
+
+Middlemarch (1871 to 1872) follows the idealistic Dorothea Brooke, the ambitious doctor Lydgate and their neighbors in a Midlands town around the time of the 1832 Reform Act. Bleak House is Dickens's, Vanity Fair is Thackeray's, and Jude the Obscure is Hardy's.
+
+Source: [Wikipedia: Middlemarch](https://en.wikipedia.org/wiki/Middlemarch) · `lit-049`
+
+---
+
+### Who wrote Middlemarch?
+
+*Middlemarch's author published under a man's name, partly so her fiction would be judged on its own and partly to keep her private life out of the reviews.*
+
+- A) George Eliot ✅
+- B) Elizabeth Gaskell
+- C) Charlotte Brontë
+- D) George Sand
+
+George Eliot was the pen name of Mary Ann Evans, who also wrote The Mill on the Floss and Silas Marner. George Sand was a different woman entirely, the French novelist Amantine Dupin. Charlotte Brontë published as Currer Bell, and Gaskell under her own married name.
+
+Source: [Wikipedia: George Eliot](https://en.wikipedia.org/wiki/George_Eliot) · `lit-050`
+
+---
+
 ## Poetry
 
 ### Who is he?
@@ -892,6 +1012,28 @@ Source: [Wikipedia: World literature](https://en.wikipedia.org/wiki/World_litera
 Virgil (Publius Vergilius Maro) wrote the Aeneid in Latin. Ovid wrote the Metamorphoses, Horace wrote the Odes, and Homer, centuries earlier, composed the Greek Iliad and Odyssey.
 
 Source: [Wikipedia: Virgil](https://en.wikipedia.org/wiki/Virgil) · `lit-042`
+
+---
+
+## Pen names
+
+### Match each pen name to the writer's real name.
+
+*Many famous writers are known by names they weren't born with.*
+
+🔗 **Matching**
+
+| Pen name | Real name |
+|---|---|
+| Voltaire | François-Marie Arouet (French Enlightenment writer of Candide) |
+| Mark Twain | Samuel Clemens (Took his name from a riverboat call for two fathoms' depth) |
+| Lewis Carroll | Charles Dodgson (An Oxford mathematician who wrote Alice in Wonderland) |
+| Stendhal | Marie-Henri Beyle (Took his name from a German town; wrote The Red and the Black) |
+| Maxim Gorky | Alexei Peshkov (His pen name means 'bitter' in Russian) |
+
+Voltaire was François-Marie Arouet, Mark Twain was Samuel Clemens, Lewis Carroll was Charles Dodgson, Stendhal was Marie-Henri Beyle and Maxim Gorky was Alexei Peshkov.
+
+Source: [Wikipedia: List of pen names](https://en.wikipedia.org/wiki/List_of_pen_names) · `lit-i12`
 
 ---
 

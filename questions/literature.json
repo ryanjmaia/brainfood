@@ -576,6 +576,102 @@
       "source": {"label": "Wikipedia: Virgil", "url": "https://en.wikipedia.org/wiki/Virgil"},
       "learnMore": {"wiki": "Virgil"},
       "requires": ["lit-020"]
+    },
+    {
+      "id": "lit-043", "subject": "literature", "topic": "French literature", "type": "single", "added": "2026-12-05",
+      "intro": "In 1857, a French novelist, his editor and his printer were tried for offending public morals over a novel about a doctor's wife in Normandy who escapes into affairs and debt. All three were acquitted.",
+      "prompt": "Which novel was it?",
+      "options": ["Madame Bovary", "Thérèse Raquin", "Sentimental Education", "Nana"],
+      "answer": 0,
+      "explanation": "Madame Bovary was serialized in the Revue de Paris in 1856, and the trial came the next January. The same year, Baudelaire was convicted over the poems of Les Fleurs du mal. Thérèse Raquin and Nana are Zola novels, and Sentimental Education is a later novel by the same author as Madame Bovary.",
+      "source": {"label": "Wikipedia: Madame Bovary", "url": "https://en.wikipedia.org/wiki/Madame_Bovary"},
+      "learnMore": {"wiki": "Madame Bovary"}
+    },
+    {
+      "id": "lit-044", "subject": "literature", "topic": "French literature", "type": "single", "added": "2026-12-05",
+      "intro": "Madame Bovary's heroine, Emma, learned to expect grand passion from the romantic novels she read as a girl in a convent school.",
+      "prompt": "Who wrote Madame Bovary?",
+      "options": ["Gustave Flaubert", "Émile Zola", "Honoré de Balzac", "Stendhal"],
+      "answer": 0,
+      "explanation": "Flaubert spent about five years on it, famously agonizing over le mot juste, the exact word. Zola led the naturalist movement, Balzac wrote the vast cycle La Comédie humaine, and Stendhal wrote The Red and the Black.",
+      "requires": ["lit-043"],
+      "source": {"label": "Wikipedia: Gustave Flaubert", "url": "https://en.wikipedia.org/wiki/Gustave_Flaubert"},
+      "learnMore": {"wiki": "Gustave Flaubert"}
+    },
+    {
+      "id": "lit-045", "subject": "literature", "topic": "Russian literature", "type": "single", "added": "2026-12-05",
+      "intro": "Written in secret through the 1930s and published only decades after its author's death, this Soviet novel brings a mysterious foreign 'professor' and a huge talking cat to Moscow.",
+      "prompt": "Which novel is it?",
+      "options": ["The Master and Margarita", "Doctor Zhivago", "The Twelve Chairs", "The Foundation Pit"],
+      "answer": 0,
+      "explanation": "The professor, Woland, is the Devil, and the cat is Behemoth. A censored version ran in a Moscow magazine in 1966 and 1967. Doctor Zhivago was first published in Italy in 1957, The Twelve Chairs is a 1928 comic novel by Ilf and Petrov, and Andrei Platonov's The Foundation Pit, another 1930s novel written for the drawer, wasn't published in the USSR until 1987.",
+      "source": {"label": "Wikipedia: The Master and Margarita", "url": "https://en.wikipedia.org/wiki/The_Master_and_Margarita"},
+      "learnMore": {"wiki": "The Master and Margarita"}
+    },
+    {
+      "id": "lit-046", "subject": "literature", "topic": "Russian literature", "type": "single", "added": "2026-12-05",
+      "intro": "The Master and Margarita weaves its Moscow chapters together with a novel-within-the-novel about Pontius Pilate. Its author died in 1940, still revising it.",
+      "prompt": "Who wrote The Master and Margarita?",
+      "options": ["Mikhail Bulgakov", "Boris Pasternak", "Vladimir Nabokov", "Aleksandr Solzhenitsyn"],
+      "answer": 0,
+      "explanation": "Bulgakov, a doctor turned writer, burned an early draft, which may lie behind the novel's famous line 'Manuscripts don't burn.' Pasternak wrote Doctor Zhivago, Nabokov wrote Lolita, and Solzhenitsyn wrote The Gulag Archipelago.",
+      "requires": ["lit-045"],
+      "source": {"label": "Wikipedia: Mikhail Bulgakov", "url": "https://en.wikipedia.org/wiki/Mikhail_Bulgakov"},
+      "learnMore": {"wiki": "Mikhail Bulgakov"}
+    },
+    {
+      "id": "lit-047", "subject": "literature", "topic": "Latin American literature", "type": "single", "added": "2026-12-05",
+      "intro": "Gabriel García Márquez said he knew this short 1955 Mexican novel so well he could recite it, and that it showed him how to write One Hundred Years of Solitude.",
+      "prompt": "In Pedro Páramo, what does the narrator find in the town of Comala?",
+      "options": ["A town full of the murmuring dead", "A town rebuilt by American oil money", "A town at war with a rival village", "A town that no one is allowed to leave"],
+      "answer": 0,
+      "explanation": "Juan Preciado goes to Comala to find his father, Pedro Páramo, at his dying mother's request. He finds a ghost town of whispers and echoes, and partway through we learn that he himself is dead and speaking from the grave.",
+      "source": {"label": "Wikipedia: Pedro Páramo", "url": "https://en.wikipedia.org/wiki/Pedro_P%C3%A1ramo"},
+      "learnMore": {"wiki": "Pedro Páramo"}
+    },
+    {
+      "id": "lit-048", "subject": "literature", "topic": "Latin American literature", "type": "single", "added": "2026-12-05",
+      "intro": "Pedro Páramo was its author's only novel. He had already published a celebrated book of short stories, The Burning Plain, and was also a fine photographer.",
+      "prompt": "Who wrote Pedro Páramo?",
+      "options": ["Juan Rulfo", "Carlos Fuentes", "Octavio Paz", "Mario Vargas Llosa"],
+      "answer": 0,
+      "explanation": "Juan Rulfo wrote almost nothing else after 1955, yet he is counted among the most influential Latin American writers. Carlos Fuentes was a Mexican novelist, Octavio Paz a Mexican poet who won the 1990 Nobel Prize, and Mario Vargas Llosa a Peruvian novelist.",
+      "requires": ["lit-047"],
+      "source": {"label": "Wikipedia: Juan Rulfo", "url": "https://en.wikipedia.org/wiki/Juan_Rulfo"},
+      "learnMore": {"wiki": "Juan Rulfo"}
+    },
+    {
+      "id": "lit-049", "subject": "literature", "topic": "English literature", "type": "single", "added": "2026-12-05",
+      "intro": "Virginia Woolf called one Victorian novel 'one of the few English novels written for grown-up people.' It's subtitled 'A Study of Provincial Life.'",
+      "prompt": "Which novel was she praising?",
+      "options": ["Middlemarch", "Bleak House", "Vanity Fair", "Jude the Obscure"],
+      "answer": 0,
+      "explanation": "Middlemarch (1871 to 1872) follows the idealistic Dorothea Brooke, the ambitious doctor Lydgate and their neighbors in a Midlands town around the time of the 1832 Reform Act. Bleak House is Dickens's, Vanity Fair is Thackeray's, and Jude the Obscure is Hardy's.",
+      "source": {"label": "Wikipedia: Middlemarch", "url": "https://en.wikipedia.org/wiki/Middlemarch"},
+      "learnMore": {"wiki": "Middlemarch"}
+    },
+    {
+      "id": "lit-050", "subject": "literature", "topic": "English literature", "type": "single", "added": "2026-12-05",
+      "intro": "Middlemarch's author published under a man's name, partly so her fiction would be judged on its own and partly to keep her private life out of the reviews.",
+      "prompt": "Who wrote Middlemarch?",
+      "options": ["George Eliot", "Elizabeth Gaskell", "Charlotte Brontë", "George Sand"],
+      "answer": 0,
+      "explanation": "George Eliot was the pen name of Mary Ann Evans, who also wrote The Mill on the Floss and Silas Marner. George Sand was a different woman entirely, the French novelist Amantine Dupin. Charlotte Brontë published as Currer Bell, and Gaskell under her own married name.",
+      "requires": ["lit-049"],
+      "source": {"label": "Wikipedia: George Eliot", "url": "https://en.wikipedia.org/wiki/George_Eliot"},
+      "learnMore": {"wiki": "George Eliot"}
+    },
+    {
+      "id": "lit-i12", "subject": "literature", "topic": "Pen names", "type": "match", "added": "2026-12-05",
+      "intro": "Many famous writers are known by names they weren't born with.",
+      "prompt": "Match each pen name to the writer's real name.",
+      "pairs": [["Voltaire", "François-Marie Arouet"], ["Mark Twain", "Samuel Clemens"], ["Lewis Carroll", "Charles Dodgson"], ["Stendhal", "Marie-Henri Beyle"], ["Maxim Gorky", "Alexei Peshkov"]],
+      "pairAbout": ["French Enlightenment writer of Candide", "Took his name from a riverboat call for two fathoms' depth", "An Oxford mathematician who wrote Alice in Wonderland", "Took his name from a German town; wrote The Red and the Black", "His pen name means 'bitter' in Russian"],
+      "leftLabel": "Pen name",
+      "rightLabel": "Real name",
+      "explanation": "Voltaire was François-Marie Arouet, Mark Twain was Samuel Clemens, Lewis Carroll was Charles Dodgson, Stendhal was Marie-Henri Beyle and Maxim Gorky was Alexei Peshkov.",
+      "source": {"label": "Wikipedia: List of pen names", "url": "https://en.wikipedia.org/wiki/List_of_pen_names"},
+      "learnMore": {"wiki": "Pen name"}
     }
   ]
 }

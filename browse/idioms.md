@@ -1,6 +1,6 @@
 # Idioms
 
-43 questions. [Back to all subjects](README.md)
+53 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -558,6 +558,26 @@ Source: [Wikipedia: English-language idioms](https://en.wikipedia.org/wiki/Engli
 
 ---
 
+### Match each idiom to its meaning.
+
+*Each of these idioms has a story behind it, from Aesop to medieval cloth makers.*
+
+🔗 **Matching**
+
+| Idiom | Meaning |
+|---|---|
+| Sour grapes | Belittling what you couldn't get |
+| Send to Coventry | Refuse to speak to someone |
+| Grasp the nettle | Tackle a problem head-on |
+| A sop to Cerberus | A bribe to keep someone quiet |
+| On tenterhooks | In anxious suspense |
+
+Sour grapes comes from Aesop's fox, Coventry probably from the English Civil War, grasping the nettle from how nettles sting, Cerberus from the drugged cake in Virgil's Aeneid, and tenterhooks from the frames used to stretch wool cloth.
+
+Source: [Wikipedia: English-language idioms](https://en.wikipedia.org/wiki/English-language_idioms) · `idi-i11`
+
+---
+
 ## From myth
 
 ### What is someone's 'Achilles' heel'?
@@ -708,6 +728,24 @@ Source: [Wiktionary: by the skin of one's teeth](https://en.wiktionary.org/wiki/
 
 ---
 
+### What is a 'baptism of fire'?
+
+*This phrase traveled from the Gospels to the battlefield and then into everyday English.*
+
+- A) A hard first experience of something new ✅
+- B) A test of loyalty that ends in punishment
+- C) A final battle that decides a whole war
+- D) A public humiliation for a past mistake
+
+**Meaning:** A difficult or painful first experience of something, especially a new job or role.  
+**Tone and usage:** Neutral to sympathetic; often said with a wry smile afterward.  
+**In a sentence:** *"Her first day as press secretary was a baptism of fire: a scandal broke before lunch."*  
+**Origin:** In the Gospels, John the Baptist says the one coming after him will baptize 'with the Holy Ghost, and with fire' (Matthew 3:11). In the 19th century the French baptême du feu came to mean a soldier's first time under fire, and English borrowed that sense.
+
+Source: [Wiktionary: baptism of fire](https://en.wiktionary.org/wiki/baptism_of_fire) · `idi-042`
+
+---
+
 ## Numbers
 
 ### How many is a 'baker's dozen'?
@@ -763,6 +801,160 @@ Source: [Wikipedia: English-language idioms](https://en.wikipedia.org/wiki/Engli
 An Achilles' heel comes from Greek myth, the writing on the wall from the Book of Daniel, tilting at windmills from Don Quixote, meeting your Waterloo from Napoleon's 1815 defeat and a Potemkin village from Catherine the Great's tour of Crimea.
 
 Source: [Wikipedia: English-language idioms](https://en.wikipedia.org/wiki/English-language_idioms) · `idi-i07`
+
+---
+
+## From fables
+
+### What does 'sour grapes' mean?
+
+*This expression comes from one of Aesop's fables, which La Fontaine retold in French and Ivan Krylov in Russian.*
+
+- A) Pretending to scorn what you couldn't get ✅
+- B) A long-held grudge over an old argument
+- C) A small flaw that spoils something good
+- D) A reward that turns out to be worthless
+
+**Meaning:** Belittling something only because you failed to get it.  
+**Tone and usage:** Dismissive. Usually an accusation about someone else's motives.  
+**In a sentence:** *"His complaint that the prize was rigged sounded like sour grapes, since he'd praised the judges the year before."*  
+**Origin:** In 'The Fox and the Grapes,' a fox leaps again and again at a bunch of grapes hanging out of reach, then walks off saying they were probably sour anyway.
+
+Source: [Wiktionary: sour grapes](https://en.wiktionary.org/wiki/sour_grapes) · `idi-034`
+
+---
+
+### In the original fable, what was 'the lion's share'?
+
+*Most English speakers use this phrase loosely today, but the old fable behind it was harsher.*
+
+- A) All of it, taken by the lion ✅
+- B) Exactly half, split with the fox
+- C) The biggest part, about two thirds
+- D) Whatever was left after the others ate
+
+**Meaning:** The largest part of something. Originally, the whole of it.  
+**Tone and usage:** Neutral today, with a hint of unfairness when used about money or credit.  
+**In a sentence:** *"The lion's share of the new funding went to the three biggest universities."*  
+**Origin:** In Aesop's fable, a lion hunts with weaker animals (a cow, a goat and a sheep in the Roman poet Phaedrus's version). When the prey is divided, the lion claims each portion by a different right and dares anyone to touch the last one, so he gets it all.
+
+Source: [Wiktionary: lion's share](https://en.wiktionary.org/wiki/lion%27s_share) · `idi-035`
+
+---
+
+## Old trades
+
+### What does it mean to 'buy a pig in a poke'?
+
+*This warning has been in English since at least the 1500s, and several European languages have their own versions.*
+
+- A) Buy something without seeing it first ✅
+- B) Pay far too much for something cheap
+- C) Buy something you know was stolen
+- D) Buy more than you could ever need
+
+**Meaning:** Something bought or accepted without being inspected first.  
+**Tone and usage:** Cautionary. Implies the buyer was careless or tricked.  
+**In a sentence:** *"Signing the merger before seeing the audited accounts would be buying a pig in a poke."*  
+**Origin:** A poke was a sack, the same root as pocket and pouch. At a market, a sly seller might sell a 'piglet' in a tied sack that actually held a cat. French and German say to buy a cat in a pocket or sack, and the story may also be behind 'let the cat out of the bag.'
+
+Source: [Wiktionary: pig in a poke](https://en.wiktionary.org/wiki/pig_in_a_poke) · `idi-036`
+
+---
+
+### What does it mean to be 'on tenterhooks'?
+
+*This idiom comes from the medieval wool trade, and it's one of very few uses of its main word that survive.*
+
+- A) In anxious suspense, waiting to find something out ✅
+- B) Deep in debt and unable to pay it back
+- C) Firmly committed, with no way to back out
+- D) Working long hours for very little reward
+
+**Meaning:** In a state of anxious suspense.  
+**Tone and usage:** Neutral; often used about waiting for news or a result.  
+**In a sentence:** *"The whole newsroom was on tenterhooks until the jury came back."*  
+**Origin:** After weaving, wet wool cloth was stretched on a wooden frame called a tenter and held by hooked nails, the tenterhooks, so it would dry square without shrinking. To be on tenterhooks is to be stretched tight. The 'tenter grounds' where the frames stood gave names to streets in English towns.
+
+Source: [Wiktionary: on tenterhooks](https://en.wiktionary.org/wiki/on_tenterhooks) · `idi-040`
+
+---
+
+## British
+
+### What does it mean to 'send someone to Coventry'?
+
+*This British idiom names a real city in the English Midlands, though historians aren't sure why.*
+
+- A) Deliberately refuse to speak to them ✅
+- B) Give them a pointless, tiring errand
+- C) Move them to a much worse job
+- D) Make them pay for everyone's drinks
+
+**Meaning:** To ostracize someone by refusing to speak to or deal with them.  
+**Tone and usage:** Old-fashioned and British. Suggests a group punishment, as at a school or workplace.  
+**In a sentence:** *"After he crossed the picket line, his coworkers sent him to Coventry for months."*  
+**Origin:** The most popular theory points to the English Civil War of the 1640s, when Royalist prisoners were held in Coventry, a Parliamentarian stronghold whose people would have nothing to do with them. The historian Clarendon wrote of captured soldiers being sent there.
+
+Source: [Wiktionary: send to Coventry](https://en.wiktionary.org/wiki/send_to_Coventry) · `idi-037`
+
+---
+
+### What does it mean to 'grasp the nettle'?
+
+*This idiom is far more common in Britain and Australia than in the US, and it's a favorite of political speechwriters.*
+
+- A) Tackle a hard problem boldly and directly ✅
+- B) Cause yourself pain through carelessness
+- C) Hold on to a bad idea for far too long
+- D) Take credit for someone else's hard work
+
+**Meaning:** To deal with a difficult or unpleasant problem boldly and without delay.  
+**Tone and usage:** Approving. Often a call to action for leaders.  
+**In a sentence:** *"The new government will have to grasp the nettle of pension reform in its first year."*  
+**Origin:** Stinging nettles sting when brushed lightly, because their brittle hairs break off and inject irritants. Grab one firmly and the hairs are crushed flat and sting far less. An 18th-century verse by Aaron Hill puts it: 'Tender-handed stroke a nettle, / And it stings you for your pains; / Grasp it like a man of mettle, / And it soft as silk remains.'
+
+Source: [Wiktionary: grasp the nettle](https://en.wiktionary.org/wiki/grasp_the_nettle) · `idi-038`
+
+---
+
+## From mythology
+
+### What is 'a sop to Cerberus'?
+
+*This uncommon idiom draws on Greek and Roman myths about the journey to the underworld.*
+
+- A) A small bribe to quiet a troublesome person ✅
+- B) A warning that comes too late to be useful
+- C) A promise that can never actually be kept
+- D) A gift that brings bad luck to the receiver
+
+**Meaning:** A small concession or bribe given to pacify someone who could cause trouble.  
+**Tone and usage:** Literary and a little cynical.  
+**In a sentence:** *"The extra seat on the committee was a sop to Cerberus, meant to keep the loudest critic quiet."*  
+**Origin:** Cerberus is the three-headed dog guarding the entrance to the underworld. In Virgil's Aeneid, the Sibyl throws him a honey cake laced with a sleeping drug so that Aeneas can slip past. A sop was a piece of bread soaked in liquid, which is why we still call a token concession a sop.
+
+Source: [Wiktionary: sop to Cerberus](https://en.wiktionary.org/wiki/sop_to_Cerberus) · `idi-039`
+
+---
+
+## Military
+
+### What does it mean to 'spike someone's guns'?
+
+*Military history gave English this idiom, which dates from the age of muzzle-loading cannon.*
+
+- A) Thwart their plans before they can act ✅
+- B) Exaggerate their threat to scare others
+- C) Attack them using their own words
+- D) Secretly add to the strength of their side
+
+**Meaning:** To spoil someone's plans or take away their advantage before they can use it.  
+**Tone and usage:** Neutral to admiring; implies a clever preemptive move.  
+**In a sentence:** *"By releasing the bad numbers herself, the minister spiked the opposition's guns."*  
+**Origin:** Soldiers who overran an enemy battery but couldn't haul the cannon away would hammer a metal spike into the touchhole, the small vent used to fire the charge, making the gun useless.
+
+Source: [Wiktionary: spike someone's guns](https://en.wiktionary.org/wiki/spike_someone%27s_guns) · `idi-041`
 
 ---
 
