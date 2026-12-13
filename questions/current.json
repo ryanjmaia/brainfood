@@ -477,6 +477,157 @@
       "explanation": "British singer Raye is up for record, song and album of the year. Rosalía has nine nominations and Olivia Rodrigo seven. Taylor Swift's The Life of a Showgirl is among the album of the year nominees.",
       "source": {"label": "CBS News: Grammy Awards 2027 nominations list", "url": "https://www.cbsnews.com/news/grammy-awards-2027-nominations-list/"},
       "learnMore": {"wiki": "Grammy Award"}
+    },
+    {
+      "id": "cur-2612-41", "subject": "current", "topic": "World politics", "type": "single", "added": "2026-12-12", "expires": "2027-07-31",
+      "intro": "On December 10, 2026, Israel's parliament approved a new government by 58 votes to 50, ending Benjamin Netanyahu's long run in power. The new prime minister is a retired general who once commanded the country's armed forces.",
+      "prompt": "Who is Israel's new prime minister?",
+      "options": ["Gadi Eisenkot", "Benny Gantz", "Naftali Bennett", "Yair Lapid"],
+      "answer": 0,
+      "explanation": "Gadi Eisenkot, 66, a former chief of staff of the Israel Defense Forces, leads the centrist Yashar party, which won 21 seats in the October 27 election; he also won outside support from the Arab-led Ra'am party. Bennett and Lapid each served as prime minister in 2021 and 2022, and Gantz sat with Eisenkot in Netanyahu's war cabinet until both left in 2024.",
+      "source": {"label": "PBS NewsHour (AP): Eisenkot sworn in as Israel's next prime minister", "url": "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament"},
+      "learnMore": {"wiki": "Gadi Eisenkot"}
+    },
+    {
+      "id": "cur-2612-42", "subject": "current", "topic": "Economy", "type": "single", "added": "2026-12-12", "expires": "2027-06-30",
+      "intro": "On December 9, 2026, at its last meeting of the year, the Federal Reserve changed its benchmark interest rate for the second time in 2026, five days after a report showed the economy lost 6,000 jobs in November.",
+      "prompt": "What did the Fed do?",
+      "options": ["Raised it a quarter point, to 4 to 4.25%", "Cut it a quarter point, to 3.5 to 3.75%", "Held it steady at 3.75 to 4%", "Raised it half a point, to 4.25 to 4.5%"],
+      "answer": 0,
+      "explanation": "The Fed, chaired since May 2026 by Kevin Warsh, Jerome Powell's successor, raised rates a quarter point after a first hike in September. Its statement said economic activity was 'expanding at a strong pace' and spending had been resilient, despite President Trump's calls for cuts.",
+      "visual": {"kind": "timeline", "events": [{"year": "Sep 2026", "label": "First hike of the year, to 3.75 to 4%"}, {"year": "Dec 2026", "label": "Second hike, to 4 to 4.25%", "key": true}]},
+      "source": {"label": "Al Jazeera: US Federal Reserve raises interest rates in final meeting of the year", "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"},
+      "learnMore": {"wiki": "Federal Reserve"}
+    },
+    {
+      "id": "cur-2612-43", "subject": "current", "topic": "Sports", "type": "single", "added": "2026-12-12", "expires": "2027-08-31",
+      "intro": "On December 12, 2026, Ohio State wide receiver Jeremiah Smith won the Heisman Trophy by a 497-point margin, after leading major college football in receiving yards and touchdowns. He is the Buckeyes' first winner since quarterback Troy Smith in 2006.",
+      "prompt": "With his win, Ohio State tied which school for the most Heisman winners?",
+      "options": ["USC", "Notre Dame", "Oklahoma", "Alabama"],
+      "answer": 0,
+      "explanation": "Smith gave Ohio State its eighth Heisman, tying USC for the most. Notre Dame and Oklahoma have seven each. Smith caught 94 passes for 1,572 yards and 20 touchdowns, and Utah quarterback Devon Dampier finished second.",
+      "source": {"label": "NCAA.com: Ohio State's Jeremiah Smith wins 2026 Heisman Trophy", "url": "https://www.ncaa.com/news/football/article/2026-12-12/ohio-states-jeremiah-smith-wins-2026-heisman-trophy"},
+      "learnMore": {"wiki": "Heisman Trophy"}
+    },
+    {
+      "id": "cur-2612-44", "subject": "current", "topic": "Sports", "type": "single", "added": "2026-12-12", "expires": "2027-08-31",
+      "intro": "Max Verstappen won the season-ending Abu Dhabi Grand Prix on December 6, 2026, but the year belonged to a 20-year-old Mercedes driver who had clinched the title in Mexico City five weeks earlier.",
+      "prompt": "Who is the 2026 Formula 1 world champion?",
+      "options": ["Kimi Antonelli", "Oscar Piastri", "George Russell", "Lando Norris"],
+      "answer": 0,
+      "explanation": "Andrea Kimi Antonelli won 10 races and became the youngest champion in Formula 1 history, and Mercedes also took the constructors' title. Verstappen finished second in the standings and Russell, his teammate, third. Norris was the 2025 champion.",
+      "source": {"label": "Yahoo Sports (dpa): F1 season ends with youngest-ever champion", "url": "https://sports.yahoo.com/f1/articles/f1-season-ends-youngest-ever-050331385.html"},
+      "learnMore": {"wiki": "Andrea Kimi Antonelli"}
+    },
+    {
+      "id": "cur-2612-45", "subject": "current", "topic": "Sports", "type": "single", "added": "2026-12-12", "expires": "2027-08-31",
+      "intro": "Kimi Antonelli, who turned 20 in 2026, wrapped up the Formula 1 drivers' title with four races to spare, the first world championship for a driver from his country in more than 70 years.",
+      "prompt": "He's the first Italian champion since whom?",
+      "options": ["Alberto Ascari", "Giuseppe Farina", "Michele Alboreto", "Riccardo Patrese"],
+      "answer": 0,
+      "explanation": "Alberto Ascari won back-to-back titles for Ferrari in 1952 and 1953. Giuseppe Farina, another Italian, was the sport's very first champion, in 1950. Alboreto and Patrese were both championship runners-up, in 1985 and 1992.",
+      "source": {"label": "Yahoo Sports (dpa): F1 season ends with youngest-ever champion", "url": "https://sports.yahoo.com/f1/articles/f1-season-ends-youngest-ever-050331385.html"},
+      "learnMore": {"wiki": "Alberto Ascari"}
+    },
+    {
+      "id": "cur-2612-46", "subject": "current", "topic": "Culture", "type": "single", "added": "2026-12-12", "expires": "2027-06-30",
+      "intro": "Nominations for the 84th Golden Globes were announced on December 7, 2026. The ceremony is on January 10, hosted for the third year in a row by the comedian Nikki Glaser.",
+      "prompt": "Which film leads the nominations, with nine?",
+      "options": ["The Odyssey", "The Invite", "Dune: Part Three", "Project Hail Mary"],
+      "answer": 0,
+      "explanation": "Christopher Nolan's The Odyssey, his version of Homer's epic, earned nine nominations, and The Invite was next with seven. On the television side, the second season of Beef led with five.",
+      "source": {"label": "PBS NewsHour (AP): Here's the full list of nominees for the 2027 Golden Globes", "url": "https://www.pbs.org/newshour/arts/heres-the-full-list-of-nominees-for-the-2027-golden-globes"},
+      "learnMore": {"wiki": "Golden Globe Awards"}
+    },
+    {
+      "id": "cur-2612-47", "subject": "current", "topic": "World politics", "type": "single", "added": "2026-12-12", "expires": "2027-06-30",
+      "intro": "On December 11, 2026, after back-to-back phone calls with Donald Trump, both Vladimir Putin and Volodymyr Zelensky backed two short holiday truces. The two sides also planned a swap of 1,702 prisoners each.",
+      "prompt": "Which holidays do the two truces cover?",
+      "options": ["New Year and Orthodox Christmas", "Western Christmas and Epiphany", "St. Nicholas Day and Christmas", "Christmas Eve and Hanukkah"],
+      "answer": 0,
+      "explanation": "One truce runs from December 31 to January 2, and the other from January 6 to 8, around Orthodox Christmas on January 7. A third pause over Western Christmas, December 24 to 26, was still being discussed. Earlier truces in the war mostly collapsed amid claims of violations.",
+      "source": {"label": "Al Jazeera: Russia, Ukraine agree holiday ceasefire. Will it hold?", "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"},
+      "learnMore": {"wiki": "Russo-Ukrainian war"}
+    },
+    {
+      "id": "cur-2612-48", "subject": "current", "topic": "Elections", "type": "single", "added": "2026-12-12", "expires": "2027-08-31",
+      "intro": "On December 5, 2026, Gambia's President Adama Barrow, in office since 2017, won a third term with about 39% of the vote, ahead of the veteran opposition leader Ousainou Darboe. Turnout was close to 69%.",
+      "prompt": "How do Gambians cast their votes?",
+      "options": ["By dropping a marble into a candidate's drum", "By dipping a finger in a candidate's ink pot", "By lining up behind a candidate's poster", "By punching a hole in a paper ballot card"],
+      "answer": 0,
+      "explanation": "Each candidate has a metal drum marked with their photo, and a marble dropped in rings a bell inside, so officials can hear that one vote was cast. The system dates to the 1960s and was meant to help voters who couldn't read. Many countries mark voters' fingers with ink, but only to stop them voting twice.",
+      "source": {"label": "Al Jazeera: The Gambia's incumbent Barrow re-elected for third presidential term", "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"},
+      "learnMore": {"wiki": "2026 Gambian presidential election"}
+    },
+    {
+      "id": "cur-2612-49", "subject": "current", "topic": "Culture", "type": "single", "added": "2026-12-12", "expires": "2027-08-31",
+      "intro": "In early December 2026, UNESCO added 60 traditions to its intangible cultural heritage lists, from Spain's jota to Japanese calligraphy, bringing the total to 903 in 161 countries. The committee met in the host country for the first time, and that country's cuisine was inscribed as a whole.",
+      "prompt": "Which country hosted the meeting?",
+      "options": ["China", "India", "Morocco", "Peru"],
+      "answer": 0,
+      "explanation": "The committee met in Xiamen, in China's Fujian province, from November 30 to December 5, and inscribed Chinese cuisine in its entirety. India, which hosted the 2025 session, joined 16 Arab countries in the shared listing for henna.",
+      "source": {"label": "CCTV (Xinhua): UNESCO meeting in China adds 60 elements to intangible cultural heritage lists", "url": "https://english.cctv.com/2026/12/06/ARTIn0LiFDXvEg0HGNtam6Rh261206.shtml"},
+      "learnMore": {"wiki": "Intangible cultural heritage"}
+    },
+    {
+      "id": "cur-2612-50", "subject": "current", "topic": "Culture", "type": "single", "added": "2026-12-12", "expires": "2027-08-31",
+      "intro": "One of the traditions UNESCO inscribed in December 2026 is a game played on ordinary streets with wooden paddles, a plank for a net and a tennis ball with its felt stripped off. It was invented by Black islanders shut out of the colonial lawn tennis clubs.",
+      "prompt": "Where does road tennis come from?",
+      "options": ["Barbados", "Jamaica", "Trinidad and Tobago", "Saint Lucia"],
+      "answer": 0,
+      "explanation": "Barbadians have played road tennis for generations, on a court chalked onto the road, and it is often called the island's own sport. It joined 55 other elements added to UNESCO's Representative List at the session in Xiamen, China.",
+      "source": {"label": "Wanderlust: UNESCO adds 60 living traditions to its Intangible Cultural Heritage lists", "url": "https://www.wanderlustmagazine.com/news/from-chinese-cuisine-to-barbadian-road-tennis-unesco-adds-60-living-traditions-to-its-intangible-cultural-heritage-lists/"},
+      "learnMore": {"wiki": "Road tennis"}
+    },
+    {
+      "id": "cur-2612-51", "subject": "current", "topic": "Courts", "type": "single", "added": "2026-12-12", "expires": "2027-06-30",
+      "intro": "On December 9, 2026, the Supreme Court ruled 9 to 0 in Salazar v. Paramount Global that a man who signed up for a sports newsletter could sue under a 1988 privacy law. Congress passed that law after a newspaper printed a Supreme Court nominee's video rental history.",
+      "prompt": "Whose rental history prompted the law?",
+      "options": ["Robert Bork", "Clarence Thomas", "Douglas Ginsburg", "Anthony Kennedy"],
+      "answer": 0,
+      "explanation": "In 1987, Washington's City Paper published the list of videos Robert Bork's family had rented, and Congress passed the Video Privacy Protection Act the next year. Writing for the court, Justice Neil Gorsuch said a 'consumer' under the law can subscribe to any good or service from a video provider, not only videos. Ginsburg, nominated after Bork, withdrew, and Kennedy got the seat.",
+      "source": {"label": "TheWrap: Supreme Court unanimously rules against Paramount in video privacy law dispute", "url": "https://www.thewrap.com/industry-news/public-policy-legal/supreme-court-unanimously-rules-against-paramount-video-privacy-law-dispute/"},
+      "learnMore": {"wiki": "Video Privacy Protection Act"}
+    },
+    {
+      "id": "cur-2612-52", "subject": "current", "topic": "Science", "type": "single", "added": "2026-12-12", "expires": "2027-09-30",
+      "intro": "In December 2026, the University of Tübingen announced that two bird figurines carved from mammoth ivory, each about 2 centimeters long and some 40,000 years old, had been named a 'find of the year.' One seems to show a bird tending its eggs.",
+      "prompt": "In which cave in southwestern Germany were they found?",
+      "options": ["Hohle Fels", "Vogelherd", "Geissenklösterle", "Hohlenstein-Stadel"],
+      "answer": 0,
+      "explanation": "Hohle Fels, in the Swabian Jura, has already given us the Venus of Hohle Fels, the oldest undisputed figure of a human, and a bone flute of the same age. Vogelherd yielded tiny ivory animals, Geissenklösterle more early flutes, and Hohlenstein-Stadel the Lion-man.",
+      "source": {"label": "ScienceDaily (University of Tübingen): 40,000-year-old masterpieces named 'find of the year'", "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm"},
+      "learnMore": {"wiki": "Hohle Fels"}
+    },
+    {
+      "id": "cur-2612-53", "subject": "current", "topic": "Space", "type": "single", "added": "2026-12-12", "expires": "2027-08-31",
+      "intro": "On November 21, 2026, after an eight-year trip with nine flybys of Earth, Venus and Mercury, the BepiColombo mission went into orbit around Mercury. It is named for an Italian mathematician who helped plan the flights of NASA's Mariner 10.",
+      "prompt": "Which two space agencies built it?",
+      "options": ["Europe's ESA and Japan's JAXA", "NASA and Europe's ESA", "Japan's JAXA and India's ISRO", "Europe's ESA and China's CNSA"],
+      "answer": 0,
+      "explanation": "BepiColombo carries two orbiters, ESA's Mercury Planetary Orbiter and JAXA's Mio, which separated on December 9 and 10 to study the planet and its magnetic field. The last spacecraft to orbit Mercury was NASA's MESSENGER, from 2011 until it crashed into the planet in 2015.",
+      "source": {"label": "AP via NY1: Little Mercury gets its first visitor in years", "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/22/little-mercury-gets-its-first-visitor-in-years-as-a-pair-of-spacecraft-loop-into-orbit"},
+      "learnMore": {"wiki": "BepiColombo"}
+    },
+    {
+      "id": "cur-2612-54", "subject": "current", "topic": "Culture", "type": "multi", "added": "2026-12-12", "expires": "2027-06-30",
+      "intro": "The 49th Kennedy Center Honors were held on December 7, 2026, at Capital One Arena, the first time the ceremony was held away from the Kennedy Center. Garth Brooks and Trisha Yearwood sang for one of the honorees.",
+      "prompt": "Which of these were among this year's honorees?",
+      "options": ["Paul Anka", "David Mamet", "Sylvester Stallone", "Dolly Parton"],
+      "answer": [0, 1],
+      "explanation": "The 2026 class was Paul Anka, David Foster, Andy Garcia, David Mamet and Barbara Mandrell, the country star Brooks and Yearwood sang for. Sylvester Stallone was honored in 2025 and Dolly Parton in 2006. The show airs December 27 on CBS.",
+      "source": {"label": "Deseret News: Kennedy Center Honors moves across town", "url": "https://www.deseret.com/entertainment/2026/12/08/kennedy-center-honors-moves-across-town-as-center-is-under-renovation/"},
+      "learnMore": {"wiki": "Kennedy Center Honors"}
+    },
+    {
+      "id": "cur-2612-55", "subject": "current", "topic": "Culture", "type": "single", "added": "2026-12-12", "expires": "2027-09-30",
+      "intro": "Time magazine announced its 2026 Person of the Year on December 10. A year earlier it had honored a group it called 'the Architects of AI,' and this year it picked one of them alone.",
+      "prompt": "Who is Time's 2026 Person of the Year?",
+      "options": ["Dario Amodei", "Sam Altman", "Jensen Huang", "Demis Hassabis"],
+      "answer": 0,
+      "explanation": "Time chose Dario Amodei, co-founder and CEO of Anthropic, the company that makes Claude, 'for pioneering a new form of intelligence.' He is the eighth business leader to get the title on his own. Altman runs OpenAI, Huang runs Nvidia and Hassabis runs Google DeepMind.",
+      "source": {"label": "Scripps News: Why Time named Anthropic CEO Dario Amodei its 2026 Person of the Year", "url": "https://www.scrippsnews.com/us-news/why-time-named-anthropic-ceo-dario-amodei-its-2026-person-of-the-year"},
+      "learnMore": {"wiki": "Time Person of the Year"}
     }
   ]
 }

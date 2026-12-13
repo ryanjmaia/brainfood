@@ -874,6 +874,86 @@
       "explanation": "A typical adult has 206 bones, more than half of them in the hands and feet. The skull has 22, each hand 27, and the smallest is the stapes in the middle ear, about 3 mm long.",
       "source": {"label": "Wikipedia: List of bones of the human skeleton", "url": "https://en.wikipedia.org/wiki/List_of_bones_of_the_human_skeleton"},
       "learnMore": {"wiki": "Human skeleton"}
+    },
+    {
+      "id": "sci-049", "subject": "science", "topic": "Astronomy", "type": "single", "added": "2026-12-12",
+      "intro": "In 1930, on the ship taking him from India to study in England, the 19-year-old Subrahmanyan Chandrasekhar calculated that a white dwarf star cannot hold itself up if it is more massive than about 1.4 Suns. He shared the 1983 Nobel Prize in Physics.",
+      "prompt": "What happens to a white dwarf pushed past that limit?",
+      "options": ["It collapses, or blows apart as a supernova", "It slowly cools into a dark black dwarf", "It swells back up into a red giant", "It splits into a pair of smaller stars"],
+      "answer": 0,
+      "explanation": "Past the Chandrasekhar limit, the pressure of tightly packed electrons can no longer resist gravity. A white dwarf that gains matter from a companion star usually explodes as a Type Ia supernova, and the cores of bigger stars collapse into neutron stars or black holes. Black dwarfs are white dwarfs that have cooled completely, which takes far longer than the universe has existed.",
+      "eli5": "A white dwarf is held up by electrons that refuse to be squeezed into the same space, like people in a packed elevator who won't stand any closer. Pile on too much weight and even they give way, and the star caves in.",
+      "source": {"label": "Wikipedia: Chandrasekhar limit", "url": "https://en.wikipedia.org/wiki/Chandrasekhar_limit"},
+      "learnMore": {"wiki": "Chandrasekhar limit"}
+    },
+    {
+      "id": "sci-050", "subject": "science", "topic": "Medicine", "type": "single", "added": "2026-12-12",
+      "intro": "Sickle cell disease comes from a single change in the gene for hemoglobin, and two copies of it can be fatal without treatment. Yet in parts of sub-Saharan Africa, a fifth or more of people carry one copy.",
+      "prompt": "Why has the gene stayed so common there?",
+      "options": ["One copy helps protect against malaria", "One copy helps the body cope with heat", "It spread through a few royal lineages", "It helps blood carry oxygen at altitude"],
+      "answer": 0,
+      "explanation": "People with one copy, called sickle cell trait, are much less likely to die of severe malaria, so in malarial regions the gene is favored even though two copies cause the disease. It's the textbook case of heterozygote advantage, natural selection keeping a harmful gene in circulation.",
+      "eli5": "Imagine a gene that gives you an umbrella against malaria, but if you inherit two umbrellas they jam the door. Where malaria is everywhere, having one umbrella helps so much that the gene keeps getting passed on.",
+      "source": {"label": "Wikipedia: Sickle cell trait", "url": "https://en.wikipedia.org/wiki/Sickle_cell_trait"},
+      "learnMore": {"wiki": "Sickle cell trait"}
+    },
+    {
+      "id": "sci-051", "subject": "science", "topic": "Chemistry", "type": "single", "added": "2026-12-12",
+      "intro": "When Dmitri Mendeleev arranged the 63 known elements by atomic weight in 1869, others had tried similar tables, but his was the one the world remembered.",
+      "prompt": "What did he do that convinced chemists?",
+      "options": ["Left gaps and predicted elements yet to be found", "Arranged the elements by their count of protons", "Sorted the elements by the year of their discovery", "Grouped the elements by their color and smell"],
+      "answer": 0,
+      "explanation": "Mendeleev left blanks and predicted the properties of 'eka-aluminium' and 'eka-silicon,' which matched gallium (found in 1875) and germanium (1886) closely. Ordering by proton count, the atomic number, came only after Henry Moseley's X-ray work in 1913.",
+      "source": {"label": "Wikipedia: Dmitri Mendeleev", "url": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev"},
+      "learnMore": {"wiki": "History of the periodic table"}
+    },
+    {
+      "id": "sci-052", "subject": "science", "topic": "Biology", "type": "multi", "added": "2026-12-12",
+      "intro": "In 1967, after many journals turned her paper down, the biologist Lynn Margulis argued that some parts of our cells were once free-living bacteria, swallowed by an ancestral cell and never digested. Genetic evidence later proved her right.",
+      "prompt": "Which of these are thought to descend from once free-living bacteria?",
+      "options": ["Mitochondria", "Chloroplasts", "The nucleus", "The cell membrane"],
+      "answer": [0, 1],
+      "explanation": "Mitochondria and chloroplasts have their own small circular DNA, divide on their own like bacteria and are wrapped in double membranes, the signs of endosymbiosis. Mitochondria came from bacteria related to today's alphaproteobacteria, chloroplasts from cyanobacteria. The nucleus and the outer cell membrane did not come from swallowed bacteria.",
+      "eli5": "Long ago, a big cell gulped down a smaller one but didn't digest it. The little one stayed, made energy for its host, and got free food and shelter in return. Its great-great-grandchildren are the power stations in your cells today.",
+      "source": {"label": "Wikipedia: Symbiogenesis", "url": "https://en.wikipedia.org/wiki/Symbiogenesis"},
+      "learnMore": {"wiki": "Symbiogenesis"}
+    },
+    {
+      "id": "sci-053", "subject": "science", "topic": "Earth science", "type": "single", "added": "2026-12-12",
+      "intro": "In the 1950s and '60s, research ships towing magnetometers found that the rock of the ocean floor is striped, with bands running parallel to the mid-ocean ridges and mirroring each other on either side.",
+      "prompt": "What do the stripes record?",
+      "options": ["Flips in Earth's magnetic field as new crust formed", "Layers of iron-rich mud laid down in each ice age", "The paths of ancient currents across the seabed", "Cracks left by earthquakes along old plate edges"],
+      "answer": 0,
+      "explanation": "As lava cools at a ridge, its iron minerals lock in the direction of Earth's magnetic field, which has reversed many times. Matching stripes on both sides showed the seafloor was spreading apart, as Fred Vine and Drummond Matthews argued in 1963, and became the clinching evidence for plate tectonics.",
+      "eli5": "Picture two conveyor belts rolling out of a crack in opposite directions, with a stamp printing 'north' or 'south' on them as they go. Every time the stamp switches, a new stripe starts, and the pattern on both belts matches.",
+      "source": {"label": "Wikipedia: Vine–Matthews–Morley hypothesis", "url": "https://en.wikipedia.org/wiki/Vine%E2%80%93Matthews%E2%80%93Morley_hypothesis"},
+      "learnMore": {"wiki": "Seafloor spreading", "visuals": [{"kind": "flow", "steps": [{"title": "Magma rises", "text": "Molten rock wells up at the mid-ocean ridge."}, {"title": "Rock cools", "text": "Iron minerals line up with Earth's magnetic field and freeze in place."}, {"title": "Field flips", "text": "Every few hundred thousand years, on average, north and south swap."}, {"title": "Stripes", "text": "The seafloor carries a record of flips outward on both sides, like a tape recorder."}], "caption": "How seafloor spreading made magnetic stripes"}]}
+    },
+    {
+      "id": "sci-i24", "subject": "science", "topic": "Human body", "type": "estimate", "added": "2026-12-12",
+      "intro": "For decades, textbooks repeated a round number for the neurons in the human brain. In 2009, the Brazilian neuroscientist Suzana Herculano-Houzel actually counted them, by dissolving brains into a soup and counting the cell nuclei.",
+      "prompt": "About how many neurons does the human brain have, in billions?",
+      "min": 0,
+      "max": 250,
+      "step": 1,
+      "answer": 86,
+      "tolerance": 15,
+      "unit": "billion",
+      "explanation": "Her count came to about 86 billion, not the 100 billion often quoted. Some 69 billion of them are in the cerebellum at the back of the brain, and only about 16 billion in the cerebral cortex.",
+      "source": {"label": "Wikipedia: Suzana Herculano-Houzel", "url": "https://en.wikipedia.org/wiki/Suzana_Herculano-Houzel"},
+      "learnMore": {"wiki": "Neuron"}
+    },
+    {
+      "id": "sci-i25", "subject": "science", "topic": "Chemistry", "type": "match", "added": "2026-12-12",
+      "intro": "Most chemical symbols come from English names, but a few come from Latin or German, which is why they look nothing like the element's name.",
+      "prompt": "Match each symbol to its element.",
+      "pairs": [["Pb", "Lead"], ["Na", "Sodium"], ["K", "Potassium"], ["Sn", "Tin"], ["W", "Tungsten"]],
+      "pairAbout": ["Latin plumbum, which also gave us 'plumbing'", "Latin natrium, from natron, a mineral salt", "Latin kalium, from an Arabic word for plant ashes", "Latin stannum", "German Wolfram, from the mineral wolframite"],
+      "leftLabel": "Symbol",
+      "rightLabel": "Element",
+      "explanation": "Lead is Pb (plumbum), sodium Na (natrium), potassium K (kalium), tin Sn (stannum) and tungsten W (Wolfram). Iron (Fe, ferrum), gold (Au, aurum) and silver (Ag, argentum) follow the same pattern.",
+      "source": {"label": "Wikipedia: Chemical symbol", "url": "https://en.wikipedia.org/wiki/Chemical_symbol"},
+      "learnMore": {"wiki": "Chemical symbol"}
     }
   ]
 }

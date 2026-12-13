@@ -1,6 +1,6 @@
 # Geography
 
-68 questions. [Back to all subjects](README.md)
+74 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -85,6 +85,21 @@ Source: [Wikipedia: Amazon River](https://en.wikipedia.org/wiki/Amazon_River) ·
 Answers: Nile, Amazon, Danube, Mekong, Volga, Indus and Rhine.
 
 Source: [Wikipedia: List of rivers by length](https://en.wikipedia.org/wiki/List_of_rivers_by_length) · `geo-i25`
+
+---
+
+### Sort these rivers by the ocean they reach.
+
+*Africa and Asia drain to two different oceans: some great rivers flow west and north toward the Atlantic and its seas, others south and east to the Indian Ocean.*
+
+🗂️ **Sort into groups**
+
+- **Atlantic Ocean or its seas:** Congo, Niger, Nile, Rhine
+- **Indian Ocean or its seas:** Zambezi, Limpopo, Indus, Ganges
+
+The Congo and Niger empty into the Atlantic, the Nile into the Mediterranean and the Rhine into the North Sea, both arms of the Atlantic. The Zambezi and Limpopo reach the Indian Ocean through Mozambique, the Indus flows into the Arabian Sea and the Ganges into the Bay of Bengal.
+
+Source: [Wikipedia: List of rivers by discharge](https://en.wikipedia.org/wiki/List_of_rivers_by_discharge) · `geo-i28`
 
 ---
 
@@ -775,6 +790,31 @@ Source: [Wikipedia: Equator](https://en.wikipedia.org/wiki/Equator) · `geo-022`
 
 ---
 
+### Which of these capitals lie south of the equator?
+
+*Several capital cities sit within a few hundred kilometers of the equator, some just north of it and some just south.*
+
+_Select all that apply._
+
+_The app shows four of these at a time, with one to four correct:_
+
+- Nairobi ✅
+- Jakarta ✅
+- Quito ✅
+- Kinshasa ✅
+- Lima ✅
+- Kampala (Just north, at about 0.3°N, on the shores of Lake Victoria.)
+- Bogotá
+- Libreville (Just north, at about 0.4°N; the equator crosses Gabon a little to the south.)
+- Singapore (About 1.3°N, roughly 140 km north of the equator.)
+- Mogadishu (About 2°N; the equator crosses southern Somalia.)
+
+Nairobi is at about 1.3°S, Jakarta 6°S, Kinshasa 4°S and Lima 12°S. Kampala, Bogotá, Libreville, Singapore and Mogadishu are all just north of the line.
+
+Source: [Wikipedia: Equator](https://en.wikipedia.org/wiki/Equator) · `geo-046`
+
+---
+
 ## Landforms
 
 ### About how far below sea level is the Dead Sea's shore?
@@ -862,6 +902,23 @@ Source: [Wikipedia: Malawi](https://en.wikipedia.org/wiki/Malawi) · `geo-034`
 Tunisia is the northernmost country in Africa, between Algeria and Libya. The ruins of ancient Carthage, Rome's great rival, are on the outskirts of its capital, Tunis.
 
 Source: [Wikipedia: Tunisia](https://en.wikipedia.org/wiki/Tunisia) · `geo-036`
+
+---
+
+### Which country is it?
+
+*This kingdom's lowest point is about 1,400 meters above sea level, the highest low point of any country, and it is completely surrounded by a single neighbor.*
+
+- A) Lesotho ✅
+- B) Eswatini
+- C) Bhutan
+- D) Andorra
+
+Lesotho is entirely enclosed by South Africa, and its whole territory lies above 1,000 meters, which earned it the nickname 'Kingdom in the Sky.' Eswatini also borders Mozambique, and Bhutan and Andorra each have two neighbors.
+
+🗺️ *The app shows a map here: Lesotho is one of only three countries entirely surrounded by another, along with San Marino and Vatican City.*
+
+Source: [Wikipedia: Lesotho](https://en.wikipedia.org/wiki/Lesotho) · `geo-044`
 
 ---
 
@@ -1048,6 +1105,51 @@ Source: [Wikipedia: List of countries by length of coastline](https://en.wikiped
 The Darién Gap straddles the border of Panama and Colombia, where Central America meets South America. No road has ever been built through it, and in 2023 more than half a million migrants crossed it on foot heading north.
 
 Source: [Wikipedia: Darién Gap](https://en.wikipedia.org/wiki/Dari%C3%A9n_Gap) · `geo-041`
+
+---
+
+## Middle East
+
+### Which country is it?
+
+*This country has coastlines on two very different bodies of water: an enclosed inland sea, famous for caviar, to the north, and one of the world's busiest oil-shipping routes to the south.*
+
+- A) Iran ✅
+- B) Iraq
+- C) Turkmenistan
+- D) Saudi Arabia
+
+Iran borders the Caspian Sea to the north and the Persian Gulf and Gulf of Oman to the south. Turkmenistan touches only the Caspian, and Iraq and Saudi Arabia reach the Persian Gulf but not the Caspian.
+
+Source: [Wikipedia: Geography of Iran](https://en.wikipedia.org/wiki/Geography_of_Iran) · `geo-043`
+
+---
+
+## Central America
+
+### Tap Belize.
+
+*The only country in Central America where English is the official language, this former British colony is fringed by the second-longest barrier reef in the world.*
+
+🗺️ **Map question.** Answer: **Belize**
+
+Belize sits on the Caribbean coast south of Mexico's Yucatán and east of Guatemala, which claimed its territory for decades. Its capital moved inland from Belize City to Belmopan after Hurricane Hattie in 1961. The Belize Barrier Reef is second only to Australia's Great Barrier Reef.
+
+Source: [Wikipedia: Belize](https://en.wikipedia.org/wiki/Belize) · `geo-045`
+
+---
+
+## Baltic states
+
+### Label these countries.
+
+*Estonia, Latvia and Lithuania were annexed by the Soviet Union in 1940 and regained independence in 1991. Estonian is the only one of their languages that isn't Indo-European; it's close to Finnish.*
+
+🗺️ **Label the map:** Estonia, Latvia, Lithuania, Belarus
+
+From north to south: Estonia, with its capital Tallinn across the gulf from Helsinki; Latvia, whose capital Riga is the largest Baltic city; and Lithuania, capital Vilnius. Landlocked Belarus lies to the southeast. Latvian and Lithuanian are the last surviving Baltic languages.
+
+Source: [Wikipedia: Baltic states](https://en.wikipedia.org/wiki/Baltic_states) · `geo-i27`
 
 ---
 

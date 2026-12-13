@@ -654,6 +654,100 @@
       "explanation": "It has 720 seats since the 2024 election, from 96 for Germany down to 6 each for Cyprus, Luxembourg and Malta. Smaller countries get more seats per person than big ones, a principle called degressive proportionality.",
       "source": {"label": "Wikipedia: European Parliament", "url": "https://en.wikipedia.org/wiki/European_Parliament"},
       "learnMore": {"wiki": "European Parliament"}
+    },
+    {
+      "id": "pol-038", "subject": "politics", "topic": "Political ideas", "type": "single", "added": "2026-12-12",
+      "intro": "In 1971, the Chicago economist George Stigler published 'The Theory of Economic Regulation,' a paper that changed how economists think about government agencies. He won the Nobel memorial prize in economics in 1982.",
+      "prompt": "What is 'regulatory capture'?",
+      "options": ["When an agency comes to serve the industry it oversees", "When a government takes over a private firm by decree", "When courts strike down an agency's rules as overreach", "When rival agencies fight over who oversees a market"],
+      "answer": 0,
+      "explanation": "Stigler argued that regulation is often 'acquired by the industry and is designed and operated primarily for its benefit.' The industry has far more at stake than the scattered public, and staff move between agency and industry jobs, the 'revolving door.' A government takeover by decree is nationalization.",
+      "source": {"label": "Wikipedia: Regulatory capture", "url": "https://en.wikipedia.org/wiki/Regulatory_capture"},
+      "learnMore": {"wiki": "Regulatory capture"}
+    },
+    {
+      "id": "pol-039", "subject": "politics", "topic": "Elections", "type": "single", "added": "2026-12-12",
+      "intro": "The economist Kenneth Arrow published this result in 1951, in his book Social Choice and Individual Values, and it founded a whole field of study.",
+      "prompt": "What does Arrow's impossibility theorem show?",
+      "options": ["No ranked voting system can meet a few basic fairness rules at once", "No election system can be made fully secure against determined fraud", "No democracy can survive for long without a free and open press", "No voting system can avoid ties when three candidates are running"],
+      "answer": 0,
+      "explanation": "With three or more options, no rule for turning voters' rankings into a group ranking can meet a short list of reasonable conditions, such as having no dictator and not letting a third option flip the order of the other two. It doesn't make voting pointless; it means every system makes trade-offs.",
+      "eli5": "Three friends rank pizza, tacos and sushi differently. You can end up with most preferring pizza to tacos, most preferring tacos to sushi, and most preferring sushi to pizza: a loop with no fair winner. Arrow proved every ranking method runs into some version of this.",
+      "source": {"label": "Wikipedia: Arrow's impossibility theorem", "url": "https://en.wikipedia.org/wiki/Arrow's_impossibility_theorem"},
+      "learnMore": {"wiki": "Arrow's impossibility theorem"}
+    },
+    {
+      "id": "pol-040", "subject": "politics", "topic": "Political systems", "type": "single", "added": "2026-12-12",
+      "intro": "This small country has two heads of state at the same time, and neither is a citizen: the president of France and the Catholic bishop of Urgell, in Spain.",
+      "prompt": "Which country is it?",
+      "options": ["Andorra", "San Marino", "Monaco", "Liechtenstein"],
+      "answer": 0,
+      "explanation": "Andorra's co-principality goes back to a 1278 agreement between the Count of Foix, whose rights passed to the French head of state, and the Bishop of Urgell. Since its 1993 constitution, the co-princes' role is largely ceremonial. San Marino also has two heads of state, the captains regent, but they are citizens elected for six months at a time.",
+      "source": {"label": "Wikipedia: Co-princes of Andorra", "url": "https://en.wikipedia.org/wiki/Co-princes_of_Andorra"},
+      "learnMore": {"wiki": "Co-princes of Andorra"}
+    },
+    {
+      "id": "pol-041", "subject": "politics", "topic": "International relations", "type": "single", "added": "2026-12-12",
+      "intro": "In his annual message to Congress in December 1823, President James Monroe laid down a principle the United States would invoke for two centuries. Its main author was his secretary of state, John Quincy Adams.",
+      "prompt": "What did the Monroe Doctrine declare?",
+      "options": ["The Americas were closed to new European colonies", "The US would buy any European colony offered for sale", "Slavery would be barred from all new western territory", "Trade with Europe would require payment in gold coin"],
+      "answer": 0,
+      "explanation": "Monroe warned European powers against new colonies or intervention in the newly independent Latin American republics, and promised in return that the US would stay out of Europe's affairs. Theodore Roosevelt's 1904 Corollary stretched it to justify US intervention in the region itself.",
+      "source": {"label": "Wikipedia: Monroe Doctrine", "url": "https://en.wikipedia.org/wiki/Monroe_Doctrine"},
+      "learnMore": {"wiki": "Monroe Doctrine"}
+    },
+    {
+      "id": "pol-042", "subject": "politics", "topic": "Elections", "type": "single", "added": "2026-12-12",
+      "intro": "In classical Athens, most public offices, including the Council of 500, were not filled by election. Aristotle considered the method Athens used the truly democratic one, and election the oligarchic one.",
+      "prompt": "How were they filled?",
+      "options": ["By drawing lots among willing citizens", "By rotation by age among the oldest men", "By appointment from the leading general", "By auction to the wealthiest bidders"],
+      "answer": 0,
+      "explanation": "Athenians used sortition, choosing officials by lot, sometimes with a slotted stone machine called a kleroterion. Generals were elected, since skill mattered. Citizens' assemblies chosen by lot, like Ireland's in 2016 to 2018, have revived the idea.",
+      "source": {"label": "Wikipedia: Sortition", "url": "https://en.wikipedia.org/wiki/Sortition"},
+      "learnMore": {"wiki": "Sortition"}
+    },
+    {
+      "id": "pol-043", "subject": "politics", "topic": "International relations", "type": "single", "added": "2026-12-12",
+      "intro": "In 1990, a Harvard political scientist coined a term for a country's ability to get what it wants through the appeal of its culture, values and policies rather than through force or payment.",
+      "prompt": "Who coined the term 'soft power'?",
+      "options": ["Joseph Nye", "Samuel Huntington", "Francis Fukuyama", "Henry Kissinger"],
+      "answer": 0,
+      "explanation": "Joseph Nye introduced the term in his 1990 book Bound to Lead and developed it in Soft Power (2004), contrasting it with 'hard power,' military force and economic pressure. Huntington wrote The Clash of Civilizations and Fukuyama The End of History.",
+      "source": {"label": "Wikipedia: Soft power", "url": "https://en.wikipedia.org/wiki/Soft_power"},
+      "learnMore": {"wiki": "Soft power"}
+    },
+    {
+      "id": "pol-044", "subject": "politics", "topic": "Elections", "type": "multi", "added": "2026-12-12",
+      "intro": "More than 20 countries have laws requiring citizens to vote, though only some of them actually punish people who don't.",
+      "prompt": "Which of these countries have compulsory voting?",
+      "options": ["Australia", "Brazil", "Canada", "Germany"],
+      "answer": [0, 1],
+      "pool": {"correct": ["Australia", "Brazil", "Belgium", "Argentina", "Peru", "Uruguay", "Singapore"], "wrong": ["Canada", "Germany", "United Kingdom", "Japan", "India", "South Africa"], "notes": {"Australia": "Compulsory for federal elections since 1924; non-voters get a small fine.", "Belgium": "The world's oldest system still in force, from 1893, though prosecutions are now rare.", "Singapore": "Non-voters are struck off the register until they apply to be put back.", "India": "Voluntary nationally, though turnout often tops 60%."}},
+      "explanation": "Australia, Brazil, Belgium, Argentina, Peru, Uruguay and Singapore all require voting, and Australia's turnout is usually above 90%. Canada, Germany, the UK, Japan, India and South Africa leave it voluntary.",
+      "source": {"label": "Wikipedia: Compulsory voting", "url": "https://en.wikipedia.org/wiki/Compulsory_voting"},
+      "learnMore": {"wiki": "Compulsory voting"}
+    },
+    {
+      "id": "pol-i19", "subject": "politics", "topic": "Political systems", "type": "match", "added": "2026-12-12",
+      "intro": "Parliamentary democracies all have a head of government, but only some of them call that person a 'prime minister.'",
+      "prompt": "Match each country to the official title of its head of government.",
+      "pairs": [["Germany", "Federal Chancellor"], ["Ireland", "Taoiseach"], ["Spain", "President of the Government"], ["Italy", "President of the Council of Ministers"], ["Japan", "Prime Minister"]],
+      "pairAbout": ["Bundeskanzler, a title going back to Bismarck", "Irish for 'chief' or 'leader'", "Presidente del Gobierno; the head of state is the king", "Presidente del Consiglio dei Ministri, usually called the premier", "Elected by the National Diet from among its members"],
+      "leftLabel": "Country",
+      "rightLabel": "Title",
+      "explanation": "Germany has a chancellor, Ireland a Taoiseach, Spain a President of the Government and Italy a President of the Council of Ministers, though all four are often called prime minister in English. Japan's head of government is formally the Prime Minister.",
+      "source": {"label": "Wikipedia: Head of government", "url": "https://en.wikipedia.org/wiki/Head_of_government"},
+      "learnMore": {"wiki": "Head of government"}
+    },
+    {
+      "id": "pol-i20", "subject": "politics", "topic": "Legislatures", "type": "sort", "added": "2026-12-12",
+      "intro": "Most large democracies have two chambers in parliament, but several have abolished their upper house, from New Zealand in 1951 to Sweden in 1971.",
+      "prompt": "Sort these countries by the shape of their national parliament.",
+      "groups": ["One chamber", "Two chambers"],
+      "items": [{"text": "New Zealand", "group": 0}, {"text": "Denmark", "group": 0}, {"text": "Sweden", "group": 0}, {"text": "Israel", "group": 0}, {"text": "Italy", "group": 1}, {"text": "Australia", "group": 1}, {"text": "India", "group": 1}, {"text": "Japan", "group": 1}],
+      "explanation": "New Zealand abolished its Legislative Council from 1951, Denmark its Landsting in 1953 and Sweden its upper chamber from 1971, and Israel's Knesset has always had one chamber. Italy, Australia, India and Japan all have upper houses: the Senate, the Senate, the Rajya Sabha and the House of Councillors.",
+      "source": {"label": "Wikipedia: Unicameralism", "url": "https://en.wikipedia.org/wiki/Unicameralism"},
+      "learnMore": {"wiki": "Unicameralism"}
     }
   ]
 }

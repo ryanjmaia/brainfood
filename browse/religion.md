@@ -1,6 +1,6 @@
 # Religion
 
-63 questions. [Back to all subjects](README.md)
+72 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -150,6 +150,21 @@ Source: [Wikipedia: Sufism](https://en.wikipedia.org/wiki/Sufism) · `rel-036`
 
 ---
 
+### What happened on that night, according to Islamic tradition?
+
+*Sura 97 of the Quran calls one night 'better than a thousand months.' Many Muslims spend it awake in prayer, seeking it among the odd-numbered nights of the last ten days of Ramadan.*
+
+- A) The Quran began to be revealed to Muhammad ✅
+- B) Muhammad journeyed from Mecca to Jerusalem
+- C) Abraham and Ishmael finished the Kaaba
+- D) Muhammad and his followers left Mecca
+
+Laylat al-Qadr, the Night of Power or Decree, marks the first revelation to Muhammad in a cave on Mount Hira. Many observe it on the 27th night. The night journey to Jerusalem is the Isra and Mi'raj, and the move to Medina in 622 is the Hijra.
+
+Source: [Wikipedia: Laylat al-Qadr](https://en.wikipedia.org/wiki/Laylat_al-Qadr) · `rel-054`
+
+---
+
 ## Christianity
 
 ### The Great Schism of 1054 split Christianity into which two branches?
@@ -287,6 +302,21 @@ Source: [Wikipedia: Christianity by country](https://en.wikipedia.org/wiki/Chris
 Filioque means 'and the Son.' The Eastern churches objected to the theology and to changing an ecumenical creed without an ecumenical council, and it became one of the issues behind the Great Schism of 1054. The other options are the Immaculate Conception (defined in 1854), papal infallibility (1870) and transubstantiation.
 
 Source: [Wikipedia: Filioque](https://en.wikipedia.org/wiki/Filioque) · `rel-047`
+
+---
+
+### What did the council define?
+
+*In 451, several hundred bishops met at Chalcedon, across the Bosporus from Constantinople, for the fourth ecumenical council. The churches that rejected its decision, including the Coptic, Ethiopian and Armenian churches, remain separate to this day.*
+
+- A) That Christ is one person in two natures ✅
+- B) That the Holy Spirit proceeds from the Son
+- C) That the bishop of Rome outranks all others
+- D) Which books belong in the Old Testament
+
+Chalcedon declared Christ fully divine and fully human, 'in two natures' united in one person. The Oriental Orthodox churches, often called miaphysite, hold that his divinity and humanity are united in one nature. The filioque came later and divided East from West, and the biblical canon was settled elsewhere.
+
+Source: [Wikipedia: Council of Chalcedon](https://en.wikipedia.org/wiki/Council_of_Chalcedon) · `rel-052`
 
 ---
 
@@ -492,6 +522,36 @@ Source: [Wikipedia: Dhammapada](https://en.wikipedia.org/wiki/Dhammapada) · `re
 
 ---
 
+### What is the saying meant to teach?
+
+*A popular Zen saying goes: 'Before enlightenment, chop wood, carry water. After enlightenment, chop wood, carry water.' It echoes the eighth-century Chinese layman Pang Yun, who wrote that his supernatural powers were 'drawing water and carrying firewood.'*
+
+- A) Awakening is found in ordinary life, not beyond it ✅
+- B) Monks must earn their keep by doing manual labor
+- C) Enlightenment brings no reward, so don't seek it
+- D) Physical work can replace sitting in meditation
+
+Zen teaches that awakening doesn't lift you out of everyday life; it changes how you meet it, so the chores stay the same while the person doing them is different. Work does matter in Zen monasteries (Baizhang's rule was 'a day without work, a day without food'), but that isn't the point here.
+
+Source: [Wikipedia: Zen](https://en.wikipedia.org/wiki/Zen) · `rel-050`
+
+---
+
+### What is Indra's net meant to show?
+
+*Chinese Huayan Buddhism, drawing on the Avatamsaka (Flower Garland) Sutra, describes a net hanging over the palace of the god Indra and stretching infinitely in every direction, with a jewel at every knot. Each jewel reflects all the others, including all their reflections.*
+
+- A) All things exist through one another ✅
+- B) The gods watch every human action
+- C) The universe was made by a single god
+- D) Each soul is reborn in an endless cycle
+
+Indra's net pictures interdependence: nothing exists on its own, and each thing contains and reflects everything else. It's a vivid image of the Buddhist teaching of dependent origination, and it has become a favorite metaphor for ecology and the internet.
+
+Source: [Wikipedia: Indra's net](https://en.wikipedia.org/wiki/Indra's_net) · `rel-051`
+
+---
+
 ## Taoism
 
 ### What does the Taoist idea of 'wu wei' mean?
@@ -629,6 +689,36 @@ Source: [Wikipedia: Pu (Taoism)](https://en.wikipedia.org/wiki/Pu_(Taoism)) · `
 
 ---
 
+### What is the point of the comparison?
+
+*Zhuangzi compared words to a fish trap: it exists for the sake of the fish, and once you have the fish you can forget the trap. He ended by wishing he could find someone who had forgotten words, so he could have a word with him.*
+
+- A) Words are tools for meaning, not meaning itself ✅
+- B) Words are traps that lead the wise into error
+- C) Fishing and speech both need great patience
+- D) Only sages should be allowed to teach in words
+
+Once you've grasped what words point to, you shouldn't cling to the words themselves, a recurring Taoist theme that echoes the Tao Te Ching's 'The Tao that can be told is not the eternal Tao.' The closing joke shows Zhuangzi's playfulness: he still wants to talk.
+
+Source: [Wikipedia: Zhuangzi (book)](https://en.wikipedia.org/wiki/Zhuangzi_(book)) · `rel-048`
+
+---
+
+### What does the saying 'The old man of the frontier lost his horse' mean in Chinese today?
+
+*In a story from the Huainanzi, an old man on China's northern frontier loses his horse. It comes back leading a fine wild horse, his son breaks a leg riding it, and the broken leg keeps the son out of a war in which most of the young men die.*
+
+- A) Misfortune may turn out to be a blessing ✅
+- B) A careless man deserves what he loses
+- C) Wealth never stays long in one family
+- D) Elders should not meddle with the young
+
+At each turn the old man asks how anyone knows whether this is good luck or bad. The idiom (sài wēng shī mǎ) expresses the Taoist view that fortune and misfortune turn into each other, as in chapter 58 of the Tao Te Ching: good fortune leans on disaster, and disaster hides inside good fortune.
+
+Source: [Wikipedia: Huainanzi](https://en.wikipedia.org/wiki/Huainanzi) · `rel-049`
+
+---
+
 ## Hinduism
 
 ### Which of these gods are part of the Trimurti?
@@ -719,6 +809,18 @@ Source: [Wikipedia: Guru Nanak](https://en.wikipedia.org/wiki/Guru_Nanak) · `re
 
 ---
 
+### In what year was the Khalsa founded?
+
+*On the spring festival of Vaisakhi, the tenth Sikh Guru asked a crowd for volunteers willing to give their heads. The five who stepped forward became the Panj Piare, the first members of a new order of initiated Sikhs, the Khalsa.*
+
+🎚️ **Estimate:** 1699 (full credit within 15)
+
+Guru Gobind Singh founded the Khalsa at Anandpur in 1699. Its members keep the five Ks, among them uncut hair (kesh) and a steel bracelet (kara), and men take the name Singh ('lion') and women Kaur ('princess').
+
+Source: [Wikipedia: Khalsa](https://en.wikipedia.org/wiki/Khalsa) · `rel-i18`
+
+---
+
 ## Judaism
 
 ### What is the Talmud?
@@ -782,6 +884,21 @@ Source: [Wikipedia: Yom Kippur](https://en.wikipedia.org/wiki/Yom_Kippur) · `re
 The name comes from the story that the angel of death 'passed over' Israelite homes. Matzah recalls that the Israelites left in such a hurry their bread had no time to rise. The Temple's rededication is Hanukkah, and Sinai is Shavuot.
 
 Source: [Wikipedia: Passover](https://en.wikipedia.org/wiki/Passover) · `rel-030`
+
+---
+
+### Who wrote The Guide for the Perplexed?
+
+*Written in Arabic in Hebrew letters around 1190, for a student troubled by conflicts between scripture and Aristotle's philosophy, this book argues that God can be described only by what He is not.*
+
+- A) Maimonides ✅
+- B) Judah Halevi
+- C) Rashi
+- D) Baruch Spinoza
+
+Moses Maimonides, a rabbi and physician born in Córdoba who settled in Cairo, also wrote the Mishneh Torah, a great code of Jewish law. Rashi wrote the classic commentaries on the Bible and Talmud, Judah Halevi the Kuzari, and Spinoza came almost five centuries later.
+
+Source: [Wikipedia: The Guide for the Perplexed](https://en.wikipedia.org/wiki/The_Guide_for_the_Perplexed) · `rel-053`
 
 ---
 
@@ -950,6 +1067,22 @@ Source: [Wikipedia: Eastern philosophy](https://en.wikipedia.org/wiki/Eastern_ph
 Dukkha, anatta and karuna are Buddhist terms in Pali; dukkha and anatta are two of the three marks of existence. Ziran and De are Chinese Taoist terms: ziran is spontaneous naturalness, and De is the virtue or power that comes from living in line with the Tao.
 
 Source: [Wikipedia: Glossary of Buddhism](https://en.wikipedia.org/wiki/Glossary_of_Buddhism) · `rel-i15`
+
+---
+
+### Sort these sayings by tradition.
+
+*China's three great teachings, Taoism, Confucianism and Buddhism, have shared temples and influenced each other for 2,000 years, but their sayings still have different flavors.*
+
+🗂️ **Sort into groups**
+
+- **Taoism:** Those who know do not speak; those who speak do not know, Knowing others is wisdom; knowing yourself is enlightenment
+- **Buddhism:** Hatred is never appeased by hatred, only by non-hatred, All conditioned things are impermanent
+- **Confucianism:** Do not impose on others what you would not want for yourself, To know what you know and know what you don't: that is knowledge
+
+The first two are from the Tao Te Ching (chapters 56 and 33). The Buddhist lines are from the Dhammapada (verses 5 and 277). The last two are from Confucius's Analects (15.24 and 2.17), the first being his version of the Golden Rule.
+
+Source: [Wikipedia: Three teachings](https://en.wikipedia.org/wiki/Three_teachings) · `rel-i17`
 
 ---
 

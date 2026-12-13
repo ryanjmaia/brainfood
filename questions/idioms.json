@@ -980,6 +980,91 @@
       "requires": ["idi-034", "idi-037", "idi-038", "idi-039", "idi-040"],
       "explanation": "Sour grapes comes from Aesop's fox, Coventry probably from the English Civil War, grasping the nettle from how nettles sting, Cerberus from the drugged cake in Virgil's Aeneid, and tenterhooks from the frames used to stretch wool cloth.",
       "source": {"label": "Wikipedia: English-language idioms", "url": "https://en.wikipedia.org/wiki/English-language_idioms"}
+    },
+    {
+      "id": "idi-043", "subject": "idioms", "topic": "From literature", "type": "single", "added": "2026-12-12",
+      "intro": "This phrase began as the title of a 1961 novel, and the number in it was changed shortly before publication.",
+      "prompt": "What is a 'Catch-22'?",
+      "options": ["A no-win situation created by contradictory rules", "A hidden clause that cancels a whole contract", "A last-minute rescue that arrives just in time", "A rule that applies only to the people in charge"],
+      "answer": 0,
+      "vocab": {"word": "Catch-22", "partOfSpeech": "noun", "definition": "A dilemma with no escape, because the conditions for getting out are contradictory.", "connotation": "Exasperated; often aimed at bureaucracy.", "example": "It's a Catch-22: you can't get the job without experience, and you can't get experience without the job.", "etymology": "From Joseph Heller's novel Catch-22, set among American bomber crews in World War II. A pilot can be grounded if he is insane, but asking to be grounded proves he is sane, so he has to keep flying. Heller's title was Catch-18 until a rival novel, Leon Uris's Mila 18, forced a change.", "related": "Similar: double bind."},
+      "source": {"label": "Wikipedia: Catch-22 (logic)", "url": "https://en.wikipedia.org/wiki/Catch-22_(logic)"}
+    },
+    {
+      "id": "idi-044", "subject": "idioms", "topic": "From fables", "type": "single", "added": "2026-12-12",
+      "intro": "This expression comes from a fable that was later added to collections of Aesop.",
+      "prompt": "What is a 'dog in the manger'?",
+      "options": ["Someone who keeps others from what he can't use himself", "Someone who stays loyal only as long as he is being fed", "Someone who guards a post long after it has any point", "Someone who bites the hand of the person who feeds him"],
+      "answer": 0,
+      "vocab": {"word": "dog in the manger", "partOfSpeech": "noun phrase", "definition": "A person who selfishly keeps others from having something he has no use for.", "connotation": "Critical.", "example": "He's a dog in the manger about the parking space: he takes the bus but won't let anyone else use it.", "etymology": "In the fable, a dog lies in a manger full of hay. It can't eat hay, but it snarls at the ox that comes to eat. Spanish has the same idea in 'the gardener's dog,' who neither eats nor lets others eat, the title of Lope de Vega's play El perro del hortelano.", "related": "Distractor: 'bite the hand that feeds you' means to harm a benefactor."},
+      "source": {"label": "Wikipedia: The Dog in the Manger", "url": "https://en.wikipedia.org/wiki/The_Dog_in_the_Manger"}
+    },
+    {
+      "id": "idi-045", "subject": "idioms", "topic": "From history", "type": "single", "added": "2026-12-12",
+      "intro": "Coaches and managers have been using this phrase as a warning for well over a century.",
+      "prompt": "What does it mean to 'rest on your laurels'?",
+      "options": ["Rely on past success instead of trying harder", "Take a well-earned break after hard work", "Accept an award graciously and modestly", "Defend a title against a younger challenger"],
+      "answer": 0,
+      "vocab": {"word": "rest on one's laurels", "partOfSpeech": "idiom", "definition": "To be content with past achievements and stop making the effort to do more.", "connotation": "Critical; usually a warning.", "example": "The company rested on its laurels after its first hit phone and was overtaken within three years.", "etymology": "Laurel, sacred to Apollo, crowned the victors at the Pythian Games at Delphi, and Roman generals wore laurel wreaths in their triumphs, so 'laurels' came to mean honors won. 'Poet laureate' and 'baccalaureate' come from the same tree.", "related": "Opposite: raise the bar."},
+      "source": {"label": "Wiktionary: rest on one's laurels", "url": "https://en.wiktionary.org/wiki/rest_on_one's_laurels"}
+    },
+    {
+      "id": "idi-046", "subject": "idioms", "topic": "From the Bible", "type": "single", "added": "2026-12-12",
+      "intro": "This word comes from the Hebrew Bible, and in English it has drifted between two related meanings.",
+      "prompt": "What is a 'shibboleth'?",
+      "options": ["A custom or phrase that marks who belongs to a group", "A solemn oath that may never be broken or retracted", "A prophecy whose meaning is clear only afterward", "A sacred object carried into battle for protection"],
+      "answer": 0,
+      "vocab": {"word": "shibboleth", "pronunciation": "SHIB-uh-leth", "partOfSpeech": "noun", "definition": "A word, custom or belief that marks members of a group off from outsiders; also, an old slogan or principle repeated without much thought.", "connotation": "Neutral in the first sense, mildly critical in the second.", "example": "Fiscal discipline was the party's shibboleth, repeated in every speech and followed in none.", "etymology": "In Judges 12, the men of Gilead held the fords of the Jordan and made every fugitive say shibboleth, Hebrew for 'ear of grain' or 'stream.' Ephraimites, whose dialect lacked the 'sh' sound, said sibboleth and were killed, 42,000 of them according to the text.", "related": "Similar: password, litmus test."},
+      "source": {"label": "Merriam-Webster: shibboleth", "url": "https://www.merriam-webster.com/dictionary/shibboleth"}
+    },
+    {
+      "id": "idi-047", "subject": "idioms", "topic": "Military", "type": "single", "added": "2026-12-12",
+      "intro": "This phrase has been in English for more than four centuries.",
+      "prompt": "What does it mean to 'pass muster'?",
+      "options": ["Be judged acceptable or good enough", "Slip past a guard without being seen", "Hand over command to a successor", "Avoid blame by pointing at someone else"],
+      "answer": 0,
+      "vocab": {"word": "pass muster", "partOfSpeech": "idiom", "definition": "To meet the required standard; to be found acceptable on inspection.", "connotation": "Neutral; often implies the bar was modest.", "example": "The draft didn't pass muster with the editor, who sent it back covered in red ink.", "etymology": "A muster (from Latin monstrare, 'to show') was an assembly of soldiers for inspection. A soldier whose kit and bearing were satisfactory passed muster, and the phrase was being used figuratively by the late 1500s.", "related": "Similar: cut the mustard, make the grade."},
+      "source": {"label": "Merriam-Webster: pass muster", "url": "https://www.merriam-webster.com/dictionary/pass%20muster"}
+    },
+    {
+      "id": "idi-048", "subject": "idioms", "topic": "Military", "type": "single", "added": "2026-12-12",
+      "intro": "This idiom comes from 18th-century warfare, and it's still common in British business journalism.",
+      "prompt": "What does it mean to 'steal a march on' someone?",
+      "options": ["Gain an advantage by acting before they do", "Take credit for a plan that was really theirs", "Sneak away from a commitment without notice", "Win over their followers through flattery"],
+      "answer": 0,
+      "vocab": {"word": "steal a march on", "partOfSpeech": "idiom", "definition": "To gain an advantage over a rival by acting first or in secret.", "connotation": "Neutral to admiring.", "example": "By launching in March, the startup stole a march on rivals still testing their apps.", "etymology": "A march was a day's movement of an army. To steal one was to move troops quietly, often by night, and gain a day's distance on the enemy before they noticed.", "related": "Distractor: 'steal someone's thunder' means taking credit or attention that was theirs."},
+      "source": {"label": "Wiktionary: steal a march", "url": "https://en.wiktionary.org/wiki/steal_a_march"}
+    },
+    {
+      "id": "idi-049", "subject": "idioms", "topic": "From literature", "type": "single", "added": "2026-12-12",
+      "intro": "This phrase was popularized by Sir Walter Scott's 1808 poem Marmion.",
+      "prompt": "What does it mean to 'beard the lion in his den'?",
+      "options": ["Confront someone formidable on their own ground", "Flatter a powerful person to win a favor", "Disguise yourself to enter enemy territory", "Provoke a fight you know you cannot win"],
+      "answer": 0,
+      "vocab": {"word": "beard the lion in his den", "partOfSpeech": "idiom", "definition": "To confront or defy someone powerful in their own territory.", "connotation": "Admiring of the courage involved.", "example": "The reporter bearded the lion in his den, asking the tycoon about the fraud charges at his own shareholders' meeting.", "etymology": "To 'beard' someone once meant to grab their beard, an open insult and challenge. In Marmion, Douglas rages at Marmion in his own castle: 'And dar'st thou then / To beard the lion in his den, / The Douglas in his hall?' The image also recalls David, who says in 1 Samuel 17 that he caught a lion 'by his beard.'", "related": "Similar: take the bull by the horns."},
+      "source": {"label": "Wiktionary: beard the lion in his den", "url": "https://en.wiktionary.org/wiki/beard_the_lion_in_his_den"}
+    },
+    {
+      "id": "idi-i12", "subject": "idioms", "topic": "Review", "type": "match", "added": "2026-12-12",
+      "intro": "All five of these have appeared in Brainfood's idiom questions.",
+      "prompt": "Match each idiom to its meaning.",
+      "pairs": [["Catch-22", "A trap built from contradictory rules"], ["Dog in the manger", "Denying others what you can't use"], ["Rest on your laurels", "Coast on past success"], ["Shibboleth", "A marker of who belongs"], ["Steal a march", "Get ahead by moving first"]],
+      "leftLabel": "Idiom",
+      "rightLabel": "Meaning",
+      "requires": ["idi-043", "idi-044", "idi-045", "idi-046", "idi-048"],
+      "explanation": "Catch-22 comes from Joseph Heller's novel, the dog in the manger from a fable, laurels from the wreaths of ancient victors, shibboleth from the Book of Judges and stealing a march from 18th-century warfare.",
+      "source": {"label": "Wiktionary", "url": "https://en.wiktionary.org/"}
+    },
+    {
+      "id": "idi-i13", "subject": "idioms", "topic": "Military", "type": "blank", "added": "2026-12-12",
+      "intro": "Use idioms from Brainfood's idiom questions.",
+      "prompt": "Complete the idioms.",
+      "text": "We can't rest on our ___ after one good quarter; our rival already stole a ___ on us with yesterday's launch.",
+      "blanks": ["laurels", "march"],
+      "extra": ["thunder", "gauntlet", "muster"],
+      "requires": ["idi-045", "idi-048"],
+      "explanation": "To rest on your laurels is to coast on past success, and to steal a march is to gain an advantage by moving first.",
+      "source": {"label": "Wiktionary", "url": "https://en.wiktionary.org/"}
     }
   ]
 }

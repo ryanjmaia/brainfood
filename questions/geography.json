@@ -694,6 +694,67 @@
       "explanation": "Six countries have a Black Sea coast: Türkiye, Bulgaria, Romania, Ukraine, Russia and Georgia. Moldova comes within a few kilometers but has no coastline. The oxygen-free deep water has preserved ancient shipwrecks almost intact.",
       "source": {"label": "Wikipedia: Black Sea", "url": "https://en.wikipedia.org/wiki/Black_Sea"},
       "learnMore": {"wiki": "Black Sea"}
+    },
+    {
+      "id": "geo-043", "subject": "geography", "topic": "Middle East", "type": "single", "added": "2026-12-12",
+      "intro": "This country has coastlines on two very different bodies of water: an enclosed inland sea, famous for caviar, to the north, and one of the world's busiest oil-shipping routes to the south.",
+      "prompt": "Which country is it?",
+      "options": ["Iran", "Iraq", "Turkmenistan", "Saudi Arabia"],
+      "answer": 0,
+      "explanation": "Iran borders the Caspian Sea to the north and the Persian Gulf and Gulf of Oman to the south. Turkmenistan touches only the Caspian, and Iraq and Saudi Arabia reach the Persian Gulf but not the Caspian.",
+      "source": {"label": "Wikipedia: Geography of Iran", "url": "https://en.wikipedia.org/wiki/Geography_of_Iran"},
+      "learnMore": {"wiki": "Geography of Iran"}
+    },
+    {
+      "id": "geo-044", "subject": "geography", "topic": "Africa", "type": "single", "added": "2026-12-12",
+      "intro": "This kingdom's lowest point is about 1,400 meters above sea level, the highest low point of any country, and it is completely surrounded by a single neighbor.",
+      "prompt": "Which country is it?",
+      "options": ["Lesotho", "Eswatini", "Bhutan", "Andorra"],
+      "answer": 0,
+      "explanation": "Lesotho is entirely enclosed by South Africa, and its whole territory lies above 1,000 meters, which earned it the nickname 'Kingdom in the Sky.' Eswatini also borders Mozambique, and Bhutan and Andorra each have two neighbors.",
+      "visual": {"kind": "map", "bounds": [[15, -35], [34, -22]], "groups": [{"names": ["Lesotho"], "tone": "warn", "label": "Lesotho"}, {"names": ["South Africa"], "tone": "soft", "label": "South Africa"}], "caption": "Lesotho is one of only three countries entirely surrounded by another, along with San Marino and Vatican City."},
+      "source": {"label": "Wikipedia: Lesotho", "url": "https://en.wikipedia.org/wiki/Lesotho"},
+      "learnMore": {"wiki": "Lesotho"}
+    },
+    {
+      "id": "geo-045", "subject": "geography", "topic": "Central America", "type": "map", "added": "2026-12-12",
+      "intro": "The only country in Central America where English is the official language, this former British colony is fringed by the second-longest barrier reef in the world.",
+      "prompt": "Tap Belize.",
+      "map": {"bounds": [[-93, 7], [-77, 22]], "aspect": 1, "target": {"kind": "country", "name": "Belize"}},
+      "explanation": "Belize sits on the Caribbean coast south of Mexico's Yucatán and east of Guatemala, which claimed its territory for decades. Its capital moved inland from Belize City to Belmopan after Hurricane Hattie in 1961. The Belize Barrier Reef is second only to Australia's Great Barrier Reef.",
+      "source": {"label": "Wikipedia: Belize", "url": "https://en.wikipedia.org/wiki/Belize"},
+      "learnMore": {"wiki": "Belize"}
+    },
+    {
+      "id": "geo-046", "subject": "geography", "topic": "The equator", "type": "multi", "added": "2026-12-12",
+      "intro": "Several capital cities sit within a few hundred kilometers of the equator, some just north of it and some just south.",
+      "prompt": "Which of these capitals lie south of the equator?",
+      "options": ["Nairobi", "Jakarta", "Kampala", "Bogotá"],
+      "answer": [0, 1],
+      "pool": {"correct": ["Nairobi", "Jakarta", "Quito", "Kinshasa", "Lima"], "wrong": ["Kampala", "Bogotá", "Libreville", "Singapore", "Mogadishu"], "notes": {"Quito": "Only about 25 km south of the line, which is why Ecuador is named for it.", "Kampala": "Just north, at about 0.3°N, on the shores of Lake Victoria.", "Libreville": "Just north, at about 0.4°N; the equator crosses Gabon a little to the south.", "Singapore": "About 1.3°N, roughly 140 km north of the equator.", "Mogadishu": "About 2°N; the equator crosses southern Somalia."}},
+      "explanation": "Nairobi is at about 1.3°S, Jakarta 6°S, Kinshasa 4°S and Lima 12°S. Kampala, Bogotá, Libreville, Singapore and Mogadishu are all just north of the line.",
+      "source": {"label": "Wikipedia: Equator", "url": "https://en.wikipedia.org/wiki/Equator"},
+      "learnMore": {"wiki": "Equator"}
+    },
+    {
+      "id": "geo-i27", "subject": "geography", "topic": "Baltic states", "type": "labelmap", "added": "2026-12-12",
+      "intro": "Estonia, Latvia and Lithuania were annexed by the Soviet Union in 1940 and regained independence in 1991. Estonian is the only one of their languages that isn't Indo-European; it's close to Finnish.",
+      "prompt": "Label these countries.",
+      "map": {"bounds": [[18, 52], [33, 60.5]]},
+      "targets": [{"name": "Estonia"}, {"name": "Latvia"}, {"name": "Lithuania"}, {"name": "Belarus"}],
+      "explanation": "From north to south: Estonia, with its capital Tallinn across the gulf from Helsinki; Latvia, whose capital Riga is the largest Baltic city; and Lithuania, capital Vilnius. Landlocked Belarus lies to the southeast. Latvian and Lithuanian are the last surviving Baltic languages.",
+      "source": {"label": "Wikipedia: Baltic states", "url": "https://en.wikipedia.org/wiki/Baltic_states"},
+      "learnMore": {"wiki": "Baltic states"}
+    },
+    {
+      "id": "geo-i28", "subject": "geography", "topic": "Rivers", "type": "sort", "added": "2026-12-12",
+      "intro": "Africa and Asia drain to two different oceans: some great rivers flow west and north toward the Atlantic and its seas, others south and east to the Indian Ocean.",
+      "prompt": "Sort these rivers by the ocean they reach.",
+      "groups": ["Atlantic Ocean or its seas", "Indian Ocean or its seas"],
+      "items": [{"text": "Congo", "group": 0}, {"text": "Niger", "group": 0}, {"text": "Nile", "group": 0}, {"text": "Rhine", "group": 0}, {"text": "Zambezi", "group": 1}, {"text": "Limpopo", "group": 1}, {"text": "Indus", "group": 1}, {"text": "Ganges", "group": 1}],
+      "explanation": "The Congo and Niger empty into the Atlantic, the Nile into the Mediterranean and the Rhine into the North Sea, both arms of the Atlantic. The Zambezi and Limpopo reach the Indian Ocean through Mozambique, the Indus flows into the Arabian Sea and the Ganges into the Bay of Bengal.",
+      "source": {"label": "Wikipedia: List of rivers by discharge", "url": "https://en.wikipedia.org/wiki/List_of_rivers_by_discharge"},
+      "learnMore": {"wiki": "Drainage basin"}
     }
   ]
 }

@@ -1344,6 +1344,70 @@
       "explanation": "Plassey was fought on June 23, 1757. Company rule spread from Bengal over the next century, until the British Crown took over directly after the Indian Rebellion of 1857.",
       "source": {"label": "Wikipedia: Battle of Plassey", "url": "https://en.wikipedia.org/wiki/Battle_of_Plassey"},
       "learnMore": {"wiki": "Battle of Plassey"}
+    },
+    {
+      "id": "hist-046", "subject": "history", "topic": "Medieval Europe", "type": "single", "added": "2026-12-12",
+      "intro": "From the 13th to the 17th century, an alliance of merchant guilds and market towns, led by Lübeck, dominated trade across the Baltic and North Seas. It kept trading posts as far apart as London's Steelyard and Novgorod in Russia.",
+      "prompt": "What was it called?",
+      "options": ["The Hanseatic League", "The Swabian League", "The Kalmar Union", "The Lombard League"],
+      "answer": 0,
+      "explanation": "The Hanseatic League (from Hanse, an old word for a guild or company) moved timber, furs, grain, fish and wax around northern Europe, and Hamburg and Bremen still call themselves Hanseatic cities. The Kalmar Union joined Denmark, Norway and Sweden under one crown in 1397, and the Lombard League was an alliance of northern Italian cities against the emperor Frederick Barbarossa.",
+      "source": {"label": "Wikipedia: Hanseatic League", "url": "https://en.wikipedia.org/wiki/Hanseatic_League"},
+      "learnMore": {"wiki": "Hanseatic League"}
+    },
+    {
+      "id": "hist-047", "subject": "history", "topic": "Early modern Asia", "type": "single", "added": "2026-12-12",
+      "intro": "In April 1526, at the First Battle of Panipat north of Delhi, a prince from Central Asia descended from both Timur and Genghis Khan used field cannon and matchlock guns to rout the much larger army of the Delhi Sultanate.",
+      "prompt": "Which empire did his victory found?",
+      "options": ["The Mughal Empire", "The Maratha Empire", "The Vijayanagara Empire", "The Durrani Empire"],
+      "answer": 0,
+      "explanation": "Babur defeated Sultan Ibrahim Lodi and founded the Mughal Empire, which his grandson Akbar spread across most of northern India. Vijayanagara was a great Hindu empire in the south, the Marathas rose against the Mughals in the 17th century, and the Durrani Empire was founded in Afghanistan in 1747.",
+      "source": {"label": "Wikipedia: First Battle of Panipat", "url": "https://en.wikipedia.org/wiki/First_Battle_of_Panipat"},
+      "learnMore": {"wiki": "Babur"}
+    },
+    {
+      "id": "hist-048", "subject": "history", "topic": "Latin America", "type": "single", "added": "2026-12-12",
+      "intro": "In November 1780, José Gabriel Condorcanqui, a mestizo mule-train owner and hereditary chief in the Andes near Cusco, seized and hanged a Spanish colonial official. The uprising he started was the largest against Spanish rule in the 18th century, and he led it under the name of the last Inca ruler, whom the Spanish had executed in 1572.",
+      "prompt": "What name did he take?",
+      "options": ["Túpac Amaru II", "Túpac Katari", "Atahualpa", "Manco Inca"],
+      "answer": 0,
+      "explanation": "As Túpac Amaru II, he was captured and executed in Cusco in 1781, but his name later inspired independence movements and even Uruguay's Tupamaros guerrillas. Túpac Katari led an allied siege of La Paz the same year. Atahualpa was the Inca emperor Pizarro captured in 1532, and Manco Inca led a revolt against the Spanish in 1536.",
+      "source": {"label": "Wikipedia: Túpac Amaru II", "url": "https://en.wikipedia.org/wiki/T%C3%BApac_Amaru_II"},
+      "learnMore": {"wiki": "Rebellion of Túpac Amaru II"}
+    },
+    {
+      "id": "hist-i70", "subject": "history", "topic": "Africa", "type": "order", "added": "2026-12-12",
+      "intro": "Five turning points in African history, from the height of the Mali Empire to the scramble for Africa.",
+      "prompt": "Put these events in chronological order.",
+      "items": [{"text": "Mansa Musa's pilgrimage to Mecca", "detail": "1324", "about": "He spent and gave away so much gold in Cairo that its value there fell for years"}, {"text": "Moroccan army defeats Songhai at Tondibi", "detail": "1591", "about": "Musketeers sent across the Sahara broke the last great West African empire"}, {"text": "Liberia declares independence", "detail": "1847", "about": "Founded by freed Black Americans; Africa's first modern republic"}, {"text": "Zulu army defeats the British at Isandlwana", "detail": "1879", "about": "One of the worst defeats of a British army by an African force"}, {"text": "Ethiopia defeats Italy at Adwa", "detail": "1896", "about": "Menelik II's victory kept Ethiopia independent through the scramble for Africa"}],
+      "orderLabel": {"first": "Earliest", "last": "Latest"},
+      "explanation": "Mansa Musa made his pilgrimage in 1324, Morocco crushed Songhai at Tondibi in 1591, Liberia declared independence in 1847, the Zulu won at Isandlwana in 1879, and Ethiopia beat Italy at Adwa in 1896.",
+      "source": {"label": "Wikipedia: History of Africa", "url": "https://en.wikipedia.org/wiki/History_of_Africa"},
+      "learnMore": {"wiki": "History of Africa"}
+    },
+    {
+      "id": "hist-i71", "subject": "history", "topic": "Africa", "type": "timeline", "added": "2026-12-12",
+      "intro": "The same five turning points in African history, from the height of the Mali Empire to the scramble for Africa. This time, give each one its date.",
+      "prompt": "Place each event on the timeline.",
+      "items": [{"text": "Mansa Musa's pilgrimage to Mecca", "year": 1324, "about": "He spent and gave away so much gold in Cairo that its value there fell for years"}, {"text": "Moroccan army defeats Songhai at Tondibi", "year": 1591, "about": "Musketeers sent across the Sahara broke the last great West African empire"}, {"text": "Liberia declares independence", "year": 1847, "about": "Founded by freed Black Americans; Africa's first modern republic"}, {"text": "Zulu army defeats the British at Isandlwana", "year": 1879, "about": "One of the worst defeats of a British army by an African force"}, {"text": "Ethiopia defeats Italy at Adwa", "year": 1896, "about": "Menelik II's victory kept Ethiopia independent through the scramble for Africa"}],
+      "requires": ["hist-i70"],
+      "explanation": "Earliest: Mansa Musa's pilgrimage (1324). Latest: the Battle of Adwa (1896). The longest gap, 267 years, falls between the pilgrimage and Tondibi. The shortest, 17 years, falls between Isandlwana and Adwa.",
+      "source": {"label": "Wikipedia: History of Africa", "url": "https://en.wikipedia.org/wiki/History_of_Africa"},
+      "learnMore": {"wiki": "History of Africa"}
+    },
+    {
+      "id": "hist-i72", "subject": "history", "topic": "Dates", "type": "estimate", "added": "2026-12-12",
+      "intro": "The Ottoman army's second siege of Vienna was broken when a relief army under the Polish king Jan III Sobieski charged down from the Kahlenberg hill, in what is often called the largest cavalry charge in history.",
+      "prompt": "In what year was the Battle of Vienna?",
+      "min": 1550,
+      "max": 1800,
+      "step": 1,
+      "answer": 1683,
+      "tolerance": 10,
+      "format": "year",
+      "explanation": "The battle was fought on September 12, 1683. It began the long Ottoman retreat from central Europe: by the Treaty of Karlowitz in 1699, the Habsburgs held most of Hungary. The first siege of Vienna had come in 1529, under Suleiman the Magnificent.",
+      "source": {"label": "Wikipedia: Battle of Vienna", "url": "https://en.wikipedia.org/wiki/Battle_of_Vienna"},
+      "learnMore": {"wiki": "Battle of Vienna"}
     }
   ]
 }

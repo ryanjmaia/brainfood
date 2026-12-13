@@ -1,6 +1,6 @@
 # Vocabulary
 
-54 questions. [Back to all subjects](README.md)
+64 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -430,6 +430,24 @@ Source: [Merriam-Webster: Sisyphean](https://www.merriam-webster.com/dictionary/
 
 ---
 
+### What does 'Procrustean' mean?
+
+*This adjective comes from Greek myth, and these days it's mostly aimed at rules, systems and bureaucracies.*
+
+- A) Forcing things to fit a rigid standard, whatever the harm ✅
+- B) Endlessly repeating a task that can never be finished
+- C) Offering great rewards that stay forever out of reach
+- D) Hiding a dangerous threat inside an innocent gift
+
+**Definition:** Enforcing conformity to a rigid standard without regard for individual differences or the damage done.  
+**Connotation:** Critical.  
+**In a sentence:** *"The ministry imposed a Procrustean curriculum, the same lessons for village schools and city academies alike."*  
+**Etymology:** From Procrustes, 'the stretcher,' a bandit of Attica who offered travelers a bed for the night and then made them fit it, stretching the short ones and cutting off the legs of the tall. Theseus killed him the same way.
+
+Source: [Merriam-Webster: Procrustean](https://www.merriam-webster.com/dictionary/Procrustean) · `voc-043`
+
+---
+
 ## Politics
 
 ### What does 'hegemony' mean?
@@ -562,6 +580,26 @@ Source: [Merriam-Webster](https://www.merriam-webster.com/) · `voc-i13`
 
 ---
 
+### Match each word to its meaning.
+
+*All five of these words have appeared in Brainfood's vocabulary questions.*
+
+🔗 **Matching**
+
+| Word | Meaning |
+|---|---|
+| Meretricious | Showy but hollow |
+| Procrustean | Forcing everything into one rigid mold |
+| Desultory | Aimless and half-hearted |
+| Lapidary | Concise and polished |
+| Internecine | Destructive within a group |
+
+Meretricious comes from the Latin for 'prostitute.' Procrustes cut or stretched his guests to fit his bed. Desultory riders leapt from horse to horse. Lapidary means 'of stones.' Internecine got its modern sense from Samuel Johnson's misreading.
+
+Source: [Merriam-Webster](https://www.merriam-webster.com/) · `voc-i15`
+
+---
+
 ## Connotation
 
 ### Sort these words by whether they're usually a compliment or a criticism.
@@ -665,6 +703,18 @@ Source: [Merriam-Webster](https://www.merriam-webster.com/) · `voc-i11`
 A sinecure is a post with pay but little work. An invidious comparison is unfair and likely to breed resentment.
 
 Source: [Merriam-Webster](https://www.merriam-webster.com/) · `voc-i14`
+
+---
+
+### Fill in the blanks.
+
+*Use words from Brainfood's vocabulary questions.*
+
+✍️ **Fill in the blank:** The foundation's **eleemosynary** work fed thousands of families every winter, but its board spent the spring in **internecine** squabbling that nearly destroyed it. (decoys: lapidary, quotidian, meretricious)
+
+Eleemosynary means charitable, and internecine conflict is destructive fighting within a group.
+
+Source: [Merriam-Webster](https://www.merriam-webster.com/) · `voc-i16`
 
 ---
 
@@ -782,6 +832,24 @@ Source: [Merriam-Webster: prolix](https://www.merriam-webster.com/dictionary/pro
 
 ---
 
+### As a description of writing, what does 'lapidary' mean?
+
+*Book reviewers use this word far more than anyone else does.*
+
+- A) Elegant and precise, as if carved in stone ✅
+- B) Heavy and dull, as if weighted with stones
+- C) Rambling and loose, full of digressions
+- D) Old-fashioned, full of archaic words
+
+**Definition:** Of writing: elegant, concise and exact, worthy of an inscription. As a noun, a cutter or polisher of gemstones.  
+**Connotation:** Admiring.  
+**In a sentence:** *"Her lapidary essays rarely ran past a page, but every sentence was exact."*  
+**Etymology:** From Latin lapidarius, 'of stones,' from lapis, 'stone.' Roman inscriptions carved in stone had to be short and polished, so a 'lapidary style' came to mean writing with that compression.
+
+Source: [Merriam-Webster: lapidary](https://www.merriam-webster.com/dictionary/lapidary) · `voc-045`
+
+---
+
 ## Money
 
 ### What does 'parsimonious' mean?
@@ -839,6 +907,24 @@ Source: [Merriam-Webster: lugubrious](https://www.merriam-webster.com/dictionary
 **Etymology:** Late Latin perfunctorius, 'careless,' from perfungi, 'to get through with, discharge.'
 
 Source: [Merriam-Webster: perfunctory](https://www.merriam-webster.com/dictionary/perfunctory) · `voc-029`
+
+---
+
+### What does 'desultory' mean?
+
+*Teachers write this word on report cards far more often than students say it.*
+
+- A) Lacking a plan or purpose; half-hearted ✅
+- B) Deeply discouraged and without hope
+- C) Bitter and resentful after a defeat
+- D) Hostile and quick to start an argument
+
+**Definition:** Jumping from one thing to another without plan or enthusiasm; random and half-hearted.  
+**Connotation:** Mildly critical.  
+**In a sentence:** *"After a desultory hour of flipping through files, he admitted he had no idea what he was looking for."*  
+**Etymology:** From Latin desultorius, 'of a circus rider who leaps from horse to horse,' from desilire, 'to leap down.' The rider's jumping became a picture of a mind that won't settle on anything.
+
+Source: [Merriam-Webster: desultory](https://www.merriam-webster.com/dictionary/desultory) · `voc-044`
 
 ---
 
@@ -920,6 +1006,42 @@ Source: [Merriam-Webster: pellucid](https://www.merriam-webster.com/dictionary/p
 
 ---
 
+### In modern use, what is a 'hagiography'?
+
+*This word began as the name of a field of church scholarship.*
+
+- A) A biography that treats its subject as a saint ✅
+- B) A history told from the losers' point of view
+- C) A memoir written by a ghostwriter for a star
+- D) A biography published after its subject's death
+
+**Definition:** Originally, a written life of a saint. Now, a biography that idealizes its subject and glosses over flaws.  
+**Connotation:** Critical in modern use.  
+**In a sentence:** *"The authorized biography read like hagiography: three hundred pages and not one mistake."*  
+**Etymology:** From Greek hagios, 'holy,' and graphein, 'to write.' Medieval lives of saints, like the 13th-century Golden Legend, were full of miracles and empty of faults, which is exactly the charge critics now make against fawning biographies.
+
+Source: [Merriam-Webster: hagiography](https://www.merriam-webster.com/dictionary/hagiography) · `voc-046`
+
+---
+
+### What does 'quotidian' mean?
+
+*Art critics and poets are fond of this word, and it once had a specific use in medicine.*
+
+- A) Ordinary, belonging to everyday life ✅
+- B) Precise, stated with careful numbers
+- C) Quoted often, to the point of cliché
+- D) Brief, lasting only a moment or two
+
+**Definition:** Occurring every day; ordinary or commonplace.  
+**Connotation:** Neutral, slightly literary.  
+**In a sentence:** *"Her photographs find beauty in quotidian things: laundry lines, bus tickets, a half-eaten pear."*  
+**Etymology:** From Latin quotidianus, 'daily,' from quotus, 'how many,' and dies, 'day.' A 'quotidian fever' was one that flared up every day, unlike a tertian or quartan fever, which came back every second or third day.
+
+Source: [Merriam-Webster: quotidian](https://www.merriam-webster.com/dictionary/quotidian) · `voc-048`
+
+---
+
 ## Often confused
 
 ### What does 'invidious' mean?
@@ -976,6 +1098,24 @@ Source: [Merriam-Webster: fulsome](https://www.merriam-webster.com/dictionary/fu
 
 ---
 
+### What does 'meretricious' mean?
+
+*Many readers assume this word is related to 'merit.' It is, distantly, but not in the way they think.*
+
+- A) Attractive on the surface but cheap or false ✅
+- B) Deserving praise for steady, careful work
+- C) Showing mercy to a defeated opponent
+- D) Earned through a fair public competition
+
+**Definition:** Apparently attractive but having no real value; showy and insincere.  
+**Connotation:** Strongly critical.  
+**In a sentence:** *"The film's meretricious glamour couldn't hide a script with nothing to say."*  
+**Etymology:** From Latin meretrix, 'prostitute,' literally 'a woman who earns,' from merere, 'to earn,' the same verb behind 'merit.' The sense drifted from 'befitting a prostitute' to 'gaudy' to 'superficially tempting.'
+
+Source: [Merriam-Webster: meretricious](https://www.merriam-webster.com/dictionary/meretricious) · `voc-042`
+
+---
+
 ## Formal words
 
 ### What does 'apotheosis' mean?
@@ -993,6 +1133,44 @@ Source: [Merriam-Webster: fulsome](https://www.merriam-webster.com/dictionary/fu
 **Etymology:** Greek apotheōsis, from apotheoun, 'to make a god of' (apo- + theos, 'god'). Roman emperors were often declared gods after death. The Apotheosis of Washington, painted inside the US Capitol dome in 1865, shows Washington rising into the heavens.
 
 Source: [Merriam-Webster: apotheosis](https://www.merriam-webster.com/dictionary/apotheosis) · `voc-038`
+
+---
+
+### What does 'eleemosynary' mean?
+
+*This word turns up mostly in old charters, wills and court opinions, and few people dare to say it aloud.*
+
+- A) Relating to charity or giving alms ✅
+- B) Relating to burial rites and tombs
+- C) Relating to the sale of church offices
+- D) Relating to oaths sworn before a judge
+
+**Definition:** Relating to or supported by charity; charitable.  
+**Connotation:** Formal and technical, mostly legal or historical.  
+**In a sentence:** *"The hospital was founded as an eleemosynary institution, treating the poor without charge."*  
+**Etymology:** From Medieval Latin eleemosynarius, from Greek eleēmosynē, 'pity, alms,' from eleos, 'mercy,' as in the Kyrie eleison of the Mass. The everyday word 'alms' is the same Greek word, worn down over centuries in Old English (ælmesse).
+
+Source: [Merriam-Webster: eleemosynary](https://www.merriam-webster.com/dictionary/eleemosynary) · `voc-041`
+
+---
+
+## Conflict
+
+### What does 'internecine' mean?
+
+*Samuel Johnson's 1755 dictionary is largely responsible for what this word means today.*
+
+- A) Destructive conflict within a group ✅
+- B) Conflict between two or more nations
+- C) Hidden from public view; secret
+- D) Lasting across several generations
+
+**Definition:** Destructive to both sides, especially of conflict within a single group, party or family.  
+**Connotation:** Negative.  
+**In a sentence:** *"Internecine feuding over the leadership left the party with no energy for the election."*  
+**Etymology:** From Latin internecinus, 'deadly, murderous,' where inter- was an intensifier, 'all the way.' Johnson read the inter- as 'between' and defined the word as 'endeavouring mutual destruction,' and his misreading gave us the modern sense of fighting within a group.
+
+Source: [Merriam-Webster: internecine](https://www.merriam-webster.com/dictionary/internecine) · `voc-047`
 
 ---
 

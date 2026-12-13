@@ -1,6 +1,6 @@
 # Idioms
 
-53 questions. [Back to all subjects](README.md)
+62 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -516,6 +516,24 @@ Source: [Wiktionary: red tape](https://en.wiktionary.org/wiki/red_tape) · `idi-
 
 ---
 
+### What does it mean to 'rest on your laurels'?
+
+*Coaches and managers have been using this phrase as a warning for well over a century.*
+
+- A) Rely on past success instead of trying harder ✅
+- B) Take a well-earned break after hard work
+- C) Accept an award graciously and modestly
+- D) Defend a title against a younger challenger
+
+**Meaning:** To be content with past achievements and stop making the effort to do more.  
+**Tone and usage:** Critical; usually a warning.  
+**In a sentence:** *"The company rested on its laurels after its first hit phone and was overtaken within three years."*  
+**Origin:** Laurel, sacred to Apollo, crowned the victors at the Pythian Games at Delphi, and Roman generals wore laurel wreaths in their triumphs, so 'laurels' came to mean honors won. 'Poet laureate' and 'baccalaureate' come from the same tree.
+
+Source: [Wiktionary: rest on one's laurels](https://en.wiktionary.org/wiki/rest_on_one's_laurels) · `idi-045`
+
+---
+
 ## Review
 
 ### Match each idiom to its meaning.
@@ -575,6 +593,26 @@ Source: [Wikipedia: English-language idioms](https://en.wikipedia.org/wiki/Engli
 Sour grapes comes from Aesop's fox, Coventry probably from the English Civil War, grasping the nettle from how nettles sting, Cerberus from the drugged cake in Virgil's Aeneid, and tenterhooks from the frames used to stretch wool cloth.
 
 Source: [Wikipedia: English-language idioms](https://en.wikipedia.org/wiki/English-language_idioms) · `idi-i11`
+
+---
+
+### Match each idiom to its meaning.
+
+*All five of these have appeared in Brainfood's idiom questions.*
+
+🔗 **Matching**
+
+| Idiom | Meaning |
+|---|---|
+| Catch-22 | A trap built from contradictory rules |
+| Dog in the manger | Denying others what you can't use |
+| Rest on your laurels | Coast on past success |
+| Shibboleth | A marker of who belongs |
+| Steal a march | Get ahead by moving first |
+
+Catch-22 comes from Joseph Heller's novel, the dog in the manger from a fable, laurels from the wreaths of ancient victors, shibboleth from the Book of Judges and stealing a march from 18th-century warfare.
+
+Source: [Wiktionary](https://en.wiktionary.org/) · `idi-i12`
 
 ---
 
@@ -690,6 +728,42 @@ Source: [Wiktionary: tilt at windmills](https://en.wiktionary.org/wiki/tilt_at_w
 
 ---
 
+### What is a 'Catch-22'?
+
+*This phrase began as the title of a 1961 novel, and the number in it was changed shortly before publication.*
+
+- A) A no-win situation created by contradictory rules ✅
+- B) A hidden clause that cancels a whole contract
+- C) A last-minute rescue that arrives just in time
+- D) A rule that applies only to the people in charge
+
+**Meaning:** A dilemma with no escape, because the conditions for getting out are contradictory.  
+**Tone and usage:** Exasperated; often aimed at bureaucracy.  
+**In a sentence:** *"It's a Catch-22: you can't get the job without experience, and you can't get experience without the job."*  
+**Origin:** From Joseph Heller's novel Catch-22, set among American bomber crews in World War II. A pilot can be grounded if he is insane, but asking to be grounded proves he is sane, so he has to keep flying. Heller's title was Catch-18 until a rival novel, Leon Uris's Mila 18, forced a change.
+
+Source: [Wikipedia: Catch-22 (logic)](https://en.wikipedia.org/wiki/Catch-22_(logic)) · `idi-043`
+
+---
+
+### What does it mean to 'beard the lion in his den'?
+
+*This phrase was popularized by Sir Walter Scott's 1808 poem Marmion.*
+
+- A) Confront someone formidable on their own ground ✅
+- B) Flatter a powerful person to win a favor
+- C) Disguise yourself to enter enemy territory
+- D) Provoke a fight you know you cannot win
+
+**Meaning:** To confront or defy someone powerful in their own territory.  
+**Tone and usage:** Admiring of the courage involved.  
+**In a sentence:** *"The reporter bearded the lion in his den, asking the tycoon about the fraud charges at his own shareholders' meeting."*  
+**Origin:** To 'beard' someone once meant to grab their beard, an open insult and challenge. In Marmion, Douglas rages at Marmion in his own castle: 'And dar'st thou then / To beard the lion in his den, / The Douglas in his hall?' The image also recalls David, who says in 1 Samuel 17 that he caught a lion 'by his beard.'
+
+Source: [Wiktionary: beard the lion in his den](https://en.wiktionary.org/wiki/beard_the_lion_in_his_den) · `idi-049`
+
+---
+
 ## From the Bible
 
 ### What does 'the writing on the wall' mean?
@@ -743,6 +817,24 @@ Source: [Wiktionary: by the skin of one's teeth](https://en.wiktionary.org/wiki/
 **Origin:** In the Gospels, John the Baptist says the one coming after him will baptize 'with the Holy Ghost, and with fire' (Matthew 3:11). In the 19th century the French baptême du feu came to mean a soldier's first time under fire, and English borrowed that sense.
 
 Source: [Wiktionary: baptism of fire](https://en.wiktionary.org/wiki/baptism_of_fire) · `idi-042`
+
+---
+
+### What is a 'shibboleth'?
+
+*This word comes from the Hebrew Bible, and in English it has drifted between two related meanings.*
+
+- A) A custom or phrase that marks who belongs to a group ✅
+- B) A solemn oath that may never be broken or retracted
+- C) A prophecy whose meaning is clear only afterward
+- D) A sacred object carried into battle for protection
+
+**Meaning:** A word, custom or belief that marks members of a group off from outsiders; also, an old slogan or principle repeated without much thought.  
+**Tone and usage:** Neutral in the first sense, mildly critical in the second.  
+**In a sentence:** *"Fiscal discipline was the party's shibboleth, repeated in every speech and followed in none."*  
+**Origin:** In Judges 12, the men of Gilead held the fords of the Jordan and made every fugitive say shibboleth, Hebrew for 'ear of grain' or 'stream.' Ephraimites, whose dialect lacked the 'sh' sound, said sibboleth and were killed, 42,000 of them according to the text.
+
+Source: [Merriam-Webster: shibboleth](https://www.merriam-webster.com/dictionary/shibboleth) · `idi-046`
 
 ---
 
@@ -839,6 +931,24 @@ Source: [Wiktionary: sour grapes](https://en.wiktionary.org/wiki/sour_grapes) ·
 **Origin:** In Aesop's fable, a lion hunts with weaker animals (a cow, a goat and a sheep in the Roman poet Phaedrus's version). When the prey is divided, the lion claims each portion by a different right and dares anyone to touch the last one, so he gets it all.
 
 Source: [Wiktionary: lion's share](https://en.wiktionary.org/wiki/lion%27s_share) · `idi-035`
+
+---
+
+### What is a 'dog in the manger'?
+
+*This expression comes from a fable that was later added to collections of Aesop.*
+
+- A) Someone who keeps others from what he can't use himself ✅
+- B) Someone who stays loyal only as long as he is being fed
+- C) Someone who guards a post long after it has any point
+- D) Someone who bites the hand of the person who feeds him
+
+**Meaning:** A person who selfishly keeps others from having something he has no use for.  
+**Tone and usage:** Critical.  
+**In a sentence:** *"He's a dog in the manger about the parking space: he takes the bus but won't let anyone else use it."*  
+**Origin:** In the fable, a dog lies in a manger full of hay. It can't eat hay, but it snarls at the ox that comes to eat. Spanish has the same idea in 'the gardener's dog,' who neither eats nor lets others eat, the title of Lope de Vega's play El perro del hortelano.
+
+Source: [Wikipedia: The Dog in the Manger](https://en.wikipedia.org/wiki/The_Dog_in_the_Manger) · `idi-044`
 
 ---
 
@@ -955,6 +1065,54 @@ Source: [Wiktionary: sop to Cerberus](https://en.wiktionary.org/wiki/sop_to_Cerb
 **Origin:** Soldiers who overran an enemy battery but couldn't haul the cannon away would hammer a metal spike into the touchhole, the small vent used to fire the charge, making the gun useless.
 
 Source: [Wiktionary: spike someone's guns](https://en.wiktionary.org/wiki/spike_someone%27s_guns) · `idi-041`
+
+---
+
+### What does it mean to 'pass muster'?
+
+*This phrase has been in English for more than four centuries.*
+
+- A) Be judged acceptable or good enough ✅
+- B) Slip past a guard without being seen
+- C) Hand over command to a successor
+- D) Avoid blame by pointing at someone else
+
+**Meaning:** To meet the required standard; to be found acceptable on inspection.  
+**Tone and usage:** Neutral; often implies the bar was modest.  
+**In a sentence:** *"The draft didn't pass muster with the editor, who sent it back covered in red ink."*  
+**Origin:** A muster (from Latin monstrare, 'to show') was an assembly of soldiers for inspection. A soldier whose kit and bearing were satisfactory passed muster, and the phrase was being used figuratively by the late 1500s.
+
+Source: [Merriam-Webster: pass muster](https://www.merriam-webster.com/dictionary/pass%20muster) · `idi-047`
+
+---
+
+### What does it mean to 'steal a march on' someone?
+
+*This idiom comes from 18th-century warfare, and it's still common in British business journalism.*
+
+- A) Gain an advantage by acting before they do ✅
+- B) Take credit for a plan that was really theirs
+- C) Sneak away from a commitment without notice
+- D) Win over their followers through flattery
+
+**Meaning:** To gain an advantage over a rival by acting first or in secret.  
+**Tone and usage:** Neutral to admiring.  
+**In a sentence:** *"By launching in March, the startup stole a march on rivals still testing their apps."*  
+**Origin:** A march was a day's movement of an army. To steal one was to move troops quietly, often by night, and gain a day's distance on the enemy before they noticed.
+
+Source: [Wiktionary: steal a march](https://en.wiktionary.org/wiki/steal_a_march) · `idi-048`
+
+---
+
+### Complete the idioms.
+
+*Use idioms from Brainfood's idiom questions.*
+
+✍️ **Fill in the blank:** We can't rest on our **laurels** after one good quarter; our rival already stole a **march** on us with yesterday's launch. (decoys: thunder, gauntlet, muster)
+
+To rest on your laurels is to coast on past success, and to steal a march is to gain an advantage by moving first.
+
+Source: [Wiktionary](https://en.wiktionary.org/) · `idi-i13`
 
 ---
 

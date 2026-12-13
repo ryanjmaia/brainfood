@@ -1,6 +1,6 @@
 # History
 
-114 questions. [Back to all subjects](README.md)
+120 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -430,6 +430,21 @@ Source: [Wikipedia: Magna Carta](https://en.wikipedia.org/wiki/Magna_Carta) · `
 The plague bacterium caused bubonic plague (swollen lymph nodes) and the deadlier pneumonic form, which spread person to person. The labor shortage that followed raised wages and helped weaken serfdom in Western Europe.
 
 Source: [Wikipedia: Black Death](https://en.wikipedia.org/wiki/Black_Death) · `hist-017`
+
+---
+
+### What was it called?
+
+*From the 13th to the 17th century, an alliance of merchant guilds and market towns, led by Lübeck, dominated trade across the Baltic and North Seas. It kept trading posts as far apart as London's Steelyard and Novgorod in Russia.*
+
+- A) The Hanseatic League ✅
+- B) The Swabian League
+- C) The Kalmar Union
+- D) The Lombard League
+
+The Hanseatic League (from Hanse, an old word for a guild or company) moved timber, furs, grain, fish and wax around northern Europe, and Hamburg and Bremen still call themselves Hanseatic cities. The Kalmar Union joined Denmark, Norway and Sweden under one crown in 1397, and the Lombard League was an alliance of northern Italian cities against the emperor Frederick Barbarossa.
+
+Source: [Wikipedia: Hanseatic League](https://en.wikipedia.org/wiki/Hanseatic_League) · `hist-046`
 
 ---
 
@@ -1168,6 +1183,18 @@ Source: [Wikipedia: Battle of Plassey](https://en.wikipedia.org/wiki/Battle_of_P
 
 ---
 
+### In what year was the Battle of Vienna?
+
+*The Ottoman army's second siege of Vienna was broken when a relief army under the Polish king Jan III Sobieski charged down from the Kahlenberg hill, in what is often called the largest cavalry charge in history.*
+
+🎚️ **Estimate:** 1683 (full credit within 10)
+
+The battle was fought on September 12, 1683. It began the long Ottoman retreat from central Europe: by the Treaty of Karlowitz in 1699, the Habsburgs held most of Hungary. The first siege of Vienna had come in 1529, under Suleiman the Magnificent.
+
+Source: [Wikipedia: Battle of Vienna](https://en.wikipedia.org/wiki/Battle_of_Vienna) · `hist-i72`
+
+---
+
 ## World War I
 
 ### What did its famous Article 231, the 'war guilt clause,' do?
@@ -1309,6 +1336,21 @@ Source: [Wikipedia: Simón Bolívar](https://en.wikipedia.org/wiki/Simón_Bolív
 Prince Pedro, left behind as regent when the royal court returned to Lisbon, declared independence and became Emperor Pedro I. Brazil stayed a monarchy until 1889. Tiradentes led a failed rebellion in 1789, and Vargas ruled in the 20th century.
 
 Source: [Wikipedia: Independence of Brazil](https://en.wikipedia.org/wiki/Independence_of_Brazil) · `hist-025`
+
+---
+
+### What name did he take?
+
+*In November 1780, José Gabriel Condorcanqui, a mestizo mule-train owner and hereditary chief in the Andes near Cusco, seized and hanged a Spanish colonial official. The uprising he started was the largest against Spanish rule in the 18th century, and he led it under the name of the last Inca ruler, whom the Spanish had executed in 1572.*
+
+- A) Túpac Amaru II ✅
+- B) Túpac Katari
+- C) Atahualpa
+- D) Manco Inca
+
+As Túpac Amaru II, he was captured and executed in Cusco in 1781, but his name later inspired independence movements and even Uruguay's Tupamaros guerrillas. Túpac Katari led an allied siege of La Paz the same year. Atahualpa was the Inca emperor Pizarro captured in 1532, and Manco Inca led a revolt against the Spanish in 1536.
+
+Source: [Wikipedia: Túpac Amaru II](https://en.wikipedia.org/wiki/T%C3%BApac_Amaru_II) · `hist-048`
 
 ---
 
@@ -1468,6 +1510,42 @@ Mansa Musa ruled Mali at its height, including Timbuktu, where he had the Djingu
 🗺️ *The app shows a map here: Mansa Musa's route took him across the Sahara to Cairo and on to Mecca.*
 
 Source: [Wikipedia: Mansa Musa](https://en.wikipedia.org/wiki/Mansa_Musa) · `hist-043`
+
+---
+
+### Put these events in chronological order.
+
+*Five turning points in African history, from the height of the Mali Empire to the scramble for Africa.*
+
+↕️ **Put in order** (Earliest to Latest)
+
+1. **Mansa Musa's pilgrimage to Mecca** (1324): He spent and gave away so much gold in Cairo that its value there fell for years
+2. **Moroccan army defeats Songhai at Tondibi** (1591): Musketeers sent across the Sahara broke the last great West African empire
+3. **Liberia declares independence** (1847): Founded by freed Black Americans; Africa's first modern republic
+4. **Zulu army defeats the British at Isandlwana** (1879): One of the worst defeats of a British army by an African force
+5. **Ethiopia defeats Italy at Adwa** (1896): Menelik II's victory kept Ethiopia independent through the scramble for Africa
+
+Mansa Musa made his pilgrimage in 1324, Morocco crushed Songhai at Tondibi in 1591, Liberia declared independence in 1847, the Zulu won at Isandlwana in 1879, and Ethiopia beat Italy at Adwa in 1896.
+
+Source: [Wikipedia: History of Africa](https://en.wikipedia.org/wiki/History_of_Africa) · `hist-i70`
+
+---
+
+### Place each event on the timeline.
+
+*The same five turning points in African history, from the height of the Mali Empire to the scramble for Africa. This time, give each one its date.*
+
+📅 **Place on the timeline**
+
+- **1324:** Mansa Musa's pilgrimage to Mecca: He spent and gave away so much gold in Cairo that its value there fell for years
+- **1591:** Moroccan army defeats Songhai at Tondibi: Musketeers sent across the Sahara broke the last great West African empire
+- **1847:** Liberia declares independence: Founded by freed Black Americans; Africa's first modern republic
+- **1879:** Zulu army defeats the British at Isandlwana: One of the worst defeats of a British army by an African force
+- **1896:** Ethiopia defeats Italy at Adwa: Menelik II's victory kept Ethiopia independent through the scramble for Africa
+
+Earliest: Mansa Musa's pilgrimage (1324). Latest: the Battle of Adwa (1896). The longest gap, 267 years, falls between the pilgrimage and Tondibi. The shortest, 17 years, falls between Isandlwana and Adwa.
+
+Source: [Wikipedia: History of Africa](https://en.wikipedia.org/wiki/History_of_Africa) · `hist-i71`
 
 ---
 
@@ -1930,6 +2008,23 @@ Source: [Wikipedia: History of Russia](https://en.wikipedia.org/wiki/History_of_
 Earliest: Ivan IV crowned tsar (1547). Latest: Emancipation of the serfs (1861). The longest gap, 156 years, falls between Ivan's coronation and the founding of St. Petersburg. The shortest, 49 years, falls between Napoleon entering Moscow and the emancipation.
 
 Source: [Wikipedia: History of Russia](https://en.wikipedia.org/wiki/History_of_Russia) · `hist-i68`
+
+---
+
+## Early modern Asia
+
+### Which empire did his victory found?
+
+*In April 1526, at the First Battle of Panipat north of Delhi, a prince from Central Asia descended from both Timur and Genghis Khan used field cannon and matchlock guns to rout the much larger army of the Delhi Sultanate.*
+
+- A) The Mughal Empire ✅
+- B) The Maratha Empire
+- C) The Vijayanagara Empire
+- D) The Durrani Empire
+
+Babur defeated Sultan Ibrahim Lodi and founded the Mughal Empire, which his grandson Akbar spread across most of northern India. Vijayanagara was a great Hindu empire in the south, the Marathas rose against the Mughals in the 17th century, and the Durrani Empire was founded in Afghanistan in 1747.
+
+Source: [Wikipedia: First Battle of Panipat](https://en.wikipedia.org/wiki/First_Battle_of_Panipat) · `hist-047`
 
 ---
 

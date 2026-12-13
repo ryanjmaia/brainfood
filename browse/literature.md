@@ -1,6 +1,6 @@
 # Literature
 
-62 questions. [Back to all subjects](README.md)
+70 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -125,6 +125,36 @@ Source: [Wikipedia: Things Fall Apart](https://en.wikipedia.org/wiki/Things_Fall
 Soyinka, a playwright, poet and activist who was imprisoned during Nigeria's civil war, won in 1986. Egypt's Naguib Mahfouz followed in 1988. Achebe never won the prize.
 
 Source: [Wikipedia: Wole Soyinka](https://en.wikipedia.org/wiki/Wole_Soyinka) · `lit-027`
+
+---
+
+### Which classic of English literature does it famously turn inside out?
+
+*Season of Migration to the North, published in Arabic in 1966, follows a narrator who comes home from England to his village on the Nile and meets a stranger with a dark past in London. A panel of Arab writers later voted it the most important Arabic novel of the 20th century.*
+
+- A) Heart of Darkness, reversing its journey ✅
+- B) Robinson Crusoe, told from Friday's side
+- C) Jane Eyre, told from the madwoman's side
+- D) The Tempest, set among Nile villagers
+
+Mustafa Sa'eed travels from Sudan to the heart of the empire, London, where he seduces and destroys, a mirror image of Kurtz's journey up the Congo; he even calls himself an Othello. Retelling Jane Eyre from Bertha Mason's side is Jean Rhys's Wide Sargasso Sea.
+
+Source: [Wikipedia: Season of Migration to the North](https://en.wikipedia.org/wiki/Season_of_Migration_to_the_North) · `lit-053`
+
+---
+
+### Who wrote Season of Migration to the North?
+
+*The author of Season of Migration to the North was Sudanese. He spent years at the BBC's Arabic service in London and later worked for UNESCO.*
+
+- A) Tayeb Salih ✅
+- B) Naguib Mahfouz
+- C) Ghassan Kanafani
+- D) Nuruddin Farah
+
+Tayeb Salih wrote only a few short books, but this one made him perhaps the best-known Sudanese writer. It was banned in Sudan for years over its sexual frankness. Mahfouz was the Egyptian Nobel laureate, Kanafani a Palestinian novelist, and Farah writes in English about Somalia.
+
+Source: [Wikipedia: Tayeb Salih](https://en.wikipedia.org/wiki/Tayeb_Salih) · `lit-054`
 
 ---
 
@@ -285,6 +315,36 @@ The Roman poet Virgil, author of the Aeneid, leads Dante through Hell and Purgat
 3. **Paradiso (Paradise)**: Nine heavenly spheres. Guide: Beatrice, then Saint Bernard for the final vision of God.
 
 Source: [Wikipedia: Divine Comedy](https://en.wikipedia.org/wiki/Divine_Comedy) · `lit-005`
+
+---
+
+### Which novel is it?
+
+*Its most quoted line, spoken by a young aristocrat as Garibaldi's Redshirts land in Sicily in 1860, is 'If we want things to stay as they are, things will have to change.' The novel was turned down by two publishers and came out in 1958, a year after its author died.*
+
+- A) The Leopard ✅
+- B) The Betrothed
+- C) The Name of the Rose
+- D) The Conformist
+
+Tancredi says it to his uncle, Don Fabrizio, the Prince of Salina, whose family crest is a leopard. Luchino Visconti filmed it in 1963 with Burt Lancaster. The Betrothed is Manzoni's 1827 novel of 17th-century Lombardy, and The Name of the Rose is Umberto Eco's medieval mystery.
+
+Source: [Wikipedia: The Leopard](https://en.wikipedia.org/wiki/The_Leopard) · `lit-051`
+
+---
+
+### Who wrote The Leopard?
+
+*The author of The Leopard was a Sicilian prince who wrote his only novel in his late fifties, partly modeling its hero on his own great-grandfather.*
+
+- A) Tomasi di Lampedusa ✅
+- B) Alessandro Manzoni
+- C) Leonardo Sciascia
+- D) Italo Calvino
+
+Giuseppe Tomasi di Lampedusa died in 1957 believing the book would never be published; the novelist Giorgio Bassani got it into print the next year, and it became one of the bestselling Italian novels ever. Sciascia was another great Sicilian writer, and Calvino wrote Invisible Cities.
+
+Source: [Wikipedia: Giuseppe Tomasi di Lampedusa](https://en.wikipedia.org/wiki/Giuseppe_Tomasi_di_Lampedusa) · `lit-052`
 
 ---
 
@@ -927,6 +987,18 @@ Source: [Wikipedia: Rabindranath Tagore](https://en.wikipedia.org/wiki/Rabindran
 
 ---
 
+### Complete the opening lines.
+
+*Emily Dickinson published fewer than a dozen poems in her lifetime. This one first appeared in 1890, four years after her death, under the title 'The Chariot.'*
+
+✍️ **Fill in the blank:** Because I could not stop for **Death**, He kindly stopped for me. (decoys: Love, Time, God)
+
+Death arrives as a courteous gentleman caller and takes the speaker on a slow carriage ride past a school, fields of grain and the setting sun to a house that seemed 'a Swelling of the Ground.' Dickinson's editors titled it 'The Chariot'; she gave her poems no titles.
+
+Source: [Wikipedia: Because I could not stop for Death](https://en.wikipedia.org/wiki/Because_I_could_not_stop_for_Death) · `lit-i14`
+
+---
+
 ## Characters
 
 ### Match each character to their novel.
@@ -1034,6 +1106,60 @@ Source: [Wikipedia: Virgil](https://en.wikipedia.org/wiki/Virgil) · `lit-042`
 Voltaire was François-Marie Arouet, Mark Twain was Samuel Clemens, Lewis Carroll was Charles Dodgson, Stendhal was Marie-Henri Beyle and Maxim Gorky was Alexei Peshkov.
 
 Source: [Wikipedia: List of pen names](https://en.wikipedia.org/wiki/List_of_pen_names) · `lit-i12`
+
+---
+
+## Drama
+
+### Which play is it?
+
+*When this play opened in Copenhagen in December 1879, its ending, a door slamming offstage as a wife leaves her husband and children, caused a scandal. A German star refused to perform it, and the playwright grudgingly wrote an alternative ending he called a 'barbaric outrage.'*
+
+- A) A Doll's House ✅
+- B) Hedda Gabler
+- C) Miss Julie
+- D) The Seagull
+
+In A Doll's House, Nora Helmer realizes she has lived as a plaything, first of her father and then of her husband, Torvald, and walks out. In the forced German ending she sees her sleeping children and stays. Hedda Gabler came from the same playwright in 1890, Miss Julie is Strindberg's and The Seagull Chekhov's.
+
+Source: [Wikipedia: A Doll's House](https://en.wikipedia.org/wiki/A_Doll's_House) · `lit-055`
+
+---
+
+### Who wrote A Doll's House?
+
+*The author of A Doll's House wrote his greatest plays while living abroad in Italy and Germany for 27 years, and is often called the father of modern drama.*
+
+- A) Henrik Ibsen ✅
+- B) August Strindberg
+- C) Anton Chekhov
+- D) Bjørnstjerne Bjørnson
+
+Henrik Ibsen is the most performed playwright in the world after Shakespeare. Strindberg, the Swede, was his great rival, Chekhov wrote The Cherry Orchard, and Bjørnson, Ibsen's fellow Norwegian, won the 1903 Nobel Prize and wrote Norway's national anthem.
+
+Source: [Wikipedia: Henrik Ibsen](https://en.wikipedia.org/wiki/Henrik_Ibsen) · `lit-056`
+
+---
+
+## Epics
+
+### Match each epic to where it comes from.
+
+*Nearly every great civilization has a founding epic, many of them sung or recited for centuries before anyone wrote them down.*
+
+🔗 **Matching**
+
+| Epic | Origin |
+|---|---|
+| Epic of Gilgamesh | Mesopotamia (Written on clay tablets; one of the oldest surviving works of literature) |
+| Mahabharata | Ancient India (About ten times as long as the Iliad and Odyssey together; contains the Bhagavad Gita) |
+| Shahnameh | Persia (Ferdowsi's 'Book of Kings,' finished around 1010) |
+| Kalevala | Finland (Compiled by Elias Lönnrot from folk songs in 1835) |
+| Epic of Sundiata | The Mali Empire (Kept alive by griots, West Africa's hereditary bards) |
+
+Gilgamesh comes from Mesopotamia, the Mahabharata from ancient India, the Shahnameh from Persia, the Kalevala from Finland and the Epic of Sundiata, about the founder of the Mali Empire, from West Africa.
+
+Source: [Wikipedia: Epic poetry](https://en.wikipedia.org/wiki/Epic_poetry) · `lit-i13`
 
 ---
 

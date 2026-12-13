@@ -1,6 +1,6 @@
 # Science
 
-71 questions. [Back to all subjects](README.md)
+78 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -174,6 +174,25 @@ In humans, telomeres are thousands of repeats of the sequence TTAGGG. When they 
 > **ELI5:** Telomeres are like the plastic tips on shoelaces. Each time a cell copies itself, the tips wear down a bit, and when they're gone the lace starts to fray, so the cell stops copying.
 
 Source: [Wikipedia: Telomere](https://en.wikipedia.org/wiki/Telomere) · `sci-045`
+
+---
+
+### Which of these are thought to descend from once free-living bacteria?
+
+*In 1967, after many journals turned her paper down, the biologist Lynn Margulis argued that some parts of our cells were once free-living bacteria, swallowed by an ancestral cell and never digested. Genetic evidence later proved her right.*
+
+_Select all that apply._
+
+- A) Mitochondria ✅
+- B) Chloroplasts ✅
+- C) The nucleus
+- D) The cell membrane
+
+Mitochondria and chloroplasts have their own small circular DNA, divide on their own like bacteria and are wrapped in double membranes, the signs of endosymbiosis. Mitochondria came from bacteria related to today's alphaproteobacteria, chloroplasts from cyanobacteria. The nucleus and the outer cell membrane did not come from swallowed bacteria.
+
+> **ELI5:** Long ago, a big cell gulped down a smaller one but didn't digest it. The little one stayed, made energy for its host, and got free food and shelter in return. Its great-great-grandchildren are the power stations in your cells today.
+
+Source: [Wikipedia: Symbiogenesis](https://en.wikipedia.org/wiki/Symbiogenesis) · `sci-052`
 
 ---
 
@@ -531,6 +550,23 @@ Source: [Wikipedia: Pathogen](https://en.wikipedia.org/wiki/Pathogen) · `sci-i2
 
 ---
 
+### Why has the gene stayed so common there?
+
+*Sickle cell disease comes from a single change in the gene for hemoglobin, and two copies of it can be fatal without treatment. Yet in parts of sub-Saharan Africa, a fifth or more of people carry one copy.*
+
+- A) One copy helps protect against malaria ✅
+- B) One copy helps the body cope with heat
+- C) It spread through a few royal lineages
+- D) It helps blood carry oxygen at altitude
+
+People with one copy, called sickle cell trait, are much less likely to die of severe malaria, so in malarial regions the gene is favored even though two copies cause the disease. It's the textbook case of heterozygote advantage, natural selection keeping a harmful gene in circulation.
+
+> **ELI5:** Imagine a gene that gives you an umbrella against malaria, but if you inherit two umbrellas they jam the door. Where malaria is everywhere, having one umbrella helps so much that the gene keeps getting passed on.
+
+Source: [Wikipedia: Sickle cell trait](https://en.wikipedia.org/wiki/Sickle_cell_trait) · `sci-050`
+
+---
+
 ## Earth science
 
 ### Which collision formed the Himalayas?
@@ -673,6 +709,28 @@ Oxygen makes up about 46% of the crust by mass, locked into minerals, followed b
 - Iron: ~5%
 
 Source: [Wikipedia: Abundance of elements in Earth's crust](https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth's_crust) · `sci-047`
+
+---
+
+### What do the stripes record?
+
+*In the 1950s and '60s, research ships towing magnetometers found that the rock of the ocean floor is striped, with bands running parallel to the mid-ocean ridges and mirroring each other on either side.*
+
+- A) Flips in Earth's magnetic field as new crust formed ✅
+- B) Layers of iron-rich mud laid down in each ice age
+- C) The paths of ancient currents across the seabed
+- D) Cracks left by earthquakes along old plate edges
+
+As lava cools at a ridge, its iron minerals lock in the direction of Earth's magnetic field, which has reversed many times. Matching stripes on both sides showed the seafloor was spreading apart, as Fred Vine and Drummond Matthews argued in 1963, and became the clinching evidence for plate tectonics.
+
+> **ELI5:** Picture two conveyor belts rolling out of a crack in opposite directions, with a stamp printing 'north' or 'south' on them as they go. Every time the stamp switches, a new stripe starts, and the pattern on both belts matches.
+
+1. **Magma rises**: Molten rock wells up at the mid-ocean ridge.
+2. **Rock cools**: Iron minerals line up with Earth's magnetic field and freeze in place.
+3. **Field flips**: Every few hundred thousand years, on average, north and south swap.
+4. **Stripes**: The seafloor carries a record of flips outward on both sides, like a tape recorder.
+
+Source: [Wikipedia: Vine–Matthews–Morley hypothesis](https://en.wikipedia.org/wiki/Vine%E2%80%93Matthews%E2%80%93Morley_hypothesis) · `sci-053`
 
 ---
 
@@ -899,6 +957,23 @@ Source: [Wikipedia: Age of the universe](https://en.wikipedia.org/wiki/Age_of_th
 
 ---
 
+### What happens to a white dwarf pushed past that limit?
+
+*In 1930, on the ship taking him from India to study in England, the 19-year-old Subrahmanyan Chandrasekhar calculated that a white dwarf star cannot hold itself up if it is more massive than about 1.4 Suns. He shared the 1983 Nobel Prize in Physics.*
+
+- A) It collapses, or blows apart as a supernova ✅
+- B) It slowly cools into a dark black dwarf
+- C) It swells back up into a red giant
+- D) It splits into a pair of smaller stars
+
+Past the Chandrasekhar limit, the pressure of tightly packed electrons can no longer resist gravity. A white dwarf that gains matter from a companion star usually explodes as a Type Ia supernova, and the cores of bigger stars collapse into neutron stars or black holes. Black dwarfs are white dwarfs that have cooled completely, which takes far longer than the universe has existed.
+
+> **ELI5:** A white dwarf is held up by electrons that refuse to be squeezed into the same space, like people in a packed elevator who won't stand any closer. Pile on too much weight and even they give way, and the star caves in.
+
+Source: [Wikipedia: Chandrasekhar limit](https://en.wikipedia.org/wiki/Chandrasekhar_limit) · `sci-049`
+
+---
+
 ## Chemistry
 
 ### Which of these are noble gases?
@@ -990,6 +1065,41 @@ After about 5,730 years, half the carbon-14 is gone; after 11,460, three quarter
 > **ELI5:** Imagine a bag of popcorn kernels where half pop every 5,730 years. Count how many are left unpopped, and you can tell how long ago the bag started.
 
 Source: [Wikipedia: Radiocarbon dating](https://en.wikipedia.org/wiki/Radiocarbon_dating) · `sci-027`
+
+---
+
+### What did he do that convinced chemists?
+
+*When Dmitri Mendeleev arranged the 63 known elements by atomic weight in 1869, others had tried similar tables, but his was the one the world remembered.*
+
+- A) Left gaps and predicted elements yet to be found ✅
+- B) Arranged the elements by their count of protons
+- C) Sorted the elements by the year of their discovery
+- D) Grouped the elements by their color and smell
+
+Mendeleev left blanks and predicted the properties of 'eka-aluminium' and 'eka-silicon,' which matched gallium (found in 1875) and germanium (1886) closely. Ordering by proton count, the atomic number, came only after Henry Moseley's X-ray work in 1913.
+
+Source: [Wikipedia: Dmitri Mendeleev](https://en.wikipedia.org/wiki/Dmitri_Mendeleev) · `sci-051`
+
+---
+
+### Match each symbol to its element.
+
+*Most chemical symbols come from English names, but a few come from Latin or German, which is why they look nothing like the element's name.*
+
+🔗 **Matching**
+
+| Symbol | Element |
+|---|---|
+| Pb | Lead (Latin plumbum, which also gave us 'plumbing') |
+| Na | Sodium (Latin natrium, from natron, a mineral salt) |
+| K | Potassium (Latin kalium, from an Arabic word for plant ashes) |
+| Sn | Tin (Latin stannum) |
+| W | Tungsten (German Wolfram, from the mineral wolframite) |
+
+Lead is Pb (plumbum), sodium Na (natrium), potassium K (kalium), tin Sn (stannum) and tungsten W (Wolfram). Iron (Fe, ferrum), gold (Au, aurum) and silver (Ag, argentum) follow the same pattern.
+
+Source: [Wikipedia: Chemical symbol](https://en.wikipedia.org/wiki/Chemical_symbol) · `sci-i25`
 
 ---
 
@@ -1264,6 +1374,18 @@ Source: [Wikipedia: Lagrange point](https://en.wikipedia.org/wiki/Lagrange_point
 A typical adult has 206 bones, more than half of them in the hands and feet. The skull has 22, each hand 27, and the smallest is the stapes in the middle ear, about 3 mm long.
 
 Source: [Wikipedia: List of bones of the human skeleton](https://en.wikipedia.org/wiki/List_of_bones_of_the_human_skeleton) · `sci-i23`
+
+---
+
+### About how many neurons does the human brain have, in billions?
+
+*For decades, textbooks repeated a round number for the neurons in the human brain. In 2009, the Brazilian neuroscientist Suzana Herculano-Houzel actually counted them, by dissolving brains into a soup and counting the cell nuclei.*
+
+🎚️ **Estimate:** 86 billion (full credit within 15)
+
+Her count came to about 86 billion, not the 100 billion often quoted. Some 69 billion of them are in the cerebellum at the back of the brain, and only about 16 billion in the cerebral cortex.
+
+Source: [Wikipedia: Suzana Herculano-Houzel](https://en.wikipedia.org/wiki/Suzana_Herculano-Houzel) · `sci-i24`
 
 ---
 

@@ -1,6 +1,6 @@
 # Current events
 
-45 questions. [Back to all subjects](README.md)
+60 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -329,6 +329,51 @@ Source: [Al Jazeera: LeBron James becomes oldest NBA player to post triple-doubl
 
 ---
 
+### With his win, Ohio State tied which school for the most Heisman winners?
+
+*On December 12, 2026, Ohio State wide receiver Jeremiah Smith won the Heisman Trophy by a 497-point margin, after leading major college football in receiving yards and touchdowns. He is the Buckeyes' first winner since quarterback Troy Smith in 2006.*
+
+- A) USC ✅
+- B) Notre Dame
+- C) Oklahoma
+- D) Alabama
+
+Smith gave Ohio State its eighth Heisman, tying USC for the most. Notre Dame and Oklahoma have seven each. Smith caught 94 passes for 1,572 yards and 20 touchdowns, and Utah quarterback Devon Dampier finished second.
+
+Source: [NCAA.com: Ohio State's Jeremiah Smith wins 2026 Heisman Trophy](https://www.ncaa.com/news/football/article/2026-12-12/ohio-states-jeremiah-smith-wins-2026-heisman-trophy) · expires 2027-08-31 · `cur-2612-43`
+
+---
+
+### Who is the 2026 Formula 1 world champion?
+
+*Max Verstappen won the season-ending Abu Dhabi Grand Prix on December 6, 2026, but the year belonged to a 20-year-old Mercedes driver who had clinched the title in Mexico City five weeks earlier.*
+
+- A) Kimi Antonelli ✅
+- B) Oscar Piastri
+- C) George Russell
+- D) Lando Norris
+
+Andrea Kimi Antonelli won 10 races and became the youngest champion in Formula 1 history, and Mercedes also took the constructors' title. Verstappen finished second in the standings and Russell, his teammate, third. Norris was the 2025 champion.
+
+Source: [Yahoo Sports (dpa): F1 season ends with youngest-ever champion](https://sports.yahoo.com/f1/articles/f1-season-ends-youngest-ever-050331385.html) · expires 2027-08-31 · `cur-2612-44`
+
+---
+
+### He's the first Italian champion since whom?
+
+*Kimi Antonelli, who turned 20 in 2026, wrapped up the Formula 1 drivers' title with four races to spare, the first world championship for a driver from his country in more than 70 years.*
+
+- A) Alberto Ascari ✅
+- B) Giuseppe Farina
+- C) Michele Alboreto
+- D) Riccardo Patrese
+
+Alberto Ascari won back-to-back titles for Ferrari in 1952 and 1953. Giuseppe Farina, another Italian, was the sport's very first champion, in 1950. Alboreto and Patrese were both championship runners-up, in 1985 and 1992.
+
+Source: [Yahoo Sports (dpa): F1 season ends with youngest-ever champion](https://sports.yahoo.com/f1/articles/f1-season-ends-youngest-ever-050331385.html) · expires 2027-08-31 · `cur-2612-45`
+
+---
+
 ## Elections
 
 ### What made Lula's victory historic?
@@ -358,6 +403,21 @@ Source: [NPR via OPB: Lula elected for fourth term](https://www.opb.org/article/
 Neves, of the centre-left PAICV, won a second five-year term, and his centre-right rival Joana Rosa quickly conceded. Cape Verde, a former Portuguese colony of ten islands, is one of Africa's most stable democracies. São Tomé and Príncipe is another Portuguese-speaking island state, in the Gulf of Guinea.
 
 Source: [Reuters via The Star: Cape Verde President Neves wins second term](https://www.thestar.com.my/news/world/2026/11/16/cape-verde-president-neves-wins-second-term-provisional-election-results-show) · expires 2027-08-31 · `cur-2612-28`
+
+---
+
+### How do Gambians cast their votes?
+
+*On December 5, 2026, Gambia's President Adama Barrow, in office since 2017, won a third term with about 39% of the vote, ahead of the veteran opposition leader Ousainou Darboe. Turnout was close to 69%.*
+
+- A) By dropping a marble into a candidate's drum ✅
+- B) By dipping a finger in a candidate's ink pot
+- C) By lining up behind a candidate's poster
+- D) By punching a hole in a paper ballot card
+
+Each candidate has a metal drum marked with their photo, and a marble dropped in rings a bell inside, so officials can hear that one vote was cast. The system dates to the 1960s and was meant to help voters who couldn't read. Many countries mark voters' fingers with ink, but only to stop them voting twice.
+
+Source: [Al Jazeera: The Gambia's incumbent Barrow re-elected for third presidential term](https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term) · expires 2027-08-31 · `cur-2612-48`
 
 ---
 
@@ -626,6 +686,21 @@ Source: [Al Jazeera: SpaceX's Starship captured by launchpad arms in dramatic fi
 
 ---
 
+### Which two space agencies built it?
+
+*On November 21, 2026, after an eight-year trip with nine flybys of Earth, Venus and Mercury, the BepiColombo mission went into orbit around Mercury. It is named for an Italian mathematician who helped plan the flights of NASA's Mariner 10.*
+
+- A) Europe's ESA and Japan's JAXA ✅
+- B) NASA and Europe's ESA
+- C) Japan's JAXA and India's ISRO
+- D) Europe's ESA and China's CNSA
+
+BepiColombo carries two orbiters, ESA's Mercury Planetary Orbiter and JAXA's Mio, which separated on December 9 and 10 to study the planet and its magnetic field. The last spacecraft to orbit Mercury was NASA's MESSENGER, from 2011 until it crashed into the planet in 2015.
+
+Source: [AP via NY1: Little Mercury gets its first visitor in years](https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/22/little-mercury-gets-its-first-visitor-in-years-as-a-pair-of-spacecraft-loop-into-orbit) · expires 2027-08-31 · `cur-2612-53`
+
+---
+
 ## Science
 
 ### Which group?
@@ -640,6 +715,21 @@ Source: [Al Jazeera: SpaceX's Starship captured by launchpad arms in dramatic fi
 Denisovans are known mostly from DNA, a few teeth and bones, so every new find matters. Another tooth from the study, at least 100,000 years old, matched no known group, hinting at yet another branch of the human family tree.
 
 Source: [Nature World News: teeth point to Denisovans](https://www.natureworldnews.com/articles/74078/20261126/100000-year-old-teeth-southern-china-point-denisovans-second-unidentified-human-group.htm) · expires 2027-12-31 · `cur-2612-23`
+
+---
+
+### In which cave in southwestern Germany were they found?
+
+*In December 2026, the University of Tübingen announced that two bird figurines carved from mammoth ivory, each about 2 centimeters long and some 40,000 years old, had been named a 'find of the year.' One seems to show a bird tending its eggs.*
+
+- A) Hohle Fels ✅
+- B) Vogelherd
+- C) Geissenklösterle
+- D) Hohlenstein-Stadel
+
+Hohle Fels, in the Swabian Jura, has already given us the Venus of Hohle Fels, the oldest undisputed figure of a human, and a bone flute of the same age. Vogelherd yielded tiny ivory animals, Geissenklösterle more early flutes, and Hohlenstein-Stadel the Lion-man.
+
+Source: [ScienceDaily (University of Tübingen): 40,000-year-old masterpieces named 'find of the year'](https://www.sciencedaily.com/releases/2026/12/261201010146.htm) · expires 2027-09-30 · `cur-2612-52`
 
 ---
 
@@ -660,6 +750,21 @@ Source: [NPR via OPB: In Supreme Court gun case arguments, no slam dunk for eith
 
 ---
 
+### Whose rental history prompted the law?
+
+*On December 9, 2026, the Supreme Court ruled 9 to 0 in Salazar v. Paramount Global that a man who signed up for a sports newsletter could sue under a 1988 privacy law. Congress passed that law after a newspaper printed a Supreme Court nominee's video rental history.*
+
+- A) Robert Bork ✅
+- B) Clarence Thomas
+- C) Douglas Ginsburg
+- D) Anthony Kennedy
+
+In 1987, Washington's City Paper published the list of videos Robert Bork's family had rented, and Congress passed the Video Privacy Protection Act the next year. Writing for the court, Justice Neil Gorsuch said a 'consumer' under the law can subscribe to any good or service from a video provider, not only videos. Ginsburg, nominated after Bork, withdrew, and Kennedy got the seat.
+
+Source: [TheWrap: Supreme Court unanimously rules against Paramount in video privacy law dispute](https://www.thewrap.com/industry-news/public-policy-legal/supreme-court-unanimously-rules-against-paramount-video-privacy-law-dispute/) · expires 2027-06-30 · `cur-2612-51`
+
+---
+
 ## Economy
 
 ### What did the Bank of Korea do?
@@ -674,6 +779,24 @@ Source: [NPR via OPB: In Supreme Court gun case arguments, no slam dunk for eith
 The bank raised its base rate from 3.00% to 3.25%, with two of seven board members voting to hold. Inflation was 2.8% in October, above the 2% target. Central banks raise rates to cool spending and borrowing, and cut them to stimulate it.
 
 Source: [AP via ABC News: South Korea's central bank raises key interest rate](https://abcnews.com/Business/wireStory/south-koreas-central-bank-raises-key-interest-rate-138458863) · expires 2027-06-30 · `cur-2612-30`
+
+---
+
+### What did the Fed do?
+
+*On December 9, 2026, at its last meeting of the year, the Federal Reserve changed its benchmark interest rate for the second time in 2026, five days after a report showed the economy lost 6,000 jobs in November.*
+
+- A) Raised it a quarter point, to 4 to 4.25% ✅
+- B) Cut it a quarter point, to 3.5 to 3.75%
+- C) Held it steady at 3.75 to 4%
+- D) Raised it half a point, to 4.25 to 4.5%
+
+The Fed, chaired since May 2026 by Kevin Warsh, Jerome Powell's successor, raised rates a quarter point after a first hike in September. Its statement said economic activity was 'expanding at a strong pace' and spending had been resilient, despite President Trump's calls for cuts.
+
+- **Sep 2026**: First hike of the year, to 3.75 to 4%
+- **Dec 2026**: Second hike, to 4 to 4.25%
+
+Source: [Al Jazeera: US Federal Reserve raises interest rates in final meeting of the year](https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year) · expires 2027-06-30 · `cur-2612-42`
 
 ---
 
@@ -709,6 +832,83 @@ Source: [CBS News: Grammy Awards 2027 nominations list](https://www.cbsnews.com/
 
 ---
 
+### Which film leads the nominations, with nine?
+
+*Nominations for the 84th Golden Globes were announced on December 7, 2026. The ceremony is on January 10, hosted for the third year in a row by the comedian Nikki Glaser.*
+
+- A) The Odyssey ✅
+- B) The Invite
+- C) Dune: Part Three
+- D) Project Hail Mary
+
+Christopher Nolan's The Odyssey, his version of Homer's epic, earned nine nominations, and The Invite was next with seven. On the television side, the second season of Beef led with five.
+
+Source: [PBS NewsHour (AP): Here's the full list of nominees for the 2027 Golden Globes](https://www.pbs.org/newshour/arts/heres-the-full-list-of-nominees-for-the-2027-golden-globes) · expires 2027-06-30 · `cur-2612-46`
+
+---
+
+### Which country hosted the meeting?
+
+*In early December 2026, UNESCO added 60 traditions to its intangible cultural heritage lists, from Spain's jota to Japanese calligraphy, bringing the total to 903 in 161 countries. The committee met in the host country for the first time, and that country's cuisine was inscribed as a whole.*
+
+- A) China ✅
+- B) India
+- C) Morocco
+- D) Peru
+
+The committee met in Xiamen, in China's Fujian province, from November 30 to December 5, and inscribed Chinese cuisine in its entirety. India, which hosted the 2025 session, joined 16 Arab countries in the shared listing for henna.
+
+Source: [CCTV (Xinhua): UNESCO meeting in China adds 60 elements to intangible cultural heritage lists](https://english.cctv.com/2026/12/06/ARTIn0LiFDXvEg0HGNtam6Rh261206.shtml) · expires 2027-08-31 · `cur-2612-49`
+
+---
+
+### Where does road tennis come from?
+
+*One of the traditions UNESCO inscribed in December 2026 is a game played on ordinary streets with wooden paddles, a plank for a net and a tennis ball with its felt stripped off. It was invented by Black islanders shut out of the colonial lawn tennis clubs.*
+
+- A) Barbados ✅
+- B) Jamaica
+- C) Trinidad and Tobago
+- D) Saint Lucia
+
+Barbadians have played road tennis for generations, on a court chalked onto the road, and it is often called the island's own sport. It joined 55 other elements added to UNESCO's Representative List at the session in Xiamen, China.
+
+Source: [Wanderlust: UNESCO adds 60 living traditions to its Intangible Cultural Heritage lists](https://www.wanderlustmagazine.com/news/from-chinese-cuisine-to-barbadian-road-tennis-unesco-adds-60-living-traditions-to-its-intangible-cultural-heritage-lists/) · expires 2027-08-31 · `cur-2612-50`
+
+---
+
+### Which of these were among this year's honorees?
+
+*The 49th Kennedy Center Honors were held on December 7, 2026, at Capital One Arena, the first time the ceremony was held away from the Kennedy Center. Garth Brooks and Trisha Yearwood sang for one of the honorees.*
+
+_Select all that apply._
+
+- A) Paul Anka ✅
+- B) David Mamet ✅
+- C) Sylvester Stallone
+- D) Dolly Parton
+
+The 2026 class was Paul Anka, David Foster, Andy Garcia, David Mamet and Barbara Mandrell, the country star Brooks and Yearwood sang for. Sylvester Stallone was honored in 2025 and Dolly Parton in 2006. The show airs December 27 on CBS.
+
+Source: [Deseret News: Kennedy Center Honors moves across town](https://www.deseret.com/entertainment/2026/12/08/kennedy-center-honors-moves-across-town-as-center-is-under-renovation/) · expires 2027-06-30 · `cur-2612-54`
+
+---
+
+### Who is Time's 2026 Person of the Year?
+
+*Time magazine announced its 2026 Person of the Year on December 10. A year earlier it had honored a group it called 'the Architects of AI,' and this year it picked one of them alone.*
+
+- A) Dario Amodei ✅
+- B) Sam Altman
+- C) Jensen Huang
+- D) Demis Hassabis
+
+Time chose Dario Amodei, co-founder and CEO of Anthropic, the company that makes Claude, 'for pioneering a new form of intelligence.' He is the eighth business leader to get the title on his own. Altman runs OpenAI, Huang runs Nvidia and Hassabis runs Google DeepMind.
+
+Source: [Scripps News: Why Time named Anthropic CEO Dario Amodei its 2026 Person of the Year](https://www.scrippsnews.com/us-news/why-time-named-anthropic-ceo-dario-amodei-its-2026-person-of-the-year) · expires 2027-09-30 · `cur-2612-55`
+
+---
+
 ## Language
 
 ### Which word won?
@@ -723,6 +923,38 @@ Source: [CBS News: Grammy Awards 2027 nominations list](https://www.cbsnews.com/
 'Slopaganda' means AI-generated propaganda spread online to sway beliefs, a blend of 'slop' and 'propaganda.' Brain rot was Oxford's 2024 word and rage bait its 2025 word. Enshittification, Cory Doctorow's term for platforms decaying, was Macquarie Dictionary's 2024 pick.
 
 Source: [AP via Korea Times: 'Slopaganda' is Oxford's word of the year](https://www.koreatimes.co.kr/world/20261201/slopaganda-is-oxfords-word-of-the-year-reflecting-concern-about-flood-of-ai-generated-content) · expires 2027-08-31 · `cur-2612-39`
+
+---
+
+## World politics
+
+### Who is Israel's new prime minister?
+
+*On December 10, 2026, Israel's parliament approved a new government by 58 votes to 50, ending Benjamin Netanyahu's long run in power. The new prime minister is a retired general who once commanded the country's armed forces.*
+
+- A) Gadi Eisenkot ✅
+- B) Benny Gantz
+- C) Naftali Bennett
+- D) Yair Lapid
+
+Gadi Eisenkot, 66, a former chief of staff of the Israel Defense Forces, leads the centrist Yashar party, which won 21 seats in the October 27 election; he also won outside support from the Arab-led Ra'am party. Bennett and Lapid each served as prime minister in 2021 and 2022, and Gantz sat with Eisenkot in Netanyahu's war cabinet until both left in 2024.
+
+Source: [PBS NewsHour (AP): Eisenkot sworn in as Israel's next prime minister](https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament) · expires 2027-07-31 · `cur-2612-41`
+
+---
+
+### Which holidays do the two truces cover?
+
+*On December 11, 2026, after back-to-back phone calls with Donald Trump, both Vladimir Putin and Volodymyr Zelensky backed two short holiday truces. The two sides also planned a swap of 1,702 prisoners each.*
+
+- A) New Year and Orthodox Christmas ✅
+- B) Western Christmas and Epiphany
+- C) St. Nicholas Day and Christmas
+- D) Christmas Eve and Hanukkah
+
+One truce runs from December 31 to January 2, and the other from January 6 to 8, around Orthodox Christmas on January 7. A third pause over Western Christmas, December 24 to 26, was still being discussed. Earlier truces in the war mostly collapsed amid claims of violations.
+
+Source: [Al Jazeera: Russia, Ukraine agree holiday ceasefire. Will it hold?](https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold) · expires 2027-06-30 · `cur-2612-47`
 
 ---
 

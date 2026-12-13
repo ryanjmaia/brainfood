@@ -767,6 +767,100 @@
       "explanation": "The verse goes on: if a man speaks or acts with an evil thought, pain follows him, as the wheel follows the foot of the ox that draws the carriage. The emphasis on the mind is why Buddhist practice centers on training attention and intention.",
       "source": {"label": "Wikipedia: Dhammapada", "url": "https://en.wikipedia.org/wiki/Dhammapada"},
       "learnMore": {"wiki": "Dhammapada"}
+    },
+    {
+      "id": "rel-048", "subject": "religion", "topic": "Taoism", "type": "single", "added": "2026-12-12",
+      "intro": "Zhuangzi compared words to a fish trap: it exists for the sake of the fish, and once you have the fish you can forget the trap. He ended by wishing he could find someone who had forgotten words, so he could have a word with him.",
+      "prompt": "What is the point of the comparison?",
+      "options": ["Words are tools for meaning, not meaning itself", "Words are traps that lead the wise into error", "Fishing and speech both need great patience", "Only sages should be allowed to teach in words"],
+      "answer": 0,
+      "explanation": "Once you've grasped what words point to, you shouldn't cling to the words themselves, a recurring Taoist theme that echoes the Tao Te Ching's 'The Tao that can be told is not the eternal Tao.' The closing joke shows Zhuangzi's playfulness: he still wants to talk.",
+      "source": {"label": "Wikipedia: Zhuangzi (book)", "url": "https://en.wikipedia.org/wiki/Zhuangzi_(book)"},
+      "learnMore": {"wiki": "Zhuangzi (book)"}
+    },
+    {
+      "id": "rel-049", "subject": "religion", "topic": "Taoism", "type": "single", "added": "2026-12-12",
+      "intro": "In a story from the Huainanzi, an old man on China's northern frontier loses his horse. It comes back leading a fine wild horse, his son breaks a leg riding it, and the broken leg keeps the son out of a war in which most of the young men die.",
+      "prompt": "What does the saying 'The old man of the frontier lost his horse' mean in Chinese today?",
+      "options": ["Misfortune may turn out to be a blessing", "A careless man deserves what he loses", "Wealth never stays long in one family", "Elders should not meddle with the young"],
+      "answer": 0,
+      "explanation": "At each turn the old man asks how anyone knows whether this is good luck or bad. The idiom (sài wēng shī mǎ) expresses the Taoist view that fortune and misfortune turn into each other, as in chapter 58 of the Tao Te Ching: good fortune leans on disaster, and disaster hides inside good fortune.",
+      "source": {"label": "Wikipedia: Huainanzi", "url": "https://en.wikipedia.org/wiki/Huainanzi"},
+      "learnMore": {"wiki": "Huainanzi"}
+    },
+    {
+      "id": "rel-050", "subject": "religion", "topic": "Buddhism", "type": "single", "added": "2026-12-12",
+      "intro": "A popular Zen saying goes: 'Before enlightenment, chop wood, carry water. After enlightenment, chop wood, carry water.' It echoes the eighth-century Chinese layman Pang Yun, who wrote that his supernatural powers were 'drawing water and carrying firewood.'",
+      "prompt": "What is the saying meant to teach?",
+      "options": ["Awakening is found in ordinary life, not beyond it", "Monks must earn their keep by doing manual labor", "Enlightenment brings no reward, so don't seek it", "Physical work can replace sitting in meditation"],
+      "answer": 0,
+      "explanation": "Zen teaches that awakening doesn't lift you out of everyday life; it changes how you meet it, so the chores stay the same while the person doing them is different. Work does matter in Zen monasteries (Baizhang's rule was 'a day without work, a day without food'), but that isn't the point here.",
+      "source": {"label": "Wikipedia: Zen", "url": "https://en.wikipedia.org/wiki/Zen"},
+      "learnMore": {"wiki": "Zen"}
+    },
+    {
+      "id": "rel-051", "subject": "religion", "topic": "Buddhism", "type": "single", "added": "2026-12-12",
+      "intro": "Chinese Huayan Buddhism, drawing on the Avatamsaka (Flower Garland) Sutra, describes a net hanging over the palace of the god Indra and stretching infinitely in every direction, with a jewel at every knot. Each jewel reflects all the others, including all their reflections.",
+      "prompt": "What is Indra's net meant to show?",
+      "options": ["All things exist through one another", "The gods watch every human action", "The universe was made by a single god", "Each soul is reborn in an endless cycle"],
+      "answer": 0,
+      "explanation": "Indra's net pictures interdependence: nothing exists on its own, and each thing contains and reflects everything else. It's a vivid image of the Buddhist teaching of dependent origination, and it has become a favorite metaphor for ecology and the internet.",
+      "source": {"label": "Wikipedia: Indra's net", "url": "https://en.wikipedia.org/wiki/Indra's_net"},
+      "learnMore": {"wiki": "Indra's net"}
+    },
+    {
+      "id": "rel-052", "subject": "religion", "topic": "Christianity", "type": "single", "added": "2026-12-12",
+      "intro": "In 451, several hundred bishops met at Chalcedon, across the Bosporus from Constantinople, for the fourth ecumenical council. The churches that rejected its decision, including the Coptic, Ethiopian and Armenian churches, remain separate to this day.",
+      "prompt": "What did the council define?",
+      "options": ["That Christ is one person in two natures", "That the Holy Spirit proceeds from the Son", "That the bishop of Rome outranks all others", "Which books belong in the Old Testament"],
+      "answer": 0,
+      "explanation": "Chalcedon declared Christ fully divine and fully human, 'in two natures' united in one person. The Oriental Orthodox churches, often called miaphysite, hold that his divinity and humanity are united in one nature. The filioque came later and divided East from West, and the biblical canon was settled elsewhere.",
+      "source": {"label": "Wikipedia: Council of Chalcedon", "url": "https://en.wikipedia.org/wiki/Council_of_Chalcedon"},
+      "learnMore": {"wiki": "Council of Chalcedon"}
+    },
+    {
+      "id": "rel-053", "subject": "religion", "topic": "Judaism", "type": "single", "added": "2026-12-12",
+      "intro": "Written in Arabic in Hebrew letters around 1190, for a student troubled by conflicts between scripture and Aristotle's philosophy, this book argues that God can be described only by what He is not.",
+      "prompt": "Who wrote The Guide for the Perplexed?",
+      "options": ["Maimonides", "Judah Halevi", "Rashi", "Baruch Spinoza"],
+      "answer": 0,
+      "explanation": "Moses Maimonides, a rabbi and physician born in Córdoba who settled in Cairo, also wrote the Mishneh Torah, a great code of Jewish law. Rashi wrote the classic commentaries on the Bible and Talmud, Judah Halevi the Kuzari, and Spinoza came almost five centuries later.",
+      "source": {"label": "Wikipedia: The Guide for the Perplexed", "url": "https://en.wikipedia.org/wiki/The_Guide_for_the_Perplexed"},
+      "learnMore": {"wiki": "Maimonides"}
+    },
+    {
+      "id": "rel-054", "subject": "religion", "topic": "Islam", "type": "single", "added": "2026-12-12",
+      "intro": "Sura 97 of the Quran calls one night 'better than a thousand months.' Many Muslims spend it awake in prayer, seeking it among the odd-numbered nights of the last ten days of Ramadan.",
+      "prompt": "What happened on that night, according to Islamic tradition?",
+      "options": ["The Quran began to be revealed to Muhammad", "Muhammad journeyed from Mecca to Jerusalem", "Abraham and Ishmael finished the Kaaba", "Muhammad and his followers left Mecca"],
+      "answer": 0,
+      "explanation": "Laylat al-Qadr, the Night of Power or Decree, marks the first revelation to Muhammad in a cave on Mount Hira. Many observe it on the 27th night. The night journey to Jerusalem is the Isra and Mi'raj, and the move to Medina in 622 is the Hijra.",
+      "source": {"label": "Wikipedia: Laylat al-Qadr", "url": "https://en.wikipedia.org/wiki/Laylat_al-Qadr"},
+      "learnMore": {"wiki": "Laylat al-Qadr"}
+    },
+    {
+      "id": "rel-i17", "subject": "religion", "topic": "Eastern thought", "type": "sort", "added": "2026-12-12",
+      "intro": "China's three great teachings, Taoism, Confucianism and Buddhism, have shared temples and influenced each other for 2,000 years, but their sayings still have different flavors.",
+      "prompt": "Sort these sayings by tradition.",
+      "groups": ["Taoism", "Buddhism", "Confucianism"],
+      "items": [{"text": "Those who know do not speak; those who speak do not know", "group": 0}, {"text": "Knowing others is wisdom; knowing yourself is enlightenment", "group": 0}, {"text": "Hatred is never appeased by hatred, only by non-hatred", "group": 1}, {"text": "All conditioned things are impermanent", "group": 1}, {"text": "Do not impose on others what you would not want for yourself", "group": 2}, {"text": "To know what you know and know what you don't: that is knowledge", "group": 2}],
+      "explanation": "The first two are from the Tao Te Ching (chapters 56 and 33). The Buddhist lines are from the Dhammapada (verses 5 and 277). The last two are from Confucius's Analects (15.24 and 2.17), the first being his version of the Golden Rule.",
+      "source": {"label": "Wikipedia: Three teachings", "url": "https://en.wikipedia.org/wiki/Three_teachings"},
+      "learnMore": {"wiki": "Three teachings"}
+    },
+    {
+      "id": "rel-i18", "subject": "religion", "topic": "Sikhism", "type": "estimate", "added": "2026-12-12",
+      "intro": "On the spring festival of Vaisakhi, the tenth Sikh Guru asked a crowd for volunteers willing to give their heads. The five who stepped forward became the Panj Piare, the first members of a new order of initiated Sikhs, the Khalsa.",
+      "prompt": "In what year was the Khalsa founded?",
+      "min": 1500,
+      "max": 1850,
+      "step": 1,
+      "answer": 1699,
+      "tolerance": 15,
+      "format": "year",
+      "explanation": "Guru Gobind Singh founded the Khalsa at Anandpur in 1699. Its members keep the five Ks, among them uncut hair (kesh) and a steel bracelet (kara), and men take the name Singh ('lion') and women Kaur ('princess').",
+      "source": {"label": "Wikipedia: Khalsa", "url": "https://en.wikipedia.org/wiki/Khalsa"},
+      "learnMore": {"wiki": "Khalsa"}
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Global politics
 
-55 questions. [Back to all subjects](README.md)
+64 questions. [Back to all subjects](README.md)
 
 > Spoiler warning: answers are marked with ✅.
 
@@ -900,6 +900,21 @@ Source: [Wikipedia: List of legislatures by country](https://en.wikipedia.org/wi
 
 ---
 
+### Sort these countries by the shape of their national parliament.
+
+*Most large democracies have two chambers in parliament, but several have abolished their upper house, from New Zealand in 1951 to Sweden in 1971.*
+
+🗂️ **Sort into groups**
+
+- **One chamber:** New Zealand, Denmark, Sweden, Israel
+- **Two chambers:** Italy, Australia, India, Japan
+
+New Zealand abolished its Legislative Council from 1951, Denmark its Landsting in 1953 and Sweden its upper chamber from 1971, and Israel's Knesset has always had one chamber. Italy, Australia, India and Japan all have upper houses: the Senate, the Senate, the Rajya Sabha and the House of Councillors.
+
+Source: [Wikipedia: Unicameralism](https://en.wikipedia.org/wiki/Unicameralism) · `pol-i20`
+
+---
+
 ## Quotations
 
 ### Complete the quotation.
@@ -946,6 +961,66 @@ Source: [Wikipedia: Mixed-member proportional representation](https://en.wikiped
 
 ---
 
+### What does Arrow's impossibility theorem show?
+
+*The economist Kenneth Arrow published this result in 1951, in his book Social Choice and Individual Values, and it founded a whole field of study.*
+
+- A) No ranked voting system can meet a few basic fairness rules at once ✅
+- B) No election system can be made fully secure against determined fraud
+- C) No democracy can survive for long without a free and open press
+- D) No voting system can avoid ties when three candidates are running
+
+With three or more options, no rule for turning voters' rankings into a group ranking can meet a short list of reasonable conditions, such as having no dictator and not letting a third option flip the order of the other two. It doesn't make voting pointless; it means every system makes trade-offs.
+
+> **ELI5:** Three friends rank pizza, tacos and sushi differently. You can end up with most preferring pizza to tacos, most preferring tacos to sushi, and most preferring sushi to pizza: a loop with no fair winner. Arrow proved every ranking method runs into some version of this.
+
+Source: [Wikipedia: Arrow's impossibility theorem](https://en.wikipedia.org/wiki/Arrow's_impossibility_theorem) · `pol-039`
+
+---
+
+### How were they filled?
+
+*In classical Athens, most public offices, including the Council of 500, were not filled by election. Aristotle considered the method Athens used the truly democratic one, and election the oligarchic one.*
+
+- A) By drawing lots among willing citizens ✅
+- B) By rotation by age among the oldest men
+- C) By appointment from the leading general
+- D) By auction to the wealthiest bidders
+
+Athenians used sortition, choosing officials by lot, sometimes with a slotted stone machine called a kleroterion. Generals were elected, since skill mattered. Citizens' assemblies chosen by lot, like Ireland's in 2016 to 2018, have revived the idea.
+
+Source: [Wikipedia: Sortition](https://en.wikipedia.org/wiki/Sortition) · `pol-042`
+
+---
+
+### Which of these countries have compulsory voting?
+
+*More than 20 countries have laws requiring citizens to vote, though only some of them actually punish people who don't.*
+
+_Select all that apply._
+
+_The app shows four of these at a time, with one to four correct:_
+
+- Australia ✅
+- Brazil ✅
+- Belgium ✅
+- Argentina ✅
+- Peru ✅
+- Uruguay ✅
+- Singapore ✅
+- Canada
+- Germany
+- United Kingdom
+- Japan
+- India (Voluntary nationally, though turnout often tops 60%.)
+- South Africa
+
+Australia, Brazil, Belgium, Argentina, Peru, Uruguay and Singapore all require voting, and Australia's turnout is usually above 90%. Canada, Germany, the UK, Japan, India and South Africa leave it voluntary.
+
+Source: [Wikipedia: Compulsory voting](https://en.wikipedia.org/wiki/Compulsory_voting) · `pol-044`
+
+---
+
 ## Political ideas
 
 ### What is the 'Overton window'?
@@ -963,6 +1038,21 @@ Source: [Wikipedia: Overton window](https://en.wikipedia.org/wiki/Overton_window
 
 ---
 
+### What is 'regulatory capture'?
+
+*In 1971, the Chicago economist George Stigler published 'The Theory of Economic Regulation,' a paper that changed how economists think about government agencies. He won the Nobel memorial prize in economics in 1982.*
+
+- A) When an agency comes to serve the industry it oversees ✅
+- B) When a government takes over a private firm by decree
+- C) When courts strike down an agency's rules as overreach
+- D) When rival agencies fight over who oversees a market
+
+Stigler argued that regulation is often 'acquired by the industry and is designed and operated primarily for its benefit.' The industry has far more at stake than the scattered public, and staff move between agency and industry jobs, the 'revolving door.' A government takeover by decree is nationalization.
+
+Source: [Wikipedia: Regulatory capture](https://en.wikipedia.org/wiki/Regulatory_capture) · `pol-038`
+
+---
+
 ## International relations
 
 ### What is the 'Thucydides Trap'?
@@ -977,6 +1067,36 @@ Source: [Wikipedia: Overton window](https://en.wikipedia.org/wiki/Overton_window
 Allison studied 16 cases over 500 years in which a rising power challenged an established one and found that 12 ended in war; his book Destined for War (2017) applies it to China and the US. Blaming foreign enemies to rally support at home is called diversionary war, and being dragged in by an ally is entrapment.
 
 Source: [Wikipedia: Thucydides Trap](https://en.wikipedia.org/wiki/Thucydides_Trap) · `pol-034`
+
+---
+
+### What did the Monroe Doctrine declare?
+
+*In his annual message to Congress in December 1823, President James Monroe laid down a principle the United States would invoke for two centuries. Its main author was his secretary of state, John Quincy Adams.*
+
+- A) The Americas were closed to new European colonies ✅
+- B) The US would buy any European colony offered for sale
+- C) Slavery would be barred from all new western territory
+- D) Trade with Europe would require payment in gold coin
+
+Monroe warned European powers against new colonies or intervention in the newly independent Latin American republics, and promised in return that the US would stay out of Europe's affairs. Theodore Roosevelt's 1904 Corollary stretched it to justify US intervention in the region itself.
+
+Source: [Wikipedia: Monroe Doctrine](https://en.wikipedia.org/wiki/Monroe_Doctrine) · `pol-041`
+
+---
+
+### Who coined the term 'soft power'?
+
+*In 1990, a Harvard political scientist coined a term for a country's ability to get what it wants through the appeal of its culture, values and policies rather than through force or payment.*
+
+- A) Joseph Nye ✅
+- B) Samuel Huntington
+- C) Francis Fukuyama
+- D) Henry Kissinger
+
+Joseph Nye introduced the term in his 1990 book Bound to Lead and developed it in Soft Power (2004), contrasting it with 'hard power,' military force and economic pressure. Huntington wrote The Clash of Civilizations and Fukuyama The End of History.
+
+Source: [Wikipedia: Soft power](https://en.wikipedia.org/wiki/Soft_power) · `pol-043`
 
 ---
 
@@ -1009,6 +1129,41 @@ Source: [Wikipedia: Cohabitation (government)](https://en.wikipedia.org/wiki/Coh
 Japan has an emperor, Sweden and Thailand have kings, and Canada shares King Charles III with the UK and other Commonwealth realms. India, Ireland and Germany are republics with largely ceremonial presidents, and Barbados removed the British monarch as head of state in 2021.
 
 Source: [Wikipedia: List of current monarchies](https://en.wikipedia.org/wiki/List_of_current_monarchies) · `pol-i17`
+
+---
+
+### Which country is it?
+
+*This small country has two heads of state at the same time, and neither is a citizen: the president of France and the Catholic bishop of Urgell, in Spain.*
+
+- A) Andorra ✅
+- B) San Marino
+- C) Monaco
+- D) Liechtenstein
+
+Andorra's co-principality goes back to a 1278 agreement between the Count of Foix, whose rights passed to the French head of state, and the Bishop of Urgell. Since its 1993 constitution, the co-princes' role is largely ceremonial. San Marino also has two heads of state, the captains regent, but they are citizens elected for six months at a time.
+
+Source: [Wikipedia: Co-princes of Andorra](https://en.wikipedia.org/wiki/Co-princes_of_Andorra) · `pol-040`
+
+---
+
+### Match each country to the official title of its head of government.
+
+*Parliamentary democracies all have a head of government, but only some of them call that person a 'prime minister.'*
+
+🔗 **Matching**
+
+| Country | Title |
+|---|---|
+| Germany | Federal Chancellor (Bundeskanzler, a title going back to Bismarck) |
+| Ireland | Taoiseach (Irish for 'chief' or 'leader') |
+| Spain | President of the Government (Presidente del Gobierno; the head of state is the king) |
+| Italy | President of the Council of Ministers (Presidente del Consiglio dei Ministri, usually called the premier) |
+| Japan | Prime Minister (Elected by the National Diet from among its members) |
+
+Germany has a chancellor, Ireland a Taoiseach, Spain a President of the Government and Italy a President of the Council of Ministers, though all four are often called prime minister in English. Japan's head of government is formally the Prime Minister.
+
+Source: [Wikipedia: Head of government](https://en.wikipedia.org/wiki/Head_of_government) · `pol-i19`
 
 ---
 

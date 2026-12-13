@@ -672,6 +672,92 @@
       "explanation": "Voltaire was François-Marie Arouet, Mark Twain was Samuel Clemens, Lewis Carroll was Charles Dodgson, Stendhal was Marie-Henri Beyle and Maxim Gorky was Alexei Peshkov.",
       "source": {"label": "Wikipedia: List of pen names", "url": "https://en.wikipedia.org/wiki/List_of_pen_names"},
       "learnMore": {"wiki": "Pen name"}
+    },
+    {
+      "id": "lit-051", "subject": "literature", "topic": "Italian literature", "type": "single", "added": "2026-12-12",
+      "intro": "Its most quoted line, spoken by a young aristocrat as Garibaldi's Redshirts land in Sicily in 1860, is 'If we want things to stay as they are, things will have to change.' The novel was turned down by two publishers and came out in 1958, a year after its author died.",
+      "prompt": "Which novel is it?",
+      "options": ["The Leopard", "The Betrothed", "The Name of the Rose", "The Conformist"],
+      "answer": 0,
+      "explanation": "Tancredi says it to his uncle, Don Fabrizio, the Prince of Salina, whose family crest is a leopard. Luchino Visconti filmed it in 1963 with Burt Lancaster. The Betrothed is Manzoni's 1827 novel of 17th-century Lombardy, and The Name of the Rose is Umberto Eco's medieval mystery.",
+      "source": {"label": "Wikipedia: The Leopard", "url": "https://en.wikipedia.org/wiki/The_Leopard"},
+      "learnMore": {"wiki": "The Leopard"}
+    },
+    {
+      "id": "lit-052", "subject": "literature", "topic": "Italian literature", "type": "single", "added": "2026-12-12",
+      "intro": "The author of The Leopard was a Sicilian prince who wrote his only novel in his late fifties, partly modeling its hero on his own great-grandfather.",
+      "prompt": "Who wrote The Leopard?",
+      "options": ["Tomasi di Lampedusa", "Alessandro Manzoni", "Leonardo Sciascia", "Italo Calvino"],
+      "answer": 0,
+      "explanation": "Giuseppe Tomasi di Lampedusa died in 1957 believing the book would never be published; the novelist Giorgio Bassani got it into print the next year, and it became one of the bestselling Italian novels ever. Sciascia was another great Sicilian writer, and Calvino wrote Invisible Cities.",
+      "requires": ["lit-051"],
+      "source": {"label": "Wikipedia: Giuseppe Tomasi di Lampedusa", "url": "https://en.wikipedia.org/wiki/Giuseppe_Tomasi_di_Lampedusa"},
+      "learnMore": {"wiki": "Giuseppe Tomasi di Lampedusa"}
+    },
+    {
+      "id": "lit-053", "subject": "literature", "topic": "African literature", "type": "single", "added": "2026-12-12",
+      "intro": "Season of Migration to the North, published in Arabic in 1966, follows a narrator who comes home from England to his village on the Nile and meets a stranger with a dark past in London. A panel of Arab writers later voted it the most important Arabic novel of the 20th century.",
+      "prompt": "Which classic of English literature does it famously turn inside out?",
+      "options": ["Heart of Darkness, reversing its journey", "Robinson Crusoe, told from Friday's side", "Jane Eyre, told from the madwoman's side", "The Tempest, set among Nile villagers"],
+      "answer": 0,
+      "explanation": "Mustafa Sa'eed travels from Sudan to the heart of the empire, London, where he seduces and destroys, a mirror image of Kurtz's journey up the Congo; he even calls himself an Othello. Retelling Jane Eyre from Bertha Mason's side is Jean Rhys's Wide Sargasso Sea.",
+      "source": {"label": "Wikipedia: Season of Migration to the North", "url": "https://en.wikipedia.org/wiki/Season_of_Migration_to_the_North"},
+      "learnMore": {"wiki": "Season of Migration to the North"}
+    },
+    {
+      "id": "lit-054", "subject": "literature", "topic": "African literature", "type": "single", "added": "2026-12-12",
+      "intro": "The author of Season of Migration to the North was Sudanese. He spent years at the BBC's Arabic service in London and later worked for UNESCO.",
+      "prompt": "Who wrote Season of Migration to the North?",
+      "options": ["Tayeb Salih", "Naguib Mahfouz", "Ghassan Kanafani", "Nuruddin Farah"],
+      "answer": 0,
+      "explanation": "Tayeb Salih wrote only a few short books, but this one made him perhaps the best-known Sudanese writer. It was banned in Sudan for years over its sexual frankness. Mahfouz was the Egyptian Nobel laureate, Kanafani a Palestinian novelist, and Farah writes in English about Somalia.",
+      "requires": ["lit-053"],
+      "source": {"label": "Wikipedia: Tayeb Salih", "url": "https://en.wikipedia.org/wiki/Tayeb_Salih"},
+      "learnMore": {"wiki": "Tayeb Salih"}
+    },
+    {
+      "id": "lit-055", "subject": "literature", "topic": "Drama", "type": "single", "added": "2026-12-12",
+      "intro": "When this play opened in Copenhagen in December 1879, its ending, a door slamming offstage as a wife leaves her husband and children, caused a scandal. A German star refused to perform it, and the playwright grudgingly wrote an alternative ending he called a 'barbaric outrage.'",
+      "prompt": "Which play is it?",
+      "options": ["A Doll's House", "Hedda Gabler", "Miss Julie", "The Seagull"],
+      "answer": 0,
+      "explanation": "In A Doll's House, Nora Helmer realizes she has lived as a plaything, first of her father and then of her husband, Torvald, and walks out. In the forced German ending she sees her sleeping children and stays. Hedda Gabler came from the same playwright in 1890, Miss Julie is Strindberg's and The Seagull Chekhov's.",
+      "source": {"label": "Wikipedia: A Doll's House", "url": "https://en.wikipedia.org/wiki/A_Doll's_House"},
+      "learnMore": {"wiki": "A Doll's House"}
+    },
+    {
+      "id": "lit-056", "subject": "literature", "topic": "Drama", "type": "single", "added": "2026-12-12",
+      "intro": "The author of A Doll's House wrote his greatest plays while living abroad in Italy and Germany for 27 years, and is often called the father of modern drama.",
+      "prompt": "Who wrote A Doll's House?",
+      "options": ["Henrik Ibsen", "August Strindberg", "Anton Chekhov", "Bjørnstjerne Bjørnson"],
+      "answer": 0,
+      "explanation": "Henrik Ibsen is the most performed playwright in the world after Shakespeare. Strindberg, the Swede, was his great rival, Chekhov wrote The Cherry Orchard, and Bjørnson, Ibsen's fellow Norwegian, won the 1903 Nobel Prize and wrote Norway's national anthem.",
+      "requires": ["lit-055"],
+      "source": {"label": "Wikipedia: Henrik Ibsen", "url": "https://en.wikipedia.org/wiki/Henrik_Ibsen"},
+      "learnMore": {"wiki": "Henrik Ibsen"}
+    },
+    {
+      "id": "lit-i13", "subject": "literature", "topic": "Epics", "type": "match", "added": "2026-12-12",
+      "intro": "Nearly every great civilization has a founding epic, many of them sung or recited for centuries before anyone wrote them down.",
+      "prompt": "Match each epic to where it comes from.",
+      "pairs": [["Epic of Gilgamesh", "Mesopotamia"], ["Mahabharata", "Ancient India"], ["Shahnameh", "Persia"], ["Kalevala", "Finland"], ["Epic of Sundiata", "The Mali Empire"]],
+      "pairAbout": ["Written on clay tablets; one of the oldest surviving works of literature", "About ten times as long as the Iliad and Odyssey together; contains the Bhagavad Gita", "Ferdowsi's 'Book of Kings,' finished around 1010", "Compiled by Elias Lönnrot from folk songs in 1835", "Kept alive by griots, West Africa's hereditary bards"],
+      "leftLabel": "Epic",
+      "rightLabel": "Origin",
+      "explanation": "Gilgamesh comes from Mesopotamia, the Mahabharata from ancient India, the Shahnameh from Persia, the Kalevala from Finland and the Epic of Sundiata, about the founder of the Mali Empire, from West Africa.",
+      "source": {"label": "Wikipedia: Epic poetry", "url": "https://en.wikipedia.org/wiki/Epic_poetry"},
+      "learnMore": {"wiki": "Epic poetry"}
+    },
+    {
+      "id": "lit-i14", "subject": "literature", "topic": "Poetry", "type": "blank", "added": "2026-12-12",
+      "intro": "Emily Dickinson published fewer than a dozen poems in her lifetime. This one first appeared in 1890, four years after her death, under the title 'The Chariot.'",
+      "prompt": "Complete the opening lines.",
+      "text": "Because I could not stop for ___, He kindly stopped for me.",
+      "blanks": ["Death"],
+      "extra": ["Love", "Time", "God"],
+      "explanation": "Death arrives as a courteous gentleman caller and takes the speaker on a slow carriage ride past a school, fields of grain and the setting sun to a house that seemed 'a Swelling of the Ground.' Dickinson's editors titled it 'The Chariot'; she gave her poems no titles.",
+      "source": {"label": "Wikipedia: Because I could not stop for Death", "url": "https://en.wikipedia.org/wiki/Because_I_could_not_stop_for_Death"},
+      "learnMore": {"wiki": "Because I could not stop for Death"}
     }
   ]
 }
